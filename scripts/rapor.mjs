@@ -9,7 +9,7 @@ const P = f => new URL(f, ROOT);
 const readJ = (f, d) => { try { return JSON.parse(fs.readFileSync(P(f), 'utf8')); } catch { return d; } };
 const writeJ = (f, o) => fs.writeFileSync(P(f), JSON.stringify(o, null, 1) + '\n');
 const cfg = readJ('config.json', {});
-const LK = `nba.l.${cfg.league}`, TK = `${LK}.t.${cfg.team}`;
+let LK = `nba.l.${cfg.league}`, TK = `${LK}.t.${cfg.team}`;
 
 // ---------- tarihler (Türkiye günü; ABD'de gece = TR'de dün) ----------
 const trDate = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(d);
@@ -21,6 +21,7 @@ console.log('Rapor', today, '· gece', night);
 
 // ---------- yardımcılar ----------
 const NB = { GS: 'GSW', NY: 'NYK', SA: 'SAS', NO: 'NOP', PHO: 'PHX', UTAH: 'UTA', UTH: 'UTA', WSH: 'WAS', BRK: 'BKN', CHO: 'CHA', NJ: 'BKN', OKL: 'OKC' };
+const UA = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', Referer: 'https://www.nba.com/', Origin: 'https://www.nba.com', Accept: 'application/json' };
 const nba = a => { const u = String(a || '').toUpperCase(); return NB[u] || u; };
 const nk = n => String(n || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\b(jr|sr|ii|iii|iv)\b/g, '').replace(/\s+/g, '');
 const num = v => (v === '-' || v === '' || v == null ? null : +v);
@@ -48,15 +49,23 @@ function parsePlayers(team) {
 const teamName = t => m(t[0]).name;
 
 // ---------- NBA takvimi ve kutu skorları ----------
-let GAMES = {};
+let GAMES = {}, SRC = 'nba';
 try {
-  const r = await fetch('https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json');
+  const r = await fetch('https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json', { headers: UA });
   const j = await r.json();
   for (const gd of j.leagueSchedule.gameDates) for (const g of gd.games) {
     const d = String(g.gameDateEst || '').slice(0, 10); if (!d) continue;
     (GAMES[d] = GAMES[d] || []).push({ id: g.gameId, home: g.homeTeam.teamTricode, away: g.awayTeam.teamTricode, utc: g.gameDateTimeUTC });
   }
-} catch (e) { console.warn('NBA takvimi alınamadı:', e.message); }
+} catch (e) { console.warn('NBA takvimi alınamadı, ESPN deneniyor:', e.message); SRC = 'espn'; }
+if (SRC === 'espn') for (const d of [night, tonight]) {
+  try {
+    const j = await (await fetch(`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=${d.replace(/-/g, '')}`)).json();
+    GAMES[d] = (j.events || []).map(ev => { const c = ev.competitions[0].competitors; const h = c.find(x => x.homeAway === 'home'), a = c.find(x => x.homeAway === 'away');
+      return { id: ev.id, home: nba(h.team.abbreviation), away: nba(a.team.abbreviation), utc: ev.date }; });
+  } catch (e) { console.warn('ESPN takvimi alınamadı', d, e.message); }
+}
+console.log('Takvim kaynağı', SRC, '· dün', (GAMES[night] || []).length, 'maç · bu gece', (GAMES[tonight] || []).length, 'maç');
 const gameOf = (d, t) => (GAMES[d] || []).find(g => g.home === t || g.away === t);
 const vsOf = (d, t) => { const g = gameOf(d, t); return g ? (g.home === t ? 'vs ' + g.away : '@' + g.home) : ''; };
 const MIN = {};
@@ -64,9 +73,17 @@ async function boxMinutes(teams) {
   const ids = [...new Set(teams.map(t => gameOf(night, t)?.id).filter(Boolean))];
   for (const id of ids) {
     try {
-      const j = await (await fetch(`https://cdn.nba.com/static/json/liveData/boxscore/boxscore_${id}.json`)).json();
-      for (const side of [j.game.homeTeam, j.game.awayTeam]) for (const p of side.players || []) {
-        const mm = String(p.statistics?.minutes || '').match(/PT(\d+)M/); MIN[nk(p.name)] = mm ? +mm[1] : 0;
+      if (SRC === 'nba') {
+        const j = await (await fetch(`https://cdn.nba.com/static/json/liveData/boxscore/boxscore_${id}.json`, { headers: UA })).json();
+        for (const side of [j.game.homeTeam, j.game.awayTeam]) for (const p of side.players || []) {
+          const mm = String(p.statistics?.minutes || '').match(/PT(\d+)M/); MIN[nk(p.name)] = mm ? +mm[1] : 0;
+        }
+      } else {
+        const j = await (await fetch(`https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=${id}`)).json();
+        for (const tm of j.boxscore?.players || []) for (const st of tm.statistics || []) {
+          const mi = (st.names || st.labels || []).indexOf('MIN');
+          for (const a of st.athletes || []) { const v = mi >= 0 ? parseInt(a.stats?.[mi]) : NaN; MIN[nk(a.athlete?.displayName)] = a.didNotPlay ? 0 : (isNaN(v) ? null : v); }
+        }
       }
     } catch (e) { console.warn('Kutu skoru alınamadı', id, e.message); }
   }
@@ -74,6 +91,13 @@ async function boxMinutes(teams) {
 
 // ---------- Yahoo ----------
 await login();
+try {
+  const u = await y('users;use_login=1/games;game_codes=nba/leagues');
+  const keys = JSON.stringify(u).match(/"league_key":"[^"]+"/g) || [];
+  const hit = keys.map(k => k.split('"')[3]).find(k => k.endsWith('.l.' + cfg.league));
+  console.log('Hesaptaki NBA ligleri:', keys.length, hit ? '· bulundu ' + hit : '· ' + cfg.league + ' bulunamadı');
+  if (hit) { LK = hit; TK = `${LK}.t.${cfg.team}`; }
+} catch (e) { console.warn('Lig listesi alınamadı:', e.message); }
 const league = m(( await y(`league/${LK}`) ).league);
 let week = +league.current_week;
 async function matchupFor(w) {
@@ -102,7 +126,7 @@ await boxMinutes([...mine, ...theirs].map(p => p.nba));
 const OUTSLOT = s => /^IL/.test(s);
 function played(p) {
   const l = lineOf(p.stats); if (!l) return null;
-  const mn = MIN[nk(p.name)]; if (mn != null) { if (mn === 0) return null; l.min = mn; }
+  const mn = MIN[nk(p.name)]; if (mn != null) { if (mn === 0 && l.fga + l.fta === 0) return null; l.min = mn; }
   return l;
 }
 
