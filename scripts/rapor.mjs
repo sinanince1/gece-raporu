@@ -1,0 +1,230 @@
+// Gece Raporu: her sabah dün gecenin verisini Yahoo + NBA'den çeker, yorumları yazar, docs/data.json'u günceller.
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import { login, y, m, list } from './yahoo.mjs';
+import { yorumla } from './yorum.mjs';
+
+const ROOT = new URL('../', import.meta.url);
+const P = f => new URL(f, ROOT);
+const readJ = (f, d) => { try { return JSON.parse(fs.readFileSync(P(f), 'utf8')); } catch { return d; } };
+const writeJ = (f, o) => fs.writeFileSync(P(f), JSON.stringify(o, null, 1) + '\n');
+const cfg = readJ('config.json', {});
+const LK = `nba.l.${cfg.league}`, TK = `${LK}.t.${cfg.team}`;
+
+// ---------- tarihler (Türkiye günü; ABD'de gece = TR'de dün) ----------
+const trDate = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(d);
+const addDays = (s, n) => { const d = new Date(s + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+const today = process.env.REPORT_DATE || trDate(new Date());
+const night = process.env.NIGHT_DATE || addDays(today, -1);
+const tonight = addDays(night, 1);
+console.log('Rapor', today, '· gece', night);
+
+// ---------- yardımcılar ----------
+const NB = { GS: 'GSW', NY: 'NYK', SA: 'SAS', NO: 'NOP', PHO: 'PHX', UTAH: 'UTA', UTH: 'UTA', WSH: 'WAS', BRK: 'BKN', CHO: 'CHA', NJ: 'BKN', OKL: 'OKC' };
+const nba = a => { const u = String(a || '').toUpperCase(); return NB[u] || u; };
+const nk = n => String(n || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\b(jr|sr|ii|iii|iv)\b/g, '').replace(/\s+/g, '');
+const num = v => (v === '-' || v === '' || v == null ? null : +v);
+const score = l => l.pts / 10 + l.reb / 5 + l.ast / 4 + l.tpm / 1.5 + l.st + l.blk - l.to / 1.5 + (l.fgm - .47 * l.fga) / 2 + (l.ftm - .78 * l.fta) / 2;
+const grade = s => s >= 10 ? 'A+' : s >= 7 ? 'A' : s >= 4 ? 'B' : s >= 2 ? 'C' : s >= 0 ? 'D' : 'F';
+const sleep = ms => new Promise(z => setTimeout(z, ms));
+
+function statMap(stats) { const o = {}; (stats || []).forEach(x => { const s = x.stat || x; o[s.stat_id] = s.value; }); return o; }
+function lineOf(st) {
+  const fg = String(st['9004003'] ?? '').split('/'), ft = String(st['9007006'] ?? '').split('/');
+  const fgm = num(fg[0] ?? st['4']), fga = num(fg[1] ?? st['3']);
+  if (fgm == null || fga == null) return null; // maç yok
+  return { pts: num(st['12']) || 0, reb: num(st['15']) || 0, ast: num(st['16']) || 0, st: num(st['17']) || 0, blk: num(st['18']) || 0, tpm: num(st['10']) || 0, to: num(st['19']) || 0,
+    fgm, fga, ftm: num(ft[0] ?? st['7']) || 0, fta: num(ft[1] ?? st['6']) || 0, min: null };
+}
+function parsePlayers(team) {
+  const t1 = team[1] || {}, roster = t1.roster || {}, ps = (roster['0'] || roster).players || roster.players;
+  return list(ps, 'player').map(pl => {
+    const meta = m(pl[0]), rest = Object.assign({}, ...pl.slice(1));
+    const sp = rest.selected_position ? m(rest.selected_position).position : '';
+    const st = rest.player_stats ? statMap(rest.player_stats.stats) : {};
+    return { name: meta.name?.full, nba: nba(meta.editorial_team_abbr), pos: meta.display_position || '', status: meta.status || '', slot: sp, stats: st };
+  });
+}
+const teamName = t => m(t[0]).name;
+
+// ---------- NBA takvimi ve kutu skorları ----------
+let GAMES = {};
+try {
+  const r = await fetch('https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json');
+  const j = await r.json();
+  for (const gd of j.leagueSchedule.gameDates) for (const g of gd.games) {
+    const d = String(g.gameDateEst || '').slice(0, 10); if (!d) continue;
+    (GAMES[d] = GAMES[d] || []).push({ id: g.gameId, home: g.homeTeam.teamTricode, away: g.awayTeam.teamTricode, utc: g.gameDateTimeUTC });
+  }
+} catch (e) { console.warn('NBA takvimi alınamadı:', e.message); }
+const gameOf = (d, t) => (GAMES[d] || []).find(g => g.home === t || g.away === t);
+const vsOf = (d, t) => { const g = gameOf(d, t); return g ? (g.home === t ? 'vs ' + g.away : '@' + g.home) : ''; };
+const MIN = {};
+async function boxMinutes(teams) {
+  const ids = [...new Set(teams.map(t => gameOf(night, t)?.id).filter(Boolean))];
+  for (const id of ids) {
+    try {
+      const j = await (await fetch(`https://cdn.nba.com/static/json/liveData/boxscore/boxscore_${id}.json`)).json();
+      for (const side of [j.game.homeTeam, j.game.awayTeam]) for (const p of side.players || []) {
+        const mm = String(p.statistics?.minutes || '').match(/PT(\d+)M/); MIN[nk(p.name)] = mm ? +mm[1] : 0;
+      }
+    } catch (e) { console.warn('Kutu skoru alınamadı', id, e.message); }
+  }
+}
+
+// ---------- Yahoo ----------
+await login();
+const league = m(( await y(`league/${LK}`) ).league);
+let week = +league.current_week;
+async function matchupFor(w) {
+  const lg = (await y(`league/${LK}/scoreboard;week=${w}`)).league;
+  const sb = lg[1].scoreboard, ms = list((sb['0'] || sb).matchups, 'matchup');
+  for (const mt of ms) {
+    const ts = list(mt['0'].teams, 'team');
+    const i = ts.findIndex(t => m(t[0]).team_key === TK);
+    if (i < 0) continue;
+    const me = ts[i], op = ts[1 - i];
+    return { week: +mt.week, start: mt.week_start, end: mt.week_end, me, op, opKey: m(op[0]).team_key, opName: teamName(op),
+      meSt: statMap(me[1].team_stats.stats), opSt: statMap(op[1].team_stats.stats) };
+  }
+  throw new Error('Eşleşme bulunamadı, hafta ' + w);
+}
+let MU = await matchupFor(week);
+if (MU.start > night && week > 1) { week--; MU = await matchupFor(week); }
+await sleep(1500);
+const mine = parsePlayers((await y(`team/${TK}/roster;date=${night}/players/stats;type=date;date=${night}`)).team);
+await sleep(1500);
+const theirs = parsePlayers((await y(`team/${MU.opKey}/roster;date=${night}/players/stats;type=date;date=${night}`)).team);
+await sleep(1500);
+const nextRoster = parsePlayers((await y(`team/${TK}/roster;date=${tonight}`)).team);
+await boxMinutes([...mine, ...theirs].map(p => p.nba));
+
+const OUTSLOT = s => /^IL/.test(s);
+function played(p) {
+  const l = lineOf(p.stats); if (!l) return null;
+  const mn = MIN[nk(p.name)]; if (mn != null) { if (mn === 0) return null; l.min = mn; }
+  return l;
+}
+
+// ---------- önceki rapor ve arşiv ----------
+const prev = readJ('docs/data.json', {});
+const sameNight = prev.nightDate === night && !prev.sample;
+const prevAfter = sameNight ? prev.score?.before : (prev.week === MU.week && !prev.sample ? prev.score?.after : [0, 0]);
+const prevCats = sameNight ? prev.prevCats : (prev.week === MU.week && !prev.sample ? prev.cats : null);
+const archIx = readJ('docs/archive/index.json', []).filter(x => !x.sample && x.date !== night);
+const hist = archIx.slice().sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8).map(x => readJ(`docs/archive/${x.date}.json`, null)).filter(d => d && !d.sample);
+const prevNum = {}; [...(prev.players || []), ...((prev.tonight || {}).games || [])].forEach(p => { if (p.num != null) prevNum[p.name] = p.num; });
+const PL = readJ('docs/players.json', {});
+const jersey = n => prevNum[n] ?? PL[nk(n)]?.num ?? null;
+
+// ---------- oyuncular ----------
+const players = [], idle = [];
+for (const p of mine) {
+  const l = played(p);
+  if (OUTSLOT(p.slot)) { idle.push(`${p.name} (IL)`); continue; }
+  if (!l) { idle.push(`${p.name} (${gameOf(night, p.nba) ? 'oynamadı' : 'maçı yoktu'})`); continue; }
+  const s = score(l);
+  players.push({ name: p.name, nba: p.nba, vs: vsOf(night, p.nba), num: jersey(p.name), pos: p.pos, grade: grade(s), bench: p.slot === 'BN' || undefined, line: l, _s: s });
+}
+const pct = (a, b) => b ? Math.round(100 * a / b) : 0;
+for (const p of players) {
+  const l = p.line, b = [];
+  if (l.tpm >= 4) b.push(`🔥 ${l.tpm} üçlük`);
+  if (l.ast >= 9) b.push(`🧠 ${l.ast} asist`);
+  if (l.reb >= 12) b.push(`🧱 ${l.reb} ribaund`);
+  if (l.blk >= 3) b.push(`🚫 ${l.blk} blok`);
+  if (l.st >= 3) b.push(`🧤 ${l.st} top çalma`);
+  if (l.fga >= 12 && l.fgm / l.fga >= .6) b.push(`🎯 %${pct(l.fgm, l.fga)} FG`);
+  if (l.fga >= 10 && l.fgm / l.fga < .35) b.push(`🥶 ${l.fgm}/${l.fga} FG`);
+  if (l.to >= 5) b.push(`🗑️ ${l.to} top kaybı`);
+  if (p.bench) b.unshift('🪑 yedekteydi');
+  p.badges = b.slice(0, 2);
+  // seri rozetleri: oynadığı son maçlar (bu gece dahil)
+  const lines = [l, ...hist.map(d => (d.players || []).find(x => x.name === p.name)?.line).filter(Boolean)];
+  const run = f => { let n = 0; for (const x of lines) { if (f(x)) n++; else break; } return n; };
+  const R = [[x => x.pts >= 30, n => `🔥 ${n} gecedir 30+ sayı`, 'hot'], [x => x.reb >= 10, n => `🔥 ${n} maçtır 10+ ribaund`, 'hot'], [x => x.tpm >= 3, n => `🔥 ${n} maçtır 3+ üçlük`, 'hot'],
+    [x => x.ast >= 8, n => `🔥 ${n} maçtır 8+ asist`, 'hot'], [x => x.fga >= 8 && x.fgm / x.fga < .4, n => `🥶 ${n} maçtır FG% .40 altı`, 'cold'], [x => x.to >= 4, n => `🥶 ${n} maçtır 4+ top kaybı`, 'cold']];
+  p.streaks = []; for (const [f, t, k] of R) { const n = run(f); if (n >= 3) { p.streaks.push({ text: t(n), kind: k }); break; } }
+}
+players.sort((a, b) => b._s - a._s);
+const starters = players.filter(p => !p.bench), bench = players.filter(p => p.bench);
+const mvpP = starters[0] || players[0], flopP = starters.length > 1 ? starters[starters.length - 1] : null;
+const benchP = bench.find(b => flopP && b._s > flopP._s) || null;
+const rivalAll = theirs.filter(p => p.slot !== 'BN' && !OUTSLOT(p.slot)).map(p => ({ p, l: played(p) })).filter(x => x.l).sort((a, b) => score(b.l) - score(a.l));
+const rivalX = rivalAll[0];
+
+// ---------- kategoriler ----------
+function cats(a, b) {
+  const fr = (s, k) => String(s[k] || '0/0').split('/').map(Number);
+  const [am, aa] = fr(a, '9004003'), [bm, ba] = fr(b, '9004003'), [afm, afa] = fr(a, '9007006'), [bfm, bfa] = fr(b, '9007006');
+  const rows = [['FG%', aa ? am / aa : 0, ba ? bm / ba : 0], ['FT%', afa ? afm / afa : 0, bfa ? bfm / bfa : 0],
+    ['3PTM', +a['10'] || 0, +b['10'] || 0], ['PTS', +a['12'] || 0, +b['12'] || 0], ['REB', +a['15'] || 0, +b['15'] || 0],
+    ['AST', +a['16'] || 0, +b['16'] || 0], ['ST', +a['17'] || 0, +b['17'] || 0], ['BLK', +a['18'] || 0, +b['18'] || 0], ['TO', +a['19'] || 0, +b['19'] || 0]];
+  return rows.map(([k, me, opp]) => {
+    const d = k === 'TO' ? opp - me : me - opp, lead = Math.abs(d) < 1e-9 ? 'tie' : d > 0 ? 'me' : 'opp';
+    const close = /%/.test(k) ? Math.abs(me - opp) < .01 : Math.abs(me - opp) <= Math.max(me, opp) * .05;
+    return { k, me: /%/.test(k) ? +me.toFixed(3) : me, opp: /%/.test(k) ? +opp.toFixed(3) : opp, lead, ...(close && lead !== 'tie' ? { close: true } : {}) };
+  });
+}
+const C = cats(MU.meSt, MU.opSt);
+if (prevCats) C.forEach(c => { const o = prevCats.find(x => x.k === c.k); if (o && o.lead !== 'me' && c.lead === 'me') { c.flipped = true; delete c.close; } });
+const after = [C.filter(c => c.lead === 'me').length, C.filter(c => c.lead === 'opp').length];
+
+// ---------- bu gece ----------
+const trTime = u => u ? new Intl.DateTimeFormat('tr-TR', { timeZone: 'Europe/Istanbul', hour: '2-digit', minute: '2-digit' }).format(new Date(u)) : '';
+const tg = nextRoster.filter(p => !OUTSLOT(p.slot) && !/^(O|INJ|SUSP)$/.test(p.status)).map(p => ({ p, g: gameOf(tonight, p.nba) })).filter(x => x.g)
+  .sort((a, b) => String(a.g.utc).localeCompare(String(b.g.utc))).map(({ p, g }) => ({ name: p.name, nba: p.nba, num: jersey(p.name), vs: vsOf(tonight, p.nba), time: trTime(g.utc) }));
+const slots = 10, tip = tg.length > slots ? `Bu gece ${tg.length} oyuncunun maçı var; ${tg.length - slots} kişi yedekte kalacak, dizilişe bak.` :
+  tg.length < slots ? `Bu gece ${tg.length} oyuncunun maçı var, ${slots - tg.length} yer boş kalıyor.` : 'Bu gece tam kadro sahada.';
+
+// ---------- haftalık final ----------
+let weekly = null;
+if (night === MU.end) {
+  try {
+    await sleep(1500);
+    const st = (await y(`league/${LK}/standings`)).league[1].standings;
+    const ts = list((st['0'] || st).teams, 'team'); let rec = '', rank = null;
+    for (const t of ts) { if (m(t[0]).team_key !== TK) continue; const s = Object.assign({}, ...t.slice(1)).team_standings; rank = +s.rank; const o = s.outcome_totals; rec = `${o.wins}-${o.losses}-${o.ties}`; }
+    await sleep(1500);
+    const wk = parsePlayers((await y(`team/${TK}/roster;week=${MU.week}/players/stats;type=week;week=${MU.week}`)).team).map(p => ({ p, l: lineOf(p.stats) })).filter(x => x.l && x.l.fga + x.l.fta > 0);
+    wk.sort((a, b) => score(b.l) - score(a.l));
+    const top = wk[0];
+    const wkNights = [...hist.filter(d => d.week === MU.week), { players }];
+    const games = top ? wkNights.filter(d => (d.players || []).some(x => x.name === top.p.name)).length : 0;
+    let best = null; for (const d of wkNights) for (const x of d.players || []) { const s = score(x.line); if (!best || s > best.s) best = { s, t: `${x.name} ${x.line.pts} sayı`, d: d.nightDate || night }; }
+    weekly = { week: MU.week, opponent: MU.opName, final: after.slice(), record: rec, rank, cats: C.map(({ k, me, opp, lead }) => ({ k, me, opp, lead })),
+      mvp: top ? { name: top.p.name, nba: top.p.nba, totals: { games, pts: top.l.pts, reb: top.l.reb, ast: top.l.ast, tpm: top.l.tpm, st: top.l.st, blk: top.l.blk } } : null,
+      best: best ? `${new Date(best.d + 'T12:00:00Z').toLocaleDateString('tr-TR', { weekday: 'long' })}, ${best.t}` : '' };
+  } catch (e) { console.warn('Haftalık final hazırlanamadı:', e.message); }
+}
+
+if (!players.length && !weekly) { console.log('Dün gece maç yoktu; rapor güncellenmedi.'); process.exit(0); }
+
+// ---------- rapor ----------
+const pick = p => p ? { name: p.name, nba: p.nba, line: p.line } : null;
+const D = {
+  sample: false, nightDate: night, reportDate: today, team: cfg.teamName || teamName(MU.me), week: MU.week, opponent: MU.opName,
+  score: { before: prevAfter || [0, 0], after }, players: players.map(({ _s, ...p }) => p), idle,
+  mvp: pick(mvpP), flop: pick(flopP), bench: pick(benchP),
+  rival: rivalX ? { name: rivalX.p.name, nba: rivalX.p.nba, team: MU.opName, line: rivalX.l } : null,
+  cats: C, prevCats: prevCats || null, tonight: { games: tg, tip, pick: null }, weekly, looks: prev.looks || {}
+};
+
+// aynı gece ve aynı veri ise tekrar yazma (öğle kontrolü)
+const sig = crypto.createHash('sha1').update(JSON.stringify([D.players, D.cats, D.tonight.games, !!weekly])).digest('hex');
+if (sameNight && prev.sig === sig) { console.log('Veri değişmemiş; güncelleme yok.'); process.exit(0); }
+D.sig = sig;
+
+await yorumla(D, cfg);
+writeJ('docs/data.json', D);
+writeJ(`docs/archive/${night}.json`, D);
+const ix = [{ date: night, headline: D.headline, score: after, opponent: MU.opName, weekly: !!weekly }, ...archIx].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 60);
+writeJ('docs/archive/index.json', ix);
+console.log(`${D.headline} · ${after[0]}–${after[1]}`);
+
+// ---------- bildirim ----------
+if (process.env.NTFY_TOPIC && !sameNight) {
+  const url = process.env.PAGES_URL || `https://${(process.env.GITHUB_REPOSITORY || '/').split('/')[0]}.github.io/${(process.env.GITHUB_REPOSITORY || '/').split('/')[1]}/`;
+  await fetch('https://ntfy.sh/' + process.env.NTFY_TOPIC, { method: 'POST', body: `${D.headline} · ${after[0]}–${after[1]}`,
+    headers: { Title: 'Gece Raporu hazir', Click: url, Tags: 'basketball' } }).catch(e => console.warn('Bildirim gitmedi', e.message));
+}

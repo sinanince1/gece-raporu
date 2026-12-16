@@ -1,0 +1,36 @@
+name: Gece Raporu
+on:
+  schedule:
+    - cron: '40 6 * * *'   # TR 09:40 — sabah raporu
+    - cron: '10 9 * * *'   # TR 12:10 — geç biten batı yakası maçları için kontrol
+  workflow_dispatch:
+    inputs:
+      night:
+        description: 'Gece tarihi (YYYY-MM-DD, boş = dün)'
+        required: false
+permissions:
+  contents: write
+concurrency: { group: rapor, cancel-in-progress: false }
+jobs:
+  rapor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - name: Raporu hazırla
+        env:
+          YAHOO_CLIENT_ID: ${{ secrets.YAHOO_CLIENT_ID }}
+          YAHOO_CLIENT_SECRET: ${{ secrets.YAHOO_CLIENT_SECRET }}
+          YAHOO_REDIRECT: ${{ secrets.YAHOO_REDIRECT }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          NIGHT_DATE: ${{ inputs.night }}
+        run: node scripts/rapor.mjs
+      - name: Kaydet
+        run: |
+          git config user.name "gece-raporu-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs state
+          git diff --cached --quiet || (git commit -m "Gece raporu $(date -u +%F)" && git push)
