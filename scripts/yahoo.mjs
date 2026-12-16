@@ -37,7 +37,12 @@ export async function y(path) {
     const r = await fetch('https://fantasysports.yahooapis.com/fantasy/v2/' + path + (path.includes('?') ? '&' : '?') + 'format=json', { headers: { Authorization: 'Bearer ' + ACCESS } });
     if (r.ok) return (await r.json()).fantasy_content;
     if (r.status === 999 || r.status === 429) { await new Promise(z => setTimeout(z, 20000)); continue; }
-    throw new Error('Yahoo ' + r.status + ' ' + path + ' ' + (await r.text()).slice(0, 300));
+    const body = await r.text();
+    if (r.status === 403 && /not authorized/i.test(body)) {
+      console.log('::warning::Yahoo Fantasy API erişimi henüz onaylanmadı (403). Onay gelince rapor kendiliğinden çalışmaya başlar.');
+      process.exit(0);
+    }
+    throw new Error('Yahoo ' + r.status + ' ' + path + ' ' + body.slice(0, 300));
   }
   throw new Error('Yahoo hız sınırı (999): ' + path);
 }
