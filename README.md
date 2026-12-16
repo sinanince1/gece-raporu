@@ -45,7 +45,7 @@ Adresi telefonda Chrome ile aç → menü → **Ana ekrana ekle**. Simgesiyle ta
 Telefona **ntfy** uygulamasını kur, tahmin edilmesi zor bir kanal adı uydur (ör. `adana-heat-x7k2q9`), uygulamada o kanala abone ol, aynı adı `NTFY_TOPIC` olarak ekle.
 
 ## Çalışma saatleri
-- **09:40** sabah raporu, **12:10** geç biten batı yakası maçları için kontrol (veri değişmediyse dokunmaz).
+- **09:28** sabah raporu, **12:10** geç biten batı yakası maçları için kontrol (veri değişmediyse dokunmaz).
 - Elle çalıştırmak: **Actions → Gece Raporu → Run workflow** (istersen gece tarihi gir).
 
 ## Başka bir takım için
