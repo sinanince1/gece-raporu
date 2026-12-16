@@ -28,7 +28,7 @@ export async function tokenRequest(params) {
 let ACCESS = null;
 export async function login() {
   const rt = loadRefresh();
-  const j = await tokenRequest({ grant_type: 'refresh_token', refresh_token: rt, redirect_uri: process.env.YAHOO_REDIRECT || 'oob' });
+  const j = await tokenRequest({ grant_type: 'refresh_token', refresh_token: rt, redirect_uri: process.env.YAHOO_REDIRECT || 'https://localhost/' });
   ACCESS = j.access_token;
   if (j.refresh_token && j.refresh_token !== rt) saveRefresh(j.refresh_token); // Yahoo değiştirirse sakla
 }
