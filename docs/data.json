@@ -41,8 +41,8 @@
     "🎯 %63 FG"
    ],
    "streaks": [],
-   "note": "28 sayı, 10 ribaund, 3 asist, 12/19 FG. Harika bir hafta.",
-   "say": "Yirmi sekiz sayı, on ribaund! Dosunmu bu hafta tam bir şov yaptı."
+   "note": "28 sayı, 10 ribaund, 3 asist; çift-çift ve gecenin MVP'si.",
+   "say": "Ayo Dosunmu yirmi sekiz sayı, on ribaund yaptı. Çift-çift tamam, harika bir gece!"
   },
   {
    "name": "Sam Merrill",
@@ -69,8 +69,8 @@
     "🔥 4 üçlük"
    ],
    "streaks": [],
-   "note": "12 sayı, 4 üçlük, 4/7 FG. Üçlüklerle takıma katkı verdi.",
-   "say": "On iki sayı ve dört üçlük, Merrill ateşi yaktı."
+   "note": "12 sayı, 4 üçlük, 2 asist; dış şutla katkı verdi.",
+   "say": "Sam Merrill dört üçlük attı, on iki sayıyla masayı şenlendirdi."
   },
   {
    "name": "Brandon Miller",
@@ -98,8 +98,8 @@
     "🥶 7/22 FG"
    ],
    "streaks": [],
-   "note": "23 sayı, 13 ribaund, 6 asist, 8/9 FT. Çift-double yakın bir performans.",
-   "say": "Yirmi üç sayı, on üç ribaund, altı asist. Miller her yerde!"
+   "note": "23 sayı, 13 ribaund, 6 asist; çift-çift yaptı.",
+   "say": "Brandon Miller yirmi üç sayı, on üç ribaund yaptı. Çift-çift tamam!"
   },
   {
    "name": "Michael Porter Jr.",
@@ -124,8 +124,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "15 sayı, 3 üçlük, 5/9 FG. Verimli bir maçtı.",
-   "say": "On beş sayı, üç üçlük. Porter Jr. sahada işini sağlam yaptı."
+   "note": "15 sayı, 5 ribaund, 3 üçlük; dengeli bir gece geçirdi.",
+   "say": "Michael Porter Jr. on beş sayıyla iş çıkardı, üç üçlük de cabası."
   },
   {
    "name": "Brice Sensabaugh",
@@ -152,8 +152,8 @@
     "🧱 13 ribaund"
    ],
    "streaks": [],
-   "note": "13 sayı, 13 ribaund. Ribaundta harika bir katkı.",
-   "say": "On üç sayı, on üç ribaund. Sensabaugh potada da tahtada da var!"
+   "note": "13 sayı, 13 ribaund; çift-çift yaptı, tahtada etkiliydi.",
+   "say": "Brice Sensabaugh on üç sayı, on üç ribaund yaptı. Tahtanın hakimi o!"
   },
   {
    "name": "Ryan Rollins",
@@ -180,8 +180,8 @@
     "🗑️ 5 top kaybı"
    ],
    "streaks": [],
-   "note": "16 sayı, 5 asist, 5 top kaybı. Skor katkısı iyi ama kayıplar fazla.",
-   "say": "On altı sayı, beş asist. Top kayıpları biraz fazla, dikkat!"
+   "note": "16 sayı, 5 asist; ama 5 top kaybı dikkat çekici.",
+   "say": "Ryan Rollins on altı sayı, beş asist yaptı. Top kayıpları için biraz daha dikkat lazım."
   },
   {
    "name": "Zach Edey",
@@ -206,8 +206,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "6 sayı, 6 ribaund, 1 blok. Tahtada sağlam duruş.",
-   "say": "Altı sayı, altı ribaund. Edey boyayı rahat tuttu."
+   "note": "6 sayı, 6 ribaund, 1 blok; boyada sessiz ama sağlam bir gece.",
+   "say": "Zach Edey altı sayı, altı ribaund aldı. Boyası sağlamdı."
   },
   {
    "name": "Nic Claxton",
@@ -232,8 +232,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "6 sayı, 5 ribaund, 1 blok. Dengeli bir maç çıkardı.",
-   "say": "Altı sayı, beş ribaund. Claxton sessiz ama etkili."
+   "note": "6 sayı, 5 ribaund, 1 blok; 3/4 şutla verimli oynadı.",
+   "say": "Nic Claxton altı sayı, beş ribaund yaptı. Sessiz ama işini yaptı."
   },
   {
    "name": "Ziaire Williams",
@@ -258,8 +258,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "3 sayı, 3 ribaund, 1 üçlük. Kısa süre, düşük katkı.",
-   "say": "Üç sayı, üç ribaund. Williams için sıradaki maç daha iyi olabilir."
+   "note": "3 sayı, 3 ribaund, 1 üçlük; 12 dakikada sınırlı katkı.",
+   "say": "Ziaire Williams üç sayıyla sessiz bir gece geçirdi."
   },
   {
    "name": "Tristan da Silva",
@@ -286,8 +286,8 @@
     "🥶 3/11 FG"
    ],
    "streaks": [],
-   "note": "7 sayı, 3/11 FG, 1 top kaybı. Hayal kırıklığı bu hafta.",
-   "say": "Yedi sayı, on bir denemede üç isabet. Bir sonraki maçta daha iyi olacak."
+   "note": "7 sayı, 1 ribaund; 3/11 şut ve 1 top kaybı ile zorlandı.",
+   "say": "Tristan da Silva yedi sayıda kaldı. On bir şutun üçünü tutturabildi, bu gece hayal kırıklığı oldu."
   }
  ],
  "idle": [
@@ -315,8 +315,8 @@
    "fta": 4,
    "min": 42
   },
-  "note": "28 sayı, 10 ribaund, 3 asist, 12/19 FG, 42 dk. Hafta boyunca adeta maçı tek başına taşıdı.",
-  "say": "Ayo Dosunmu yirmi sekiz sayı, on ribaund, üç asistle gecenin adamı oldu. Tebrikler, kahramanımız!"
+  "note": "Ayo Dosunmu 28 sayı, 10 ribaund, 3 asist ile çift-çift yaptı. 12/19 şut isabetiyle de gecenin en verimli oyuncusu oldu.",
+  "say": "Ayo Dosunmu yirmi sekiz sayı attı, on ribaund aldı. Çift-çift yaptı, takımın kaptanı gibi oynadı!"
  },
  "flop": {
   "name": "Tristan da Silva",
@@ -335,8 +335,8 @@
    "fta": 0,
    "min": 25
   },
-  "note": "7 sayı, 3/11 FG, 1 top kaybı. Şutlar bu hafta soğuk gitti.",
-  "say": "Tristan da Silva bu hafta biraz soğuk kaldı. Yedi sayı, on bir denemede üç isabet, bir sonraki maç daha iyi olacak."
+  "note": "Tristan da Silva 7 sayıda kaldı. 3/11 şut isabeti ve 1 top kaybı dikkat çekiyor.",
+  "say": "Tristan da Silva bu gece zorlandı. On bir şutun üçünü tutturabildi, yedi sayıda kaldı."
  },
  "bench": null,
  "rival": {
@@ -357,8 +357,8 @@
    "fta": 20,
    "min": 41
   },
-  "note": "Rakip yıldız Cooper Flagg: 35 sayı, 13 asist, 18/20 FT, 41 dk.",
-  "say": "Rakibin yıldızı Cooper Flagg otuz beş sayı, on üç asistle sahneyi aldı. Bu adamı durdurmak kolay olmayacak."
+  "note": "Batı Can't'in yıldızı Cooper Flagg 35 sayı ve 13 asistle çift-çift yaptı. Ayrıca 4 top çalması da dikkat çekti.",
+  "say": "Rakipte Cooper Flagg otuz beş sayı, on üç asistle çift-çift yaptı. Saygıyla bakıyoruz, ama sıra bizde!"
  },
  "cats": [
   {
@@ -417,6 +417,77 @@
   }
  ],
  "prevCats": null,
+ "free": [
+  {
+   "name": "Trey Lyles",
+   "nba": "MIN",
+   "pos": "PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "41",
+   "tonight": null,
+   "line": {
+    "fgm": 7,
+    "fga": 9,
+    "ftm": 3,
+    "fta": 4,
+    "tpm": 4,
+    "pts": 21,
+    "reb": 7,
+    "ast": 2,
+    "st": 1,
+    "blk": 2,
+    "to": 3,
+    "min": 25
+   }
+  },
+  {
+   "name": "Naji Marshall",
+   "nba": "DAL",
+   "pos": "SG,SF,PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "3",
+   "tonight": "@PHI",
+   "line": {
+    "fgm": 7,
+    "fga": 11,
+    "ftm": 7,
+    "fta": 8,
+    "tpm": 3,
+    "pts": 24,
+    "reb": 0,
+    "ast": 1,
+    "st": 3,
+    "blk": 0,
+    "to": 2,
+    "min": 29
+   }
+  },
+  {
+   "name": "Obi Toppin",
+   "nba": "IND",
+   "pos": "SF,PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "1",
+   "tonight": "vs POR",
+   "line": {
+    "fgm": 6,
+    "fga": 7,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 3,
+    "pts": 15,
+    "reb": 4,
+    "ast": 2,
+    "st": 1,
+    "blk": 1,
+    "to": 1,
+    "min": 23
+   }
+  }
+ ],
  "tonight": {
   "games": [
    {
@@ -429,14 +500,15 @@
   ],
   "tip": "Bu gece 1 oyuncunun maçı var, 9 yer boş kalıyor.",
   "pick": null,
-  "say": "Bu gece tek maçı olan oyuncumuz VJ Edgecombe, gece üçte Dallas'a karşı sahaya çıkıyor."
+  "say": "Bu gece tek maçımız var: VJ Edgecombe, Dallas'a karşı sahaya çıkıyor; dokuz yer boş kalıyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "281a8be23ec2631bfd2d428ab87ff835ea4eee64",
- "headline": "Dosunmu Parladı, Heat Yakın",
- "intro": "Hafta 8'de Adana Heat, Batı Can't'e karşı 4-5 geride bitirdi ama maç hâlâ açık. Ayo Dosunmu gecenin yıldızıydı.",
- "catsSay": "Dokuz kategorinin dördünde önde, beşinde geride gidiyoruz.",
- "outro": "Kısa bir ayar, biraz şans ve skor bizden yana dönebilir. Pes yok!",
+ "sig": "438bb9a18e0dfdc64a69bd7337c3885e1dc8d28d",
+ "headline": "Dosunmu Ateşi Yaktı",
+ "intro": "Günaydın Adana Heat sahibi! Dün gece Ayo Dosunmu çift-çift yaparak takımı sırtladı.",
+ "catsSay": "Dört kategoride önde, beş kategoride gerideyiz; skor dört-beş ve hafta devam ediyor.",
+ "outro": "Hafta henüz bitmedi, her kategori hâlâ masada. Dosunmu gibi devam edersek ateş sönmez!",
+ "freeSay": "Naji Marshall yirmi dört sayıyla, Obi Toppin on beş sayıyla dikkat çekti. Ama bunlar tek gecelik patlama olabilir, kendinizi fazla kaptırmayın!",
  "yorumKaynak": "claude"
 }
