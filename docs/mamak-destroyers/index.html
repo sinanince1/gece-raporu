@@ -125,6 +125,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .row .bd{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
 .row .bd span{font-size:12px;background:#ffffff14;border-radius:20px;padding:2px 8px}
 .row.bn{border-style:dashed}
+/* karne: sıkı düzen, 10 oyuncu tek ekrana yaklaşsın */
+.karne .roster{gap:5px}.karne .row{padding:5px 8px;grid-template-columns:34px minmax(0,1fr) 36px;gap:8px}.karne .row .gr{width:36px;height:36px;font-size:18px}
+.karne .row b{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.karne .sc{flex-wrap:nowrap;gap:3px;margin-top:3px}.karne .sc span{flex:1 1 0;min-width:0;padding:2px 1px 1px;font-size:8px;border-radius:6px}.karne .sc span b{font-size:14px}.karne .sc span.fg{flex:1.5 1 0;min-width:0}
+.karne .row .bd{margin-top:3px}.karne .row .bd span{font-size:11px;padding:1px 7px}
+@media (max-height:800px){.karne .row .bd{display:none}}
 /* dünden bugüne */
 .dbg .vs{display:flex;align-items:center;justify-content:center;gap:14px;font:clamp(40px,13vw,58px)/1 Anton,sans-serif;margin:6px 0 14px}
 .dbg .vs .old{opacity:.45;font-size:.62em}.dbg .vs .ar{color:var(--gold);font-size:.6em;animation:nudge 1s ease-in-out infinite alternate}
@@ -720,7 +726,7 @@ function build(){
   cards=c;
   $('#deck').innerHTML=c.map((x,i)=>`<section class="card ${x.cls}" id="c${i}">${x.html}</section>`).join('');
   $('#bars').innerHTML=c.map(()=>'<i><b></b></i>').join('');
-  $('#tname').textContent=D.team;$('#tdate').textContent=day(D.reportDate);
+  $('#tname').textContent=D.team;$('#tdate').textContent=new Date(D.reportDate+'T12:00').toLocaleDateString('tr-TR',{weekday:'short',day:'numeric',month:'short'});
   document.querySelectorAll('.lookbtn').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();openSheet(+b.dataset.i)}));
   c.forEach((x,i)=>{if(x.player){x.scene=Scene($('#c'+i+' .court'),x.player,x.role,x.defender);x.dur=Math.max(DUR,x.scene.dur);x.scene.update(0)}else if(x.revir){x.scene=Revir($('#c'+i+' .court'),x.revir);x.scene.dur=x.dur;x.scene.update(0)}});
   $('#again').addEventListener('click',e=>{e.stopPropagation();show(0)});
