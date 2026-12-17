@@ -54,7 +54,7 @@
     // takım adları ve (Pazar ise) sıralama
     const home = await page(`/nba/${LEAGUE}`), names = {}, standing = {};
     for (const a of home.querySelectorAll(`a[href*="/nba/${LEAGUE}/"]`)) { const m = (a.getAttribute('href') || '').match(new RegExp(`/nba/${LEAGUE}/(\\d+)/?$`)); const tx = a.innerText.trim(); if (m && tx && tx !== 'My Team' && !names[m[1]]) names[m[1]] = tx; }
-    if (sunday) for (const tr of home.querySelectorAll('table tr')) { const a = tr.querySelector(`a[href*="/nba/${LEAGUE}/"]`); if (!a) continue; const m = (a.getAttribute('href') || '').match(/\/(\d+)\/?$/); const c = [...tr.cells].map(x => x.innerText.trim());
+    for (const tr of home.querySelectorAll('table tr')) { const a = tr.querySelector(`a[href*="/nba/${LEAGUE}/"]`); if (!a) continue; const m = (a.getAttribute('href') || '').match(/\/(\d+)\/?$/); const c = [...tr.cells].map(x => x.innerText.trim());
       const rec = c.find(x => /^\d+-\d+-\d+$/.test(x)); if (m && rec && !standing[m[1]]) standing[m[1]] = { record: rec, rank: parseInt(c[0]) || null }; }
     const byName = Object.fromEntries(Object.entries(names).map(([k, v]) => [clean(v), k]));
     const docs = {}; const docOf = async (no, d) => docs[no + '_' + d] || (docs[no + '_' + d] = await page(`/nba/${LEAGUE}/${no}/team?date=${d}`));
@@ -90,7 +90,7 @@
     // Kısa biçim (v2): oyuncu satırları dizi, kadrolar bir kez (rapor.mjs açar). L = [fgm,fga,ftm,fta,tpm,pts,reb,ast,st,blk,to]
     const L = l => l ? [l.fgm, l.fga, l.ftm, l.fta, l.tpm, l.pts, l.reb, l.ast, l.st, l.blk, l.to] : null;
     const R = {}; for (const [k, d] of Object.entries(docs)) { const [no, day] = k.split('_'); R[no + (day === night ? '_n' : '_t')] = roster(d).map(p => day === night ? [p.name, p.nba, p.pos, p.slot, p.status, p.min, L(p.line)] : [p.name, p.nba, p.pos, p.slot, p.status]); }
-    const C = { v: 2, night, today, rosters: R, teams: {}, free: G.free.map(p => [p.name, p.nba, p.pos, p.own, p.min, L(p.line)]) };
+    const C = { v: 2, night, today, rosters: R, standings: Object.entries(standing).map(([no, x]) => [+no, clean(names[no] || ''), x.record, x.rank]).sort((a, b) => a[3] - b[3]), teams: {}, free: G.free.map(p => [p.name, p.nba, p.pos, p.own, p.min, L(p.line)]) };
     for (const [no, t] of Object.entries(G.teams)) C.teams[no] = { team: t.team, week: t.week, weekStart: t.weekStart, weekEnd: t.weekEnd, opponent: t.opponent, opponentNo: t.opponentNo, me: L(t.meTotals), op: L(t.oppTotals),
       weekly: t.weekly && { record: t.weekly.record, rank: t.weekly.rank, players: t.weekly.players.map(p => [p.name, p.nba, L(p.line)]) } };
     K.G = C; K.json = JSON.stringify(C); K.parts = K.json.match(/[\s\S]{1,15000}/g);

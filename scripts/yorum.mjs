@@ -13,6 +13,11 @@ function kalip(D, cfg) {
   if (D.flop) { D.flop.note = `${D.flop.line.fgm}/${D.flop.line.fga} şutla zor bir gece.`; D.flop.say = `Gecenin hayal kırıklığı ${D.flop.name}.`; }
   if (D.bench) { D.bench.note = `Kenarda ${D.bench.line.pts} sayı attı. Sahada olsaydı fark ederdi.`; D.bench.say = `Yedek pişmanlığı: ${D.bench.name}.`; }
   if (D.rival) { D.rival.note = `Rakibin silahı oydu: ${D.rival.line.pts} sayı.`; D.rival.say = `Rakibin yıldızı ${D.rival.name}.`; }
+  const mn = m ? m.name.split(' ').pop() : '';
+  D.push = a > b ? { title: `${D.team} önde: ${a}–${b} 🔥`, body: r([`${mn} döktürdü, rakip hâlâ ne olduğunu arıyor. Rapor hazır.`, `Kahveni al, keyfini çıkar: ${mn} gecenin adamı.`]) }
+    : a < b ? { title: `${D.team} geride: ${a}–${b} 😬`, body: r([`${mn} elinden geleni yaptı, gerisi dağlara taşlara. Rapor hazır.`, `Panik yok, hafta bitmedi. Ama raporu oturarak oku.`]) }
+    : { title: `${D.team} kafa kafaya: ${a}–${b} 🤝`, body: `Terazi ortada, ${mn} iyi oynadı. Rapor hazır.` };
+  if (D.weekly) D.push = { title: `Hafta bitti: ${D.weekly.final[0]}–${D.weekly.final[1]} ${D.weekly.final[0] > D.weekly.final[1] ? '🏆' : D.weekly.final[0] < D.weekly.final[1] ? '🌧️' : '🤝'}`, body: 'Haftanın finali ve lig tablosu hazır.' };
   D.tonight.say = `Bu gece ${D.tonight.games.length} oyuncumuz sahada.`;
   if (D.free?.length) D.freeSay = `${D.free[0].name} dün gece boştaydı ama ${D.free[0].line.pts} sayı attı. Tek gecelik patlama mı, kalıcı mı, takipte kal.`;
   for (const p of D.injured || []) p.note = p.kind === 'Q' ? 'Bu gece oynar mı, maça yakın belli olur.' : p.ret ? `Tahmini dönüş: ${p.ret}` : 'Dönüş tarihi belli değil.';
@@ -45,7 +50,7 @@ Double-double: sayı, ribaund, asist, top çalma, bloktan ikisi 10 ve üstü; tr
 Takım adı ve rakip adını verideki gibi yaz. Abartılı ama samimi, hakaret yok. Favori oyuncu iyi oynadıysa coşkuyla kutla.
 "say" alanları sesli okunacak: sayıları yazıyla yaz, en fazla 2 kısa cümle. "note" alanları 1-2 cümle.
 Sadece şu JSON'u döndür, başka hiçbir şey yazma:
-{"headline":"2-5 kelime başlık","intro":"2 cümle","catsSay":"kategori durumunu 1 cümlede özetle","outro":"kısa kapanış","tonightSay":"bu gece için 1 cümle","freeSay":"boşta parlayanlar için 1-2 cümle, sayılar RAKAMLA, okura \"sen\" diye hitap et: kim dikkat çekti, tek gecelik patlama olabileceğini de hatırlat (veri yoksa null)",
+{"headline":"2-5 kelime başlık","push":{"title":"telefon bildirimi başlığı: en fazla 40 karakter, skor geçsin, 1 emoji","body":"en fazla 110 karakter, gecenin sonucuna göre esprili tek cümle (iyi geceyse hava at, kötü geceyse tatlı tatlı dalga geç), gecenin yıldızı ya da kazması geçebilir"},"intro":"2 cümle","catsSay":"kategori durumunu 1 cümlede özetle","outro":"kısa kapanış","tonightSay":"bu gece için 1 cümle","freeSay":"boşta parlayanlar için 1-2 cümle, sayılar RAKAMLA, okura \"sen\" diye hitap et: kim dikkat çekti, tek gecelik patlama olabileceğini de hatırlat (veri yoksa null)",
 "mvp":{"note":"","say":""},"flop":{"note":"","say":""},"bench":{"note":"","say":""},"rival":{"note":"","say":""},
 "players":{"Oyuncu Adı":{"note":"","say":""}},"injSay":"revir için 1-2 cümle, esprili ama şefkatli (revir boşsa null)","injured":{"Oyuncu Adı":"sakatlık durumu ve dönüşü Türkçe tek kısa cümle, İngilizce yorumu çevir; tarih varsa gün olarak söyle"}${D.weekly ? ',"weekly":{"note":"2 cümle hafta özeti","say":""},"weeklyMvp":{"note":"","say":""}' : ''}}
 Verisi olmayan alanlar (ör. bench yoksa) için null yaz. "players" içinde her oyuncu için kısa not yaz.
@@ -64,6 +69,7 @@ ${JSON.stringify(facts, null, 1)}`;
     const str = v => typeof v === 'string' && v.trim() ? v.trim() : null;
     const ns = (dst, src) => { if (dst && src) { if (str(src.note)) dst.note = str(src.note); if (str(src.say)) dst.say = str(src.say); } };
     for (const k of ['headline', 'intro', 'catsSay', 'outro']) if (str(o[k])) D[k] = str(o[k]);
+    if (o.push && str(o.push.title) && str(o.push.body)) D.push = { title: str(o.push.title).slice(0, 60), body: str(o.push.body).slice(0, 160) };
     if (str(o.tonightSay)) D.tonight.say = str(o.tonightSay);
     if (str(o.freeSay)) D.freeSay = str(o.freeSay);
     ns(D.mvp, o.mvp); ns(D.flop, o.flop); ns(D.bench, o.bench); ns(D.rival, o.rival);

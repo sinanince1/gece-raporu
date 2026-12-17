@@ -64,3 +64,12 @@ Sinan İnce 2026
 Görünümler `data/oyuncular.csv` dosyasında (ten 1–6, sac: afro/fade/kel/kisa/orgu/topuz/uzun, sac_rengi 1–6, sakal: yok/hafif/tam, aksesuar: yok/kolluk/sac_bandi/ikisi_de, ayakkabi: beyaz/siyah/neon/takim_rengi).
 Dosya değişince `docs/players.json` otomatik yeniden üretilir. Görünüm sütunları boş satırlar atlanır.
 Kadroda olup listede olmayan oyuncular her raporda `state/eksik-gorunum.txt` dosyasına yazılır.
+
+## Telefon bildirimi (ntfy)
+
+1. Telefona **ntfy** uygulamasını kur (App Store / Google Play, ücretsiz, hesap gerekmez).
+2. Tahmin edilmesi zor bir konu adı seç (ör. `gece-raporu-k7x2m9`). GitHub → Settings → Secrets and variables → Actions → `NTFY_TOPIC` adıyla ekle.
+3. ntfy uygulamasında "Subscribe to topic" ile aynı adı yaz. Adana Heat bildirimi bu konuya gelir.
+4. Diğer takımlar konu adının sonuna takım adını ekler: `<konu>-mamak-boyz`, `<konu>-ankara-brickers`, `<konu>-hattusha-monkeys`, `<konu>-mamak-destroyers`.
+
+Bildirim her sabah rapor ilk hazırlandığında bir kez gider; metni gecenin sonucuna göre Claude yazar.

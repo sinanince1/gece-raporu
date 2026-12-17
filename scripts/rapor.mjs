@@ -34,9 +34,9 @@ const GRAW = (g => { // v2 kısa biçimi eski yapıya aç
   const teams = {}; for (const [no, t] of Object.entries(g.teams || {})) teams[no] = { team: t.team, week: t.week, weekStart: t.weekStart, weekEnd: t.weekEnd, opponent: t.opponent,
     meTotals: L(t.me), oppTotals: L(t.op), mine: ros(no, '_n'), theirs: t.opponentNo ? ros(t.opponentNo, '_n') : [], tonight: ros(no, '_t'),
     weekly: t.weekly && { record: t.weekly.record, rank: t.weekly.rank, players: (t.weekly.players || []).map(a => ({ name: a[0], nba: a[1], line: L(a[2]) })) } };
-  return { night: g.night, teams, free: (g.free || []).map(a => ({ name: a[0], nba: a[1], pos: a[2], own: a[3], min: a[4], line: L(a[5]) })) };
+  return { night: g.night, teams, standings: g.standings || null, free: (g.free || []).map(a => ({ name: a[0], nba: a[1], pos: a[2], own: a[3], min: a[4], line: L(a[5]) })) };
 })(readJ('state/girdi.json', null));
-const GIRDI = !GRAW ? null : GRAW.teams ? (GRAW.teams[String(T.no)] ? { ...GRAW.teams[String(T.no)], night: GRAW.night, free: GRAW.free || [] } : null) : (T.no === 4 ? GRAW : null);
+const GIRDI = !GRAW ? null : GRAW.teams ? (GRAW.teams[String(T.no)] ? { ...GRAW.teams[String(T.no)], night: GRAW.night, free: GRAW.free || [], standings: GRAW.standings || null } : null) : (T.no === 4 ? GRAW : null);
 const night = process.env.NIGHT_DATE || (GRAW && process.env.GITHUB_EVENT_NAME === 'push' ? GRAW.night : addDays(today, -1));
 const useGirdi = !!(GIRDI && GIRDI.night === night);
 const tonight = addDays(night, 1);
@@ -302,7 +302,12 @@ const D = {
   sample: false, nightDate: night, reportDate: today, team: cfg.teamName || (useGirdi ? GIRDI.team : teamName(MU.me)), week: MU.week, opponent: MU.opName,
   score: { before: prevAfter || [0, 0], after }, players: players.map(({ _s, ...p }) => p), idle,
   mvp: pick(mvpP), flop: pick(flopP), bench: pick(benchP),
-  rival: rivalX ? { name: rivalX.p.name, nba: rivalX.p.nba, team: MU.opName, line: rivalX.l } : null,
+  rival: rivalX ? { name: rivalX.p.name, nba: rivalX.p.nba, pos: rivalX.p.pos, num: jersey(rivalX.p.name), vs: vsOf(night, rivalX.p.nba), grade: grade(score(rivalX.l)), team: MU.opName, line: rivalX.l } : null,
+  roster: (nextRoster.length ? nextRoster : mine).map(p => { const cur = players.find(x => x.name === p.name);
+    const h = [cur && { d: night, g: cur.grade, l: cur.line }, ...hist.map(d => { const x = (d.players || []).find(q => q.name === p.name); return x && { d: d.nightDate, g: x.grade, l: x.line }; })].filter(Boolean).slice(0, 7)
+      .map(x => ({ d: x.d, g: x.g, pts: x.l.pts, reb: x.l.reb, ast: x.l.ast }));
+    return { name: p.name, nba: p.nba, pos: p.pos, num: jersey(p.name), slot: p.slot, status: p.status || '', hist: h }; }),
+  league: useGirdi && GIRDI.standings ? GIRDI.standings.map(([no, name, record, rank]) => ({ no, name, record, rank, me: no === T.no || undefined })) : (prev.league || null),
   cats: C, prevCats: prevCats || null, free, injured: injured.map(({ comment, ...p }) => p), tonight: { games: tg, tip, pick: null }, weekly, looks: prev.looks || {}
 };
 
@@ -312,6 +317,7 @@ D._injComments = Object.fromEntries(injured.map(p => [p.name, p.comment]));
 if (sameNight && prev.sig === sig && prev.yorumKaynak === 'claude') { console.log('Veri değişmemiş; güncelleme yok.'); process.exit(0); }
 D.sig = sig;
 
+if (D.weekly && D.league) D.weekly.table = D.league;
 await yorumla(D, cfg);
 delete D._injComments;
 fs.mkdirSync(P(OUT + 'archive'), { recursive: true });
@@ -322,8 +328,11 @@ writeJ(OUT + 'archive/index.json', ix);
 console.log(`${D.headline} · ${after[0]}–${after[1]}`);
 
 // ---------- bildirim ----------
-if (process.env.NTFY_TOPIC && !sameNight && !T.dir) {
+if (process.env.NTFY_TOPIC && !sameNight) {
   const url = process.env.PAGES_URL || `https://${(process.env.GITHUB_REPOSITORY || '/').split('/')[0]}.github.io/${(process.env.GITHUB_REPOSITORY || '/').split('/')[1]}/${T.dir || ''}`;
-  await fetch('https://ntfy.sh/' + process.env.NTFY_TOPIC, { method: 'POST', body: `${D.headline} · ${after[0]}–${after[1]}`,
-    headers: { Title: 'Gece Raporu hazir', Click: url, Tags: 'basketball' } }).catch(e => console.warn('Bildirim gitmedi', e.message));
+  // konu: Adana Heat için NTFY_TOPIC, diğer takımlar için NTFY_TOPIC-<takım>
+  const topic = process.env.NTFY_TOPIC + (T.dir ? '-' + T.slug : ''), pu = D.push || {};
+  await fetch('https://ntfy.sh/', { method: 'POST', headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ topic, title: pu.title || `${T.name} · ${after[0]}–${after[1]}`, message: pu.body || D.headline, click: url, tags: ['basketball'] }) })
+    .then(r => console.log('Bildirim:', r.status)).catch(e => console.warn('Bildirim gitmedi', e.message));
 }
