@@ -15,9 +15,12 @@ let LK = `nba.l.${cfg.league}`, TK = `${LK}.t.${cfg.team}`;
 const trDate = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(d);
 const addDays = (s, n) => { const d = new Date(s + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const today = process.env.REPORT_DATE || trDate(new Date());
-const night = process.env.NIGHT_DATE || addDays(today, -1);
+// Köprü modu: Yahoo API onayı gelene kadar bilgisayardaki Chrome'un okuduğu veri (state/girdi.json)
+const GIRDI = (() => { try { return JSON.parse(fs.readFileSync(new URL('../state/girdi.json', import.meta.url), 'utf8')); } catch { return null; } })();
+const night = process.env.NIGHT_DATE || (GIRDI && process.env.GITHUB_EVENT_NAME === 'push' ? GIRDI.night : addDays(today, -1));
+const useGirdi = !!(GIRDI && GIRDI.night === night);
 const tonight = addDays(night, 1);
-console.log('Rapor', today, '· gece', night);
+console.log('Rapor', today, '· gece', night, useGirdi ? '· kaynak: bilgisayar (girdi.json)' : '· kaynak: Yahoo API');
 
 // ---------- yardımcılar ----------
 const NB = { GS: 'GSW', NY: 'NYK', SA: 'SAS', NO: 'NOP', PHO: 'PHX', UTAH: 'UTA', UTH: 'UTA', WSH: 'WAS', BRK: 'BKN', CHO: 'CHA', NJ: 'BKN', OKL: 'OKC' };
@@ -90,6 +93,7 @@ async function boxMinutes(teams) {
 }
 
 // ---------- Yahoo ----------
+async function yahooApi() {
 await login();
 try {
   const u = await y('users;use_login=1/games;game_codes=nba/leagues');
@@ -98,8 +102,8 @@ try {
   console.log('Hesaptaki NBA ligleri:', keys.length, hit ? '· bulundu ' + hit : '· ' + cfg.league + ' bulunamadı');
   if (hit) { LK = hit; TK = `${LK}.t.${cfg.team}`; }
 } catch (e) { console.warn('Lig listesi alınamadı:', e.message); }
-const league = m(( await y(`league/${LK}`) ).league);
-let week = +league.current_week;
+league = m(( await y(`league/${LK}`) ).league);
+week = +league.current_week;
 async function matchupFor(w) {
   const lg = (await y(`league/${LK}/scoreboard;week=${w}`)).league;
   const sb = lg[1].scoreboard, ms = list((sb['0'] || sb).matchups, 'matchup');
@@ -113,14 +117,28 @@ async function matchupFor(w) {
   }
   throw new Error('Eşleşme bulunamadı, hafta ' + w);
 }
-let MU = await matchupFor(week);
+MU = await matchupFor(week);
 if (MU.start > night && week > 1) { week--; MU = await matchupFor(week); }
 await sleep(1500);
-const mine = parsePlayers((await y(`team/${TK}/roster;date=${night}/players/stats;type=date;date=${night}`)).team);
+mine = parsePlayers((await y(`team/${TK}/roster;date=${night}/players/stats;type=date;date=${night}`)).team);
 await sleep(1500);
-const theirs = parsePlayers((await y(`team/${MU.opKey}/roster;date=${night}/players/stats;type=date;date=${night}`)).team);
+theirs = parsePlayers((await y(`team/${MU.opKey}/roster;date=${night}/players/stats;type=date;date=${night}`)).team);
 await sleep(1500);
-const nextRoster = parsePlayers((await y(`team/${TK}/roster;date=${tonight}`)).team);
+nextRoster = parsePlayers((await y(`team/${TK}/roster;date=${tonight}`)).team);
+}
+
+
+// ---------- köprü: girdi.json → aynı yapı ----------
+const toStats = l => l ? { '9004003': `${l.fgm}/${l.fga}`, '9007006': `${l.ftm}/${l.fta}`, '10': l.tpm, '12': l.pts, '15': l.reb, '16': l.ast, '17': l.st, '18': l.blk, '19': l.to }
+  : { '9004003': '-/-', '9007006': '-/-' };
+const gp = p => ({ name: p.name, nba: nba(p.nba), pos: p.pos || '', status: p.status || '', slot: p.slot || '', stats: toStats(p.line) });
+function girdiApi() {
+  const G = GIRDI;
+  MU = { week: +G.week, start: G.weekStart, end: G.weekEnd, opName: G.opponent, meSt: toStats(G.meTotals), opSt: toStats(G.oppTotals), me: [[{ name: G.team }]] };
+  mine = (G.mine || []).map(gp); theirs = (G.theirs || []).map(gp); nextRoster = (G.tonight || []).map(gp);
+}
+let league, week, MU, mine, theirs, nextRoster;
+if (useGirdi) girdiApi(); else await yahooApi();
 await boxMinutes([...mine, ...theirs].map(p => p.nba));
 
 const OUTSLOT = s => /^IL/.test(s);
@@ -203,7 +221,14 @@ const slots = 10, tip = tg.length > slots ? `Bu gece ${tg.length} oyuncunun maç
 
 // ---------- haftalık final ----------
 let weekly = null;
-if (night === MU.end) {
+if (night === MU.end && useGirdi && GIRDI.weekly) {
+  const W = GIRDI.weekly, top = (W.players || []).map(x => ({ x, s: score(x.line) })).sort((a, b) => b.s - a.s)[0];
+  const wkNights = [...hist.filter(d => d.week === MU.week), { players }];
+  let best = null; for (const d of wkNights) for (const x of d.players || []) { const sc = score(x.line); if (!best || sc > best.s) best = { s: sc, t: `${x.name} ${x.line.pts} sayı`, d: d.nightDate || night }; }
+  weekly = { week: MU.week, opponent: MU.opName, final: after.slice(), record: W.record || '', rank: W.rank ?? null, cats: C.map(({ k, me, opp, lead }) => ({ k, me, opp, lead })),
+    mvp: top ? { name: top.x.name, nba: nba(top.x.nba), totals: { games: top.x.games ?? wkNights.filter(d => (d.players || []).some(p => p.name === top.x.name)).length, pts: top.x.line.pts, reb: top.x.line.reb, ast: top.x.line.ast, tpm: top.x.line.tpm, st: top.x.line.st, blk: top.x.line.blk } } : null,
+    best: best ? `${new Date(best.d + 'T12:00:00Z').toLocaleDateString('tr-TR', { weekday: 'long' })}, ${best.t}` : '' };
+} else if (night === MU.end && !useGirdi) {
   try {
     await sleep(1500);
     const st = (await y(`league/${LK}/standings`)).league[1].standings;
@@ -227,7 +252,7 @@ if (!players.length && !weekly) { console.log('Dün gece maç yoktu; rapor günc
 // ---------- rapor ----------
 const pick = p => p ? { name: p.name, nba: p.nba, line: p.line } : null;
 const D = {
-  sample: false, nightDate: night, reportDate: today, team: cfg.teamName || teamName(MU.me), week: MU.week, opponent: MU.opName,
+  sample: false, nightDate: night, reportDate: today, team: cfg.teamName || (useGirdi ? GIRDI.team : teamName(MU.me)), week: MU.week, opponent: MU.opName,
   score: { before: prevAfter || [0, 0], after }, players: players.map(({ _s, ...p }) => p), idle,
   mvp: pick(mvpP), flop: pick(flopP), bench: pick(benchP),
   rival: rivalX ? { name: rivalX.p.name, nba: rivalX.p.nba, team: MU.opName, line: rivalX.l } : null,

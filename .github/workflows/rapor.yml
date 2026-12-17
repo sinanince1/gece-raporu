@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: '28 6 * * *'   # TR 09:28 — sabah raporu
     - cron: '10 9 * * *'   # TR 12:10 — geç biten batı yakası maçları için kontrol
+  push:
+    paths: ['state/girdi.json']
   workflow_dispatch:
     inputs:
       night:
