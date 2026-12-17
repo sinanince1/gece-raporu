@@ -1,7 +1,226 @@
 {
   "league": 36608,
-  "team": 4,
-  "teamName": "Adana Heat",
-  "favorite": "Anthony Edwards",
-  "model": "claude-haiku-5-5"
+  "model": "claude-haiku-5-5",
+  "teams": [
+    {
+      "slug": "adana-heat",
+      "no": 4,
+      "name": "Adana Heat",
+      "dir": "",
+      "favorite": "Anthony Edwards"
+    },
+    {
+      "slug": "mamak-boyz",
+      "no": 1,
+      "name": "Mamak Boyz",
+      "dir": "mamak-boyz/",
+      "css": {
+        "bg": "#0d0a08",
+        "court": "#ff7a1a",
+        "hot": "#e8421a",
+        "gold": "#ffc23a",
+        "ink": "#f7f1ea",
+        "dim": "#c9b5a4",
+        "card": "#1f1510",
+        "line": "#43301f",
+        "card2": "#2e2016",
+        "glow": "#4d2408",
+        "lglow": "#ff7a1a66",
+        "lglow2": "#ffc23acc",
+        "bglow": "#ff7a1aaa",
+        "f1": "#e8421a",
+        "fs": "#5a1a06",
+        "f2": "#ff7a1a",
+        "f3": "#ff9a2a",
+        "f4": "#ffc23a",
+        "f5": "#fff0a0",
+        "bar": "linear-gradient(90deg,#ff7a1a 0 60%,#fff 60% 66%,#2f8a2a 66% 72%,#ff7a1a 72%) 0 0/22px 100%,#ff7a1a",
+        "sky1": "#120a05",
+        "sky2": "#3d1c08"
+      },
+      "gr": {
+        "mvp": "Gecenin Mamaklısı · MVP",
+        "flop": "Gecenin hayal kırıklığı",
+        "flame": [
+          "#e8421a",
+          "#e8421a",
+          "#ff6a1a",
+          "#ff7a1a",
+          "#ff7a1a",
+          "#ff9a2a",
+          "#ffc23a",
+          "#ffc23a",
+          "#ffe27a",
+          "#fff6d0",
+          "#ffffff"
+        ],
+        "conf": [
+          "#ff7a1a",
+          "#ffc23a",
+          "#ffffff",
+          "#2f9a3a",
+          "#e30a17"
+        ]
+      }
+    },
+    {
+      "slug": "ankara-brickers",
+      "no": 2,
+      "name": "Ankara Brickers",
+      "dir": "ankara-brickers/",
+      "css": {
+        "bg": "#0c0c0d",
+        "court": "#d4ad6e",
+        "hot": "#b2412c",
+        "gold": "#efd29a",
+        "ink": "#f2ede3",
+        "dim": "#b9b1a3",
+        "card": "#1b1a18",
+        "line": "#3b3731",
+        "card2": "#2a2824",
+        "glow": "#2e2a22",
+        "lglow": "#d4ad6e55",
+        "lglow2": "#efd29acc",
+        "bglow": "#d4ad6e99",
+        "f1": "#5d5a55",
+        "fs": "#22201d",
+        "f2": "#8a857c",
+        "f3": "#b2412c",
+        "f4": "#d4ad6e",
+        "f5": "#efd29a",
+        "bar": "linear-gradient(90deg,#3a1610 0 2px,transparent 2px) 0 0/14px 4px,linear-gradient(90deg,#3a1610 0 2px,transparent 2px) 7px 4px/14px 4px,linear-gradient(#3a1610 0 1px,transparent 1px) 0 0/100% 4px,linear-gradient(#c4553a,#8e3424)",
+        "sky1": "#0e0d0c",
+        "sky2": "#2c2924"
+      },
+      "gr": {
+        "mvp": "Kalenin Ustası · MVP",
+        "flop": "Gecenin tuğlası",
+        "flame": [
+          "#3a3733",
+          "#4d4a45",
+          "#5d5a55",
+          "#6e6a63",
+          "#8a857c",
+          "#b2412c",
+          "#b2412c",
+          "#d4ad6e",
+          "#d4ad6e",
+          "#efd29a",
+          "#fff4dc"
+        ],
+        "conf": [
+          "#d4ad6e",
+          "#b2412c",
+          "#8a857c",
+          "#efd29a"
+        ]
+      }
+    },
+    {
+      "slug": "hattusha-monkeys",
+      "no": 3,
+      "name": "Hattusha Monkeys",
+      "dir": "hattusha-monkeys/",
+      "css": {
+        "bg": "#141009",
+        "court": "#f5a33a",
+        "hot": "#d4622a",
+        "gold": "#f6d65e",
+        "ink": "#fbf6ea",
+        "dim": "#cfc2a3",
+        "card": "#231c12",
+        "line": "#4a3d26",
+        "card2": "#33291a",
+        "glow": "#43341a",
+        "lglow": "#f6d65e55",
+        "lglow2": "#f6d65ecc",
+        "bglow": "#f5a33a99",
+        "f1": "#a86a2a",
+        "fs": "#3d2610",
+        "f2": "#d49a4a",
+        "f3": "#e8b860",
+        "f4": "#f6d65e",
+        "f5": "#fff3b8",
+        "bar": "radial-gradient(circle at 30% 45%,#6b4a1f 0 1.2px,transparent 1.6px) 0 0/11px 8px,radial-gradient(circle at 70% 60%,#8a6428 0 1px,transparent 1.4px) 4px 2px/13px 8px,linear-gradient(#e8c27a,#b88a42)",
+        "sky1": "#151008",
+        "sky2": "#3a2c14"
+      },
+      "gr": {
+        "mvp": "Gecenin Kral Patatesi 👑 · MVP",
+        "flop": "Gecenin haşlanmışı",
+        "flame": [
+          "#a86a2a",
+          "#b87a34",
+          "#c88a3e",
+          "#d49a4a",
+          "#e0a850",
+          "#e8b860",
+          "#f0c868",
+          "#f6d65e",
+          "#f6d65e",
+          "#fff3b8",
+          "#ffffff"
+        ],
+        "conf": [
+          "#f6d65e",
+          "#f5a33a",
+          "#fbf6ea",
+          "#c88a3e"
+        ]
+      }
+    },
+    {
+      "slug": "mamak-destroyers",
+      "no": 8,
+      "name": "Mamak Destroyers",
+      "dir": "mamak-destroyers/",
+      "css": {
+        "bg": "#0b0b0c",
+        "court": "#e0244a",
+        "hot": "#ff3355",
+        "gold": "#dcdce2",
+        "ink": "#f3f1f4",
+        "dim": "#b3adb6",
+        "card": "#19181b",
+        "line": "#36313a",
+        "card2": "#28242b",
+        "glow": "#3d0d18",
+        "lglow": "#e0244a66",
+        "lglow2": "#ff3355cc",
+        "bglow": "#e0244aaa",
+        "f1": "#4a4650",
+        "fs": "#141216",
+        "f2": "#7a7580",
+        "f3": "#a7a2ad",
+        "f4": "#e0244a",
+        "f5": "#ff8aa0",
+        "bar": "repeating-linear-gradient(135deg,#e0244a 0 3px,#3a0f19 3px 7px),#e0244a",
+        "sky1": "#0c0b0d",
+        "sky2": "#2e0c15"
+      },
+      "gr": {
+        "mvp": "Gecenin Yıkıcısı · MVP",
+        "flop": "Gecenin enkazı",
+        "flame": [
+          "#2c2a30",
+          "#3c3940",
+          "#4a4650",
+          "#5e5a64",
+          "#7a7580",
+          "#a7a2ad",
+          "#e0244a",
+          "#e0244a",
+          "#ff3355",
+          "#ff8aa0",
+          "#ffffff"
+        ],
+        "conf": [
+          "#e0244a",
+          "#dcdce2",
+          "#7a7580",
+          "#ff3355"
+        ]
+      }
+    }
+  ]
 }

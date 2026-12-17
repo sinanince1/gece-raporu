@@ -4,14 +4,21 @@ import crypto from 'node:crypto';
 import { login, y, m, list } from './yahoo.mjs';
 import { yorumla } from './yorum.mjs';
 // Kayıt: son çalışmanın özeti state/son-calisma.log'a yazılır (anahtar içermez)
-const LOG = []; for (const k of ['log', 'warn']) { const f = console[k]; console[k] = (...a) => { LOG.push(a.map(String).join(' ')); f(...a); }; }
-process.on('exit', () => { try { fs.writeFileSync(new URL('../state/son-calisma.log', import.meta.url), new Date().toISOString() + '\n' + LOG.join('\n') + '\n'); } catch {} });
 
 const ROOT = new URL('../', import.meta.url);
 const P = f => new URL(f, ROOT);
 const readJ = (f, d) => { try { return JSON.parse(fs.readFileSync(P(f), 'utf8')); } catch { return d; } };
 const writeJ = (f, o) => fs.writeFileSync(P(f), JSON.stringify(o, null, 1) + '\n');
-const cfg = readJ('config.json', {});
+const CFG = readJ('config.json', {});
+// Takım: TAKIM ortam değişkeni (slug). Yoksa ilk takım (Adana Heat). Her takımın sayfası docs/<dir> altında.
+const TEAMS = CFG.teams || [{ slug: 'adana-heat', no: CFG.team, name: CFG.teamName, dir: '', favorite: CFG.favorite }];
+const T = TEAMS.find(t => t.slug === (process.env.TAKIM || TEAMS[0].slug));
+if (!T) { console.error('Takım bulunamadı:', process.env.TAKIM); process.exit(1); }
+const cfg = { ...CFG, team: T.no, teamName: T.name, favorite: T.favorite };
+const OUT = 'docs/' + (T.dir || ''), SUF = T.dir ? '-' + T.slug : '';
+// Kayıt: son çalışmanın özeti state/son-calisma<-takım>.log'a yazılır (anahtar içermez)
+const LOG = []; for (const k of ['log', 'warn']) { const f = console[k]; console[k] = (...a) => { LOG.push(a.map(String).join(' ')); f(...a); }; }
+process.on('exit', () => { try { fs.writeFileSync(P(`state/son-calisma${SUF}.log`), new Date().toISOString() + ' · ' + T.name + '\n' + LOG.join('\n') + '\n'); } catch {} });
 let LK = `nba.l.${cfg.league}`, TK = `${LK}.t.${cfg.team}`;
 
 // ---------- tarihler (Türkiye günü; ABD'de gece = TR'de dün) ----------
@@ -19,11 +26,21 @@ const trDate = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbu
 const addDays = (s, n) => { const d = new Date(s + 'T12:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 const today = process.env.REPORT_DATE || trDate(new Date());
 // Köprü modu: Yahoo API onayı gelene kadar bilgisayardaki Chrome'un okuduğu veri (state/girdi.json)
-const GIRDI = (() => { try { return JSON.parse(fs.readFileSync(new URL('../state/girdi.json', import.meta.url), 'utf8')); } catch { return null; } })();
-const night = process.env.NIGHT_DATE || (GIRDI && process.env.GITHUB_EVENT_NAME === 'push' ? GIRDI.night : addDays(today, -1));
+// girdi.json: {night, free, teams: {"<takım no>": {...}}}; eski biçimde (teams yok) sadece Adana Heat'in verisi
+const GRAW = (g => { // v2 kısa biçimi eski yapıya aç
+  if (!g || g.v !== 2) return g;
+  const L = a => a ? { fgm: a[0], fga: a[1], ftm: a[2], fta: a[3], tpm: a[4], pts: a[5], reb: a[6], ast: a[7], st: a[8], blk: a[9], to: a[10] } : null;
+  const ros = (no, d) => (g.rosters[no + d] || []).map(a => d === '_n' ? { name: a[0], nba: a[1], pos: a[2], slot: a[3], status: a[4], min: a[5], line: L(a[6]) } : { name: a[0], nba: a[1], pos: a[2], slot: a[3], status: a[4] });
+  const teams = {}; for (const [no, t] of Object.entries(g.teams || {})) teams[no] = { team: t.team, week: t.week, weekStart: t.weekStart, weekEnd: t.weekEnd, opponent: t.opponent,
+    meTotals: L(t.me), oppTotals: L(t.op), mine: ros(no, '_n'), theirs: t.opponentNo ? ros(t.opponentNo, '_n') : [], tonight: ros(no, '_t'),
+    weekly: t.weekly && { record: t.weekly.record, rank: t.weekly.rank, players: (t.weekly.players || []).map(a => ({ name: a[0], nba: a[1], line: L(a[2]) })) } };
+  return { night: g.night, teams, free: (g.free || []).map(a => ({ name: a[0], nba: a[1], pos: a[2], own: a[3], min: a[4], line: L(a[5]) })) };
+})(readJ('state/girdi.json', null));
+const GIRDI = !GRAW ? null : GRAW.teams ? (GRAW.teams[String(T.no)] ? { ...GRAW.teams[String(T.no)], night: GRAW.night, free: GRAW.free || [] } : null) : (T.no === 4 ? GRAW : null);
+const night = process.env.NIGHT_DATE || (GRAW && process.env.GITHUB_EVENT_NAME === 'push' ? GRAW.night : addDays(today, -1));
 const useGirdi = !!(GIRDI && GIRDI.night === night);
 const tonight = addDays(night, 1);
-console.log('Rapor', today, '· gece', night, useGirdi ? '· kaynak: bilgisayar (girdi.json)' : '· kaynak: Yahoo API');
+console.log(T.name, '· rapor', today, '· gece', night, useGirdi ? '· kaynak: bilgisayar (girdi.json)' : '· kaynak: Yahoo API');
 
 // ---------- yardımcılar ----------
 const NB = { GS: 'GSW', NY: 'NYK', SA: 'SAS', NO: 'NOP', PHO: 'PHX', UTAH: 'UTA', UTH: 'UTA', WSH: 'WAS', BRK: 'BKN', CHO: 'CHA', NJ: 'BKN', OKL: 'OKC' };
@@ -143,7 +160,7 @@ function girdiApi() {
   MU = { week: +G.week, start: G.weekStart, end: G.weekEnd, opName: G.opponent, meSt: toStats(G.meTotals), opSt: toStats(G.oppTotals), me: [[{ name: G.team }]] };
   FREE = (G.free || []).filter(p => p.line).map(p => ({ name: p.name, nba: nba(p.nba), pos: p.pos || '', own: p.own || 'FA', min: p.min, line: p.line }));
   mine = (G.mine || []).map(gp); theirs = (G.theirs || []).map(gp); nextRoster = (G.tonight || []).map(gp);
-  for (const p of [...(G.mine || []), ...(G.theirs || [])]) { const mm = String(p.min || '').match(/^(\d+):/); if (mm) MIN[nk(p.name)] = +mm[1]; else if (p.line) MIN[nk(p.name)] = null; }
+  for (const p of [...(G.mine || []), ...(G.theirs || [])]) { const mm = String(p.min || '').match(/^(\d+)(:|$)/); if (mm) MIN[nk(p.name)] = +mm[1]; else if (p.line) MIN[nk(p.name)] = null; }
 }
 let league, week, MU, mine, theirs, nextRoster, FREE = [];
 if (useGirdi) girdiApi(); else { await yahooApi(); await boxMinutes([...mine, ...theirs].map(p => p.nba)); }
@@ -156,18 +173,18 @@ function played(p) {
 }
 
 // ---------- önceki rapor ve arşiv ----------
-const prev = readJ('docs/data.json', {});
+const prev = readJ(OUT + 'data.json', {});
 const sameNight = prev.nightDate === night && !prev.sample;
 const prevAfter = sameNight ? prev.score?.before : (prev.week === MU.week && !prev.sample ? prev.score?.after : [0, 0]);
 const prevCats = sameNight ? prev.prevCats : (prev.week === MU.week && !prev.sample ? prev.cats : null);
-const archIx = readJ('docs/archive/index.json', []).filter(x => !x.sample && x.date !== night);
-const hist = archIx.slice().sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8).map(x => readJ(`docs/archive/${x.date}.json`, null)).filter(d => d && !d.sample);
+const archIx = readJ(OUT + 'archive/index.json', []).filter(x => !x.sample && x.date !== night);
+const hist = archIx.slice().sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8).map(x => readJ(`${OUT}archive/${x.date}.json`, null)).filter(d => d && !d.sample);
 const prevNum = {}; [...(prev.players || []), ...((prev.tonight || {}).games || [])].forEach(p => { if (p.num != null) prevNum[p.name] = p.num; });
 const PL = readJ('docs/players.json', {});
 const jersey = n => prevNum[n] ?? PL[nk(n)]?.num ?? null;
 { // görünümü olmayan oyuncular (bizim + rakip kadro): data/oyuncular.csv'ye eklenecekler
   const eks = [...new Set([...mine, ...theirs, ...(nextRoster || [])].map(p => p.name).filter(n => n && !PL[nk(n)]))];
-  fs.writeFileSync(new URL('../state/eksik-gorunum.txt', import.meta.url), eks.join('\n') + (eks.length ? '\n' : ''));
+  fs.writeFileSync(P(`state/eksik-gorunum${SUF}.txt`), eks.join('\n') + (eks.length ? '\n' : ''));
   if (eks.length) console.log('Görünümü eksik oyuncular:', eks.join(', '));
 }
 
@@ -208,7 +225,7 @@ const rivalAll = theirs.filter(p => p.slot !== 'BN' && !OUTSLOT(p.slot)).map(p =
 const rivalX = rivalAll[0];
 const myNames = new Set(mine.map(p => nk(p.name)));
 const free = FREE.filter(p => !myNames.has(nk(p.name))).map(p => ({ ...p, s: score(p.line) })).filter(p => p.s >= 5).sort((a, b) => b.s - a.s).slice(0, 3)
-  .map(({ s, ...p }) => { const mm = String(p.min || '').match(/^(\d+):/); return { name: p.name, nba: p.nba, pos: p.pos, own: /^W/.test(p.own) ? p.own.replace(/^W\s*\((.*)\)/, 'Waiver · $1') : p.own === 'FA/W' ? 'Boşta' : 'FA', grade: grade(s), num: jersey(p.name), tonight: vsOf(tonight, p.nba) || null, line: { ...p.line, min: mm ? +mm[1] : null } }; });
+  .map(({ s, ...p }) => { const mm = String(p.min || '').match(/^(\d+)(:|$)/); return { name: p.name, nba: p.nba, pos: p.pos, own: /^W/.test(p.own) ? p.own.replace(/^W\s*\((.*)\)/, 'Waiver · $1') : p.own === 'FA/W' ? 'Boşta' : 'FA', grade: grade(s), num: jersey(p.name), tonight: vsOf(tonight, p.nba) || null, line: { ...p.line, min: mm ? +mm[1] : null } }; });
 
 // ---------- kategoriler ----------
 function cats(a, b) {
@@ -237,7 +254,7 @@ const slots = 10, tip = tg.length > slots ? `Bu gece ${tg.length} oyuncunun maç
 // ---------- haftalık final ----------
 let weekly = null;
 if (night === MU.end && useGirdi && GIRDI.weekly) {
-  const W = GIRDI.weekly, top = (W.players || []).map(x => ({ x, s: score(x.line) })).sort((a, b) => b.s - a.s)[0];
+  const W = GIRDI.weekly, top = (W.players || []).map(x => ({ x, s: score({ fgm: 0, fga: 0, ftm: 0, fta: 0, ...x.line }) })).sort((a, b) => b.s - a.s)[0];
   const wkNights = [...hist.filter(d => d.week === MU.week), { players }];
   let best = null; for (const d of wkNights) for (const x of d.players || []) { const sc = score(x.line); if (!best || sc > best.s) best = { s: sc, t: `${x.name} ${x.line.pts} sayı`, d: d.nightDate || night }; }
   weekly = { week: MU.week, opponent: MU.opName, final: after.slice(), record: W.record || '', rank: W.rank ?? null, cats: C.map(({ k, me, opp, lead }) => ({ k, me, opp, lead })),
@@ -280,15 +297,16 @@ if (sameNight && prev.sig === sig && prev.yorumKaynak === 'claude') { console.lo
 D.sig = sig;
 
 await yorumla(D, cfg);
-writeJ('docs/data.json', D);
-writeJ(`docs/archive/${night}.json`, D);
+fs.mkdirSync(P(OUT + 'archive'), { recursive: true });
+writeJ(OUT + 'data.json', D);
+writeJ(`${OUT}archive/${night}.json`, D);
 const ix = [{ date: night, headline: D.headline, score: after, opponent: MU.opName, weekly: !!weekly }, ...archIx].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 60);
-writeJ('docs/archive/index.json', ix);
+writeJ(OUT + 'archive/index.json', ix);
 console.log(`${D.headline} · ${after[0]}–${after[1]}`);
 
 // ---------- bildirim ----------
-if (process.env.NTFY_TOPIC && !sameNight) {
-  const url = process.env.PAGES_URL || `https://${(process.env.GITHUB_REPOSITORY || '/').split('/')[0]}.github.io/${(process.env.GITHUB_REPOSITORY || '/').split('/')[1]}/`;
+if (process.env.NTFY_TOPIC && !sameNight && !T.dir) {
+  const url = process.env.PAGES_URL || `https://${(process.env.GITHUB_REPOSITORY || '/').split('/')[0]}.github.io/${(process.env.GITHUB_REPOSITORY || '/').split('/')[1]}/${T.dir || ''}`;
   await fetch('https://ntfy.sh/' + process.env.NTFY_TOPIC, { method: 'POST', body: `${D.headline} · ${after[0]}–${after[1]}`,
     headers: { Title: 'Gece Raporu hazir', Click: url, Tags: 'basketball' } }).catch(e => console.warn('Bildirim gitmedi', e.message));
 }
