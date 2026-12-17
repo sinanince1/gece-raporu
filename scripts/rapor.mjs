@@ -294,6 +294,22 @@ if (night === MU.end && useGirdi && GIRDI.weekly) {
   } catch (e) { console.warn('Haftalık final hazırlanamadı:', e.message); }
 }
 
+// haftanın mizahi ödülleri (bu haftanın arşivindeki geceler + dün gece)
+if (weekly) {
+  const A = {}; for (const d of [...hist.filter(d => d.week === MU.week), { players }]) for (const x of d.players || []) { const l = x.line, a = A[x.name] = A[x.name] || { name: x.name, nba: x.nba, g: 0, s: 0, fgm: 0, fga: 0, to: 0, st: 0, bn: 0 };
+    a.g++; a.s += score(l); a.fgm += l.fgm; a.fga += l.fga; a.to += l.to; a.st += l.st; if (x.bench && score(l) >= 4) a.bn++; }
+  const L = Object.values(A), aw = [], top = (f, ok = () => true) => L.filter(ok).sort((a, b) => f(b) - f(a))[0];
+  const kz = top(a => -a.s / a.g, a => a.g >= 2); if (kz) aw.push({ icon: '⛏️', title: 'Haftanın kazması', name: kz.name, nba: kz.nba, text: `${kz.g} maçta ${kz.fgm}/${kz.fga} şut, ${kz.to} top kaybı` });
+  const de = top(a => -a.fgm / a.fga, a => a.fga >= 15 && a !== kz); if (de && de.fgm / de.fga < .45) aw.push({ icon: '🧱', title: 'Haftanın demir eli', name: de.name, nba: de.nba, text: `${de.fgm}/${de.fga} şut, %${pct(de.fgm, de.fga)}` });
+  const bn = top(a => a.bn, a => a.bn >= 1); if (bn) aw.push({ icon: '🪑', title: 'Yedekte en çok unutulan', name: bn.name, nba: bn.nba, text: `${bn.bn} gece yedekte iyi oynadı` });
+  const tk = top(a => a.to, a => a.to >= 6); if (tk) aw.push({ icon: '🎁', title: 'Haftanın cömerdi', name: tk.name, nba: tk.nba, text: `${tk.to} top kaybı dağıttı` });
+  const hs = top(a => a.st, a => a.st >= 4); if (hs) aw.push({ icon: '🧤', title: 'Haftanın hırsızı', name: hs.name, nba: hs.nba, text: `${hs.st} top çaldı` });
+  weekly.awards = aw.map(a => ({ ...a, num: jersey(a.name) }));
+}
+// bu gece boş yer varsa: maçı olan boştakilerden (dün geceki performansa göre) en iyi 3
+const stream = tg.length < slots ? FREE.filter(p => !myNames.has(nk(p.name)) && gameOf(tonight, p.nba)).map(p => ({ p, s: score(p.line) })).filter(x => x.s >= 3).sort((a, b) => b.s - a.s).slice(0, 3)
+  .map(({ p, s }) => ({ name: p.name, nba: p.nba, pos: p.pos, num: jersey(p.name), own: /^W/.test(p.own) ? 'Waiver' : 'FA', grade: grade(s), vs: vsOf(tonight, p.nba), time: trTime(gameOf(tonight, p.nba).utc), pts: p.line.pts, reb: p.line.reb, ast: p.line.ast })) : [];
+
 if (!players.length && !weekly) { console.log('Dün gece maç yoktu; rapor güncellenmedi.'); process.exit(0); }
 
 // ---------- rapor ----------
@@ -308,11 +324,11 @@ const D = {
       .map(x => ({ d: x.d, g: x.g, pts: x.l.pts, reb: x.l.reb, ast: x.l.ast }));
     return { name: p.name, nba: p.nba, pos: p.pos, num: jersey(p.name), slot: p.slot, status: p.status || '', hist: h }; }),
   league: useGirdi && GIRDI.standings ? GIRDI.standings.map(([no, name, record, rank]) => ({ no, name, record, rank, me: no === T.no || undefined })) : (prev.league || null),
-  cats: C, prevCats: prevCats || null, free, injured: injured.map(({ comment, ...p }) => p), tonight: { games: tg, tip, pick: null }, weekly, looks: prev.looks || {}
+  cats: C, prevCats: prevCats || null, free, injured: injured.map(({ comment, ...p }) => p), tonight: { games: tg, tip, pick: null, stream, empty: Math.max(0, slots - tg.length) }, weekly, looks: prev.looks || {}
 };
 
 // aynı gece ve aynı veri ise tekrar yazma (öğle kontrolü)
-const sig = crypto.createHash('sha1').update(JSON.stringify(['v3', D.players, D.cats, D.tonight.games, !!weekly, free, D.injured, D.roster, D.league])).digest('hex');
+const sig = crypto.createHash('sha1').update(JSON.stringify(['v4', D.players, D.cats, D.tonight.games, !!weekly, free, D.injured, D.roster, D.league])).digest('hex');
 D._injComments = Object.fromEntries(injured.map(p => [p.name, p.comment]));
 if (sameNight && prev.sig === sig && prev.yorumKaynak === 'claude') { console.log('Veri değişmemiş; güncelleme yok.'); process.exit(0); }
 D.sig = sig;

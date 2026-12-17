@@ -20,7 +20,7 @@ function kalip(D, cfg) {
   if (D.weekly) D.push = { title: `Hafta bitti: ${D.weekly.final[0]}–${D.weekly.final[1]} ${D.weekly.final[0] > D.weekly.final[1] ? '🏆' : D.weekly.final[0] < D.weekly.final[1] ? '🌧️' : '🤝'}`, body: 'Haftanın finali ve lig tablosu hazır.' };
   D.tonight.say = `Bu gece ${D.tonight.games.length} oyuncumuz sahada.`;
   if (D.free?.length) D.freeSay = `${D.free[0].name} dün gece boştaydı ama ${D.free[0].line.pts} sayı attı. Tek gecelik patlama mı, kalıcı mı, takipte kal.`;
-  for (const p of D.injured || []) p.note = p.kind === 'Q' ? 'Bu gece oynar mı, maça yakın belli olur.' : p.ret ? `Tahmini dönüş: ${p.ret}` : 'Dönüş tarihi belli değil.';
+  for (const p of D.injured || []) p.note = p.kind === 'Q' ? 'Bu gece oynar mı, maça yakın belli olur.' : p.days != null ? (p.days <= 1 ? 'Dönüşü yakın, belki yarın.' : `Tahmini dönüş ${p.days} gün sonra.`) : 'Dönüş tarihi belli değil.';
   if (D.injured?.length) D.injSay = `Revirde ${D.injured.length} oyuncumuz var.`;
   if (D.weekly) { D.weekly.note = `Hafta ${D.weekly.final[0]}–${D.weekly.final[1]} bitti.`; D.weekly.say = `Haftanın finali: ${D.weekly.final[0]}–${D.weekly.final[1]}.`;
     if (D.weekly.mvp) { D.weekly.mvp.note = `${D.weekly.mvp.totals.pts} sayıyla haftanın adamı.`; D.weekly.mvp.say = `Haftanın en değerlisi ${D.weekly.mvp.name}.`; } }
@@ -48,7 +48,7 @@ Kurallar: Türkçe. Kısa cümleler. Sayıları verideki gibi kullan, ASLA sayı
 Oyuncu istatistikleri TEK BİR GECEYE (dün geceki maça) aittir; "hafta boyunca" deme. Kategori skoru ise haftalık eşleşmenin şu anki durumudur; hafta devam ediyor (haftalık final verisi yoksa "bitti" deme).
 Double-double: sayı, ribaund, asist, top çalma, bloktan ikisi 10 ve üstü; triple-double: üçü. Bunu yalnızca gerçekten öyleyse söyle.
 Takım adı ve rakip adını verideki gibi yaz. Abartılı ama samimi, hakaret yok. Favori oyuncu iyi oynadıysa coşkuyla kutla.
-"say" alanları sesli okunacak: sayıları yazıyla yaz, en fazla 2 kısa cümle. "note" alanları 1-2 cümle.
+"say" alanları sesli okunacak: sayıları yazıyla yaz, en fazla 2 kısa cümle. "note" alanları 1-2 cümle: istatistikleri TEKRAR ETME (ekranda zaten kutucuklarda yazıyor). Onun yerine o performansa esprili, yaratıcı bir yorum ya da benzetme yaz; en fazla tek bir sayı geçebilir. Kötü oynayana tatlı tatlı takıl, iyi oynayanı göklere çıkar; her nota farklı bir espri.
 Sadece şu JSON'u döndür, başka hiçbir şey yazma:
 {"headline":"2-5 kelime başlık","push":{"title":"telefon bildirimi başlığı: en fazla 40 karakter, skor geçsin, 1 emoji","body":"en fazla 110 karakter, gecenin sonucuna göre esprili tek cümle (iyi geceyse hava at, kötü geceyse tatlı tatlı dalga geç), gecenin yıldızı ya da kazması geçebilir"},"intro":"2 cümle","catsSay":"kategori durumunu 1 cümlede özetle","outro":"kısa kapanış","tonightSay":"bu gece için 1 cümle","freeSay":"boşta parlayanlar için 1-2 cümle, sayılar RAKAMLA, okura \"sen\" diye hitap et: kim dikkat çekti, tek gecelik patlama olabileceğini de hatırlat (veri yoksa null)",
 "mvp":{"note":"","say":""},"flop":{"note":"","say":""},"bench":{"note":"","say":""},"rival":{"note":"","say":""},
