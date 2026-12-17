@@ -41,8 +41,8 @@
     "🚫 4 blok"
    ],
    "streaks": [],
-   "note": "18 sayı, 11 ribaund, 6 asist, 4 blok; double-double ile maçın en iyisi.",
-   "say": "On sekiz sayı, on bir ribaund! Queta çift haneli topla zirveye çıktı."
+   "note": "BOS vs WAS, 18 sayı, 11 ribaund, 6 asist, 4 blok. Çifte-çifte yaptı.",
+   "say": "On sekiz sayı, on bir ribaund, altı asist. Gerçek bir gece."
   },
   {
    "name": "Fred VanVleet",
@@ -67,8 +67,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "11 sayı, 5 asist, 3 üçlük ve 2 top çalma ile dengeli bir gece geçirdi.",
-   "say": "On bir sayı, beş asist, üç üçlük. VanVleet sahayı iyi okudu."
+   "note": "HOU vs MIL, 11 sayı, 5 asist, 3 üçlük. Top kaybı yok.",
+   "say": "On bir sayı, beş asist, üç üçlük. Sakin ama etkili bir gece."
   },
   {
    "name": "De'Andre Hunter",
@@ -95,8 +95,8 @@
     "🔥 4 üçlük"
    ],
    "streaks": [],
-   "note": "14 sayı, 7 ribaund, 4 üçlük; 2 top kaybı biraz gölge düşürdü.",
-   "say": "On dört sayı, dört üçlük. Hunter sahada kendini gösterdi."
+   "note": "SAC @OKC, 14 sayı, 7 ribaund, 4 üçlük. 2 top kaybı var.",
+   "say": "On dört sayı, dört üçlük. Top kaybı biraz fazla ama düzelir."
   },
   {
    "name": "Josh Giddey",
@@ -121,8 +121,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "9 sayı, 10 ribaund, 6 asist; ribaundda parladı ama sayı tarafı sessiz kaldı.",
-   "say": "On ribaund, altı asist. Giddey tahtada iş yaptı."
+   "note": "CHI vs UTA, 9 sayı, 10 ribaund, 6 asist.",
+   "say": "Dokuz sayı, on ribaund, altı asist. Tahtada kendini gösterdi."
   },
   {
    "name": "Saddiq Bey",
@@ -147,8 +147,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "15 sayı, 5 ribaund, 2 üçlük; 6/11 FG ile verimli bir gece.",
-   "say": "On beş sayı, beş ribaund. Bey skor tarafında çok işe yaradı."
+   "note": "NOP vs NYK, 15 sayı, 6/11 saha, 2 üçlük.",
+   "say": "On beş sayı, iki üçlük. Verimli bir akşam."
   },
   {
    "name": "Jalen Brunson",
@@ -175,8 +175,8 @@
     "🧠 12 asist"
    ],
    "streaks": [],
-   "note": "25 sayı, 12 asist ile double-double; 4 top kaybı dışında temiz bir performans.",
-   "say": "Yirmi beş sayı, on iki asist! Brunson bu gece double-double yaptı."
+   "note": "NYK @NOP, 25 sayı, 12 asist. 4 top kaybı var.",
+   "say": "Yirmi beş sayı, on iki asist. Top kaybı fazla ama genel olarak harika."
   },
   {
    "name": "Derik Queen",
@@ -201,8 +201,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "6 sayı, 5 ribaund, 2 blok; 2/2 FT ile serbest atışlarda sağlam.",
-   "say": "Altı sayı, beş ribaund, iki blok. Queen savunmada da kendini gösterdi."
+   "note": "NOP vs NYK, 6 sayı, 5 ribaund, 2 blok.",
+   "say": "Altı sayı, beş ribaund, iki blok. Sessiz ama işe yarar."
   },
   {
    "name": "Yves Missi",
@@ -227,8 +227,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "4 sayı, 1 ribaund, 1 top çalma, 1 blok; 20 dakikada etkisiz kaldı.",
-   "say": "Dört sayı, bir ribaund. Missi'nin bu geceki hikâyesi sessiz geçti."
+   "note": "NOP vs NYK, 4 sayı, 1 ribaund, 1 blok.",
+   "say": "Dört sayı, bir blok. Biraz daha sahaya ihtiyacı var."
   }
  ],
  "idle": [
@@ -258,8 +258,8 @@
    "fta": 8,
    "min": 28
   },
-  "note": "Neemias Queta, 18 sayı, 11 ribaund, 6 asist, 4 blok ve 6/12 FG ile dün gecenin yıldızı oldu.",
-  "say": "On sekiz sayı, on bir ribaund, dört blok! Neemias Queta bu gece bizim kralımız."
+  "note": "Neemias Queta 18 sayı, 11 ribaund, 6 asist ve 4 blokla çifte-çifte yaptı. Gecenin yıldızı oydu.",
+  "say": "On sekiz sayı, on bir ribaund attı. Altı asist ve dört blokla da gecenin yıldızı oldu."
  },
  "flop": {
   "name": "Yves Missi",
@@ -278,13 +278,17 @@
    "fta": 2,
    "min": 20
   },
-  "note": "Yves Missi, 20 dakikada 4 sayı, 1 ribaund, 1 top çalma ve 1 blok ile sessiz kaldı.",
-  "say": "Yves Missi bu gece dört sayıda kaldı, biraz ısınmaya ihtiyacı var. Gözümüz hâlâ ondan."
+  "note": "Yves Missi 4 sayı, 1 ribaund ve 1 blokla kaldı. Saha vuruşunda 1 isabet, 2 denemeden.",
+  "say": "Dört sayıda kaldı. Biraz daha ısınması lazım, sabır şart."
  },
  "bench": null,
  "rival": {
   "name": "Austin Reaves",
   "nba": "LAL",
+  "pos": "PG,SG,SF",
+  "num": "15",
+  "vs": "@MIN",
+  "grade": "A",
   "team": "Hattusha Monkeys",
   "line": {
    "pts": 35,
@@ -300,9 +304,306 @@
    "fta": 8,
    "min": 39
   },
-  "note": "Austin Reaves, 35 sayı, 10 ribaund, 4 asist ve 5 üçlükle rakibimizin en büyük silahı oldu.",
-  "say": "Austin Reaves otuz beş sayı ve on ribaundla double-double yaptı. Rakip tarafın yıldızı bu gece o, ama maç daha bitmedi."
+  "note": "Hattusha Monkeys'in yıldızı Austin Reaves 35 sayı ve 10 ribaund attı, 5 üçlük de ekledi.",
+  "say": "Austin Reaves otuz beş sayı attı, on ribaund ekledi. Beş üçlükle rakibe ateş açtı."
  },
+ "roster": [
+  {
+   "name": "Ja Morant",
+   "nba": "POR",
+   "pos": "PG",
+   "num": "12",
+   "slot": "PG",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Josh Giddey",
+   "nba": "CHI",
+   "pos": "PG,SG",
+   "num": "3",
+   "slot": "SG",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 9,
+     "reb": 10,
+     "ast": 6
+    }
+   ]
+  },
+  {
+   "name": "Bones Hyland",
+   "nba": "MIN",
+   "pos": "PG,SG",
+   "num": null,
+   "slot": "G",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Deni Avdija",
+   "nba": "POR",
+   "pos": "SG,SF,PF",
+   "num": "8",
+   "slot": "SF",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Saddiq Bey",
+   "nba": "NOP",
+   "pos": "SF,PF",
+   "num": null,
+   "slot": "PF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 15,
+     "reb": 5,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "De'Andre Hunter",
+   "nba": "SAC",
+   "pos": "SF,PF",
+   "num": null,
+   "slot": "F",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 14,
+     "reb": 7,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Derik Queen",
+   "nba": "NOP",
+   "pos": "PF,C",
+   "num": "22",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 6,
+     "reb": 5,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Robert Williams III",
+   "nba": "POR",
+   "pos": "C",
+   "num": "35",
+   "slot": "C",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Kingston Flemings",
+   "nba": "ATL",
+   "pos": "PG",
+   "num": "4",
+   "slot": "Util",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Neemias Queta",
+   "nba": "BOS",
+   "pos": "C",
+   "num": "88",
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "A+",
+     "pts": 18,
+     "reb": 11,
+     "ast": 6
+    }
+   ]
+  },
+  {
+   "name": "Jalen Brunson",
+   "nba": "NYK",
+   "pos": "PG",
+   "num": "11",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 25,
+     "reb": 1,
+     "ast": 12
+    }
+   ]
+  },
+  {
+   "name": "Yves Missi",
+   "nba": "NOP",
+   "pos": "C",
+   "num": "21",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 4,
+     "reb": 1,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Fred VanVleet",
+   "nba": "HOU",
+   "pos": "PG",
+   "num": "5",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 11,
+     "reb": 3,
+     "ast": 5
+    }
+   ]
+  },
+  {
+   "name": "Jalen Johnson",
+   "nba": "ATL",
+   "pos": "SF,PF",
+   "num": "1",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Franz Wagner",
+   "nba": "ORL",
+   "pos": "SF,PF",
+   "num": "22",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Isaiah Joe",
+   "nba": "DET",
+   "pos": "SG,SF",
+   "num": "17",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  }
+ ],
+ "league": [
+  {
+   "no": 8,
+   "name": "Mamak Destroyers",
+   "record": "37-26-0",
+   "rank": 1
+  },
+  {
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "35-28-0",
+   "rank": 2
+  },
+  {
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "34-28-1",
+   "rank": 3
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "34-29-0",
+   "rank": 4,
+   "me": true
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "34-29-0",
+   "rank": 5
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "34-29-0",
+   "rank": 6
+  },
+  {
+   "no": 5,
+   "name": "ZONGUL DUCKS",
+   "record": "33-30-0",
+   "rank": 7
+  },
+  {
+   "no": 3,
+   "name": "Hattusha Monkeys",
+   "record": "33-30-0",
+   "rank": 8
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "30-33-0",
+   "rank": 9
+  },
+  {
+   "no": 2,
+   "name": "Ankara Brickers",
+   "record": "29-34-0",
+   "rank": 10
+  },
+  {
+   "no": 10,
+   "name": "Toprakofis Yaylakspor",
+   "record": "28-34-1",
+   "rank": 11
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "28-35-0",
+   "rank": 12
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "26-37-0",
+   "rank": 13
+  },
+  {
+   "no": 12,
+   "name": "Besiktas Fire",
+   "record": "25-38-0",
+   "rank": 14
+  }
+ ],
  "cats": [
   {
    "k": "FG%",
@@ -441,7 +742,7 @@
    "body": "ayak bileği",
    "ret": "2026-12-26",
    "days": 9,
-   "note": "Ayak bileği burkulması var, 26 Aralık'ta (9 gün sonra) yeniden değerlendirilecek."
+   "note": "Sol ayak bileği burkulması; tahmini dönüş 26 Aralık (9 gün)."
   },
   {
    "name": "Franz Wagner",
@@ -452,7 +753,7 @@
    "body": "ayak bileği",
    "ret": "2026-12-23",
    "days": 6,
-   "note": "Ayak bileğinde sorun var, MRI'da ciddi bir hasar çıkmadı; 23 Aralık'ta (6 gün sonra) yeniden değerlendirilecek."
+   "note": "Ayak bileği; MRI büyük bir sorun göstermedi, tahmini dönüş 23 Aralık (6 gün)."
   },
   {
    "name": "Bones Hyland",
@@ -463,7 +764,7 @@
    "body": "lower leg",
    "ret": "2026-12-18",
    "days": 1,
-   "note": "Kaval kemiğinde sakatlık var, 18 Aralık'ta (1 gün sonra) dönmesi bekleniyor."
+   "note": "Alt bacak sakatlığı; 18 Aralık'ta Lakers maçında yok (1 gün)."
   },
   {
    "name": "Isaiah Joe",
@@ -474,7 +775,7 @@
    "body": "hastalık",
    "ret": "2026-12-18",
    "days": 1,
-   "note": "Hastalık nedeniyle oynamıyor, 18 Aralık'ta (1 gün sonra) dönmesi bekleniyor."
+   "note": "Hastalık nedeniyle 18 Aralık'ta Suns maçında yok (1 gün)."
   }
  ],
  "tonight": {
@@ -510,16 +811,20 @@
   ],
   "tip": "Bu gece 4 oyuncunun maçı var, 6 yer boş kalıyor.",
   "pick": null,
-  "say": "Bu gece dört oyuncunun maçı var ve altı yer boş kalıyor."
+  "say": "Bu gece dört oyuncunun maçı var, altı kadro yeri boş kalıyor; boşlukları iyi değerlendir."
  },
  "weekly": null,
  "looks": {},
- "sig": "70c00f6d9af2c4a59195002dd3b6ee14cecf0e0c",
- "headline": "Queta Sahnede, Maç Açık",
- "intro": "Günaydın Mamak Boyz sahibi! Dün gece Neemias Queta 18 sayı ve 11 ribaundla double-double yaptı ve takımı sırtında taşıdı.",
- "catsSay": "Hafta 8'de skor dört-beş; dört kategoride önde, beş kategoride geride ve hafta henüz devam ediyor.",
- "outro": "Kadro sıcak, kategoriler de kızışıyor. Kendine iyi bak, gerisini sahaya bırakalım!",
- "freeSay": "Sen boştaki Trey Lyles'a bir bak: 21 sayı, 7 ribaund ve 4 üçlükle gerçekten parladı. Ama bu tek gecelik bir patlama olabilir, acele etmeden karar ver.",
- "injSay": "Revirde dört oyuncu var ve hepsi dinlenmeyi hak ediyor. Sağlıklı dönüşleri bekleyelim, acele etmek yok.",
+ "sig": "f6d8c15ab6640db56bd109d63dc0569f23d5778e",
+ "headline": "Hafta Hâlâ Açık",
+ "intro": "Günaydın, patron! Hattusha Monkeys karşısında skor şu an dört-beş, yani hafta henüz bitmedi. Kategorilerde hâlâ iş var.",
+ "catsSay": "Dört kategoride önde, beş kategoride gerideyiz; hafta hâlâ açık.",
+ "outro": "Kahveni al, kalan kategorilere bir de sen bak; daha bitmedi.",
+ "push": {
+  "title": "Mamak Boyz 4-5 Hattusha Monkeys 🏀",
+  "body": "Queta çifte-çifte yaptı ama skor 4-5, rakip bizi biraz terletti; hafta hâlâ bizim!"
+ },
+ "freeSay": "Boşta bakıyorsan Naji Marshall 24 sayı attı ve 3 top çaldı. Trey Lyles de 21 sayı ve 7 ribaundla iyi bir gece geçirdi; ama bu tek gecelik patlama olabilir, sakin ol.",
+ "injSay": "Revirde dört isim var. Hyland ve Joe bir gün içinde dönecek gibi görünüyor, merak etme.",
  "yorumKaynak": "claude"
 }

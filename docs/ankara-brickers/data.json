@@ -41,8 +41,8 @@
     "🧱 19 ribaund"
    ],
    "streaks": [],
-   "note": "31 sayı, 19 ribaund, çift-dublaj. Harika bir gece.",
-   "say": "Anthony Davis otuz bir sayı, on dokuz ribaund attı. Kutluyoruz!"
+   "note": "31 sayı, 19 ribaund, 3 asist; double-double.",
+   "say": "Otuz bir sayı, on dokuz ribaund! Davis dün gece tam bir şovdu."
   },
   {
    "name": "Mitchell Robinson",
@@ -69,8 +69,8 @@
     "🚫 4 blok"
    ],
    "streaks": [],
-   "note": "9 sayı, 5 ribaund, 4 blok ile savunmada işe yaradı.",
-   "say": "Mitchell Robinson dokuz sayı attı, dört blokla savunmayı ayakta tuttu."
+   "note": "9 sayı, 5 ribaund, 4 blok, 7/10 FT.",
+   "say": "Dokuz sayı, dört blok. Robinson boyada duvar gibiydi."
   },
   {
    "name": "Ausar Thompson",
@@ -95,8 +95,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "12 sayı, 11 ribaund, 5 asistle çift-dublaj.",
-   "say": "Ausar Thompson on iki sayı, on bir ribaund attı. Beş de asist yaptı."
+   "note": "12 sayı, 11 ribaund, 5 asist; double-double.",
+   "say": "On iki sayı, on bir ribaund! Thompson sayfayı çevirdi."
   },
   {
    "name": "Wendell Carter Jr.",
@@ -121,8 +121,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "11 sayı, 8 ribaund, 3 üçlük. Dengeli bir performans.",
-   "say": "Wendell Carter Jr. on bir sayı attı, üç üçlük isabet ettirdi."
+   "note": "11 sayı, 8 ribaund, 3 üçlük.",
+   "say": "On bir sayı, üç üçlük. Carter dışarıdan da vurdu."
   },
   {
    "name": "Peyton Watson",
@@ -147,8 +147,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "7 sayı, 4 ribaund, 2 top çalma. Fena değil.",
-   "say": "Peyton Watson yedi sayı attı, iki top çalarak işe katkı verdi."
+   "note": "7 sayı, 4 ribaund, 2 top çalma; 2/8 FG.",
+   "say": "Yedi sayı, iki top çalma. Watson sessiz ama işini yaptı."
   },
   {
    "name": "Goga Bitadze",
@@ -173,8 +173,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "9 sayı, 9 ribaund. Çok yakın bir çift-dublaj kaçtı.",
-   "say": "Goga Bitadze dokuz sayı, dokuz ribaund attı. Boğuşmaya devam etti."
+   "note": "9 sayı, 9 ribaund, 1 blok; 4/10 FG.",
+   "say": "Dokuz sayı, dokuz ribaund. Bitadze boyada hep ayaktaydı."
   },
   {
    "name": "Rudy Gobert",
@@ -199,8 +199,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "5 sayı, 5 ribaund, 3 asist. Sessiz ama işe yarar.",
-   "say": "Rudy Gobert beş sayı, beş ribaund attı. Üç asistle de katkı verdi."
+   "note": "5 sayı, 5 ribaund, 3 asist.",
+   "say": "Beş sayı, beş ribaund, üç asist. Gobert sakin bir gece geçirdi."
   },
   {
    "name": "Matisse Thybulle",
@@ -225,8 +225,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sayı yok, 4 ribaund, 2 top çalma. Savunma iyiydi.",
-   "say": "Matisse Thybulle sayı üretemedi ama iki top çalıp savunmada iyi iş çıkardı."
+   "note": "0 sayı, 4 ribaund, 2 asist, 2 top çalma; 0/2 FG.",
+   "say": "Sayı yok ama dört ribaund, iki top çalma. Thybulle savunmayla konuştu."
   },
   {
    "name": "Alex Caruso",
@@ -251,8 +251,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "4 sayı, 3 ribaund, 8 dakika. Sakatlık nedeniyle kısa süre oynadı.",
-   "say": "Alex Caruso dört sayı attı. Sakatlık nedeniyle sahada çok kalamadı."
+   "note": "4 sayı, 3 ribaund, 1 asist; 8 dakika, sakatlık nedeniyle erken çıktı.",
+   "say": "Dört sayı, üç ribaund. Caruso bileğini kollamak zorunda kaldı."
   },
   {
    "name": "Kris Dunn",
@@ -277,8 +277,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sayı yok, 3 asist, 0/3 şut. Beklentinin altında.",
-   "say": "Kris Dunn sayı atamadı. Üç asistle idare etti."
+   "note": "0 sayı, 2 ribaund, 3 asist; 0/3 FG.",
+   "say": "Sıfır sayı, üç asist. Dunn bu gece şutlarda kayboldu."
   }
  ],
  "idle": [
@@ -306,8 +306,8 @@
    "fta": 7,
    "min": 38
   },
-  "note": "Davis 31 sayı ve 19 ribaundla çift-dublaj yaptı.",
-  "say": "Anthony Davis otuz bir sayı, on dokuz ribaundla çift dublaj yaptı. Sahada ayrı bir güç vardı."
+  "note": "31 sayı, 19 ribaund, 3 asist; dün gecenin double-double'ı.",
+  "say": "Otuz bir sayı, on dokuz ribaund! Davis dün gece tam bir şovdu."
  },
  "flop": {
   "name": "Kris Dunn",
@@ -326,13 +326,17 @@
    "fta": 0,
    "min": 16
   },
-  "note": "Kris Dunn sayı üretemedi, sadece 3 asistle katkı verdi.",
-  "say": "Kris Dunn bu gece sayı atamadı. Üç asistle idare etti."
+  "note": "0 sayı, 2 ribaund, 3 asist; 0/3 şut.",
+  "say": "Sıfır sayı, üç asist. Dunn'ın şutları bu gece dinlendi."
  },
  "bench": null,
  "rival": {
   "name": "Desmond Bane",
   "nba": "ORL",
+  "pos": "SG,SF",
+  "num": "22",
+  "vs": "vs CLE",
+  "grade": "A",
   "team": "Toprakofis Yaylakspor",
   "line": {
    "pts": 22,
@@ -348,9 +352,305 @@
    "fta": 2,
    "min": 31
   },
-  "note": "Desmond Bane 22 sayı ve 7 üçlükle rakibin en parlak ismiydi.",
-  "say": "Rakibin yıldızı Desmond Bane yirmi iki sayı attı. Yedi üçlükle bizi epey zorladı."
+  "note": "22 sayı, 7 üçlük; rakip 3PTM'de 34 üçlükle öne geçti.",
+  "say": "Yirmi iki sayı, yedi üçlük! Bane rakibin en büyük silahıydı."
  },
+ "roster": [
+  {
+   "name": "Kris Dunn",
+   "nba": "DEN",
+   "pos": "PG,SG",
+   "num": null,
+   "slot": "PG",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "D",
+     "pts": 0,
+     "reb": 2,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Dyson Daniels",
+   "nba": "ATL",
+   "pos": "SG,SF",
+   "num": "5",
+   "slot": "SG",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Alex Caruso",
+   "nba": "OKC",
+   "pos": "SG,SF",
+   "num": "9",
+   "slot": "G",
+   "status": "Q",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 4,
+     "reb": 3,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Peyton Watson",
+   "nba": "CLE",
+   "pos": "SF,PF",
+   "num": "8",
+   "slot": "SF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 7,
+     "reb": 4,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Anthony Davis",
+   "nba": "WAS",
+   "pos": "PF,C",
+   "num": "3",
+   "slot": "PF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 31,
+     "reb": 19,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Matisse Thybulle",
+   "nba": "LAL",
+   "pos": "SG,SF",
+   "num": null,
+   "slot": "F",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 0,
+     "reb": 4,
+     "ast": 2
+    }
+   ]
+  },
+  {
+   "name": "Donovan Clingan",
+   "nba": "POR",
+   "pos": "C",
+   "num": "23",
+   "slot": "C",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Jalen Duren",
+   "nba": "DET",
+   "pos": "C",
+   "num": "0",
+   "slot": "C",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Rudy Gobert",
+   "nba": "MIN",
+   "pos": "C",
+   "num": "27",
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 5,
+     "reb": 5,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Wendell Carter Jr.",
+   "nba": "ORL",
+   "pos": "C",
+   "num": "34",
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 11,
+     "reb": 8,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Goga Bitadze",
+   "nba": "ORL",
+   "pos": "C",
+   "num": "35",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 9,
+     "reb": 9,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Ausar Thompson",
+   "nba": "DET",
+   "pos": "SG,SF,PF",
+   "num": "9",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 12,
+     "reb": 11,
+     "ast": 5
+    }
+   ]
+  },
+  {
+   "name": "Kris Murray",
+   "nba": "MEM",
+   "pos": "SG,SF",
+   "num": null,
+   "slot": "BN",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Paul Reed",
+   "nba": "DET",
+   "pos": "PF,C",
+   "num": "7",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Kawhi Leonard",
+   "nba": "TOR",
+   "pos": "SG,SF,PF",
+   "num": "2",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  }
+ ],
+ "league": [
+  {
+   "no": 8,
+   "name": "Mamak Destroyers",
+   "record": "37-26-0",
+   "rank": 1
+  },
+  {
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "35-28-0",
+   "rank": 2
+  },
+  {
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "34-28-1",
+   "rank": 3
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "34-29-0",
+   "rank": 4
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "34-29-0",
+   "rank": 5
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "34-29-0",
+   "rank": 6
+  },
+  {
+   "no": 5,
+   "name": "ZONGUL DUCKS",
+   "record": "33-30-0",
+   "rank": 7
+  },
+  {
+   "no": 3,
+   "name": "Hattusha Monkeys",
+   "record": "33-30-0",
+   "rank": 8
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "30-33-0",
+   "rank": 9
+  },
+  {
+   "no": 2,
+   "name": "Ankara Brickers",
+   "record": "29-34-0",
+   "rank": 10,
+   "me": true
+  },
+  {
+   "no": 10,
+   "name": "Toprakofis Yaylakspor",
+   "record": "28-34-1",
+   "rank": 11
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "28-35-0",
+   "rank": 12
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "26-37-0",
+   "rank": 13
+  },
+  {
+   "no": 12,
+   "name": "Besiktas Fire",
+   "record": "25-38-0",
+   "rank": 14
+  }
+ ],
  "cats": [
   {
    "k": "FG%",
@@ -489,7 +789,7 @@
    "body": "ayak bileği",
    "ret": "2026-12-16",
    "days": -1,
-   "note": "Sol ayak bileğinde burkulma var, durumu şüpheli; tahmini dönüş 16 Aralık, yani dün, ama henüz net değil."
+   "note": "Sol ayak bileği burkulması; dün dönmesi bekleniyordu, durumu hâlâ belirsiz."
   },
   {
    "name": "Kawhi Leonard",
@@ -500,7 +800,7 @@
    "body": "diz",
    "ret": "2026-12-22",
    "days": 5,
-   "note": "Dizinden sakat, oynamıyor; tahmini dönüşü 22 Aralık, yani 5 gün sonra."
+   "note": "Diz sakatlığı; beş gün sonra dönmesi bekleniyor."
   },
   {
    "name": "Paul Reed",
@@ -511,7 +811,7 @@
    "body": "ayak bileği",
    "ret": "2026-12-18",
    "days": 1,
-   "note": "Ayak bileğinde sakatlık var, oynamıyor; tahmini dönüşü 18 Aralık, yani 1 gün sonra."
+   "note": "Ayak bileği sakatlığı; yarın dönmesi bekleniyor."
   }
  ],
  "tonight": {
@@ -540,16 +840,20 @@
   ],
   "tip": "Bu gece 3 oyuncunun maçı var, 7 yer boş kalıyor.",
   "pick": null,
-  "say": "Bu gece üç oyuncunun maçı var, yedi yer boş kalıyor."
+  "say": "Bu gece Donovan Clingan, Kris Dunn ve Dyson Daniels sahada, Dunn için yeni bir fırsat var."
  },
  "weekly": null,
  "looks": {},
- "sig": "7a6fd02307e21c274b2ecdad20200e4f743f2c9b",
- "headline": "Davis Dev Bir Gece",
- "intro": "Günaydın Brickers ailesi! Dün gece Anthony Davis 31 sayı ve 19 ribaundla sahayı tek başına salladı.",
- "catsSay": "Beş kategoride önde, dört kategoride gerideyiz; hafta devam ediyor.",
- "outro": "Hafta henüz bitmedi, kadro sağlıklı kalırsa bu iş bizim! İyi günler, kolay gelsin.",
- "freeSay": "Sen Trey Lyles'a dikkat et; dün 21 sayı ve 4 üçlükle parladı. Naji Marshall de 24 sayıyla göz kamaştırdı, ama bunlar tek gecelik patlama olabilir, kendini fazla kaptırma.",
- "injSay": "Revirde üç isim var. Kawhi Leonard ile Paul Reed'in dönüşü yakın, Alex Caruso'nun durumu ise hâlâ şüpheli, sabırlı olalım.",
+ "sig": "8f60a1f6adae31973bc61e8f440e4bcf472f0a96",
+ "headline": "Brickers Önde, Hafta Sürüyor",
+ "intro": "Günaydın Brickers sahibi! Dün gece Anthony Davis parkeyi ateşe verdi, takım da haftalık skorda 5-4 önde.",
+ "catsSay": "Beş kategoride öndeyiz, dördünde gerideyiz; skor 5-4 ve hafta hâlâ devam ediyor.",
+ "outro": "Kahveni al, tabloya bir göz at; ayağa kalkmaya hazır ol, hafta henüz bitmedi!",
+ "push": {
+  "title": "Brickers 5-4 Yaylakspor 🏀",
+  "body": "Davis dün gece sahneyi yaktı: 31 sayı, 19 ribaund! Dunn'ın gecesi sessizdi ama yeni hafta yeni umut getirir."
+ },
+ "freeSay": "Trey Lyles 21 sayı ve 7 ribaund, Naji Marshall 24 sayı, Obi Toppin 15 sayı ile dikkat çekti. Sen bu isimleri boşta yakalayabilirsin ama bunlar tek gecelik patlama da olabilir, dikkatli ol.",
+ "injSay": "Revirde üç isim var: Paul Reed yarın, Kawhi Leonard beş gün sonra dönebilir, Caruso için ise bekleyip göreceğiz. Hepsine geçmiş olsun!",
  "yorumKaynak": "claude"
 }

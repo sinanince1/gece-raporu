@@ -41,8 +41,8 @@
     "🎯 %63 FG"
    ],
    "streaks": [],
-   "note": "28 sayı, 10 ribaund, 3 asistle çifte-çift; 12/19 şut.",
-   "say": "Ayo Dosunmu yirmi sekiz sayı ve on ribaundla çifte çift yaptı. Coşkuyla alkışlıyoruz!"
+   "note": "28 sayı, 10 ribaund, 3 asist. Double-double!",
+   "say": "Yirmi sekiz sayı, on ribaund. Harika bir gece!"
   },
   {
    "name": "Sam Merrill",
@@ -69,8 +69,8 @@
     "🔥 4 üçlük"
    ],
    "streaks": [],
-   "note": "12 sayı, 4 üçlük, 4/7 şut.",
-   "say": "Sam Merrill on iki sayı attı ve dört üçlükle üçlük kanadını ısıttı."
+   "note": "12 sayı, 4 üçlük, 2 asist, 2 top çalma.",
+   "say": "On iki sayı, dört üçlük. Üçlük kulesi gibiydi."
   },
   {
    "name": "Brandon Miller",
@@ -98,8 +98,8 @@
     "🥶 7/22 FG"
    ],
    "streaks": [],
-   "note": "23 sayı, 13 ribaund, 6 asistle çifte-çift; şutlar soğuk, serbest atışlar 8/9.",
-   "say": "Brandon Miller yirmi üç sayı ve on üç ribaundla çifte çift yaptı. Şutlar soğuktu ama serbest atışlar sıcaktı."
+   "note": "23 sayı, 13 ribaund, 6 asist. 7/22 saha içi, 8/9 serbest atış.",
+   "say": "Yirmi üç sayı, on üç ribaund. Şutlar biraz soğuktu ama double-double tamam."
   },
   {
    "name": "Michael Porter Jr.",
@@ -124,8 +124,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "15 sayı, 5 ribaund, 3 üçlük.",
-   "say": "Michael Porter Jr. on beş sayı ve üç üçlükle dengeli bir gece geçirdi."
+   "note": "15 sayı, 5 ribaund, 3 üçlük, 1 blok.",
+   "say": "On beş sayı, üç üçlük. Sağlam bir gece."
   },
   {
    "name": "Brice Sensabaugh",
@@ -152,8 +152,8 @@
     "🧱 13 ribaund"
    ],
    "streaks": [],
-   "note": "13 sayı, 13 ribaundla çifte-çift; 5/13 şut.",
-   "say": "Brice Sensabaugh on üç sayı ve on üç ribaundla çifte çift yaptı."
+   "note": "13 sayı, 13 ribaund. Double-double.",
+   "say": "On üç sayı, on üç ribaund. Pota altında iş çıkardı."
   },
   {
    "name": "Ryan Rollins",
@@ -180,8 +180,8 @@
     "🗑️ 5 top kaybı"
    ],
    "streaks": [],
-   "note": "16 sayı, 5 asist; ama 5 top kaybı var.",
-   "say": "Ryan Rollins on altı sayı ve beş asistle iyi bir gece geçirdi. Beş top kaybı biraz can sıkıcıydı."
+   "note": "16 sayı, 5 asist, ama 5 top kaybı.",
+   "say": "On altı sayı, beş asist. Top kaybı biraz fazlaydı."
   },
   {
    "name": "Zach Edey",
@@ -207,7 +207,7 @@
    "badges": [],
    "streaks": [],
    "note": "6 sayı, 6 ribaund, 1 blok.",
-   "say": "Zach Edey altı sayı ve altı ribaundla sessiz ama sağlam bir gece geçirdi."
+   "say": "Altı sayı, altı ribaund. Sessiz ama işini yaptı."
   },
   {
    "name": "Nic Claxton",
@@ -232,8 +232,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "6 sayı, 5 ribaund, 1 asist; 3/4 şut.",
-   "say": "Nic Claxton altı sayı attı ve beş ribaund topladı. Verimli bir geceydi."
+   "note": "6 sayı, 5 ribaund, 1 asist, 1 blok.",
+   "say": "Altı sayı, beş ribaund. Sakin ve dengeli bir gece."
   },
   {
    "name": "Ziaire Williams",
@@ -258,8 +258,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "3 sayı, 3 ribaund, 12 dakika.",
-   "say": "Ziaire Williams üç sayı ve üç ribaundla kısa bir süre sahadaydı."
+   "note": "3 sayı, 3 ribaund, 1 üçlük, 12 dakika.",
+   "say": "Üç sayı, üç ribaund. Kısa ama temiz bir performans."
   },
   {
    "name": "Tristan da Silva",
@@ -286,8 +286,8 @@
     "🥶 3/11 FG"
    ],
    "streaks": [],
-   "note": "7 sayı, 1 ribaund, 3/11 şut; hayal kırıklığı.",
-   "say": "Tristan da Silva yedi sayı attı ama şutlar tutmadı. Yeni bir sayfa açma zamanı."
+   "note": "7 sayı, 3/11 saha içi, 1 top kaybı.",
+   "say": "Yedi sayı, on bir denemede üç isabet. Yarın daha iyi olacak."
   }
  ],
  "idle": [
@@ -315,8 +315,8 @@
    "fta": 4,
    "min": 42
   },
-  "note": "Dün gece 28 sayı ve 10 ribaundla çifte-çift yaptı, 3 asist ve 2 top çalma da ekledi.",
-  "say": "Ayo Dosunmu dün gece yirmi sekiz sayı ve on ribaund yaptı. Mvp sensin Dosunmu!"
+  "note": "28 sayı, 10 ribaund, 3 asist, 12/19 saha içi. Tam bir double-double!",
+  "say": "Ayo Dosunmu yirmi sekiz sayı, on ribaund, tam bir double-double!"
  },
  "flop": {
   "name": "Tristan da Silva",
@@ -335,13 +335,17 @@
    "fta": 0,
    "min": 25
   },
-  "note": "7 sayı, 1 ribaund, 3/11 şut; dün gece şutlar tutmadı.",
-  "say": "Tristan da Silva dün gece zorlandı. Yedi sayı attı ama şutlar istediği gibi girmedi."
+  "note": "7 sayı, 3/11 saha içi, 1 top kaybı.",
+  "say": "Tristan da Silva on bir denemede üç isabet, yedi sayıyla geceyi geçti."
  },
  "bench": null,
  "rival": {
   "name": "Cooper Flagg",
   "nba": "DAL",
+  "pos": "SG,SF,PF",
+  "num": "32",
+  "vs": "@BKN",
+  "grade": "A+",
   "team": "Batı Can't",
   "line": {
    "pts": 35,
@@ -357,9 +361,322 @@
    "fta": 20,
    "min": 41
   },
-  "note": "Cooper Flagg 35 sayı ve 13 asistle çifte-çift yaptı; triple-double değil.",
-  "say": "Cooper Flagg, otuz beş sayı ve on üç asistle Batı Can't'e büyük bir gece yaşattı."
+  "note": "Batı Can't tarafında Cooper Flagg: 35 sayı, 7 ribaund, 13 asist. Double-double yaptı.",
+  "say": "Cooper Flagg otuz beş sayı ve on üç asistle double-double yaptı. Rakip yıldız, dikkat!"
  },
+ "roster": [
+  {
+   "name": "VJ Edgecombe",
+   "nba": "PHI",
+   "pos": "PG,SG",
+   "num": 77,
+   "slot": "PG",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Ryan Rollins",
+   "nba": "MIL",
+   "pos": "PG,SG",
+   "num": 13,
+   "slot": "SG",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 16,
+     "reb": 3,
+     "ast": 5
+    }
+   ]
+  },
+  {
+   "name": "Sam Merrill",
+   "nba": "CLE",
+   "pos": "SG,SF",
+   "num": "5",
+   "slot": "G",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 12,
+     "reb": 3,
+     "ast": 2
+    }
+   ]
+  },
+  {
+   "name": "Brice Sensabaugh",
+   "nba": "UTA",
+   "pos": "SG,SF,PF",
+   "num": "28",
+   "slot": "SF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 13,
+     "reb": 13,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Aaron Gordon",
+   "nba": "LAC",
+   "pos": "PF,C",
+   "num": null,
+   "slot": "PF",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "nba": "NOP",
+   "pos": "SG,SF,PF",
+   "num": 17,
+   "slot": "F",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 15,
+     "reb": 5,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Nic Claxton",
+   "nba": "CHI",
+   "pos": "C",
+   "num": "9",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 6,
+     "reb": 5,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Zach Edey",
+   "nba": "MEM",
+   "pos": "C",
+   "num": 14,
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 6,
+     "reb": 6,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Ayo Dosunmu",
+   "nba": "MIN",
+   "pos": "PG,SG",
+   "num": null,
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 28,
+     "reb": 10,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Tristan da Silva",
+   "nba": "ORL",
+   "pos": "SF,PF",
+   "num": "23",
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "F",
+     "pts": 7,
+     "reb": 1,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Brandon Miller",
+   "nba": "CHA",
+   "pos": "SF,PF",
+   "num": "24",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 23,
+     "reb": 13,
+     "ast": 6
+    }
+   ]
+  },
+  {
+   "name": "Ziaire Williams",
+   "nba": "LAL",
+   "pos": "SG,SF",
+   "num": null,
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "D",
+     "pts": 3,
+     "reb": 3,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Isaiah Hartenstein",
+   "nba": "OKC",
+   "pos": "C",
+   "num": "55",
+   "slot": "BN",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "De'Aaron Fox",
+   "nba": "SAS",
+   "pos": "PG",
+   "num": "4",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Chet Holmgren",
+   "nba": "OKC",
+   "pos": "PF,C",
+   "num": "7",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Anthony Edwards",
+   "nba": "MIN",
+   "pos": "PG,SG",
+   "num": "5",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  }
+ ],
+ "league": [
+  {
+   "no": 8,
+   "name": "Mamak Destroyers",
+   "record": "37-26-0",
+   "rank": 1
+  },
+  {
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "35-28-0",
+   "rank": 2
+  },
+  {
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "34-28-1",
+   "rank": 3,
+   "me": true
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "34-29-0",
+   "rank": 4
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "34-29-0",
+   "rank": 5
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "34-29-0",
+   "rank": 6
+  },
+  {
+   "no": 5,
+   "name": "ZONGUL DUCKS",
+   "record": "33-30-0",
+   "rank": 7
+  },
+  {
+   "no": 3,
+   "name": "Hattusha Monkeys",
+   "record": "33-30-0",
+   "rank": 8
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "30-33-0",
+   "rank": 9
+  },
+  {
+   "no": 2,
+   "name": "Ankara Brickers",
+   "record": "29-34-0",
+   "rank": 10
+  },
+  {
+   "no": 10,
+   "name": "Toprakofis Yaylakspor",
+   "record": "28-34-1",
+   "rank": 11
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "28-35-0",
+   "rank": 12
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "26-37-0",
+   "rank": 13
+  },
+  {
+   "no": 12,
+   "name": "Besiktas Fire",
+   "record": "25-38-0",
+   "rank": 14
+  }
+ ],
  "cats": [
   {
    "k": "FG%",
@@ -498,7 +815,7 @@
    "body": "arka adale",
    "ret": "2027-01-06",
    "days": 20,
-   "note": "Sağ arka bacak zorlanması var; birkaç hafta yok, tahmini dönüş 6 Ocak 2027."
+   "note": "Sağ arka adale zorlanması nedeniyle birkaç hafta yok; tahmini dönüşü 20 gün sonra."
   },
   {
    "name": "Chet Holmgren",
@@ -509,7 +826,7 @@
    "body": "diz",
    "ret": "2027-01-02",
    "days": 16,
-   "note": "Patellar tendon yırtığı için biyolojik tedavi gördü; en az 8-10 hafta yok, tahmini dönüş 2 Ocak 2027."
+   "note": "Diz kirişinde küçük yırtık, biyolojik tedavi gördü; en az 8-10 hafta yok, tahmini dönüşü 16 gün sonra."
   },
   {
    "name": "Anthony Edwards",
@@ -520,7 +837,7 @@
    "body": "diz",
    "ret": "2026-12-21",
    "days": 4,
-   "note": "Sağ dizine artroskopik ameliyat başarıyla yapıldı; tahmini dönüş 21 Aralık."
+   "note": "Sağ dizine başarılı artroskopik ameliyat yapıldı; tahmini dönüşü 4 gün sonra."
   },
   {
    "name": "Isaiah Hartenstein",
@@ -531,7 +848,7 @@
    "body": "sırt",
    "ret": "2026-12-18",
    "days": 1,
-   "note": "Sırt sakatlığı var; Çarşamba günkü Sacramento maçında yok, tahmini dönüş 18 Aralık."
+   "note": "Sırt sorunu nedeniyle Çarşamba maçında yok; tahmini dönüşü 1 gün sonra."
   }
  ],
  "tonight": {
@@ -546,16 +863,20 @@
   ],
   "tip": "Bu gece 1 oyuncunun maçı var, 9 yer boş kalıyor.",
   "pick": null,
-  "say": "Bu gece tek maç var: VJ Edgecombe, gece saat üçte DAL'a karşı sahada."
+  "say": "Bu gece VJ Edgecombe, Dallas karşısında sahaya çıkıyor; dokuz yer ise boş kalıyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "d500118adb30a5cc13592f54e8cfdd5ca7744f5e",
- "headline": "Heat'te Dosunmu Yakıyor",
- "intro": "Günaydın, Adana Heat sahibi! Dün gece Ayo Dosunmu sahneyi aldı ve skor şu an 4-5, Batı Can't'in önünde.",
- "catsSay": "Dört kategoride öndeyiz, beş kategoride gerideyiz ve hafta hâlâ devam ediyor.",
- "outro": "Haftanın kalanı açık, kolları sıvayalım!",
- "freeSay": "Sen boşta Naji Marshall'a bak, dün gece 24 sayı ve 3 üçlük attı. Ama bu tek gecelik bir patlama olabilir, kadroya almadan önce biraz izle.",
- "injSay": "Revir biraz kalabalık; favori oyuncun Anthony Edwards diz ameliyatı oldu, kendisine geçmiş olsun. Diğerleri de dinlenip dönecek, sabırlı olalım.",
+ "sig": "9a010a0275938d909f8a6f49c9ce3a5b4a14d0bf",
+ "headline": "Dosunmu Parladı, Heat Kıpır Kıpır",
+ "intro": "Günaydın, Adana Heat sahibi! Dün gece Ayo Dosunmu sahneyi resmen ele geçirdi.",
+ "catsSay": "Haftalık eşleşme 4-5 ve dört kategoride öndeyiz, ama beş kategoride rakip hâlâ bizi geride bırakıyor.",
+ "outro": "Hafta daha bitmedi, bu iş daha çok ter istiyor. Kolları sıvayalım!",
+ "push": {
+  "title": "Adana Heat 4-5 Batı Can't 🏀",
+  "body": "Dosunmu 28 sayı, 10 ribaund! Hafta uzun, rakip hâlâ önde, sakin ol ve kolları sıvа 😎"
+ },
+ "freeSay": "Sen boşta bakmalısın: Naji Marshall 24 sayı, Trey Lyles 21 sayı ve 7 ribaund, Obi Toppin 15 sayı ve 3 üçlükle dikkat çekti. Bunlar tek gecelik patlama da olabilir, o yüzden hemen kadroya almadan önce bir bak.",
+ "injSay": "Revirde dört isim var ama Edwards dört gün sonra dönebilir, Heat için umut ışığı yanıyor.",
  "yorumKaynak": "claude"
 }
