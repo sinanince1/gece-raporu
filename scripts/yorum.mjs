@@ -31,10 +31,13 @@ export async function yorumla(D, cfg) {
     mvp: D.mvp?.name, hayal_kirikligi: D.flop?.name, yedek_pismanligi: D.bench?.name,
     rakip_yildiz: D.rival ? `${D.rival.name}: ${fmtL(D.rival.line)}` : null,
     bu_gece: D.tonight.games.map(g => `${g.name} ${g.vs} ${g.time}`), bu_gece_not: D.tonight.tip,
-    haftalik_final: D.weekly ? { sonuc: D.weekly.final, rekor: D.weekly.record, sira: D.weekly.rank, mvp: D.weekly.mvp ? `${D.weekly.mvp.name} ${JSON.stringify(D.weekly.mvp.totals)}` : null, en_iyi_gece: D.weekly.best } : null
+    hafta_durumu: D.weekly ? "hafta bitti, final skoru yukarıda" : "hafta devam ediyor", haftalik_final: D.weekly ? { sonuc: D.weekly.final, rekor: D.weekly.record, sira: D.weekly.rank, mvp: D.weekly.mvp ? `${D.weekly.mvp.name} ${JSON.stringify(D.weekly.mvp.totals)}` : null, en_iyi_gece: D.weekly.best } : null
   };
   const prompt = `Sen bir fantasy basketbol ligi için esprili, sıcak bir Türk spikersin. Aşağıdaki gerçek verilerle "${D.team}" takımının sahibine sabah özeti yazacaksın.
-Kurallar: Türkçe. Kısa cümleler. Sayıları verideki gibi kullan, ASLA sayı uydurma. Abartılı ama samimi, hakaret yok. Favori oyuncu iyi oynadıysa coşkuyla kutla.
+Kurallar: Türkçe. Kısa cümleler. Sayıları verideki gibi kullan, ASLA sayı uydurma.
+Oyuncu istatistikleri TEK BİR GECEYE (dün geceki maça) aittir; "hafta boyunca" deme. Kategori skoru ise haftalık eşleşmenin şu anki durumudur; hafta devam ediyor (haftalık final verisi yoksa "bitti" deme).
+Double-double: sayı, ribaund, asist, top çalma, bloktan ikisi 10 ve üstü; triple-double: üçü. Bunu yalnızca gerçekten öyleyse söyle.
+Takım adı ve rakip adını verideki gibi yaz. Abartılı ama samimi, hakaret yok. Favori oyuncu iyi oynadıysa coşkuyla kutla.
 "say" alanları sesli okunacak: sayıları yazıyla yaz, en fazla 2 kısa cümle. "note" alanları 1-2 cümle.
 Sadece şu JSON'u döndür, başka hiçbir şey yazma:
 {"headline":"2-5 kelime başlık","intro":"2 cümle","catsSay":"kategori durumunu 1 cümlede özetle","outro":"kısa kapanış","tonightSay":"bu gece için 1 cümle",
