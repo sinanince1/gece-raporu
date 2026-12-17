@@ -14,6 +14,7 @@ function kalip(D, cfg) {
   if (D.bench) { D.bench.note = `Kenarda ${D.bench.line.pts} sayı attı. Sahada olsaydı fark ederdi.`; D.bench.say = `Yedek pişmanlığı: ${D.bench.name}.`; }
   if (D.rival) { D.rival.note = `Rakibin silahı oydu: ${D.rival.line.pts} sayı.`; D.rival.say = `Rakibin yıldızı ${D.rival.name}.`; }
   D.tonight.say = `Bu gece ${D.tonight.games.length} oyuncumuz sahada.`;
+  if (D.free?.length) D.freeSay = `${D.free[0].name} dün gece boştaydı ama ${D.free[0].line.pts} sayı attı. Tek gecelik patlama mı, kalıcı mı, takipte kal.`;
   if (D.weekly) { D.weekly.note = `Hafta ${D.weekly.final[0]}–${D.weekly.final[1]} bitti.`; D.weekly.say = `Haftanın finali: ${D.weekly.final[0]}–${D.weekly.final[1]}.`;
     if (D.weekly.mvp) { D.weekly.mvp.note = `${D.weekly.mvp.totals.pts} sayıyla haftanın adamı.`; D.weekly.mvp.say = `Haftanın en değerlisi ${D.weekly.mvp.name}.`; } }
 }
@@ -30,6 +31,7 @@ export async function yorumla(D, cfg) {
     oyuncular: D.players.map(p => `${p.name} (${p.nba} ${p.vs}${p.bench ? ', YEDEKTEYDİ' : ''}, not ${p.grade}): ${fmtL(p.line)}${p.streaks?.length ? ' · seri: ' + p.streaks[0].text : ''}`),
     mvp: D.mvp?.name, hayal_kirikligi: D.flop?.name, yedek_pismanligi: D.bench?.name,
     rakip_yildiz: D.rival ? `${D.rival.name}: ${fmtL(D.rival.line)}` : null,
+    bostaki_parlayanlar: (D.free || []).map(p => `${p.name} (${p.nba}, ${p.pos}, ${p.own}${p.tonight ? ', bu gece ' + p.tonight : ', bu gece maçı yok'}): ${fmtL(p.line)}`),
     bu_gece: D.tonight.games.map(g => `${g.name} ${g.vs} ${g.time}`), bu_gece_not: D.tonight.tip,
     hafta_durumu: D.weekly ? "hafta bitti, final skoru yukarıda" : "hafta devam ediyor", haftalik_final: D.weekly ? { sonuc: D.weekly.final, rekor: D.weekly.record, sira: D.weekly.rank, mvp: D.weekly.mvp ? `${D.weekly.mvp.name} ${JSON.stringify(D.weekly.mvp.totals)}` : null, en_iyi_gece: D.weekly.best } : null
   };
@@ -40,7 +42,7 @@ Double-double: sayı, ribaund, asist, top çalma, bloktan ikisi 10 ve üstü; tr
 Takım adı ve rakip adını verideki gibi yaz. Abartılı ama samimi, hakaret yok. Favori oyuncu iyi oynadıysa coşkuyla kutla.
 "say" alanları sesli okunacak: sayıları yazıyla yaz, en fazla 2 kısa cümle. "note" alanları 1-2 cümle.
 Sadece şu JSON'u döndür, başka hiçbir şey yazma:
-{"headline":"2-5 kelime başlık","intro":"2 cümle","catsSay":"kategori durumunu 1 cümlede özetle","outro":"kısa kapanış","tonightSay":"bu gece için 1 cümle",
+{"headline":"2-5 kelime başlık","intro":"2 cümle","catsSay":"kategori durumunu 1 cümlede özetle","outro":"kısa kapanış","tonightSay":"bu gece için 1 cümle","freeSay":"boşta parlayanlar için 1-2 cümle: kim dikkat çekti, tek gecelik patlama olabileceğini de hatırlat (veri yoksa null)",
 "mvp":{"note":"","say":""},"flop":{"note":"","say":""},"bench":{"note":"","say":""},"rival":{"note":"","say":""},
 "players":{"Oyuncu Adı":{"note":"","say":""}}${D.weekly ? ',"weekly":{"note":"2 cümle hafta özeti","say":""},"weeklyMvp":{"note":"","say":""}' : ''}}
 Verisi olmayan alanlar (ör. bench yoksa) için null yaz. "players" içinde her oyuncu için kısa not yaz.
@@ -60,6 +62,7 @@ ${JSON.stringify(facts, null, 1)}`;
     const ns = (dst, src) => { if (dst && src) { if (str(src.note)) dst.note = str(src.note); if (str(src.say)) dst.say = str(src.say); } };
     for (const k of ['headline', 'intro', 'catsSay', 'outro']) if (str(o[k])) D[k] = str(o[k]);
     if (str(o.tonightSay)) D.tonight.say = str(o.tonightSay);
+    if (str(o.freeSay)) D.freeSay = str(o.freeSay);
     ns(D.mvp, o.mvp); ns(D.flop, o.flop); ns(D.bench, o.bench); ns(D.rival, o.rival);
     for (const p of D.players) ns(p, (o.players || {})[p.name]);
     if (D.weekly) { ns(D.weekly, o.weekly); ns(D.weekly.mvp, o.weeklyMvp); }

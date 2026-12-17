@@ -128,6 +128,9 @@ await sleep(1500);
 theirs = parsePlayers((await y(`team/${MU.opKey}/roster;date=${night}/players/stats;type=date;date=${night}`)).team);
 await sleep(1500);
 nextRoster = parsePlayers((await y(`team/${TK}/roster;date=${tonight}`)).team);
+  try { await sleep(1500); const fp = (await y(`league/${LK}/players;status=A;sort=12;sort_type=date;sort_date=${night};count=40/stats;type=date;date=${night}`)).league[1].players;
+    FREE = list(fp, 'player').map(pl => { const meta = m(pl[0]), rest = Object.assign({}, ...pl.slice(1)); return { name: meta.name?.full, nba: nba(meta.editorial_team_abbr), pos: meta.display_position || '', own: 'FA/W', line: lineOf(statMap(rest.player_stats?.stats)) }; }).filter(p => p.line);
+  } catch (e) { console.warn('Boştaki oyuncular alınamadı:', e.message); }
 }
 
 
@@ -138,10 +141,11 @@ const gp = p => ({ name: p.name, nba: nba(p.nba), pos: p.pos || '', status: p.st
 function girdiApi() {
   const G = GIRDI;
   MU = { week: +G.week, start: G.weekStart, end: G.weekEnd, opName: G.opponent, meSt: toStats(G.meTotals), opSt: toStats(G.oppTotals), me: [[{ name: G.team }]] };
+  FREE = (G.free || []).filter(p => p.line).map(p => ({ name: p.name, nba: nba(p.nba), pos: p.pos || '', own: p.own || 'FA', min: p.min, line: p.line }));
   mine = (G.mine || []).map(gp); theirs = (G.theirs || []).map(gp); nextRoster = (G.tonight || []).map(gp);
   for (const p of [...(G.mine || []), ...(G.theirs || [])]) { const mm = String(p.min || '').match(/^(\d+):/); if (mm) MIN[nk(p.name)] = +mm[1]; else if (p.line) MIN[nk(p.name)] = null; }
 }
-let league, week, MU, mine, theirs, nextRoster;
+let league, week, MU, mine, theirs, nextRoster, FREE = [];
 if (useGirdi) girdiApi(); else { await yahooApi(); await boxMinutes([...mine, ...theirs].map(p => p.nba)); }
 
 const OUTSLOT = s => /^IL/.test(s);
@@ -197,6 +201,9 @@ const mvpP = starters[0] || players[0], flopP = starters.length > 1 ? starters[s
 const benchP = bench.find(b => flopP && b._s > flopP._s) || null;
 const rivalAll = theirs.filter(p => p.slot !== 'BN' && !OUTSLOT(p.slot)).map(p => ({ p, l: played(p) })).filter(x => x.l).sort((a, b) => score(b.l) - score(a.l));
 const rivalX = rivalAll[0];
+const myNames = new Set(mine.map(p => nk(p.name)));
+const free = FREE.filter(p => !myNames.has(nk(p.name))).map(p => ({ ...p, s: score(p.line) })).filter(p => p.s >= 5).sort((a, b) => b.s - a.s).slice(0, 3)
+  .map(({ s, ...p }) => { const mm = String(p.min || '').match(/^(\d+):/); return { name: p.name, nba: p.nba, pos: p.pos, own: /^W/.test(p.own) ? p.own.replace(/^W\s*\((.*)\)/, 'Waiver · $1') : p.own === 'FA/W' ? 'Boşta' : 'FA', grade: grade(s), num: jersey(p.name), tonight: vsOf(tonight, p.nba) || null, line: { ...p.line, min: mm ? +mm[1] : null } }; });
 
 // ---------- kategoriler ----------
 function cats(a, b) {
@@ -259,11 +266,11 @@ const D = {
   score: { before: prevAfter || [0, 0], after }, players: players.map(({ _s, ...p }) => p), idle,
   mvp: pick(mvpP), flop: pick(flopP), bench: pick(benchP),
   rival: rivalX ? { name: rivalX.p.name, nba: rivalX.p.nba, team: MU.opName, line: rivalX.l } : null,
-  cats: C, prevCats: prevCats || null, tonight: { games: tg, tip, pick: null }, weekly, looks: prev.looks || {}
+  cats: C, prevCats: prevCats || null, free, tonight: { games: tg, tip, pick: null }, weekly, looks: prev.looks || {}
 };
 
 // aynı gece ve aynı veri ise tekrar yazma (öğle kontrolü)
-const sig = crypto.createHash('sha1').update(JSON.stringify([D.players, D.cats, D.tonight.games, !!weekly])).digest('hex');
+const sig = crypto.createHash('sha1').update(JSON.stringify([D.players, D.cats, D.tonight.games, !!weekly, free])).digest('hex');
 if (sameNight && prev.sig === sig && prev.yorumKaynak === 'claude') { console.log('Veri değişmemiş; güncelleme yok.'); process.exit(0); }
 D.sig = sig;
 
