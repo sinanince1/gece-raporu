@@ -40,7 +40,9 @@
    "badges": [
     "🎯 %63 FG"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "28 sayı, 10 ribaund, 3 asist, 12/19 FG. Harika bir hafta.",
+   "say": "Yirmi sekiz sayı, on ribaund! Dosunmu bu hafta tam bir şov yaptı."
   },
   {
    "name": "Sam Merrill",
@@ -66,7 +68,9 @@
    "badges": [
     "🔥 4 üçlük"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "12 sayı, 4 üçlük, 4/7 FG. Üçlüklerle takıma katkı verdi.",
+   "say": "On iki sayı ve dört üçlük, Merrill ateşi yaktı."
   },
   {
    "name": "Brandon Miller",
@@ -93,7 +97,9 @@
     "🧱 13 ribaund",
     "🥶 7/22 FG"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "23 sayı, 13 ribaund, 6 asist, 8/9 FT. Çift-double yakın bir performans.",
+   "say": "Yirmi üç sayı, on üç ribaund, altı asist. Miller her yerde!"
   },
   {
    "name": "Michael Porter Jr.",
@@ -117,7 +123,9 @@
     "min": 31
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "15 sayı, 3 üçlük, 5/9 FG. Verimli bir maçtı.",
+   "say": "On beş sayı, üç üçlük. Porter Jr. sahada işini sağlam yaptı."
   },
   {
    "name": "Brice Sensabaugh",
@@ -143,7 +151,9 @@
    "badges": [
     "🧱 13 ribaund"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "13 sayı, 13 ribaund. Ribaundta harika bir katkı.",
+   "say": "On üç sayı, on üç ribaund. Sensabaugh potada da tahtada da var!"
   },
   {
    "name": "Ryan Rollins",
@@ -169,7 +179,9 @@
    "badges": [
     "🗑️ 5 top kaybı"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "16 sayı, 5 asist, 5 top kaybı. Skor katkısı iyi ama kayıplar fazla.",
+   "say": "On altı sayı, beş asist. Top kayıpları biraz fazla, dikkat!"
   },
   {
    "name": "Zach Edey",
@@ -193,7 +205,9 @@
     "min": 25
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "6 sayı, 6 ribaund, 1 blok. Tahtada sağlam duruş.",
+   "say": "Altı sayı, altı ribaund. Edey boyayı rahat tuttu."
   },
   {
    "name": "Nic Claxton",
@@ -217,7 +231,9 @@
     "min": 18
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "6 sayı, 5 ribaund, 1 blok. Dengeli bir maç çıkardı.",
+   "say": "Altı sayı, beş ribaund. Claxton sessiz ama etkili."
   },
   {
    "name": "Ziaire Williams",
@@ -241,7 +257,9 @@
     "min": 12
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "3 sayı, 3 ribaund, 1 üçlük. Kısa süre, düşük katkı.",
+   "say": "Üç sayı, üç ribaund. Williams için sıradaki maç daha iyi olabilir."
   },
   {
    "name": "Tristan da Silva",
@@ -267,7 +285,9 @@
    "badges": [
     "🥶 3/11 FG"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "7 sayı, 3/11 FG, 1 top kaybı. Hayal kırıklığı bu hafta.",
+   "say": "Yedi sayı, on bir denemede üç isabet. Bir sonraki maçta daha iyi olacak."
   }
  ],
  "idle": [
@@ -295,8 +315,8 @@
    "fta": 4,
    "min": 42
   },
-  "note": "28 sayı, 10 ribaund, 3 asist. Gecenin adamı.",
-  "say": "Gecenin yıldızı Ayo Dosunmu! 28 sayı."
+  "note": "28 sayı, 10 ribaund, 3 asist, 12/19 FG, 42 dk. Hafta boyunca adeta maçı tek başına taşıdı.",
+  "say": "Ayo Dosunmu yirmi sekiz sayı, on ribaund, üç asistle gecenin adamı oldu. Tebrikler, kahramanımız!"
  },
  "flop": {
   "name": "Tristan da Silva",
@@ -315,8 +335,8 @@
    "fta": 0,
    "min": 25
   },
-  "note": "3/11 şutla zor bir gece.",
-  "say": "Gecenin hayal kırıklığı Tristan da Silva."
+  "note": "7 sayı, 3/11 FG, 1 top kaybı. Şutlar bu hafta soğuk gitti.",
+  "say": "Tristan da Silva bu hafta biraz soğuk kaldı. Yedi sayı, on bir denemede üç isabet, bir sonraki maç daha iyi olacak."
  },
  "bench": null,
  "rival": {
@@ -337,8 +357,8 @@
    "fta": 20,
    "min": 41
   },
-  "note": "Rakibin silahı oydu: 35 sayı.",
-  "say": "Rakibin yıldızı Cooper Flagg."
+  "note": "Rakip yıldız Cooper Flagg: 35 sayı, 13 asist, 18/20 FT, 41 dk.",
+  "say": "Rakibin yıldızı Cooper Flagg otuz beş sayı, on üç asistle sahneyi aldı. Bu adamı durdurmak kolay olmayacak."
  },
  "cats": [
   {
@@ -409,14 +429,14 @@
   ],
   "tip": "Bu gece 1 oyuncunun maçı var, 9 yer boş kalıyor.",
   "pick": null,
-  "say": "Bu gece 1 oyuncumuz sahada."
+  "say": "Bu gece tek maçı olan oyuncumuz VJ Edgecombe, gece üçte Dallas'a karşı sahaya çıkıyor."
  },
  "weekly": null,
  "looks": {},
  "sig": "281a8be23ec2631bfd2d428ab87ff835ea4eee64",
- "headline": "Sahada ateş vardı",
- "intro": "Batı Can't karşısında tabela 4–5. Geriden geliyoruz, daha hafta bitmedi.",
- "catsSay": "4–5 gerideyiz.",
- "outro": "Kahveni al, maç bitmedi.",
- "yorumKaynak": "kalip"
+ "headline": "Dosunmu Parladı, Heat Yakın",
+ "intro": "Hafta 8'de Adana Heat, Batı Can't'e karşı 4-5 geride bitirdi ama maç hâlâ açık. Ayo Dosunmu gecenin yıldızıydı.",
+ "catsSay": "Dokuz kategorinin dördünde önde, beşinde geride gidiyoruz.",
+ "outro": "Kısa bir ayar, biraz şans ve skor bizden yana dönebilir. Pes yok!",
+ "yorumKaynak": "claude"
 }
