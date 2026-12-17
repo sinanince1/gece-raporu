@@ -49,6 +49,17 @@ button{font:inherit;color:inherit;cursor:pointer}
 #fx{position:absolute;inset:0;z-index:4;pointer-events:none;width:100%;height:100%}
 #load{position:absolute;inset:0;display:grid;place-items:center;color:var(--dim)}
 </style>
+<style>
+/* boşta parlayanlar başlığı */
+.freec .fh{position:relative;text-align:center;margin:0 0 12px}
+.freec .fh small{display:block;font-weight:800;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--dim);margin-bottom:6px}
+.freec .fh h2{font-size:clamp(44px,13.5vw,62px);line-height:.92;margin:0;letter-spacing:.02em;background:linear-gradient(100deg,var(--gold) 0%,#fff 18%,var(--court) 36%,var(--gold) 54%,#fff 72%,var(--court) 90%,var(--gold) 100%) 0 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 14px var(--lglow)) drop-shadow(0 4px 0 #0008);animation:shine 3.4s linear infinite}
+.freec .fh .st{display:inline-block;font-size:.5em;vertical-align:.55em;color:var(--gold);-webkit-text-fill-color:var(--gold);animation:tw 1.3s ease-in-out infinite alternate}
+.freec .fh .s2{animation-delay:.65s}
+.freec .fh .fl1{position:absolute;left:12%;right:12%;bottom:-8px;height:3px;border-radius:3px;background:linear-gradient(90deg,transparent,var(--gold),var(--court),transparent);box-shadow:0 0 12px var(--lglow2)}
+@keyframes shine{to{background-position:-260% 0}}
+@keyframes tw{0%{transform:scale(.6) rotate(0);opacity:.5}100%{transform:scale(1.15) rotate(45deg);opacity:1}}
+</style>
 <div id="app">
   <div id="bars"></div>
   <div id="top"><img class="logo" src="logo-s.png" alt=""><span style="flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis"><strong id="tname">Hattusha Monkeys</strong><br><span id="tdate"></span></span><span class="sp"><button id="sfxb" aria-pressed="false" aria-label="Ses efektleri">Ses</button><button id="snd" aria-pressed="false" aria-label="Sesli spiker">Spiker</button><button id="arc">Arşiv</button></span></div>
@@ -422,16 +433,38 @@ function Scene(svg,p,role){
       if(t<.36)inHand(me);else if(t<.66){const[x,yy]=arc(rel,[314,38],60,seg(t,.36,.66));fball(x,yy,t*800)}else{const[x,yy]=arc([314,38],[230,FL-7],40,seg(t,.66,.92));fball(x,yy,t*900)}
       if(t>=.66&&t<.72)svg.style.transform=`translate(${Math.sin(t*400)*1.5}px,0)`;showPop('TAŞ!',300,30,t,.66);counter(`${l.fgm}/${l.fga}`,LAB.brick);fx('r',t,.66,'rim');}
   };
-  const good=fs(l)>=4;
-  return{dur:ST+acts.length*AD+1800,setLook:lk=>me.look(lk),update(el){me.dt=gh.dt=el<lastEl?1e9:el-lastEl;if(el<lastEl){fired={};hist.length=0}lastEl=el;
+    /* kapanış sevinci: notuna göre havuzdan bir hareket (aynı oyuncu aynı gecede hep aynısı) */
+  const E0=170,GRP={'A+':['alev','ucus','toptut','dans'],A:['ucus','flex','toptut','dans'],B:['alkis','isaret','dripling'],C:['omuz','basparmak','yuru'],D:['cokus','yuzkapat','topkovala','diz'],F:['cokus','yuzkapat','topkovala','diz']};
+  const pool=GRP[p.grade]||GRP[fs(l)>=4?'A':'C'];let hh=0;for(const ch of p.name+(D&&D.nightDate||''))hh=(hh*31+ch.charCodeAt(0))>>>0;const endA=pool[hh%pool.length];
+  const floorB=(x)=>ball(x,FL-7,0),pp=(txt,t,a)=>showPop(txt,E0,64,t/1.6,a);
+  const END={
+    ucus(t){const y=Math.abs(Math.sin(t*5))*16;me.set({x:E0,y,c:y<2?3:0,aR:160+15*Math.sin(t*9),aL:160-15*Math.sin(t*9)});floorB(146);pp('EVET!',t,.05);fx('c',t,.1,'cheer')},
+    alev(t){const y=t<.9?Math.sin(Math.PI*seg(t,0,.9))*44:t<1.1?0:Math.abs(Math.sin((t-1.1)*6))*10,sp=t>.15&&t<.8;
+      me.set({x:E0,y,c:t>.85&&t<1.05?7:0,f:sp?(Math.floor(t*14)%2?-1:1):1,aR:sp?100:t<.15?40:165,aL:sp?100:t<.15?30:165});
+      if(t<.9){const[hx,hy]=me.hand(me.pose);fball(hx,hy-6,t*1400)}else floorB(140);pp('ALEV ALEV!',t,.55);fx('d',t,.88,'dunk');fx('c',t,.95,'cheer')},
+    toptut(t){const X=E0,rel=me.hand({x:X,y:0,c:0,aL:30,aR:165,f:1});me.set({x:X,y:t>.95&&t<1.25?Math.sin(Math.PI*seg(t,.95,1.25))*10:0,c:t<.2?seg(t,0,.2)*5:0,aR:t<.25?L(40,165,seg(t,0,.25)):t<1?165:150+15*Math.sin(t*9),aL:t<1?30:150-15*Math.sin(t*9)});
+      if(t<.25)inHand(me);else if(t<1){const[x,y]=arc(rel,rel,150,seg(t,.25,1));fball(x,y,t*1100)}else inHand(me);fx('w',t,.25,'whoosh');fx('c',t,1,'cheer');pp('YAKALA!',t,.6)},
+    dans(t){me.set({x:E0+16*Math.sin(t*4),y:Math.abs(Math.sin(t*8))*4,w:t*70,ln:7*Math.sin(t*4),aR:115+45*Math.sin(t*8),aL:115-45*Math.sin(t*8)});floorB(130);pp('ŞOV!',t,.1);fx('c',t,.1,'cheer')},
+    flex(t){const k=Math.sin(t*7);me.set({x:E0,c:2+2*Math.abs(k),aR:100+8*k,aL:100-8*k,bd:150,ln:3*k});floorB(140);pp('GÜÇ!',t,.08);fx('c',t,.15,'cheer')},
+    alkis(t){const k=Math.abs(Math.sin(t*9));me.set({x:E0,aR:80+14*k,aL:95-14*k,bd:70+40*k});floorB(140);[.2,.55,.9,1.25,1.6].forEach((a,i)=>fx('a'+i,t,a,'slap'))},
+    isaret(t){me.set({x:E0,y:Math.abs(Math.sin(t*4))*4,aR:150,aL:25+8*Math.sin(t*5),bd:10,ln:-4});floorB(140);pp('TAMAM!',t,.1);fx('d',t,.1,'ding')},
+    dripling(t){const k=Math.sin(t*9);me.set({x:E0,c:4,aR:35,aL:30,w:null,ln:4});const[hx,hy]=me.hand(me.pose);ball(hx+3,L(hy+2,FL-7,Math.abs(k)),0);if(Math.abs(k)>.97)fx('b'+Math.round(t*3),t,0,'bounce')},
+    omuz(t){const k=Math.abs(Math.sin(t*2.6));me.set({x:E0,c:1,aR:55+22*k,aL:55+22*k,bd:110,ln:-2*k});floorB(146);pp('İDARE EDER',t,.1)},
+    basparmak(t){me.set({x:E0,y:Math.abs(Math.sin(t*3))*2,aR:95,aL:18,bd:175});floorB(146);pp('FENA DEĞİL',t,.1);fx('d',t,.2,'ding')},
+    yuru(t){const x=L(150,205,seg(t,0,1.9));me.set({x,c:3,aR:35,aL:25,w:t*45});const[hx,hy]=me.hand(me.pose);ball(hx+3,L(hy+2,FL-7,Math.abs(Math.sin(t*7))),0)},
+    cokus(t){me.set({x:E0,c:4,ln:5,aL:60+8*Math.sin(t*4),aR:60-8*Math.sin(t*4)});floorB(140+t*5);fx('s',t,.1,'sad')},
+    yuzkapat(t){me.set({x:E0,c:3,ln:7,aR:t<.3?L(30,168,seg(t,0,.3)):168,aL:15,bd:170});floorB(135+t*4);pp('OFF…',t,.15);fx('s',t,.2,'sad')},
+    topkovala(t){const k=seg(t,0,1.9);me.set({x:L(165,215,seg(t,.4,1.9)),c:3,ln:6,aR:25,aL:20,w:t>.4?t*35:null});ball(L(150,300,ez(k)),FL-7,k*520);fx('s',t,.3,'sad')},
+    diz(t){const k=ez(seg(t,0,.5));me.set({x:E0,c:14*k,ln:10*k,aR:L(40,8,k),aL:L(30,6,k)});floorB(130-t*6);fx('s',t,.15,'sad')}
+  };
+  return{dur:ST+acts.length*AD+2400,setLook:lk=>me.look(lk),update(el){me.dt=gh.dt=el<lastEl?1e9:el-lastEl;if(el<lastEl){fired={};hist.length=0}lastEl=el;
     net.removeAttribute('transform');gh.show(0);svg.style.transform='';
     if(el<ST){cnt.setAttribute('opacity',0);pop.setAttribute('opacity',0);const k=ez(seg(el,0,ST));me.set({x:L(-30,150,k),c:Math.abs(Math.sin(el/60))*3,aR:45,aL:30,w:el/45});const[hx,hy]=me.hand(me.pose);ball(hx+3,L(hy+2,FL-7,hop(el/ST,4)));return}
     const i=Math.floor((el-ST)/AD);
     if(i<acts.length){ai=i;A[acts[i]](((el-ST)%AD)/AD);return}
-    const t=(el-ST-acts.length*AD)/1000;pop.setAttribute('opacity',0);cnt.setAttribute('opacity',0);
-    if(good)me.set({x:170,y:Math.abs(Math.sin(t*5))*10,aR:160+15*Math.sin(t*9),aL:160-15*Math.sin(t*9)});
-    else me.set({x:170,c:4,aL:60+8*Math.sin(t*4),aR:60-8*Math.sin(t*4)});
-    ball(140+t*5,FL-7,0);}};
+    const t=(el-ST-acts.length*AD)/1000;pop.setAttribute('opacity',0);cnt.setAttribute('opacity',0);ai=99;
+    if(t<.25){const k=ez(t/.25);me.set({x:L(me.pose.x,170,k),aR:35,aL:30});ball(L(hist[0]?hist[0][0]:150,148,k),FL-7,0);return}
+    END[endA](t-.25);}};
 }
 
 /* görünüm kaydı ve düzenleyici */
@@ -468,7 +501,28 @@ const QUOTES=[
  ['Konsantrasyon ve zihinsel dayanıklılık, zaferle yenilgi arasındaki farktır.','Bill Russell'],
  ['Baskı, zorluklar… Olumsuz her şey benim için yükselme fırsatıdır.','Kobe Bryant'],
  ['Daha iyi olmak için başarısızlığı kabul edebilmelisin.','LeBron James'],
- ['Başarı bir tesadüf değil, aslında bir seçimdir.','Stephen Curry']];
+ ['Başarı bir tesadüf değil, aslında bir seçimdir.','Stephen Curry'],
+ ['Bir şeyi yapabilmen için önce kendinden bunu beklemelisin.','Michael Jordan'],
+ ['Asla asla deme; çünkü sınırlar da korkular gibi çoğu zaman bir yanılsamadır.','Michael Jordan'],
+ ['Sadece oyna. Eğlen. Oyunun tadını çıkar.','Michael Jordan'],
+ ['Yapamadıklarının, yapabildiklerinin önüne geçmesine izin verme.','John Wooden'],
+ ['Başarısızlık ölümcül değildir; değişmemek ölümcül olabilir.','John Wooden'],
+ ['Asıl önemli olan, her şeyi bildiğini sandıktan sonra öğrendiklerindir.','John Wooden'],
+ ['İyi takımlar, oyuncuları "ben"i "biz" için bırakacak kadar birbirine güvendiğinde büyük takım olur.','Phil Jackson'],
+ ['Liderlik; boştaki topa uzanmak, seyirciyi ve takım arkadaşlarını oyuna katmaktır.','Larry Bird'],
+ ['Amaç her şutu bloklamak değil; rakibini her şutunu bloklayabileceğine inandırmaktır.','Bill Russell'],
+ ['Önemli olan kaç saat antrenman yaptığın değil, o saatlerde aklının kaç saat sahada olduğudur.','Kobe Bryant'],
+ ['Tembel insanlarla anlaşamıyorum. Aynı dili konuşmuyoruz.','Kobe Bryant'],
+ ['İyi, daha iyi, en iyi. Durma; ta ki iyin daha iyi, daha iyin en iyi olana dek.','Tim Duncan'],
+ ['Mükemmellik tek seferlik bir hareket değil, bir alışkanlıktır.','Shaquille O\'Neal'],
+ ['İyi şutla kötü şut arasındaki tek fark, topun girip girmemesidir.','Charles Barkley'],
+ ['Hayatta sadece kendini iyi hissettiğin günlerde çalışırsan pek bir şey başaramazsın.','Jerry West'],
+ ['Kaybetmeye kendine izin vermek, yenilgiyi garantiler.','Pat Riley'],
+ ['Mükemmellik, hep daha iyisini yapmaya çalışmanın yavaş yavaş gelen sonucudur.','Pat Riley'],
+ ['Sporda başarısızlık diye bir şey yoktur. İyi günler vardır, kötü günler vardır.','Giannis Antetokounmpo'],
+ ['Her şey mümkün!','Kevin Garnett, 2008 şampiyonluğunun ardından'],
+ ['Antrenmandan bahsediyoruz. Maçtan değil, antrenmandan!','Allen Iverson'],
+ ['Yetenek çok çalışmadığında, çok çalışmak yeteneği yener.','Tim Notke, lise basketbol koçu']];
 let sT=0,D,cards=[],cur=0,t0=0,el=0,paused=false,raf,speak=false;
 const DUR=7500;
 
@@ -521,9 +575,8 @@ function build(){
     ${rv.line?`<div class="stat in" style="--d:400">${statChips(rv.line)}</div>`:''}
     <p class="quote in" style="--d:600">${esc(rv.note)}</p>`});
   const fr=D.free||[];if(fr.length)c.push({cls:'freec',say:D.freeSay||'',html:`
-    <span class="tag ice in">Boşta parlayanlar</span>
-    <h2 class="in" style="--d:120">Dün gece kim parladı?</h2>
-    <p class="in" style="--d:200;margin-bottom:12px">${esc(D.freeSay||'')}</p>
+    <div class="fh in"><small>Dün gece kim parladı?</small><h2><span class="st">✦</span> BOŞTA<br>PARLAYANLAR <span class="st s2">✦</span></h2><i class="fl1"></i></div>
+    <p class="in" style="--d:200;margin:0 auto 12px;text-align:center">${esc(D.freeSay||'')}</p>
     <div class="roster">${fr.map((p,i)=>`<div class="row in" style="--d:${300+i*140}">${jersey(p.nba,p.num)}<div><b>${esc(p.name)} <span style="color:var(--dim);font-weight:600;font-size:13px">${esc(p.nba)} · ${esc(p.pos)}</span></b>${chips(p.line)}<div class="bd"><span class="own${/^Waiver/.test(p.own)?' w':''}">${esc(p.own)}</span><span>${p.tonight?'Bu gece '+esc(p.tonight):'Bu gece maçı yok'}</span></div></div><div class="gr ${gcls(p.grade)}">${esc(p.grade)}</div></div>`).join('')}</div>
     <div class="sample in" style="--d:${400+fr.length*140}">Tek gecelik performans; almadan önce dakikalarına ve rolüne bak.</div>`,dur:DUR+fr.length*1500});
   const cs=D.cats||[];if(cs.length){const w=cs.filter(x=>x.lead==='me').length,lo=cs.filter(x=>x.lead==='opp').length;c.push({cls:'catc',say:D.catsSay||'Kategori panosu.',html:`
@@ -626,6 +679,7 @@ function openArchive(){sheetI=99;setPaused(true);const sh=$('#sheet');sh.innerHT
   fetch('archive/index.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(ix=>{AIX=Array.isArray(ix)?ix:[];const last=AIX.map(x=>x.date).sort().pop();const d=last?new Date(last+'T12:00'):new Date();calM=new Date(d.getFullYear(),d.getMonth(),1);renderCal()}).catch(()=>{$('#arl').textContent='Henüz arşiv yok.'})}
 $('#arc').addEventListener('click',e=>{e.stopPropagation();openArchive()});
 if('serviceWorker' in navigator)try{navigator.serviceWorker.register((window.GR&&GR.root||'')+'sw.js').catch(()=>{})}catch(e){}
+if(/[?&]dbg\b/.test(location.search))window.__gr={cards:()=>cards,show,setPaused};
 loadReport('data.json').catch(e=>{console.error(e);const l=$('#load');if(l)l.textContent='Rapor verisi bulunamadı. Bu sabahki rapor henüz hazırlanmamış olabilir.'});
 }
 </script>
