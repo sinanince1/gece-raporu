@@ -59,7 +59,7 @@ ${JSON.stringify(facts, null, 1)}`;
   for (let dene = 1; dene <= 2; dene++) try {
     const r = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST', headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-      body: JSON.stringify({ model: cfg.model || 'claude-haiku-5-5', max_tokens: 8000, messages: [{ role: 'user', content: prompt }] }) });
+      body: JSON.stringify({ model: cfg.model || 'claude-haiku-5-5', max_tokens: 20000, messages: [{ role: 'user', content: prompt }] }) });
     const raw = await r.text(); let j; try { j = JSON.parse(raw); } catch { throw new Error('API yanıtı okunamadı (' + r.status + '): ' + raw.slice(0, 200)); }
     if (!r.ok) throw new Error(r.status + ' ' + (j.error?.message || ''));
     const txt = (j.content || []).map(c => c.text || '').join('').replace(/^```(json)?|```$/gm, '').trim();
@@ -78,5 +78,5 @@ ${JSON.stringify(facts, null, 1)}`;
     D.yorumKaynak = 'claude';
     const u = j.usage || {}; console.log(`Yorumlar Claude ile yazıldı (${u.input_tokens} girdi, ${u.output_tokens} çıktı token).`);
     break;
-  } catch (e) { if (dene < 2 && /JSON|position/.test(String(e.message))) { console.warn('Yanıt JSON olarak okunamadı, bir kez daha deneniyor.'); continue; } console.warn('Claude yorumu alınamadı, kalıplar kullanıldı:', String(e.message).replace(/sk-ant-[\w-]+/g, '***').slice(0, 400)); }
+  } catch (e) { if (dene < 2) { console.warn('Yanıt JSON olarak okunamadı, bir kez daha deneniyor.'); continue; } console.warn('Claude yorumu alınamadı, kalıplar kullanıldı:', String(e.message).replace(/sk-ant-[\w-]+/g, '***').slice(0, 400)); }
 }
