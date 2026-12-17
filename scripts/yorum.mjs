@@ -49,7 +49,7 @@ Oyuncu istatistikleri TEK BİR GECEYE (dün geceki maça) aittir; "hafta boyunca
 Double-double: sayı, ribaund, asist, top çalma, bloktan ikisi 10 ve üstü; triple-double: üçü. Bunu yalnızca gerçekten öyleyse söyle.
 Takım adı ve rakip adını verideki gibi yaz. Abartılı ama samimi, hakaret yok. Favori oyuncu iyi oynadıysa coşkuyla kutla.
 "say" alanları sesli okunacak: sayıları yazıyla yaz, en fazla 2 kısa cümle. "note" alanları 1-2 cümle: istatistikleri TEKRAR ETME (ekranda zaten kutucuklarda yazıyor). Onun yerine o performansa esprili, yaratıcı bir yorum ya da benzetme yaz; en fazla tek bir sayı geçebilir. Kötü oynayana tatlı tatlı takıl, iyi oynayanı göklere çıkar; her nota farklı bir espri.
-Sadece şu JSON'u döndür, başka hiçbir şey yazma:
+Metinlerin içinde çift tırnak (") KULLANMA; gerekiyorsa tek tırnak kullan. Sadece şu geçerli JSON'u döndür, başka hiçbir şey yazma:
 {"headline":"2-5 kelime başlık","push":{"title":"telefon bildirimi başlığı: en fazla 40 karakter, skor geçsin, 1 emoji","body":"en fazla 110 karakter, gecenin sonucuna göre esprili tek cümle (iyi geceyse hava at, kötü geceyse tatlı tatlı dalga geç), gecenin yıldızı ya da kazması geçebilir"},"intro":"2 cümle","catsSay":"kategori durumunu 1 cümlede özetle","outro":"kısa kapanış","tonightSay":"bu gece için 1 cümle","freeSay":"boşta parlayanlar için 1-2 cümle, sayılar RAKAMLA, okura \"sen\" diye hitap et: kim dikkat çekti, tek gecelik patlama olabileceğini de hatırlat (veri yoksa null)",
 "mvp":{"note":"","say":""},"flop":{"note":"","say":""},"bench":{"note":"","say":""},"rival":{"note":"","say":""},
 "players":{"Oyuncu Adı":{"note":"","say":""}},"injSay":"revir için 1-2 cümle, esprili ama şefkatli (revir boşsa null)","injured":{"Oyuncu Adı":"sakatlık durumu ve dönüşü Türkçe tek kısa cümle, İngilizce yorumu çevir; tarih varsa gün olarak söyle"}${D.weekly ? ',"weekly":{"note":"2 cümle hafta özeti","say":""},"weeklyMvp":{"note":"","say":""}' : ''}}
@@ -57,7 +57,7 @@ Verisi olmayan alanlar (ör. bench yoksa) için null yaz. "players" içinde her 
 
 VERİ:
 ${JSON.stringify(facts, null, 1)}`;
-  try {
+  for (let dene = 1; dene <= 2; dene++) try {
     const r = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST', headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
       body: JSON.stringify({ model: cfg.model || 'claude-haiku-5-5', max_tokens: 8000, messages: [{ role: 'user', content: prompt }] }) });
@@ -79,5 +79,6 @@ ${JSON.stringify(facts, null, 1)}`;
     if (D.weekly) { ns(D.weekly, o.weekly); ns(D.weekly.mvp, o.weeklyMvp); }
     D.yorumKaynak = 'claude';
     const u = j.usage || {}; console.log(`Yorumlar Claude ile yazıldı (${u.input_tokens} girdi, ${u.output_tokens} çıktı token).`);
-  } catch (e) { console.warn('Claude yorumu alınamadı, kalıplar kullanıldı:', String(e.message).replace(/sk-ant-[\w-]+/g, '***').slice(0, 400)); }
+    break;
+  } catch (e) { if (dene < 2 && /JSON|position/.test(String(e.message))) { console.warn('Yanıt JSON olarak okunamadı, bir kez daha deneniyor.'); continue; } console.warn('Claude yorumu alınamadı, kalıplar kullanıldı:', String(e.message).replace(/sk-ant-[\w-]+/g, '***').slice(0, 400)); }
 }
