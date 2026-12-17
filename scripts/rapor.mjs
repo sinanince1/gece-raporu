@@ -312,7 +312,7 @@ const D = {
 };
 
 // aynı gece ve aynı veri ise tekrar yazma (öğle kontrolü)
-const sig = crypto.createHash('sha1').update(JSON.stringify([D.players, D.cats, D.tonight.games, !!weekly, free, D.injured])).digest('hex');
+const sig = crypto.createHash('sha1').update(JSON.stringify(['v3', D.players, D.cats, D.tonight.games, !!weekly, free, D.injured, D.roster, D.league])).digest('hex');
 D._injComments = Object.fromEntries(injured.map(p => [p.name, p.comment]));
 if (sameNight && prev.sig === sig && prev.yorumKaynak === 'claude') { console.log('Veri değişmemiş; güncelleme yok.'); process.exit(0); }
 D.sig = sig;
