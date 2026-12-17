@@ -80,3 +80,4 @@ ${JSON.stringify(facts, null, 1)}`;
     break;
   } catch (e) { if (dene < 2) { console.warn('Yanıt JSON olarak okunamadı, bir kez daha deneniyor.'); continue; } console.warn('Claude yorumu alınamadı, kalıplar kullanıldı:', String(e.message).replace(/sk-ant-[\w-]+/g, '***').slice(0, 400)); }
 }
+// tetik
