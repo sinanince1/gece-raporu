@@ -41,7 +41,9 @@
     "🧠 11 asist",
     "🧤 3 top çalma"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "Pas ağlarını yırttı, asist hesabında kimse ona yetişemedi.",
+   "say": "Cam Spencer dün gece asistte resmen ustalık yaptı."
   },
   {
    "name": "Bam Adebayo",
@@ -65,7 +67,9 @@
     "min": 38
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "Skor tabelası ona saygı duydu, sahada devler gibi hareket etti.",
+   "say": "Bam Adebayo sahada devleşti, rakip savunması ona göre değildi."
   },
   {
    "name": "Jaden McDaniels",
@@ -89,7 +93,9 @@
     "min": 39
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "Sessiz ama etkili bir kalkan gibi sahadaydı, her şeye bir dokunuşu vardı.",
+   "say": "Jaden McDaniels sessiz sedasız işini yaptı, savunmada kalkan oldu."
   },
   {
    "name": "Karl-Anthony Towns",
@@ -113,7 +119,9 @@
     "min": 36
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "Pota altında ayı gibi çalıştı, tahtayı tek başına kapattı.",
+   "say": "Karl-Anthony Towns çift-çift yaptı ve potanın altında kapıyı kilitledi."
   },
   {
    "name": "Jalen Slawson",
@@ -137,7 +145,9 @@
     "min": 21
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "Sahada çalışkan bir arı gibiydi, her şeye koşup yardım etti.",
+   "say": "Jalen Slawson kısa süreli ama çok verimli bir gece geçirdi."
   },
   {
    "name": "Tari Eason",
@@ -164,7 +174,9 @@
    "badges": [
     "🪑 yedekteydi"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "Kenardan bakıp sabırsızlanmış olmalı, sahaya girince ateş gibi yanmış.",
+   "say": "Tari Eason yedekte kalmasa daha çok parlayabilirdi."
   },
   {
    "name": "Zaccharie Risacher",
@@ -188,7 +200,9 @@
     "min": 26
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "Nişancı gibi çalıştı, potaya attığı her şut kendinden emin bir ses çıkardı.",
+   "say": "Zaccharie Risacher nişancı kimliğiyle dikkat çekti."
   },
   {
    "name": "Khaman Maluach",
@@ -212,7 +226,9 @@
     "min": 21
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "Pota altında kale gibi dikildi, rakibin girişini zorlaştırdı.",
+   "say": "Khaman Maluach pota altında tam bir kale gibi duruyordu."
   },
   {
    "name": "Jared McCain",
@@ -239,7 +255,9 @@
    "badges": [
     "🪑 yedekteydi"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "Kenardan kalkıp sanki kadronun ilk beşindeymiş gibi oynadı.",
+   "say": "Jared McCain yedekten gelip ilk beşe taş çıkarttı."
   },
   {
    "name": "Bilal Coulibaly",
@@ -265,7 +283,9 @@
    "badges": [
     "🧤 3 top çalma"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "Top çalmada ninja gibiydi, rakip pası görmeden elinden kapıyordu.",
+   "say": "Bilal Coulibaly top çalmada tam bir ninja gibi oynadı."
   },
   {
    "name": "Amen Thompson",
@@ -289,7 +309,9 @@
     "min": 21
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "Pas dağıtmakta ustalığını gösterdi, takımın oyun kurucusu gibiydi.",
+   "say": "Amen Thompson pas dağıtırken sanki sahanın mimarıydı."
   },
   {
    "name": "Ivica Zubac",
@@ -316,7 +338,9 @@
    "badges": [
     "🪑 yedekteydi"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "Kenardaki dev ribaundu bizden esirgemedi, potanın dibi ona yetti.",
+   "say": "Ivica Zubac yedekten gelip tahtayı kapattı."
   },
   {
    "name": "Trae Young",
@@ -343,7 +367,9 @@
     "🧠 12 asist",
     "🗑️ 6 top kaybı"
    ],
-   "streaks": []
+   "streaks": [],
+   "note": "Asistte kraliçe, top kaybında ise biraz serseri. Topları kaybetmekte kariyer yapıyor olabilir.",
+   "say": "Trae Young çift-çift yaptı ama top kayıplarıyla bizi epey terletti."
   }
  ],
  "idle": [
@@ -366,8 +392,8 @@
    "fta": 8,
    "min": 32
   },
-  "note": "20 sayı, 4 ribaund, 11 asist. Gecenin adamı.",
-  "say": "Gecenin yıldızı Cam Spencer! 20 sayı."
+  "note": "Dün gece sahanın tek sahibi o gibiydi. Pota altında da, pas hattında da adeta ev sahibi gibi davrandı.",
+  "say": "Cam Spencer dün gece tam bir şovmendi, çift-çift yaptı ve sahayı kendi evi gibi kullandı."
  },
  "flop": {
   "name": "Trae Young",
@@ -386,8 +412,8 @@
    "fta": 9,
    "min": 36
   },
-  "note": "5/12 şutla zor bir gece.",
-  "say": "Gecenin hayal kırıklığı Trae Young."
+  "note": "Asistte kraliçe, top kaybında ise biraz serseri. Topları kaybetmekte kariyer yapıyor olabilir.",
+  "say": "Trae Young çift-çift yaptı ama top kayıplarıyla bizi epey terletti."
  },
  "bench": {
   "name": "Tari Eason",
@@ -406,8 +432,8 @@
    "fta": 3,
    "min": 20
   },
-  "note": "Kenarda 15 sayı attı. Sahada olsaydı fark ederdi.",
-  "say": "Yedek pişmanlığı: Tari Eason."
+  "note": "Kenarda beklerken sahaya girince kendini zaten hatırlattı. Bu kararı yeniden düşünmemiz gerekebilir.",
+  "say": "Tari Eason yedekte kalmış, bu kararı bir daha gözden geçirmek lazım."
  },
  "rival": {
   "name": "Brandin Podziemski",
@@ -431,8 +457,8 @@
    "fta": 11,
    "min": 31
   },
-  "note": "Rakibin silahı oydu: 26 sayı.",
-  "say": "Rakibin yıldızı Brandin Podziemski."
+  "note": "Rakip tarafın yıldızı parlamış ama bizim kadro ateşi söndürmeye yetti. Onun şöleni bu sefer kısa sürdü.",
+  "say": "Brandin Podziemski BURSA Gorillas tarafında parladı ama bizim savunma onun önünü kesti."
  },
  "roster": [
   {
@@ -1224,20 +1250,20 @@
    }
   ],
   "empty": 7,
-  "say": "Bu gece 3 oyuncumuz sahada."
+  "say": "Bu gece üç oyuncumuz sahada, yedi yer de boş, hadi kadroyu bir daha gözden geçirelim."
  },
  "weekly": null,
  "looks": {},
  "sig": "04cd24ee0982a81dd96f54d43edd4c191946864c",
- "headline": "Sahada ateş vardı",
- "intro": "BURSA Gorillas karşısında tabela 7–2. Öndeyiz, devam.",
- "catsSay": "7–2 öndeyiz. 3PTM pamuk ipliğinde.",
- "outro": "Kahveni al, maç bitmedi.",
+ "headline": "Yedi Kategoride Önündeyiz",
+ "intro": "Günaydın Mamak Destroyers patronu! Dün gece Cam Spencer sahneye çıktı ve BURSA Gorillas karşısında skor 7-2 oldu.",
+ "catsSay": "Yedi kategoride önde gidiyoruz, üçlükte çok yakın bir mücadele var, top kaybında ise biraz gerideyiz.",
+ "outro": "Hafta henüz bitmedi, kadroyu rahat bırakma ve kollarını sıvamaya devam et!",
  "push": {
-  "title": "Mamak Destroyers önde: 7–2 🔥",
-  "body": "Spencer döktürdü, rakip hâlâ ne olduğunu arıyor. Rapor hazır."
+  "title": "Mamak Destroyers 7-2 BURSA Gorillas 🏀",
+  "body": "Cam Spencer asistte yaktı yıktı, Trae Young ise top kayıplarıyla sabrımızı sınadı."
  },
- "freeSay": "Trey Lyles dün gece boştaydı ama 21 sayı attı. Tek gecelik patlama mı, kalıcı mı, takipte kal.",
- "injSay": "Revirde 1 oyuncumuz var.",
- "yorumKaynak": "kalip"
+ "freeSay": "Boşta Naji Marshall 24 sayıyla, Trey Lyles 4 üçlükle gözlerini açtı. Sen bu isimlere bir kulak ver ama bunlar tek gecelik patlama olabilir, acele etme.",
+ "injSay": "Revirdeki CJ McCollum'a şimdiden geçmiş olsun, koltukta biraz dinlen hocam, yine ortalığı yakmaya geri döneceksin.",
+ "yorumKaynak": "claude"
 }

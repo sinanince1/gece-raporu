@@ -1,9 +1,7 @@
-2026-12-17T19:15:36.232Z · Mamak Destroyers
+2026-12-17T19:16:50.673Z · Mamak Destroyers
 Mamak Destroyers · rapor 2026-12-17 · gece 2026-12-16 · kaynak: bilgisayar (girdi.json)
 Takvim kaynağı nba · dün 13 maç · bu gece 3 maç
 Görünümü eksik oyuncular: Allen Graves
-Claude yanıtı: stop_reason=max_tokens, metin 3115 karakter, bloklar: thinking,text
-Yanıt JSON olarak okunamadı, bir kez daha deneniyor.
-Claude yanıtı: stop_reason=max_tokens, metin 4044 karakter, bloklar: thinking,text
-Claude yorumu alınamadı, kalıplar kullanıldı: Expected ',' or '}' after property value in JSON at position 4029 (line 1 column 4030)
-Sahada ateş vardı · 7–2
+Claude yanıtı: stop_reason=end_turn, metin 3822 karakter, bloklar: thinking,text
+Yorumlar Claude ile yazıldı (3537 girdi, 7029 çıktı token).
+Yedi Kategoride Önündeyiz · 7–2
