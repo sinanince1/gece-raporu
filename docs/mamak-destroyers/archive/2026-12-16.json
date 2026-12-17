@@ -41,9 +41,7 @@
     "🧠 11 asist",
     "🧤 3 top çalma"
    ],
-   "streaks": [],
-   "note": "20 sayı, 11 asist, 3 top çalma; double-double.",
-   "say": "Cam Spencer yirmi sayı, on bir asistle bu gece bizim kahramanımız oldu!"
+   "streaks": []
   },
   {
    "name": "Bam Adebayo",
@@ -67,9 +65,7 @@
     "min": 38
    },
    "badges": [],
-   "streaks": [],
-   "note": "30 sayı, 5 ribaund; serbest atışta 8/8.",
-   "say": "Bam Adebayo otuz sayıyla patladı, serbest atışta sekiz sekiz kusursuz!"
+   "streaks": []
   },
   {
    "name": "Jaden McDaniels",
@@ -93,9 +89,7 @@
     "min": 39
    },
    "badges": [],
-   "streaks": [],
-   "note": "15 sayı, 5 ribaund, 4 asist, 2 blok.",
-   "say": "Jaden McDaniels on beş sayı, dört asistle sağlam bir gece geçirdi. Bloklarıyla da korumayı unutmadı."
+   "streaks": []
   },
   {
    "name": "Karl-Anthony Towns",
@@ -119,9 +113,7 @@
     "min": 36
    },
    "badges": [],
-   "streaks": [],
-   "note": "16 sayı, 11 ribaund; double-double.",
-   "say": "Karl-Anthony Towns on altı sayı, on bir ribaundla tahtayı tek başına sildi!"
+   "streaks": []
   },
   {
    "name": "Jalen Slawson",
@@ -145,9 +137,7 @@
     "min": 21
    },
    "badges": [],
-   "streaks": [],
-   "note": "5 sayı, 7 ribaund, 4 asist, 2 top çalma; bu gece POR karşısında.",
-   "say": "Jalen Slawson beş sayı, yedi ribaundla işini sessizce yaptı. Bu gece POR karşısında yeniden sahne alacak."
+   "streaks": []
   },
   {
    "name": "Tari Eason",
@@ -174,9 +164,7 @@
    "badges": [
     "🪑 yedekteydi"
    ],
-   "streaks": [],
-   "note": "Yedekte; 15 sayı, 5 ribaund, 3 asist.",
-   "say": "Tari Eason on beş sayı, beş ribaundla yedekten çıkıp kulübeyi ayağa kaldırdı."
+   "streaks": []
   },
   {
    "name": "Zaccharie Risacher",
@@ -200,9 +188,7 @@
     "min": 26
    },
    "badges": [],
-   "streaks": [],
-   "note": "13 sayı, 3 ribaund, 1 üçlük; bu gece @PHI.",
-   "say": "Zaccharie Risacher on üç sayı attı. Bu gece PHI karşısında yine ateşli olabilir."
+   "streaks": []
   },
   {
    "name": "Khaman Maluach",
@@ -226,9 +212,7 @@
     "min": 21
    },
    "badges": [],
-   "streaks": [],
-   "note": "15 sayı, 7 ribaund; saha isabeti 6/6.",
-   "say": "Khaman Maluach on beş sayı, yedi ribaund attı. Altı altı sahadan kusursuz çıktı."
+   "streaks": []
   },
   {
    "name": "Jared McCain",
@@ -255,9 +239,7 @@
    "badges": [
     "🪑 yedekteydi"
    ],
-   "streaks": [],
-   "note": "16 sayı, 2 üçlük; yedekte.",
-   "say": "Jared McCain on altı sayı attı. Yedekte olmasına rağmen bizi sevindirdi."
+   "streaks": []
   },
   {
    "name": "Bilal Coulibaly",
@@ -283,9 +265,7 @@
    "badges": [
     "🧤 3 top çalma"
    ],
-   "streaks": [],
-   "note": "6 sayı, 3 ribaund, 3 top çalma.",
-   "say": "Bilal Coulibaly altı sayı, üç top çalmayla savunmada işini yaptı."
+   "streaks": []
   },
   {
    "name": "Amen Thompson",
@@ -309,9 +289,7 @@
     "min": 21
    },
    "badges": [],
-   "streaks": [],
-   "note": "10 sayı, 5 asist, 4 ribaund.",
-   "say": "Amen Thompson on sayı, beş asistle oyunu düzgün dağıttı."
+   "streaks": []
   },
   {
    "name": "Ivica Zubac",
@@ -338,9 +316,7 @@
    "badges": [
     "🪑 yedekteydi"
    ],
-   "streaks": [],
-   "note": "7 sayı, 8 ribaund, 3 top kaybı; yedekte.",
-   "say": "Ivica Zubac yedi sayı, sekiz ribaundla tahtayı biraz sahiplendi. Top kaybı biraz fazla kaçtı."
+   "streaks": []
   },
   {
    "name": "Trae Young",
@@ -367,9 +343,7 @@
     "🧠 12 asist",
     "🗑️ 6 top kaybı"
    ],
-   "streaks": [],
-   "note": "17 sayı, 12 asist; double-double ama 6 top kaybı.",
-   "say": "Trae Young on yedi sayı, on iki asist attı. Ama altı top kaybı biraz canımızı sıktı."
+   "streaks": []
   }
  ],
  "idle": [
@@ -392,8 +366,8 @@
    "fta": 8,
    "min": 32
   },
-  "note": "20 sayı, 11 asist, 3 top çalma; double-double yaptı.",
-  "say": "Cam Spencer yirmi sayı, on bir asistle bu gece bizim kahramanımız oldu! Harika bir gece geçirdi."
+  "note": "20 sayı, 4 ribaund, 11 asist. Gecenin adamı.",
+  "say": "Gecenin yıldızı Cam Spencer! 20 sayı."
  },
  "flop": {
   "name": "Trae Young",
@@ -412,8 +386,8 @@
    "fta": 9,
    "min": 36
   },
-  "note": "17 sayı, 12 asist; ama 6 top kaybı var, double-double yaptı.",
-  "say": "Trae Young on yedi sayı, on iki asist attı. Ama altı top kaybı biraz canımızı sıktı, bu konuda sıkı olmalı."
+  "note": "5/12 şutla zor bir gece.",
+  "say": "Gecenin hayal kırıklığı Trae Young."
  },
  "bench": {
   "name": "Tari Eason",
@@ -432,8 +406,8 @@
    "fta": 3,
    "min": 20
   },
-  "note": "Yedekte başladı; 15 sayı, 5 ribaund, 3 asist.",
-  "say": "Tari Eason on beş sayı, beş ribaundla yedek kulübesinden çıkıp ayağa kaldırdı. Onu ilk beşte görmek istiyoruz!"
+  "note": "Kenarda 15 sayı attı. Sahada olsaydı fark ederdi.",
+  "say": "Yedek pişmanlığı: Tari Eason."
  },
  "rival": {
   "name": "Brandin Podziemski",
@@ -457,8 +431,8 @@
    "fta": 11,
    "min": 31
   },
-  "note": "Rakip yıldız: 26 sayı, 4 ribaund, 4 asist, 3 top çalma.",
-  "say": "Brandin Podziemski yirmi altı sayıyla BURSA Gorillas'ın yıldızı oldu. Onu durdurmak için plan yapmak lazım."
+  "note": "Rakibin silahı oydu: 26 sayı.",
+  "say": "Rakibin yıldızı Brandin Podziemski."
  },
  "roster": [
   {
@@ -918,7 +892,7 @@
    "body": "baldır",
    "ret": "2026-12-26",
    "days": 9,
-   "note": "Baldır sakatlığı var; tahmini dönüşü 9 gün sonra, ATL 10-14 gün içinde yeniden değerlendirecek."
+   "note": "Tahmini dönüş 9 gün sonra."
   }
  ],
  "tonight": {
@@ -947,20 +921,49 @@
   ],
   "tip": "Bu gece 3 oyuncunun maçı var, 7 yer boş kalıyor.",
   "pick": null,
-  "say": "Bu gece Slawson, Zubac ve Risacher sahada; 7 yer boş kaldığı için kadroyu dikkatle kur."
+  "stream": [
+   {
+    "name": "Naji Marshall",
+    "nba": "DAL",
+    "pos": "SG,SF,PF",
+    "num": "3",
+    "own": "FA",
+    "grade": "A",
+    "vs": "@PHI",
+    "time": "03:00",
+    "pts": 24,
+    "reb": 0,
+    "ast": 1
+   },
+   {
+    "name": "Obi Toppin",
+    "nba": "IND",
+    "pos": "SF,PF",
+    "num": "1",
+    "own": "FA",
+    "grade": "A",
+    "vs": "vs POR",
+    "time": "03:00",
+    "pts": 15,
+    "reb": 4,
+    "ast": 2
+   }
+  ],
+  "empty": 7,
+  "say": "Bu gece 3 oyuncumuz sahada."
  },
  "weekly": null,
  "looks": {},
- "sig": "3934ecfa4b8809a81faba2c1e81b2cf850b757e6",
- "headline": "Spencer'la 7-2 önde",
- "intro": "Günaydın Mamak Destroyers sahibi! Dün gece Cam Spencer sahneyi aldı ve BURSA Gorillas karşısında kategorilerde 7-2 önde görünüyoruz.",
- "catsSay": "FG yüzde 0.558, FT yüzde 0.826, sayı, ribaund, asist, top çalma ve blokta öndeyiz; 3 sayıda rakibin 24 üçlüğü bizim 23'ümüzü geçti, top kaybında da geride kaldık.",
- "outro": "Hafta hâlâ devam ediyor, o yüzden gaza basmaya devam!",
+ "sig": "bfe082ca4d8f4ee2126cee07ff6e4b3524ca4f02",
+ "headline": "Sahada ateş vardı",
+ "intro": "BURSA Gorillas karşısında tabela 7–2. Öndeyiz, devam.",
+ "catsSay": "7–2 öndeyiz. 3PTM pamuk ipliğinde.",
+ "outro": "Kahveni al, maç bitmedi.",
  "push": {
-  "title": "Mamak Destroyers 7-2 önde 🏀",
-  "body": "Cam Spencer 11 asistle şov yaptı; Trae Young'ın 6 top kaybı biraz canımızı sıktı."
+  "title": "Mamak Destroyers önde: 7–2 🔥",
+  "body": "Spencer döktürdü, rakip hâlâ ne olduğunu arıyor. Rapor hazır."
  },
- "freeSay": "Boşta bu gece Naji Marshall 24 sayıyla, Trey Lyles 21 sayı ve 4 üçlükle, Obi Toppin ise 15 sayı ve 3 üçlükle dikkat çekti. Ama bu tek gecelik patlamalar olabilir, acele etme.",
- "injSay": "Revirde CJ McCollum var; baldır sakatlığı nedeniyle sahada değil. Acelesi yok, şefkatle iyileşsin.",
- "yorumKaynak": "claude"
+ "freeSay": "Trey Lyles dün gece boştaydı ama 21 sayı attı. Tek gecelik patlama mı, kalıcı mı, takipte kal.",
+ "injSay": "Revirde 1 oyuncumuz var.",
+ "yorumKaynak": "kalip"
 }
