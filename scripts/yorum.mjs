@@ -47,10 +47,11 @@ ${JSON.stringify(facts, null, 1)}`;
   try {
     const r = await fetch('https://api.anthropic.com/v1/messages', {
       method: 'POST', headers: { 'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json' },
-      body: JSON.stringify({ model: cfg.model || 'claude-haiku-5-5', max_tokens: 2500, messages: [{ role: 'user', content: prompt }] }) });
-    const j = await r.json();
+      body: JSON.stringify({ model: cfg.model || 'claude-haiku-5-5', max_tokens: 8000, messages: [{ role: 'user', content: prompt }] }) });
+    const raw = await r.text(); let j; try { j = JSON.parse(raw); } catch { throw new Error('API yanıtı okunamadı (' + r.status + '): ' + raw.slice(0, 200)); }
     if (!r.ok) throw new Error(r.status + ' ' + (j.error?.message || ''));
     const txt = (j.content || []).map(c => c.text || '').join('').replace(/^```(json)?|```$/gm, '').trim();
+    console.log('Claude yanıtı: stop_reason=' + j.stop_reason + ', metin ' + txt.length + ' karakter, bloklar: ' + (j.content || []).map(c => c.type).join(','));
     const o = JSON.parse(txt.slice(txt.indexOf('{'), txt.lastIndexOf('}') + 1));
     const str = v => typeof v === 'string' && v.trim() ? v.trim() : null;
     const ns = (dst, src) => { if (dst && src) { if (str(src.note)) dst.note = str(src.note); if (str(src.say)) dst.say = str(src.say); } };
