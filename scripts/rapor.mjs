@@ -165,6 +165,11 @@ const hist = archIx.slice().sort((a, b) => b.date.localeCompare(a.date)).slice(0
 const prevNum = {}; [...(prev.players || []), ...((prev.tonight || {}).games || [])].forEach(p => { if (p.num != null) prevNum[p.name] = p.num; });
 const PL = readJ('docs/players.json', {});
 const jersey = n => prevNum[n] ?? PL[nk(n)]?.num ?? null;
+{ // görünümü olmayan oyuncular (bizim + rakip kadro): data/oyuncular.csv'ye eklenecekler
+  const eks = [...new Set([...mine, ...theirs, ...(nextRoster || [])].map(p => p.name).filter(n => n && !PL[nk(n)]))];
+  fs.writeFileSync(new URL('../state/eksik-gorunum.txt', import.meta.url), eks.join('\n') + (eks.length ? '\n' : ''));
+  if (eks.length) console.log('Görünümü eksik oyuncular:', eks.join(', '));
+}
 
 // ---------- oyuncular ----------
 const players = [], idle = [];

@@ -58,3 +58,9 @@ Oyuncu görünümleri `docs/players.json`'da; yeni oyuncu için satır ekle.
 - Anthropic konsolunda aylık harcama limiti koymanı öneririm.
 
 Sinan İnce 2026
+
+## Oyuncu görünümleri
+
+Görünümler `data/oyuncular.csv` dosyasında (ten 1–6, sac: afro/fade/kel/kisa/orgu/topuz/uzun, sac_rengi 1–6, sakal: yok/hafif/tam, aksesuar: yok/kolluk/sac_bandi/ikisi_de, ayakkabi: beyaz/siyah/neon/takim_rengi).
+Dosya değişince `docs/players.json` otomatik yeniden üretilir. Görünüm sütunları boş satırlar atlanır.
+Kadroda olup listede olmayan oyuncular her raporda `state/eksik-gorunum.txt` dosyasına yazılır.
