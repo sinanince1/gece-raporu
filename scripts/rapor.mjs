@@ -136,10 +136,10 @@ function girdiApi() {
   const G = GIRDI;
   MU = { week: +G.week, start: G.weekStart, end: G.weekEnd, opName: G.opponent, meSt: toStats(G.meTotals), opSt: toStats(G.oppTotals), me: [[{ name: G.team }]] };
   mine = (G.mine || []).map(gp); theirs = (G.theirs || []).map(gp); nextRoster = (G.tonight || []).map(gp);
+  for (const p of [...(G.mine || []), ...(G.theirs || [])]) { const mm = String(p.min || '').match(/^(\d+):/); if (mm) MIN[nk(p.name)] = +mm[1]; else if (p.line) MIN[nk(p.name)] = null; }
 }
 let league, week, MU, mine, theirs, nextRoster;
-if (useGirdi) girdiApi(); else await yahooApi();
-await boxMinutes([...mine, ...theirs].map(p => p.nba));
+if (useGirdi) girdiApi(); else { await yahooApi(); await boxMinutes([...mine, ...theirs].map(p => p.nba)); }
 
 const OUTSLOT = s => /^IL/.test(s);
 function played(p) {
