@@ -42,7 +42,7 @@ Double-double: sayı, ribaund, asist, top çalma, bloktan ikisi 10 ve üstü; tr
 Takım adı ve rakip adını verideki gibi yaz. Abartılı ama samimi, hakaret yok. Favori oyuncu iyi oynadıysa coşkuyla kutla.
 "say" alanları sesli okunacak: sayıları yazıyla yaz, en fazla 2 kısa cümle. "note" alanları 1-2 cümle.
 Sadece şu JSON'u döndür, başka hiçbir şey yazma:
-{"headline":"2-5 kelime başlık","intro":"2 cümle","catsSay":"kategori durumunu 1 cümlede özetle","outro":"kısa kapanış","tonightSay":"bu gece için 1 cümle","freeSay":"boşta parlayanlar için 1-2 cümle: kim dikkat çekti, tek gecelik patlama olabileceğini de hatırlat (veri yoksa null)",
+{"headline":"2-5 kelime başlık","intro":"2 cümle","catsSay":"kategori durumunu 1 cümlede özetle","outro":"kısa kapanış","tonightSay":"bu gece için 1 cümle","freeSay":"boşta parlayanlar için 1-2 cümle, sayılar RAKAMLA, okura \"sen\" diye hitap et: kim dikkat çekti, tek gecelik patlama olabileceğini de hatırlat (veri yoksa null)",
 "mvp":{"note":"","say":""},"flop":{"note":"","say":""},"bench":{"note":"","say":""},"rival":{"note":"","say":""},
 "players":{"Oyuncu Adı":{"note":"","say":""}}${D.weekly ? ',"weekly":{"note":"2 cümle hafta özeti","say":""},"weeklyMvp":{"note":"","say":""}' : ''}}
 Verisi olmayan alanlar (ör. bench yoksa) için null yaz. "players" içinde her oyuncu için kısa not yaz.
