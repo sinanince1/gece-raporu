@@ -11,7 +11,7 @@
 <style>
 :root{color-scheme:dark;--bg:#12060a;--court:#ff6a1f;--hot:#e0222c;--gold:#fdb913;--ink:#f6f1ea;--dim:#c9a9a4;--card:#241014;--line:#4a1d22}
 *{box-sizing:border-box;min-width:0;margin:0}
-html,body{height:100%;background:var(--bg);color:var(--ink);font:16px/1.45 Barlow,system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:var(--bg);color:var(--ink);font:16px/1.45 Barlow,system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
 h1,h2,.big{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;line-height:1.05}
 button{font:inherit;color:inherit;cursor:pointer}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -19,9 +19,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 </head>
 <body>
 <style>
+#app .night{height:100%;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center}
+#app .night img{width:150px}#app .night h2{font:40px Anton,Impact,sans-serif;margin:0}#app .night p{color:var(--dim);margin:0}
 #app{position:relative;height:100dvh;max-width:480px;margin:0 auto;overflow:hidden;background:radial-gradient(120% 70% at 50% 0%,#5a1218 0%,var(--bg) 60%)}
 #bars{position:absolute;z-index:5;top:calc(env(safe-area-inset-top) + 10px);left:12px;right:12px;display:flex;gap:4px}
-#bars::before{content:"";position:absolute;left:-7px;right:-6px;top:3px;height:2px;border-radius:2px;background:linear-gradient(90deg,#77777f,#dcdce2)}#bars::after{content:"";position:absolute;right:-13px;top:0;width:8px;height:8px;border:2px solid #cfcfd6;border-radius:50%;box-sizing:border-box}
+
 #bars i{flex:1;height:8px;border-radius:4px;background:#ffffff1c;overflow:hidden;position:relative}
 #bars i b{display:block;height:100%;width:0;border-radius:4px;background:radial-gradient(circle at 30% 40%,#3f8a2a 0 1px,transparent 1.5px) 0 0/9px 8px,linear-gradient(#d06a32,#8a3212)}
 #top{position:absolute;z-index:5;top:calc(env(safe-area-inset-top) + 20px);left:12px;right:12px;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--dim)}
@@ -31,7 +33,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 #top button{background:#ffffff1a;border:0;border-radius:20px;height:36px;padding:0 10px;font-size:13px;font-weight:600}
 #top button[aria-pressed=true]{background:var(--court);color:#1a0b00}
 #deck{position:absolute;inset:0}
-.card{position:absolute;inset:0;padding:calc(env(safe-area-inset-top) + 70px) 20px calc(env(safe-area-inset-bottom) + 72px);display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.card{position:absolute;inset:0;padding:calc(env(safe-area-inset-top) + 70px) 20px calc(env(safe-area-inset-bottom) + 34px);display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
 .card.on{opacity:1;visibility:visible}
 .tag{display:inline-block;align-self:flex-start;background:var(--court);color:#1a0b00;font-weight:800;font-size:13px;padding:4px 10px;border-radius:4px;margin-bottom:12px}
 .tag.hot{background:var(--hot);color:#fff}.tag.gold{background:var(--gold)}.tag.ice{background:#7fd6ff}
@@ -49,7 +51,7 @@ button{font:inherit;color:inherit;cursor:pointer}
   <div id="top"><img class="logo" src="logo-s.png" alt=""><span style="flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis"><strong id="tname">Adana Heat</strong><br><span id="tdate"></span></span><span class="sp"><button id="sfxb" aria-pressed="false" aria-label="Ses efektleri">Ses</button><button id="snd" aria-pressed="false" aria-label="Sesli spiker">Spiker</button><button id="arc">Arşiv</button></span></div>
   <div id="deck"><div id="load">Gece raporu yükleniyor…</div></div>
   <canvas id="fx"></canvas>
-  <button class="nv" id="nvP" aria-label="Önceki kart">‹</button><button class="nv" id="nvN" aria-label="Sonraki kart">›</button><div id="pz">Durdu · devam için dokun</div>
+  <div id="pz">❚❚ Durdu</div>
   <div id="sheet" aria-hidden="true"></div>
 </div>
 
@@ -68,7 +70,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hball .fl{transform-origin:100px 100px;animation:flk var(--d,.7s) ease-in-out infinite alternate}
 @keyframes flk{0%{transform:rotate(calc(var(--r) - 5deg)) scale(var(--s),var(--s))}50%{transform:rotate(calc(var(--r) + 4deg)) scale(calc(var(--s)*.9),calc(var(--s)*1.16))}100%{transform:rotate(calc(var(--r) - 2deg)) scale(calc(var(--s)*1.05),calc(var(--s)*.93))}}
 #top img.logo{width:42px;height:42px;object-fit:contain;background:none;border-radius:0;margin:-4px 0}
-.ologo{height:150px;margin-bottom:6px;filter:drop-shadow(0 8px 22px #ff5a1f66)}
+.ologo{height:110px;margin-bottom:6px;filter:drop-shadow(0 8px 22px #ff5a1f66)}
 .on .ologo{animation:up .6s cubic-bezier(.2,.8,.2,1) forwards,heat 2.6s ease-in-out .9s infinite}
 @keyframes bounce{0%{transform:translateY(-140px) scaleY(1)}45%{transform:translateY(0) scale(1.08,.9)}60%{transform:translateY(-40px)}80%{transform:translateY(0) scale(1.04,.95)}100%{transform:none}}
 .board{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 12px;margin:14px 0}
@@ -100,6 +102,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .gA{background:var(--gold);color:#2a1d00}.gB{background:var(--court);color:#1a0b00}.gC{background:#6a4a4e}.gD,.gF{background:#3d0f14;color:#ff8f87}
 .row b{font-size:15px;display:block}
 .row .l{font-size:13px;color:#cfc8dd}
+.sc{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.sc span{display:grid;place-items:center;min-width:38px;padding:3px 5px 2px;border-radius:7px;background:color-mix(in srgb,var(--c) 22%,transparent);border:1px solid color-mix(in srgb,var(--c) 70%,transparent);font-size:9.5px;font-weight:800;letter-spacing:.02em;color:color-mix(in srgb,var(--c) 75%,#fff);line-height:1.1}
+.sc span b{font:17px/1 Anton,Impact,sans-serif;color:#fff;letter-spacing:0}
+.sc span.z{opacity:.35}
+.sc span.fg{--c:#9a8c90;min-width:44px}
 .row .bd{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
 .row .bd span{font-size:12px;background:#ffffff14;border-radius:20px;padding:2px 8px}
 .row.bn{border-style:dashed}
@@ -153,6 +160,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .pick b{color:var(--gold)}
 .outro{justify-content:center;text-align:center;align-items:center}
 .outro h2{font-size:clamp(40px,12vw,60px)}
+.fin{display:flex;align-items:center;justify-content:center;gap:10px;font:clamp(76px,24vw,112px)/1 Anton,Impact,sans-serif}.fin .me{color:var(--court)}.fin i{font-style:normal;color:var(--dim);font-size:.6em}
+.fint{color:var(--dim);font-weight:600;font-size:14px}.fint em{font-style:normal;color:var(--ink)}
+.outro .bye{margin-top:10px;background:transparent;color:var(--ink);border:1px solid #ffffff40}
+.quote2{margin:auto 0 0;padding:16px 6px 0;max-width:34ch}.quote2 blockquote{margin:0;font-style:italic;font-size:15px;color:#ecd9d2;line-height:1.4}.quote2 blockquote::before{content:"“"}.quote2 blockquote::after{content:"”"}.quote2 figcaption{margin-top:6px;font-size:13px;font-weight:800;color:var(--gold)}
+
 .outro button{margin-top:22px;background:var(--court);color:#1a0b00;border:0;border-radius:30px;height:48px;padding:0 26px;font-weight:800}
 .wins{font:clamp(80px,26vw,120px)/1 Anton,sans-serif;color:var(--court)}
 </style>
@@ -202,6 +214,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const day=s=>new Date(s+'T12:00').toLocaleDateString('tr-TR',{weekday:'long',day:'numeric',month:'long'});
+const CH=[['PTS','pts','#ff6a1f'],['REB','reb','#3b8bff'],['AST','ast','#2fbf71'],['3PM','tpm','#fdb913'],['ST','st','#a66bff'],['BLK','blk','#1fc7c7'],['TO','to','#e0222c']];
+const chips=l=>`<div class="sc">${CH.map(([k,f,c])=>`<span style="--c:${c}"${!l[f]?' class="z"':''}><b>${esc(l[f])}</b>${k}</span>`).join('')}<span class="fg"><b>${esc(l.fgm)}/${esc(l.fga)}</b>FG</span></div>`;
 const lineTxt=l=>`${l.pts} PTS · ${l.reb} REB · ${l.ast} AST · ${l.tpm} 3PM · ${l.st} ST · ${l.blk} BLK · ${l.to} TO · ${l.fgm}/${l.fga} FG`;
 const statChips=l=>[['PTS',l.pts],['REB',l.reb],['AST',l.ast],['3PM',l.tpm],['ST',l.st],['BLK',l.blk],['TO',l.to],['FG',`${l.fgm}/${l.fga}`],['FT',`${l.ftm}/${l.fta}`]].map(([k,v])=>`<span>${esc(v)}<em>${k}</em></span>`).join('');
 const gcls=g=>'g'+String(g||'C')[0];
@@ -429,6 +443,21 @@ function renderSheet(){const c=cards[sheetI];if(!c)return;const n=c.player.name,
 function openSheet(i){sheetI=i;setPaused(true);renderSheet();$('#sheet').classList.add('open');$('#sheet').setAttribute('aria-hidden','false')}
 function closeSheet(){sheetI=-1;setPaused(false);$('#sheet').classList.remove('open');$('#sheet').setAttribute('aria-hidden','true')}
 
+const QUOTES=[
+ ['Hayatımda defalarca başarısız oldum. İşte bu yüzden başarılıyım.','Michael Jordan'],
+ ['Yetenek maç kazandırır; takım oyunu ve zekâ şampiyonluk kazandırır.','Michael Jordan'],
+ ['Başarısızlığı kabullenebilirim, herkes bir şeyde başarısız olur. Ama denememeyi kabullenemem.','Michael Jordan'],
+ ['Kimi bir şeyin olmasını ister, kimi olmasını diler, kimi de olmasını sağlar.','Michael Jordan'],
+ ['Hızlı ol ama acele etme.','John Wooden'],
+ ['İşler, olup biteni en iyi şekilde değerlendirenler için en iyi sonuçlanır.','John Wooden'],
+ ['Takımın gücü her bir oyuncudur. Her oyuncunun gücü takımdır.','Phil Jackson'],
+ ['Takım arkadaşlarının senin için ne yapabileceğini değil, senin onlar için ne yapabileceğini sor.','Magic Johnson'],
+ ['Bir adam takımın vazgeçilmez parçası olabilir ama tek başına takım olamaz.','Kareem Abdul-Jabbar'],
+ ['Kendini tekrar tekrar zorla. Son düdük çalana kadar bir santim bile verme.','Larry Bird'],
+ ['Konsantrasyon ve zihinsel dayanıklılık, zaferle yenilgi arasındaki farktır.','Bill Russell'],
+ ['Baskı, zorluklar… Olumsuz her şey benim için yükselme fırsatıdır.','Kobe Bryant'],
+ ['Daha iyi olmak için başarısızlığı kabul edebilmelisin.','LeBron James'],
+ ['Başarı bir tesadüf değil, aslında bir seçimdir.','Stephen Curry']];
 let sT=0,D,cards=[],cur=0,t0=0,el=0,paused=false,raf,speak=false;
 const DUR=7500;
 
@@ -457,7 +486,7 @@ function build(){
   const ps=(D.players||[]).slice().sort((a,b)=>fs(b.line)-fs(a.line));
   if(ps.length){c.push({cls:'karne',say:`Gecenin karnesi. ${ps.filter(p=>!p.bench).length} oyuncu sahadaydı.`,html:`
     <span class="tag in">Gecenin karnesi</span>
-    <div class="roster">${ps.map((p,i)=>`<div class="row in${p.bench?' bn':''}" style="--d:${150+i*110}">${jersey(p.nba,p.num)}<div><b>${esc(p.name)} <span style="color:var(--dim);font-weight:600;font-size:13px">${esc(p.nba)} ${esc(p.vs)}</span></b><div class="l">${esc(lineTxt(p.line))}</div>${(p.badges&&p.badges.length)||(p.streaks&&p.streaks.length)?`<div class="bd">${(p.streaks||[]).map(x=>`<span class="sk ${x.kind==='cold'?'cold':''}">${esc(x.text)}</span>`).join('')}${(p.badges||[]).map(b=>`<span>${esc(b)}</span>`).join('')}</div>`:''}</div><div class="gr ${gcls(p.grade)}">${esc(p.grade)}</div></div>`).join('')}
+    <div class="roster">${ps.map((p,i)=>`<div class="row in${p.bench?' bn':''}" style="--d:${150+i*110}">${jersey(p.nba,p.num)}<div><b>${esc(p.name)} <span style="color:var(--dim);font-weight:600;font-size:13px">${esc(p.nba)} ${esc(p.vs)}</span></b>${chips(p.line)}${(p.badges&&p.badges.length)||(p.streaks&&p.streaks.length)?`<div class="bd">${(p.streaks||[]).map(x=>`<span class="sk ${x.kind==='cold'?'cold':''}">${esc(x.text)}</span>`).join('')}${(p.badges||[]).map(b=>`<span>${esc(b)}</span>`).join('')}</div>`:''}</div><div class="gr ${gcls(p.grade)}">${esc(p.grade)}</div></div>`).join('')}
     ${D.idle&&D.idle.length?`<div class="idle in" style="--d:${200+ps.length*110}">Sahada yoktu: ${D.idle.map(esc).join(', ')}</div>`:''}</div>`,dur:DUR+ps.length*500});}
   ps.forEach(p=>{
     const role=D.mvp&&D.mvp.name===p.name?'mvp':D.flop&&D.flop.name===p.name?'flop':D.bench&&D.bench.name===p.name?'bench':'';
@@ -491,7 +520,14 @@ function build(){
     <div class="games">${(tn.games||[]).map((g,i)=>`<div class="game in" style="--d:${250+i*100}">${jersey(g.nba,g.num)}<span><b>${esc(g.name)}</b><br><span style="color:var(--dim);font-size:13px">${esc(g.vs)}</span></span><span class="h">${esc(g.time)}</span></div>`).join('')}</div>
     <p class="in" style="--d:${300+(tn.games||[]).length*100}">${esc(tn.tip)}</p>
     ${tn.pick?`<div class="pick in" style="--d:${450+(tn.games||[]).length*100};margin-top:12px"><b>Öneri: ${esc(tn.pick.name)}</b> <span style="color:var(--dim)">${esc(tn.pick.nba)} · ${esc(tn.pick.status)}</span><br>${esc(tn.pick.why)}</div>`:''}`});}
-  c.push({cls:'outro',say:D.outro||'',html:`<img class="ologo in" src="logo.png" alt=""><div class="wins in" data-count="${sc.after[0]}">0</div><h2 class="in" style="--d:200">kategori önde</h2><p class="in" style="--d:400;margin:10px auto 0">${esc(D.outro)}</p><button class="in" style="--d:600" id="again">Baştan izle</button>`,dur:60000});
+  const Q=QUOTES[Math.floor(Math.random()*QUOTES.length)];
+  c.push({cls:'outro',say:D.outro||'',html:`<img class="ologo in" src="logo.png" alt="">
+    <div class="fin in" style="--d:120"><span class="me" data-count="${sc.after[0]}">0</span><i>–</i><span data-count="${sc.after[1]}">0</span></div>
+    <div class="fint in" style="--d:220">${esc(D.team)} <em>vs</em> ${esc(D.opponent)} · ${esc(D.week)}. hafta</div>
+    <p class="in" style="--d:400;margin:12px auto 0">${esc(D.outro)}</p>
+    <button class="in" style="--d:600" id="again">Baştan izle</button>
+    <button class="in bye" style="--d:700" id="bye">Yarın görüşürüz</button>
+    <figure class="quote2 in" style="--d:900"><blockquote>${esc(Q[0])}</blockquote><figcaption>${esc(Q[1])}</figcaption></figure>`,dur:60000});
   cards=c;
   $('#deck').innerHTML=c.map((x,i)=>`<section class="card ${x.cls}" id="c${i}">${x.html}</section>`).join('');
   $('#bars').innerHTML=c.map(()=>'<i><b></b></i>').join('');
@@ -499,6 +535,7 @@ function build(){
   document.querySelectorAll('.lookbtn').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();openSheet(+b.dataset.i)}));
   c.forEach((x,i)=>{if(x.player){x.scene=Scene($('#c'+i+' .court'),x.player,x.role);x.dur=Math.max(DUR,x.scene.dur);x.scene.update(0)}});
   $('#again').addEventListener('click',e=>{e.stopPropagation();show(0)});
+  $('#bye').addEventListener('click',e=>{e.stopPropagation();try{speechSynthesis.cancel()}catch(x){}paused=true;try{window.close()}catch(x){}setTimeout(()=>{const a=$('#app');a.innerHTML='<div class="night"><img src="logo.png" alt=""><h2>Yarın görüşürüz</h2><p>Uygulamayı kapatabilirsin.</p></div>'},250)});
 }
 
 function countUp(n){const to=+n.dataset.count,suf=n.dataset.suf||'',st=performance.now(),dur=1100;const f=t=>{const k=Math.min(1,(t-st)/dur);n.textContent=Math.round(to*(1-(1-k)**3))+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
@@ -547,9 +584,11 @@ $('#snd').addEventListener('click',e=>{e.stopPropagation();speak=!speak;e.curren
 let px=0,py=0;
 const deck=$('#deck');
 function setPaused(v){paused=v;$('#pz').classList.toggle('on',v&&sheetI<0)}
-deck.addEventListener('pointerdown',e=>{px=e.clientX;py=e.clientY});
-deck.addEventListener('pointerup',e=>{if(e.target.closest('button'))return;const dx=e.clientX-px,dy=e.clientY-py;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){show(cur+(dx<0?1:-1));return}if(Math.abs(dx)<10&&Math.abs(dy)<10)setPaused(!paused)});
-$('#nvP').addEventListener('click',()=>show(cur-1));$('#nvN').addEventListener('click',()=>show(cur+1));
+let hold=null,held=false;const stopHold=()=>{clearTimeout(hold);hold=null};
+deck.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;px=e.clientX;py=e.clientY;held=false;stopHold();hold=setTimeout(()=>{held=true;setPaused(true)},220)});
+deck.addEventListener('pointercancel',()=>{stopHold();if(held){held=false;setPaused(false)}});
+deck.addEventListener('contextmenu',e=>e.preventDefault());
+deck.addEventListener('pointerup',e=>{stopHold();if(e.target.closest('button'))return;if(held){held=false;setPaused(false);return}const dx=e.clientX-px,dy=e.clientY-py;if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy)){show(cur+(dx<0?1:-1));return}if(Math.abs(dx)<12&&Math.abs(dy)<12){const r=deck.getBoundingClientRect();show(cur+((e.clientX-r.left)/r.width<.35?-1:1))}});
 addEventListener('keydown',e=>{if(sheetI>=0)return;if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1);if(e.key===' ')setPaused(!paused)});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)try{speechSynthesis.cancel()}catch(e){}});
 
