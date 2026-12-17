@@ -41,8 +41,8 @@
     "🚫 4 blok"
    ],
    "streaks": [],
-   "note": "18 sayı, 11 ribaund, 6 asist, 4 blok; double-double yaptı.",
-   "say": "On sekiz sayı, on bir ribaund. Dün gecenin en iyisi!"
+   "note": "18 sayı, 11 ribaund, 6 asist, 4 blok; double-double ile maçın en iyisi.",
+   "say": "On sekiz sayı, on bir ribaund! Queta çift haneli topla zirveye çıktı."
   },
   {
    "name": "Fred VanVleet",
@@ -67,8 +67,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "11 sayı, 5 asist, 3 üçlük; iyi bir gece ama double-double yok.",
-   "say": "On bir sayı, beş asist, üç üçlük. Sağlam bir gece."
+   "note": "11 sayı, 5 asist, 3 üçlük ve 2 top çalma ile dengeli bir gece geçirdi.",
+   "say": "On bir sayı, beş asist, üç üçlük. VanVleet sahayı iyi okudu."
   },
   {
    "name": "De'Andre Hunter",
@@ -95,8 +95,8 @@
     "🔥 4 üçlük"
    ],
    "streaks": [],
-   "note": "14 sayı, 7 ribaund, 4 üçlük; 33 dakika sahadaydı.",
-   "say": "On dört sayı, dört üçlük. Düzgün bir performans."
+   "note": "14 sayı, 7 ribaund, 4 üçlük; 2 top kaybı biraz gölge düşürdü.",
+   "say": "On dört sayı, dört üçlük. Hunter sahada kendini gösterdi."
   },
   {
    "name": "Josh Giddey",
@@ -121,8 +121,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "9 sayı, 10 ribaund, 6 asist; ribaund ve asistte ağırlık koydu.",
-   "say": "Dokuz sayı, on ribaund, altı asist. Tahtada iş çıkardı."
+   "note": "9 sayı, 10 ribaund, 6 asist; ribaundda parladı ama sayı tarafı sessiz kaldı.",
+   "say": "On ribaund, altı asist. Giddey tahtada iş yaptı."
   },
   {
    "name": "Saddiq Bey",
@@ -147,8 +147,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "15 sayı, 5 ribaund, 6 isabetli şut 11 denemede.",
-   "say": "On beş sayı, beş ribaund. Verimli bir gece."
+   "note": "15 sayı, 5 ribaund, 2 üçlük; 6/11 FG ile verimli bir gece.",
+   "say": "On beş sayı, beş ribaund. Bey skor tarafında çok işe yaradı."
   },
   {
    "name": "Jalen Brunson",
@@ -175,8 +175,8 @@
     "🧠 12 asist"
    ],
    "streaks": [],
-   "note": "25 sayı, 12 asist ile double-double; 4 top kaybı var.",
-   "say": "Yirmi beş sayı, on iki asist. Muhteşem bir double-double!"
+   "note": "25 sayı, 12 asist ile double-double; 4 top kaybı dışında temiz bir performans.",
+   "say": "Yirmi beş sayı, on iki asist! Brunson bu gece double-double yaptı."
   },
   {
    "name": "Derik Queen",
@@ -201,8 +201,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "6 sayı, 5 ribaund, 2 blok; sessiz bir gece.",
-   "say": "Altı sayı, beş ribaund, iki blok. Fena değil."
+   "note": "6 sayı, 5 ribaund, 2 blok; 2/2 FT ile serbest atışlarda sağlam.",
+   "say": "Altı sayı, beş ribaund, iki blok. Queen savunmada da kendini gösterdi."
   },
   {
    "name": "Yves Missi",
@@ -227,8 +227,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "4 sayı, 1 ribaund, 1 blok; 20 dakikada etkisiz kaldı.",
-   "say": "Dört sayı, bir ribaund. Beklenenin altında."
+   "note": "4 sayı, 1 ribaund, 1 top çalma, 1 blok; 20 dakikada etkisiz kaldı.",
+   "say": "Dört sayı, bir ribaund. Missi'nin bu geceki hikâyesi sessiz geçti."
   }
  ],
  "idle": [
@@ -258,8 +258,8 @@
    "fta": 8,
    "min": 28
   },
-  "note": "Neemias Queta 18 sayı, 11 ribaund, 6 asist ve 4 blokla dün gecenin yıldızı oldu. Double-double yaptı.",
-  "say": "On sekiz sayı, on bir ribaund, dün gecenin en iyisi! Bravo sana!"
+  "note": "Neemias Queta, 18 sayı, 11 ribaund, 6 asist, 4 blok ve 6/12 FG ile dün gecenin yıldızı oldu.",
+  "say": "On sekiz sayı, on bir ribaund, dört blok! Neemias Queta bu gece bizim kralımız."
  },
  "flop": {
   "name": "Yves Missi",
@@ -278,8 +278,8 @@
    "fta": 2,
    "min": 20
   },
-  "note": "Yves Missi 4 sayı ve 1 ribaundla 20 dakikada iz bırakamadı.",
-  "say": "Dört sayı, bir ribaund; bu gece Yves Missi beklenenin altındaydı. Yarın yeni bir şans var."
+  "note": "Yves Missi, 20 dakikada 4 sayı, 1 ribaund, 1 top çalma ve 1 blok ile sessiz kaldı.",
+  "say": "Yves Missi bu gece dört sayıda kaldı, biraz ısınmaya ihtiyacı var. Gözümüz hâlâ ondan."
  },
  "bench": null,
  "rival": {
@@ -300,8 +300,8 @@
    "fta": 8,
    "min": 39
   },
-  "note": "Hattusha Monkeys'in Austin Reaves'i 35 sayı, 10 ribaund ve 5 üçlükle double-double yaptı.",
-  "say": "Rakipte Austin Reaves otuz beş sayıyla fırtına estirdi. Bu bizim için de bir uyarı."
+  "note": "Austin Reaves, 35 sayı, 10 ribaund, 4 asist ve 5 üçlükle rakibimizin en büyük silahı oldu.",
+  "say": "Austin Reaves otuz beş sayı ve on ribaundla double-double yaptı. Rakip tarafın yıldızı bu gece o, ama maç daha bitmedi."
  },
  "cats": [
   {
@@ -431,6 +431,52 @@
    }
   }
  ],
+ "injured": [
+  {
+   "name": "Jalen Johnson",
+   "nba": "ATL",
+   "num": "1",
+   "kind": "O",
+   "status": "O",
+   "body": "ayak bileği",
+   "ret": "2026-12-26",
+   "days": 9,
+   "note": "Ayak bileği burkulması var, 26 Aralık'ta (9 gün sonra) yeniden değerlendirilecek."
+  },
+  {
+   "name": "Franz Wagner",
+   "nba": "ORL",
+   "num": "22",
+   "kind": "O",
+   "status": "O",
+   "body": "ayak bileği",
+   "ret": "2026-12-23",
+   "days": 6,
+   "note": "Ayak bileğinde sorun var, MRI'da ciddi bir hasar çıkmadı; 23 Aralık'ta (6 gün sonra) yeniden değerlendirilecek."
+  },
+  {
+   "name": "Bones Hyland",
+   "nba": "MIN",
+   "num": null,
+   "kind": "O",
+   "status": "O",
+   "body": "lower leg",
+   "ret": "2026-12-18",
+   "days": 1,
+   "note": "Kaval kemiğinde sakatlık var, 18 Aralık'ta (1 gün sonra) dönmesi bekleniyor."
+  },
+  {
+   "name": "Isaiah Joe",
+   "nba": "DET",
+   "num": "17",
+   "kind": "O",
+   "status": "O",
+   "body": "hastalık",
+   "ret": "2026-12-18",
+   "days": 1,
+   "note": "Hastalık nedeniyle oynamıyor, 18 Aralık'ta (1 gün sonra) dönmesi bekleniyor."
+  }
+ ],
  "tonight": {
   "games": [
    {
@@ -464,15 +510,16 @@
   ],
   "tip": "Bu gece 4 oyuncunun maçı var, 6 yer boş kalıyor.",
   "pick": null,
-  "say": "Bu gece Ja Morant, Deni Avdija ve Robert Williams III Indiana maçında, Kingston Flemings de Denver'da sahaya çıkıyor."
+  "say": "Bu gece dört oyuncunun maçı var ve altı yer boş kalıyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "58768b52f0221dbb545c427f69cf58c27c0f5847",
- "headline": "Queta Ateşledi, Hafta Sürüyor",
- "intro": "Günaydın Mamak Boyz sahibi! Dün gece Neemias Queta, Hattusha Monkeys karşısında 18 sayı ve 11 ribaundla double-double yaptı.",
- "catsSay": "Skor dört-beş, dört kategoride önde gidiyoruz ama hafta henüz bitmedi.",
- "outro": "Sabırlı ol, hafta 8 daha bitmedi. Kadro iyi, sıra bizde olabilir!",
- "freeSay": "Boşta parlayanlara bak: Naji Marshall 24 sayı, Trey Lyles 21 sayı ve 7 ribaund attı. Bunlar tek gecelik patlama olabilir, o yüzden acele edip hemen kadroya almadan önce bir düşün.",
+ "sig": "70c00f6d9af2c4a59195002dd3b6ee14cecf0e0c",
+ "headline": "Queta Sahnede, Maç Açık",
+ "intro": "Günaydın Mamak Boyz sahibi! Dün gece Neemias Queta 18 sayı ve 11 ribaundla double-double yaptı ve takımı sırtında taşıdı.",
+ "catsSay": "Hafta 8'de skor dört-beş; dört kategoride önde, beş kategoride geride ve hafta henüz devam ediyor.",
+ "outro": "Kadro sıcak, kategoriler de kızışıyor. Kendine iyi bak, gerisini sahaya bırakalım!",
+ "freeSay": "Sen boştaki Trey Lyles'a bir bak: 21 sayı, 7 ribaund ve 4 üçlükle gerçekten parladı. Ama bu tek gecelik bir patlama olabilir, acele etmeden karar ver.",
+ "injSay": "Revirde dört oyuncu var ve hepsi dinlenmeyi hak ediyor. Sağlıklı dönüşleri bekleyelim, acele etmek yok.",
  "yorumKaynak": "claude"
 }
