@@ -3,6 +3,9 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { login, y, m, list } from './yahoo.mjs';
 import { yorumla } from './yorum.mjs';
+// Kayıt: son çalışmanın özeti state/son-calisma.log'a yazılır (anahtar içermez)
+const LOG = []; for (const k of ['log', 'warn']) { const f = console[k]; console[k] = (...a) => { LOG.push(a.map(String).join(' ')); f(...a); }; }
+process.on('exit', () => { try { fs.writeFileSync(new URL('../state/son-calisma.log', import.meta.url), new Date().toISOString() + '\n' + LOG.join('\n') + '\n'); } catch {} });
 
 const ROOT = new URL('../', import.meta.url);
 const P = f => new URL(f, ROOT);
@@ -261,7 +264,7 @@ const D = {
 
 // aynı gece ve aynı veri ise tekrar yazma (öğle kontrolü)
 const sig = crypto.createHash('sha1').update(JSON.stringify([D.players, D.cats, D.tonight.games, !!weekly])).digest('hex');
-if (sameNight && prev.sig === sig) { console.log('Veri değişmemiş; güncelleme yok.'); process.exit(0); }
+if (sameNight && prev.sig === sig && prev.yorumKaynak === 'claude') { console.log('Veri değişmemiş; güncelleme yok.'); process.exit(0); }
 D.sig = sig;
 
 await yorumla(D, cfg);

@@ -20,6 +20,7 @@ function kalip(D, cfg) {
 
 export async function yorumla(D, cfg) {
   kalip(D, cfg); // önce kalıplar: API düşerse boş kalmasın
+  D.yorumKaynak = 'kalip';
   const key = process.env.ANTHROPIC_API_KEY;
   if (!key) { console.log('ANTHROPIC_API_KEY yok, kalıp yorumlar kullanıldı.'); return; }
   const facts = {
@@ -58,6 +59,7 @@ ${JSON.stringify(facts, null, 1)}`;
     ns(D.mvp, o.mvp); ns(D.flop, o.flop); ns(D.bench, o.bench); ns(D.rival, o.rival);
     for (const p of D.players) ns(p, (o.players || {})[p.name]);
     if (D.weekly) { ns(D.weekly, o.weekly); ns(D.weekly.mvp, o.weeklyMvp); }
+    D.yorumKaynak = 'claude';
     const u = j.usage || {}; console.log(`Yorumlar Claude ile yazıldı (${u.input_tokens} girdi, ${u.output_tokens} çıktı token).`);
-  } catch (e) { console.warn('Claude yorumu alınamadı, kalıplar kullanıldı:', e.message); }
+  } catch (e) { console.warn('Claude yorumu alınamadı, kalıplar kullanıldı:', String(e.message).replace(/sk-ant-[\w-]+/g, '***').slice(0, 400)); }
 }
