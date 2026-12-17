@@ -123,9 +123,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 .row .bd span{font-size:12px;background:#ffffff14;border-radius:20px;padding:2px 8px}
 .row.bn{border-style:dashed}
 @media (max-height:700px){.hero{height:128px}.hero .lg{height:128px}.hball{width:60px;height:60px}.cover h2{font-size:32px}}
+/* punt */
+.pnt{background:#ffffff0d;border:1px solid var(--line);border-radius:10px;padding:9px 10px;margin-bottom:10px}.pnt b{font-size:14px}.pnt div{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}.pnt small{color:var(--dim);font-size:12px;line-height:1.3;display:block}
+.pk{background:#ffffff14;color:var(--ink);border:1px solid var(--line);border-radius:16px;font-weight:800;font-size:12px;height:30px;padding:0 11px}.pk.on{background:#3d0f14;color:#ff8f87;border-color:#e0222c;text-decoration:line-through}
+.cat.pu{opacity:.32}
+.revir .rvn{font:800 10.5px Barlow,sans-serif;fill:#f6f1ea}
 /* kürsü */
 .pod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:end;margin-top:14px}
-.pod .pp{display:grid;justify-items:center;gap:2px;text-align:center;font-size:12px;font-weight:800;cursor:pointer}
+.pod .pp{display:grid;justify-items:center;gap:2px;text-align:center;font-size:12px;font-weight:800}
 .pod .pp .jz{width:34px;height:38px}.pod .pp span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pod .pp small{color:var(--dim);font-weight:600;font-size:11px}
 .pod .pp .st{width:100%;border-radius:8px 8px 0 0;display:grid;place-items:center;font:22px Anton,sans-serif;color:#1a0b00;margin-top:3px;transform-origin:bottom;transform:scaleY(0)}
 .on .pod .st{animation:rise .6s cubic-bezier(.2,1.2,.4,1) forwards;animation-delay:calc(1.2s + var(--o)*.18s)}@keyframes rise{to{transform:none}}
@@ -188,7 +193,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .tm .kh{display:none;margin-top:8px;gap:5px;flex-wrap:wrap}.tm .tr.open .kh{display:flex}
 .tm .kh span{display:grid;justify-items:center;gap:2px;min-width:44px;font-size:10px;color:var(--dim);background:#0003;border-radius:8px;padding:5px 4px}
 .tm .kh span .gr{width:30px;height:30px;font-size:15px;border-radius:7px}.tm .kh span em{font-style:normal;color:var(--ink);font-weight:600}
-.revir .roster.rv{max-height:34%}.revir .cwrap{margin-bottom:8px}
+.revir .cwrap{margin-bottom:8px;flex:1;min-height:0;display:flex;align-items:flex-start;justify-content:center}.revir .court{aspect-ratio:auto;width:auto;max-width:100%;height:auto;max-height:100%}
 .idle{font-size:13px;color:var(--dim);margin-top:4px}
 </style>
 
@@ -305,6 +310,17 @@ const lineTxt=l=>`${l.pts} PTS · ${l.reb} REB · ${l.ast} AST · ${l.tpm} 3PM �
 const statChips=l=>[['PTS',l.pts],['REB',l.reb],['AST',l.ast],['3PM',l.tpm],['ST',l.st],['BLK',l.blk],['TO',l.to],['FG',`${l.fgm}/${l.fga}`],['FT',`${l.ftm}/${l.fta}`]].map(([k,v])=>`<span>${esc(v)}<em>${k}</em></span>`).join('');
 const gcls=g=>'g'+String(g||'C')[0];
 const fmtCat=(k,v)=>/%/.test(k)?Number(v).toFixed(3).replace(/^0/,''):esc(v);
+const CATK=['FG%','FT%','3PTM','PTS','REB','AST','ST','BLK','TO'],PKEY='gr-punt:'+((window.GR&&GR.name)||'Adana Heat');
+let PUNT=new Set();try{PUNT=new Set(JSON.parse(localStorage.getItem(PKEY)||'[]').filter(k=>CATK.includes(k)))}catch(e){}
+const fsP=l=>{const t={PTS:l.pts/10,REB:l.reb/5,AST:l.ast/4,'3PTM':l.tpm/1.5,ST:l.st,BLK:l.blk,TO:-l.to/1.5,'FG%':(l.fgm-.47*l.fga)/2,'FT%':(l.ftm-.78*l.fta)/2};let v=0;for(const k in t)if(!PUNT.has(k))v+=t[k];return PUNT.size?v*9/(9-PUNT.size):v};
+const gradeOf=v=>v>=10?'A+':v>=7?'A':v>=4?'B':v>=2?'C':v>=0?'D':'F';
+function applyPunt(){const on=PUNT.size>0;[...(D.players||[]),D.rival].forEach(p=>{if(!p||!p.line)return;if(p.g0==null)p.g0=p.grade;p.grade=on?gradeOf(fsP(p.line)):p.g0});
+  if(D.free0===undefined){D.free0=D.free||[];D.freeSay0=D.freeSay||'';const t=D.tonight||{};t.stream0=t.stream||[]}
+  const pool=D.freePool,t=D.tonight||{};
+  if(on&&pool){const r=pool.map(x=>({x,v:fsP(x.line)})).sort((a,b)=>b.v-a.v);
+    D.free=r.filter(q=>q.v>=5).slice(0,3).map(q=>Object.assign({grade:gradeOf(q.v)},q.x));D.freeSay='Punt ayarına göre sıralandı: '+CATK.filter(k=>PUNT.has(k)).join(', ')+' sayılmadı.';
+    if(t.empty>0)t.stream=r.filter(q=>q.x.tonight&&q.v>=3).slice(0,3).map(q=>({name:q.x.name,nba:q.x.nba,num:q.x.num,own:q.x.own,grade:gradeOf(q.v),vs:q.x.tonight,time:q.x.time||'',pts:q.x.line.pts,reb:q.x.line.reb,ast:q.x.line.ast}));
+  }else{D.free=D.free0;D.freeSay=D.freeSay0;t.stream=t.stream0}}
 const fs=l=>l.pts/10+l.reb/5+l.ast/4+l.tpm/1.5+l.st+l.blk-l.to/1.5+(l.fgm-.47*l.fga)/2+(l.ftm-.78*l.fta)/2;
 
 /* NBA takım renkleri: forma, numara */
@@ -569,34 +585,31 @@ function Parade(svg,list,card){const SEG=450+1300+1000;let ci=-1,sc=null;
 
 /* revir sahnesi: yatanlar yatakta, şüpheliler koltukta */
 function Revir(svg,list){
-  const O=list.filter(p=>p.kind!=='Q'),Qs=list.filter(p=>p.kind==='Q');
+  const items=[...list.filter(p=>p.kind!=='Q'),...list.filter(p=>p.kind==='Q')],n=items.length,cols=n<=2?n:n<=6?2:3,rows=Math.ceil(n/cols),Z=Math.min(1.7,360/cols/100),RH=112*Z,TOP=78,H=TOP+rows*RH+8;
+  svg.setAttribute('viewBox',`0 0 360 ${H}`);
   svg.innerHTML=`<defs><linearGradient id="rw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3a4a"/><stop offset="1" stop-color="#1b2733"/></linearGradient></defs>
-  <rect width="360" height="230" fill="url(#rw)"/><rect y="150" width="360" height="80" fill="#3b4a58"/><path d="M0 150 H360" stroke="#55677a" stroke-width="2"/>
-  <rect x="24" y="22" width="60" height="44" rx="3" fill="#0e1a26" stroke="#7d8da0" stroke-width="2"/><path d="M54 22 V66 M24 44 H84" stroke="#7d8da0" stroke-width="2"/><circle cx="40" cy="36" r="5" fill="#f6e7a1" opacity=".9"/>
-  <g transform="translate(300 30)"><rect x="-22" y="-12" width="44" height="24" rx="3" fill="#2fbf71"/><path d="M-3 -7 H3 V-3 H7 V3 H3 V7 H-3 V3 H-7 V-3 H-3 Z" fill="#fff"/></g>
-  <rect x="150" y="20" width="70" height="40" fill="#1b2733" stroke="#55677a"/><path class="ecg" d="M152 42 h10 l5 -12 l6 24 l6 -18 l4 6 h35" fill="none" stroke="#2fbf71" stroke-width="2"/>
+  <rect width="360" height="${H}" fill="#3b4a58"/><rect width="360" height="${TOP}" fill="url(#rw)"/><path d="M0 ${TOP} H360" stroke="#55677a" stroke-width="2"/>
+  <rect x="24" y="14" width="56" height="40" rx="3" fill="#0e1a26" stroke="#7d8da0" stroke-width="2"/><path d="M52 14 V54 M24 34 H80" stroke="#7d8da0" stroke-width="2"/><circle cx="38" cy="26" r="5" fill="#f6e7a1" opacity=".9"/>
+  <g transform="translate(306 30)"><rect x="-22" y="-12" width="44" height="24" rx="3" fill="#2fbf71"/><path d="M-3 -7 H3 V-3 H7 V3 H3 V7 H-3 V3 H-7 V-3 H-3 Z" fill="#fff"/></g>
+  <rect x="146" y="12" width="70" height="40" fill="#1b2733" stroke="#55677a"/><path class="ecg" d="M148 34 h10 l5 -12 l6 24 l6 -18 l4 6 h35" fill="none" stroke="#2fbf71" stroke-width="2"/>
   <ellipse class="shB" rx="0" ry="0" opacity="0"/><circle class="ball" r="0" opacity="0"/>`;
-  const figs=[];
-  const bedW=Math.min(104,320/Math.max(1,O.length)),s=Math.min(.62,bedW/150);
-  O.forEach((p,i)=>{const bx=20+i*bedW+bedW/2,by=FL-6;
-    const bed=document.createElementNS(NS,'g');bed.innerHTML=`<rect x="${-bedW/2+2}" y="-22" width="${bedW-4}" height="12" rx="3" fill="#dfe6ee"/><rect x="${-bedW/2+2}" y="-10" width="${bedW-4}" height="9" rx="2" fill="#7b8794"/><rect x="${-bedW/2+5}" y="-1" width="5" height="10" fill="#5c6977"/><rect x="${bedW/2-10}" y="-1" width="5" height="10" fill="#5c6977"/><rect x="${bedW/2-30}" y="-34" width="26" height="14" rx="5" fill="#fff"/>
-      <line x1="${-bedW/2+10}" y1="-24" x2="${-bedW/2+10}" y2="-92" stroke="#9aa9b8" stroke-width="2"/><rect x="${-bedW/2+4}" y="-92" width="12" height="18" rx="3" fill="#cfe9ff" stroke="#9aa9b8"/><path d="M${-bedW/2+10} -74 q6 20 10 46" stroke="#cfe9ff" stroke-width="1.5" fill="none"/>
-      <g class="lbl"><rect x="-26" y="-118" width="52" height="18" rx="4" fill="#0e1a26" stroke="#55677a"/><text y="-105" text-anchor="middle" font-family="Barlow,sans-serif" font-weight="800" font-size="11" fill="#f6f1ea">${p.days!=null?(p.days<=0?'bugün?':p.days+' gün'):'belirsiz'}</text></g>`;
-    bed.setAttribute('transform',`translate(${bx} ${by})`);svg.insertBefore(bed,svg.querySelector('.shB'));
-    const F=Fig(svg,p.nba,p.num,s,false,true,getLook(p.name));const g=svg.querySelector('.ball').previousElementSibling,sh=svg.querySelector('.shB').previousElementSibling;sh.style.display='none';
-    const w=document.createElementNS(NS,'g');g.parentNode.insertBefore(w,g);w.appendChild(g);w.setAttribute('transform',`translate(${bx-bedW/2+10} ${by-31}) rotate(90) translate(0 ${-FL})`);
-    F.set({x:0,c:0,aL:70,aR:70,bd:30});figs.push({F,p,w});
-    const bl=document.createElementNS(NS,'g');bl.innerHTML=`<rect x="${-bedW/2+4}" y="-44" width="${bedW*.62}" height="24" rx="6" fill="#4f8fd6"/><path d="M${-bedW/2+4} -38 h${bedW*.62}" stroke="#3b6fa8" stroke-width="2"/>`;bl.setAttribute('transform',`translate(${bx} ${by})`);svg.appendChild(bl);});
-  const n=Qs.length,k=O.length?.72:Math.min(1,3.2/Math.max(1,n)),cw=Math.min(110,330/Math.max(1,n));
-  Qs.forEach((p,i)=>{const cx=O.length?70+i*Math.min(cw,120):180+(i-(n-1)/2)*cw,cy=O.length?138:FL-4;
-    const ch=document.createElementNS(NS,'g');ch.setAttribute('transform',`translate(${cx} ${cy}) scale(${k})`);ch.innerHTML=`<rect x="-30" y="-88" width="60" height="60" rx="10" fill="#8a3d2a"/>`;svg.insertBefore(ch,svg.querySelector('.shB'));
-    const F=Fig(svg,p.nba,p.num,.82*k,false,true,getLook(p.name));const sh=svg.querySelector('.shB').previousElementSibling;sh.style.display='none';
-    const g=svg.querySelector('.ball').previousElementSibling,w=document.createElementNS(NS,'g');g.parentNode.insertBefore(w,g);w.appendChild(g);w.setAttribute('transform',`translate(${cx} ${cy-FL+2})`);
-    F.set({x:0,c:12,aL:48,aR:48,bd:40});figs.push({F,p,w,q:1});
-    const fr=document.createElementNS(NS,'g');fr.setAttribute('transform',`translate(${cx} ${cy}) scale(${k})`);fr.innerHTML=`<rect x="-36" y="-34" width="72" height="34" rx="8" fill="#a04a33"/><rect x="-40" y="-46" width="12" height="42" rx="5" fill="#b85a40"/><rect x="28" y="-46" width="12" height="42" rx="5" fill="#b85a40"/>
-      <g class="qs"><line x1="0" y1="-134" x2="0" y2="-110" stroke="#9aa9b8" stroke-width="2"/><rect x="-16" y="-110" width="32" height="26" rx="5" fill="#fdb913" stroke="#8a6200" stroke-width="2"/><text y="-89" text-anchor="middle" font-family="Anton,Impact" font-size="22" fill="#2a1d00">Q</text></g>`;svg.appendChild(fr);});
-  let t0=null;return{dur:DUR,update(el){figs.forEach(({F,q},i)=>{F.dt=16;const b=Math.sin(el/600+i);if(q)F.set({x:0,c:12+b*.6,aL:48+b*6,aR:48-b*4,bd:40,ln:b*2});else F.set({x:0,c:b*.5,aL:70+b*3,aR:70-b*3,bd:30})});
-    svg.querySelectorAll('.qs').forEach((e,i)=>e.setAttribute('transform',`rotate(${Math.sin(el/700+i)*6} 0 -134)`));const ecg=svg.querySelector('.ecg');if(ecg){ecg.setAttribute('stroke-dasharray','120');ecg.setAttribute('stroke-dashoffset',120-(el/12)%140)}}};
+  const figs=[],mk=h=>{const g=document.createElementNS(NS,'g');g.innerHTML=h;return g},anchor=()=>svg.querySelector('.shB');
+  const wrapFig=(p,sc,tr)=>{const F=Fig(svg,p.nba,p.num,sc,false,true,getLook(p.name));svg.querySelector('.shB').previousElementSibling.style.display='none';
+    const g=svg.querySelector('.ball').previousElementSibling,w=document.createElementNS(NS,'g');g.parentNode.insertBefore(w,g);w.appendChild(g);w.setAttribute('transform',tr);return F};
+  items.forEach((p,i)=>{const r=Math.floor(i/cols),inRow=Math.min(cols,n-r*cols),cw=360/inRow,cx=cw*(i%cols)+cw/2,by=TOP+(r+1)*RH-24*Z,bw=90,nm=p.name.split(' ').slice(1).join(' ')||p.name;
+    const label=`<text class="rvn" x="0" y="18" text-anchor="middle">${esc(nm.length>13?nm.slice(0,12)+'…':nm)}</text>`;
+    if(p.kind!=='Q'){const b=mk(`<rect x="${-bw/2+2}" y="-22" width="${bw-4}" height="12" rx="3" fill="#dfe6ee"/><rect x="${-bw/2+2}" y="-10" width="${bw-4}" height="9" rx="2" fill="#7b8794"/><rect x="${-bw/2+5}" y="-1" width="5" height="8" fill="#5c6977"/><rect x="${bw/2-10}" y="-1" width="5" height="8" fill="#5c6977"/><rect x="${bw/2-30}" y="-34" width="26" height="14" rx="5" fill="#fff"/>
+        <line x1="${-bw/2+8}" y1="-24" x2="${-bw/2+8}" y2="-84" stroke="#9aa9b8" stroke-width="2"/><rect x="${-bw/2+2}" y="-84" width="12" height="18" rx="3" fill="#cfe9ff" stroke="#9aa9b8"/><path d="M${-bw/2+8} -66 q6 18 12 34" stroke="#cfe9ff" stroke-width="1.5" fill="none"/>${label}`);
+      b.setAttribute('transform',`translate(${cx} ${by}) scale(${Z})`);svg.insertBefore(b,anchor());
+      const F=wrapFig(p,.6,`translate(${cx} ${by}) scale(${Z}) translate(${-bw/2+10} -31) rotate(90) translate(0 ${-FL})`);F.set({x:0,c:0,aL:70,aR:70,bd:30});figs.push({F});
+      const bl=mk(`<rect x="${-bw/2+4}" y="-44" width="${bw*.62}" height="24" rx="6" fill="#4f8fd6"/><path d="M${-bw/2+4} -38 h${bw*.62}" stroke="#3b6fa8" stroke-width="2"/>`);bl.setAttribute('transform',`translate(${cx} ${by}) scale(${Z})`);svg.appendChild(bl);
+    }else{const k=.6,ch=mk(`<rect x="-30" y="-88" width="60" height="60" rx="10" fill="#8a3d2a"/>`);ch.setAttribute('transform',`translate(${cx} ${by}) scale(${Z}) translate(0 6) scale(${k})`);svg.insertBefore(ch,anchor());
+      const F=wrapFig(p,.82*k,`translate(${cx} ${by}) scale(${Z}) translate(0 ${8-FL})`);F.set({x:0,c:12,aL:48,aR:48,bd:40});figs.push({F,q:1});
+      const fr=mk(`<g transform="scale(${k})"><rect x="-36" y="-34" width="72" height="34" rx="8" fill="#a04a33"/><rect x="-40" y="-46" width="12" height="42" rx="5" fill="#b85a40"/><rect x="28" y="-46" width="12" height="42" rx="5" fill="#b85a40"/>
+        <g class="qs"><line x1="0" y1="-150" x2="0" y2="-128" stroke="#9aa9b8" stroke-width="2"/><rect x="-17" y="-128" width="34" height="28" rx="5" fill="#fdb913" stroke="#8a6200" stroke-width="2"/><text y="-106" text-anchor="middle" font-family="Anton,Impact" font-size="23" fill="#2a1d00">Q</text></g></g><g transform="translate(0 -6)">${label}</g>`);
+      fr.setAttribute('transform',`translate(${cx} ${by}) scale(${Z}) translate(0 6)`);svg.appendChild(fr);}});
+  return{dur:DUR,update(el){figs.forEach(({F,q},i)=>{F.dt=16;const b=Math.sin(el/600+i);if(q)F.set({x:0,c:12+b*.6,aL:48+b*6,aR:48-b*4,bd:40,ln:b*2});else F.set({x:0,c:b*.5,aL:70+b*3,aR:70-b*3,bd:30})});
+    svg.querySelectorAll('.qs').forEach((e,i)=>e.setAttribute('transform',`rotate(${Math.sin(el/700+i)*6} 0 -150)`));const ecg=svg.querySelector('.ecg');if(ecg){ecg.setAttribute('stroke-dasharray','120');ecg.setAttribute('stroke-dashoffset',120-(el/12)%140)}}};
 }
 
 /* görünüm kaydı ve düzenleyici */
@@ -666,7 +679,7 @@ function build(){
     <span class="tag in" style="--d:300">${esc(D.week)}. hafta · ${esc(day(D.nightDate))} gecesi</span>
     <h2 class="in" style="--d:450">${esc(D.headline)}</h2>
     <div class="board in" style="--d:650"><div class="t">${esc(D.team)}</div><div class="s"><span class="me" data-flip="${sc.before[0]}>${sc.after[0]}">${sc.before[0]}</span>–<span data-flip="${sc.before[1]}>${sc.after[1]}">${sc.before[1]}</span></div><div class="t">${esc(D.opponent)}</div></div>
-    <p class="in" style="--d:850">${esc(D.intro)}</p>${(()=>{const t=(D.players||[]).slice().sort((a,b)=>fs(b.line)-fs(a.line)).slice(0,3);if(t.length<3)return '';const it=(p,k,o)=>`<div class="pp p${k}" data-go="${esc(p.name)}">${jersey(p.nba,p.num)}<span>${esc(p.name.split(' ').slice(1).join(' ')||p.name)}</span><small>${esc(p.line.pts)} sayı · ${esc(p.grade)}</small><div class="st" style="--o:${o}">${k}</div></div>`;return `<div class="pod in" style="--d:1000">${it(t[1],2,1)}${it(t[0],1,2)}${it(t[2],3,0)}</div>`})()}${D.sample?'<div class="sample">Örnek veri: ilk gerçek rapor ilk sabah çalışmasında gelecek.</div>':''}`});
+    <p class="in" style="--d:850">${esc(D.intro)}</p>${(()=>{const t=(D.players||[]).slice().sort((a,b)=>fsP(b.line)-fsP(a.line)).slice(0,3);if(t.length<3)return '';const it=(p,k,o)=>`<div class="pp p${k}">${jersey(p.nba,p.num)}<span>${esc(p.name.split(' ').slice(1).join(' ')||p.name)}</span><small>${esc(p.line.pts)} sayı · ${esc(p.grade)}</small><div class="st" style="--o:${o}">${k}</div></div>`;return `<div class="pod in" style="--d:1000">${it(t[1],2,1)}${it(t[0],1,2)}${it(t[2],3,0)}</div>`})()}${D.sample?'<div class="sample">Örnek veri: ilk gerçek rapor ilk sabah çalışmasında gelecek.</div>':''}`});
   const pc=D.prevCats,sb=(D.score||{}).before||[0,0],sa=(D.score||{}).after||[0,0];
   if(pc&&pc.length&&!D.weekly&&(sb[0]+sb[1]>0)){const mg=x=>x.k==='TO'?x.opp-x.me:x.me-x.opp,fm=(k,v)=>(v>0?'+':'')+(/%/.test(k)?(v*100).toFixed(1)+' puan':Math.round(v*10)/10);
     const rows=(D.cats||[]).map(x=>{const o=pc.find(q=>q.k===x.k)||x,up=o.lead!=='me'&&x.lead==='me',dn=o.lead==='me'&&x.lead!=='me',d=mg(x)-mg(o);return{x,o,up,dn,d}}).sort((a,b)=>(b.up-a.up)||(b.dn-a.dn));
@@ -703,8 +716,8 @@ function build(){
   const ps=(D.players||[]).slice().sort((a,b)=>fs(b.line)-fs(a.line));
   if(ps.length){c.push({cls:'karne',say:`Gecenin karnesi. ${ps.filter(p=>!p.bench).length} oyuncu sahadaydı.`,html:`
     <span class="tag in">Gecenin karnesi</span>
-    <div class="roster">${ps.map((p,i)=>`<div class="row in${p.bench?' bn':''}" data-go="${esc(p.name)}" style="--d:${150+i*110}">${jersey(p.nba,p.num)}<div><b>${esc(p.name)} <span style="color:var(--dim);font-weight:600;font-size:13px">${esc(p.nba)} ${esc(p.vs)}</span></b>${chips(p.line)}${(p.badges&&p.badges.length)||(p.streaks&&p.streaks.length)?`<div class="bd">${(p.streaks||[]).map(x=>`<span class="sk ${x.kind==='cold'?'cold':''}">${esc(x.text)}</span>`).join('')}${(p.badges||[]).map(b=>`<span>${esc(b)}</span>`).join('')}</div>`:''}</div><div class="gr ${gcls(p.grade)}">${esc(p.grade)}</div></div>`).join('')}
-    ${D.idle&&D.idle.length?`<div class="idle in" style="--d:${200+ps.length*110}">Sahada yoktu: ${D.idle.map(esc).join(', ')}</div>`:''}</div><div class="hint2 in" style="--d:1500">Oyuncuya dokun: tam hikâyesi açılır.</div>`,dur:DUR+ps.length*500});}
+    <div class="roster">${ps.map((p,i)=>`<div class="row in${p.bench?' bn':''}" style="--d:${150+i*110}">${jersey(p.nba,p.num)}<div><b>${esc(p.name)} <span style="color:var(--dim);font-weight:600;font-size:13px">${esc(p.nba)} ${esc(p.vs)}</span></b>${chips(p.line)}${(p.badges&&p.badges.length)||(p.streaks&&p.streaks.length)?`<div class="bd">${(p.streaks||[]).map(x=>`<span class="sk ${x.kind==='cold'?'cold':''}">${esc(x.text)}</span>`).join('')}${(p.badges||[]).map(b=>`<span>${esc(b)}</span>`).join('')}</div>`:''}</div><div class="gr ${gcls(p.grade)}">${esc(p.grade)}</div></div>`).join('')}
+    ${D.idle&&D.idle.length?`<div class="idle in" style="--d:${200+ps.length*110}">Sahada yoktu: ${D.idle.map(esc).join(', ')}</div>`:''}</div>`,dur:DUR+ps.length*500});}
   const roleOf=p=>D.mvp&&D.mvp.name===p.name?'mvp':D.flop&&D.flop.name===p.name?'flop':D.bench&&D.bench.name===p.name?'bench':'';
   const feat=p=>roleOf(p)||/^A/.test(p.grade),others=ps.filter(p=>!feat(p));
   const plCard=p=>{
@@ -728,8 +741,8 @@ function build(){
       <h2 class="name pn in" style="--d:100">${esc(others[0].name)}</h2>
       <div class="sub psub in" style="--d:180"></div>
       <div class="cwrap in" style="--d:250"><svg class="court" viewBox="0 0 360 230"></svg></div>
-      <div class="olist in" style="--d:400">${others.map(p=>`<span data-go="${esc(p.name)}"><i class="gr ${gcls(p.grade)}" style="font-style:normal">${esc(p.grade)}</i>${esc(p.name.split(' ').slice(1).join(' ')||p.name)}</span>`).join('')}</div>
-      <div class="hint2 in" style="--d:600">İsme dokun: tam hikâyesi açılır.</div>`});
+      <div class="olist in" style="--d:400">${others.map(p=>`<span><i class="gr ${gcls(p.grade)}" style="font-style:normal">${esc(p.grade)}</i>${esc(p.name.split(' ').slice(1).join(' ')||p.name)}</span>`).join('')}</div>
+      <div class="hint2 in" style="--d:600">Tam hikâyeler: Takım sekmesi → Karne.</div>`});
   const rv=D.rival;if(rv){const dfp=rv.line?(D.players||[]).filter(p=>!p.bench).sort((a,b)=>(b.line.st+b.line.blk)-(a.line.st+a.line.blk))[0]||(D.players||[])[0]:null;
    c.push({cls:'pl rivalc',player:rv.line?Object.assign({grade:'B',vs:'',streaks:[]},rv):null,role:'rival',defender:dfp,say:rv.say||'',html:`
     <span class="tag hot in">Rakip köşesi</span>
@@ -746,16 +759,16 @@ function build(){
     const t=/%/.test(x.k)?`<b>${((b-a)*100).toFixed(1)}</b> puan geride`:x.k==='TO'?`<b>${a-b+1}</b> top kaybı fazlamız var`:`çevirmek için <b>${b-a+1}</b> ${UN[x.k]||''} lazım`;return sh?' · '+t:t};
   const cs=D.cats||[];if(cs.length){const w=cs.filter(x=>x.lead==='me').length,lo=cs.filter(x=>x.lead==='opp').length;c.push({cls:'catc',say:D.catsSay||'Kategori panosu.',html:`
     <span class="tag in">Kategori panosu</span>
-    <h2 class="in" style="--d:120">${w}–${lo} ${w>lo?'öndeyiz':w<lo?'gerideyiz':'berabere'}</h2>
+    <h2 class="in" style="--d:120">${w}–${lo} ${w>lo?'öndeyiz':w<lo?'gerideyiz':'berabere'}</h2>${PUNT.size?`<div class="sample in" style="--d:160;margin:-6px 0 8px">Punt hariç: ${cs.filter(x=>x.lead==='me'&&!PUNT.has(x.k)).length}–${cs.filter(x=>x.lead==='opp'&&!PUNT.has(x.k)).length} · soluk satırlar punt</div>`:''}
     <div class="legend in" style="--d:200"><span>${esc(D.team)}</span><span>${esc(D.opponent)}</span></div>
-    <div class="cats">${cs.map((x,i)=>{const isTO=x.k==='TO';const a=+x.me,b=+x.opp;let r=a+b?(isTO?b:a)/(a+b):.5;if(/%/.test(x.k))r=.5+(a-b)*4;r=Math.max(.08,Math.min(.92,r));return `<div class="cat in${x.lead==='opp'?' lo':''}${x.flipped?' f':''}" style="--d:${250+i*90}"><span class="k">${esc(x.k)}</span><span class="v">${fmtCat(x.k,x.me)}</span><div class="bar"><i class="a" data-w="${(r*100).toFixed(0)}" style="width:50%"></i><i class="b"></i><i class="mid"></i></div><span class="o">${fmtCat(x.k,x.opp)}</span>${x.flipped?'<span class="fl">Dün gece bize döndü</span>':x.close?'<span class="cl">Pamuk ipliğinde'+need(x,1)+'</span>':x.lead==='opp'?'<span class="nd">'+need(x)+'</span>':''}</div>`}).join('')}</div>`});}
+    <div class="cats">${cs.map((x,i)=>{const isTO=x.k==='TO';const a=+x.me,b=+x.opp;let r=a+b?(isTO?b:a)/(a+b):.5;if(/%/.test(x.k))r=.5+(a-b)*4;r=Math.max(.08,Math.min(.92,r));return `<div class="cat in${x.lead==='opp'?' lo':''}${x.flipped?' f':''}${PUNT.has(x.k)?' pu':''}" style="--d:${250+i*90}"><span class="k">${esc(x.k)}</span><span class="v">${fmtCat(x.k,x.me)}</span><div class="bar"><i class="a" data-w="${(r*100).toFixed(0)}" style="width:50%"></i><i class="b"></i><i class="mid"></i></div><span class="o">${fmtCat(x.k,x.opp)}</span>${x.flipped?'<span class="fl">Dün gece bize döndü</span>':x.close?'<span class="cl">Pamuk ipliğinde'+need(x,1)+'</span>':x.lead==='opp'?'<span class="nd">'+need(x)+'</span>':''}</div>`}).join('')}</div>`});}
   const inj=D.injured||[];if(inj.length){const O=inj.filter(p=>p.kind!=='Q'),Qs=inj.filter(p=>p.kind==='Q');
-    c.push({cls:'revir',revir:inj,say:(D.injSay||`Revirde ${inj.length} oyuncumuz var.`)+' '+inj.map(p=>p.name.split(' ').pop()+(p.kind==='Q'?' şüpheli':p.days!=null?` ${p.days} gün sonra dönüyor`:' sakat')).join(', ')+'.',html:`
+    c.push({cls:'revir',revir:inj,say:(D.injSay||`Revirde ${inj.length} oyuncumuz var.`),html:`
     <span class="tag ice in">🏥 Revir</span>
     <h2 class="in" style="--d:100">${O.length?`${O.length} yatan`:''}${O.length&&Qs.length?' · ':''}${Qs.length?`${Qs.length} şüpheli`:''}</h2>
-    <p class="in" style="--d:180;margin-bottom:8px">${esc(D.injSay||'')}</p>
+    <p class="in" style="--d:180;margin-bottom:10px">${esc(D.injSay||'')}</p>
     <div class="cwrap in" style="--d:240"><svg class="court" viewBox="0 0 360 230"></svg></div>
-    <div class="roster rv">${inj.map((p,i)=>`<div class="row in" style="--d:${420+i*120}">${jersey(p.nba,p.num)}<div><b>${esc(p.name)} <span style="color:var(--dim);font-weight:600;font-size:13px">${esc(p.nba)}${p.body?' · '+esc(p.body):''}</span></b><div class="l">${esc(p.note||'')}</div></div><div class="gr ${p.kind==='Q'?'gB':'gD'}" style="font-size:${p.kind==='Q'?22:14}px">${p.kind==='Q'?'Q':p.days!=null?esc(p.days)+'g':'?'}</div></div>`).join('')}</div>`,dur:DUR+inj.length*1800});}
+    <div class="sample in" style="--d:600">Yatakta: bu gece yok · Koltukta: şüpheli (Q)</div>`,dur:DUR+inj.length*600});}
   const tn=D.tonight;if(tn){c.push({cls:'tonc',say:tn.say||'',html:`
     <span class="tag in">Bu gece</span>
     <h2 class="in" style="--d:120">${esc((tn.games||[]).length)} oyuncu sahada</h2>
@@ -838,7 +851,7 @@ addEventListener('keydown',e=>{if(sheetI>=0)return;if(e.key==='ArrowRight')step(
 document.addEventListener('visibilitychange',()=>{if(document.hidden)try{speechSynthesis.cancel()}catch(e){}});
 
 let plP=null;const loadPL=()=>plP||(plP=fetch((window.GR&&GR.root||'')+'players.json').then(r=>r.ok?r.json():{}).catch(()=>({})).then(j=>{PL=j||{}}));
-function loadReport(u){return Promise.all([fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}),loadPL()]).then(([d])=>{D=d;[...(D.players||[]),...((D.tonight||{}).games||[])].forEach(p=>{const pl=plOf(p.name);if(pl){if(p.num==null&&pl.num!=null)p.num=pl.num;if(!p.pos)p.pos=pl.p}});loadLooks();build();show(0);if(!raf)raf=requestAnimationFrame(tick)})}
+function loadReport(u){return Promise.all([fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}),loadPL()]).then(([d])=>{D=d;[...(D.players||[]),...((D.tonight||{}).games||[])].forEach(p=>{const pl=plOf(p.name);if(pl){if(p.num==null&&pl.num!=null)p.num=pl.num;if(!p.pos)p.pos=pl.p}});loadLooks();applyPunt();build();show(0);if(!raf)raf=requestAnimationFrame(tick)})}
 let AIX=null,calM=null;
 const ymd=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 function renderCal(){const by={};(AIX||[]).forEach(x=>by[x.date]=x);const y=calM.getFullYear(),m=calM.getMonth(),first=new Date(y,m,1),start=(first.getDay()+6)%7,days=new Date(y,m+1,0).getDate(),today=ymd(new Date());
@@ -856,13 +869,17 @@ $('#arc').addEventListener('click',e=>{e.stopPropagation();openArchive()});
 function ligHTML(t,anim){return `<div class="lig">${t.map((x,i)=>`<div class="${anim?'in ':''}${x.me?'me':''}${x.rank===8?' cut':''}" ${anim?`style="--d:${200+i*70}"`:''}><b>${esc(x.rank)}</b><span>${esc(x.name)}</span><em>${esc(x.record)}</em></div>`).join('')}</div>`}
 function openTeam(){sheetI=98;setPaused(true);const sh=$('#sheet'),ro=D.roster||[],me=(D.league||[]).find(x=>x.me),dd=d=>{const x=new Date(d+'T12:00');return x.getDate()+'.'+(x.getMonth()+1)};
   const ord=s=>/^IL/.test(s)?2:s==='BN'?1:0;
-  sh.innerHTML=`<h3>${esc(D.team)}${me?` · ${esc(me.rank)}. sıra · ${esc(me.record)}`:''}</h3><div class="hint">Karne: oyuncunun son gecelerdeki notları. Geçmiş, raporlar biriktikçe dolar.</div>
+  sh.innerHTML=`<h3>${esc(D.team)}${me?` · ${esc(me.rank)}. sıra · ${esc(me.record)}`:''}</h3><div class="pnt"><b>Punt: umursamadığın kategoriler</b><div>${CATK.map(k=>`<button class="pk${PUNT.has(k)?' on':''}" data-k="${k}">${k}</button>`).join('')}</div><small>Seçtiklerin sayılmaz: notlar, damgalar, kürsü ve boşta parlayanlar buna göre hesaplanır. Sadece bu telefonda geçerli.${PUNT.size?' Geçmiş karne notları standart hesapla kalır.':''}</small></div>
+  <div class="hint">Karne: oyuncunun son gecelerdeki notları ve dün geceki hikâyesi.</div>
   <div class="tm">${ro.slice().sort((a,b)=>ord(a.slot)-ord(b.slot)).map((p,i)=>`<div class="tr"><div class="th">${jersey(p.nba,p.num)}<div><b>${esc(p.name)}</b><small>${esc(p.nba)} · ${esc(p.pos)} · ${esc(p.slot)}${p.status?`<u class="${/^(Q|D|GTD)$/.test(p.status)?'q':''}">${esc(p.status)}</u>`:''}</small></div><button class="kb" data-i="${i}" ${p.hist&&p.hist.length?'':'disabled'}>Karne${p.hist&&p.hist.length?' · '+p.hist.length:''}</button></div>
-    <div class="kh">${(p.hist||[]).map(h=>`<span>${esc(dd(h.d))}<div class="gr ${gcls(h.g)}">${esc(h.g)}</div><em>${esc(h.pts)}/${esc(h.reb)}/${esc(h.ast)}</em></span>`).join('')}<span style="background:none;align-content:center">sayı/rib/ast</span></div></div>`).join('')||'<div class="hint">Kadro verisi yarınki raporla gelecek.</div>'}</div>
+    <div class="kh">${(p.hist||[]).map(h=>`<span>${esc(dd(h.d))}<div class="gr ${gcls(h.g)}">${esc(h.g)}</div><em>${esc(h.pts)}/${esc(h.reb)}/${esc(h.ast)}</em></span>`).join('')}<span style="background:none;align-content:center">sayı/rib/ast</span>${(D.players||[]).some(q=>q.name===p.name)?`<button class="kb go" data-n="${esc(p.name)}" style="margin-left:auto;align-self:center">Hikâyeyi izle ▶</button>`:''}</div></div>`).join('')||'<div class="hint">Kadro verisi yarınki raporla gelecek.</div>'}</div>
   ${D.league&&D.league.length?`<h3>Lig sıralaması</h3>${ligHTML(D.league)}`:''}
   <div class="act"><button class="ok" id="tmOk">Kapat</button></div>`;
   sh.classList.add('open');sh.setAttribute('aria-hidden','false');sh.scrollTop=0;$('#tmOk').addEventListener('click',closeSheet);
-  sh.querySelectorAll('.kb').forEach(b=>b.addEventListener('click',()=>b.closest('.tr').classList.toggle('open')));}
+  sh.querySelectorAll('.kb:not(.go)').forEach(b=>b.addEventListener('click',()=>b.closest('.tr').classList.toggle('open')));
+  sh.querySelectorAll('.kb.go').forEach(b=>b.addEventListener('click',()=>{closeSheet();goName(b.dataset.n)}));
+  sh.querySelectorAll('.pk').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.k;if(PUNT.has(k))PUNT.delete(k);else if(PUNT.size<6)PUNT.add(k);try{localStorage.setItem(PKEY,JSON.stringify([...PUNT]))}catch(e){}
+    const i=Math.min(cur,NM-1);applyPunt();build();show(Math.min(i,NM-1));openTeam()}));}
 $('#tkm').addEventListener('click',e=>{e.stopPropagation();if(D)openTeam()});
 if('serviceWorker' in navigator)try{navigator.serviceWorker.register((window.GR&&GR.root||'')+'sw.js').catch(()=>{})}catch(e){}
 if(/[?&]dbg\b/.test(location.search))window.__gr={cards:()=>cards,show,setPaused};

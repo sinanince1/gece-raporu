@@ -112,15 +112,6 @@ async function boxMinutes(teams) {
   }
 }
 
-// ---------- sakatlıklar (ESPN) ----------
-const INJ = {};
-try {
-  const j = await (await fetch('https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries')).json();
-  for (const t of j.injuries || []) for (const i of t.injuries || []) INJ[nk(i.athlete?.displayName)] = { status: i.status, ret: i.details?.returnDate || null, type: i.details?.type || '', detail: i.details?.detail || '', side: i.details?.side || '', comment: i.shortComment || i.longComment || '' };
-  console.log('Sakatlık listesi (ESPN):', Object.keys(INJ).length, 'oyuncu');
-} catch (e) { console.warn('Sakatlık listesi alınamadı:', e.message); }
-const BODY = { Knee: 'diz', Ankle: 'ayak bileği', Hamstring: 'arka adale', Calf: 'baldır', Foot: 'ayak', Toe: 'ayak parmağı', Back: 'sırt', Shoulder: 'omuz', Wrist: 'bilek', Hand: 'el', Finger: 'parmak', Thumb: 'başparmak', Hip: 'kalça', Groin: 'kasık', Quad: 'uyluk', Quadriceps: 'uyluk', Thigh: 'uyluk', Elbow: 'dirsek', Illness: 'hastalık', Concussion: 'sarsıntı', Personal: 'kişisel', Rest: 'dinlenme', Achilles: 'aşil', Neck: 'boyun', Rib: 'kaburga', Ribs: 'kaburga', Head: 'baş', Face: 'yüz', Nose: 'burun', Eye: 'göz', Abdominal: 'karın', Oblique: 'karın', Heel: 'topuk', Shin: 'kaval', Leg: 'bacak', Arm: 'kol', Chest: 'göğüs', Undisclosed: '', Suspension: 'ceza', Adductor: 'kasık', Pectoral: 'göğüs', Lumbar: 'bel', Spine: 'bel' };
-
 // ---------- Yahoo ----------
 async function yahooApi() {
 await login();
@@ -209,10 +200,9 @@ for (const p of mine) {
 const pct = (a, b) => b ? Math.round(100 * a / b) : 0;
 // revir: sakat (O/INJ ya da IL) ve şüpheli (Q/D/GTD) oyuncular
 const injured = (nextRoster.length ? nextRoster : mine).filter(p => OUTSLOT(p.slot) || /^(O|INJ|Q|D|GTD|SUSP)$/.test(p.status)).map(p => {
-  const i = INJ[nk(p.name)] || {}, q = /^(Q|D|GTD)$/.test(p.status) && !OUTSLOT(p.slot);
-  const days = i.ret ? Math.round((new Date(i.ret + 'T12:00:00Z') - new Date(tonight + 'T12:00:00Z')) / 864e5) : null;
-  return { name: p.name, nba: p.nba, num: jersey(p.name), kind: q ? 'Q' : 'O', status: p.status || (OUTSLOT(p.slot) ? 'IL' : ''), body: BODY[i.type] ?? (i.type ? i.type.toLowerCase() : ''), ret: i.ret, days, comment: i.comment ? i.comment.slice(0, 220) : '' };
-}).sort((a, b) => (a.kind > b.kind ? -1 : a.kind < b.kind ? 1 : (b.days ?? 999) - (a.days ?? 999)));
+  const q = /^(Q|D|GTD)$/.test(p.status) && !OUTSLOT(p.slot);
+  return { name: p.name, nba: p.nba, num: jersey(p.name), kind: q ? 'Q' : 'O', status: p.status || (OUTSLOT(p.slot) ? 'IL' : '') };
+}).sort((a, b) => (a.kind < b.kind ? -1 : a.kind > b.kind ? 1 : 0));
 for (const p of players) {
   const l = p.line, b = [];
   if (l.tpm >= 4) b.push(`🔥 ${l.tpm} üçlük`);
@@ -307,6 +297,8 @@ if (weekly) {
   weekly.awards = aw.map(a => ({ ...a, num: jersey(a.name) }));
 }
 // bu gece boş yer varsa: maçı olan boştakilerden (dün geceki performansa göre) en iyi 3
+const fmtFree = p => { const mm = String(p.min || '').match(/^(\d+)(:|$)/), g = gameOf(tonight, p.nba); return { name: p.name, nba: p.nba, pos: p.pos, own: /^W/.test(p.own) ? p.own.replace(/^W\s*\((.*)\)/, 'Waiver · $1') : p.own === 'FA/W' ? 'Boşta' : 'FA', num: jersey(p.name), tonight: vsOf(tonight, p.nba) || null, time: g ? trTime(g.utc) : null, line: { ...p.line, min: mm ? +mm[1] : null } }; };
+const freePool = FREE.filter(p => !myNames.has(nk(p.name)) && (p.line.fga || p.line.reb || p.line.ast)).map(fmtFree);
 const stream = tg.length < slots ? FREE.filter(p => !myNames.has(nk(p.name)) && gameOf(tonight, p.nba)).map(p => ({ p, s: score(p.line) })).filter(x => x.s >= 3).sort((a, b) => b.s - a.s).slice(0, 3)
   .map(({ p, s }) => ({ name: p.name, nba: p.nba, pos: p.pos, num: jersey(p.name), own: /^W/.test(p.own) ? 'Waiver' : 'FA', grade: grade(s), vs: vsOf(tonight, p.nba), time: trTime(gameOf(tonight, p.nba).utc), pts: p.line.pts, reb: p.line.reb, ast: p.line.ast })) : [];
 
@@ -324,18 +316,16 @@ const D = {
       .map(x => ({ d: x.d, g: x.g, pts: x.l.pts, reb: x.l.reb, ast: x.l.ast }));
     return { name: p.name, nba: p.nba, pos: p.pos, num: jersey(p.name), slot: p.slot, status: p.status || '', hist: h }; }),
   league: useGirdi && GIRDI.standings ? GIRDI.standings.map(([no, name, record, rank]) => ({ no, name, record, rank, me: no === T.no || undefined })) : (prev.league || null),
-  cats: C, prevCats: prevCats || null, free, injured: injured.map(({ comment, ...p }) => p), tonight: { games: tg, tip, pick: null, stream, empty: Math.max(0, slots - tg.length) }, weekly, looks: prev.looks || {}
+  cats: C, prevCats: prevCats || null, free, freePool, injured, tonight: { games: tg, tip, pick: null, stream, empty: Math.max(0, slots - tg.length) }, weekly, looks: prev.looks || {}
 };
 
 // aynı gece ve aynı veri ise tekrar yazma (öğle kontrolü)
-const sig = crypto.createHash('sha1').update(JSON.stringify(['v4', D.players, D.cats, D.tonight.games, !!weekly, free, D.injured, D.roster, D.league])).digest('hex');
-D._injComments = Object.fromEntries(injured.map(p => [p.name, p.comment]));
+const sig = crypto.createHash('sha1').update(JSON.stringify(['v5', D.players, D.cats, D.tonight.games, !!weekly, free, D.injured, D.roster, D.league])).digest('hex');
 if (sameNight && prev.sig === sig && prev.yorumKaynak === 'claude') { console.log('Veri değişmemiş; güncelleme yok.'); process.exit(0); }
 D.sig = sig;
 
 if (D.weekly && D.league) D.weekly.table = D.league;
 await yorumla(D, cfg);
-delete D._injComments;
 fs.mkdirSync(P(OUT + 'archive'), { recursive: true });
 writeJ(OUT + 'data.json', D);
 writeJ(`${OUT}archive/${night}.json`, D);
