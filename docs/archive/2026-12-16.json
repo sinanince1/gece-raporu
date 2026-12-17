@@ -1,0 +1,421 @@
+{
+ "sample": false,
+ "nightDate": "2026-12-16",
+ "reportDate": "2026-12-17",
+ "team": "Adana Heat",
+ "week": 8,
+ "opponent": "Batı Can't",
+ "score": {
+  "before": [
+   0,
+   0
+  ],
+  "after": [
+   4,
+   5
+  ]
+ },
+ "players": [
+  {
+   "name": "Ayo Dosunmu",
+   "nba": "MIN",
+   "vs": "vs LAL",
+   "num": null,
+   "pos": "PG,SG",
+   "grade": "A",
+   "line": {
+    "pts": 28,
+    "reb": 10,
+    "ast": 3,
+    "st": 2,
+    "blk": 1,
+    "tpm": 1,
+    "to": 2,
+    "fgm": 12,
+    "fga": 19,
+    "ftm": 3,
+    "fta": 4,
+    "min": 42
+   },
+   "badges": [
+    "🎯 %63 FG"
+   ],
+   "streaks": []
+  },
+  {
+   "name": "Sam Merrill",
+   "nba": "CLE",
+   "vs": "@ORL",
+   "num": "5",
+   "pos": "SG,SF",
+   "grade": "A",
+   "line": {
+    "pts": 12,
+    "reb": 3,
+    "ast": 2,
+    "st": 2,
+    "blk": 1,
+    "tpm": 4,
+    "to": 0,
+    "fgm": 4,
+    "fga": 7,
+    "ftm": 0,
+    "fta": 0,
+    "min": 29
+   },
+   "badges": [
+    "🔥 4 üçlük"
+   ],
+   "streaks": []
+  },
+  {
+   "name": "Brandon Miller",
+   "nba": "CHA",
+   "vs": "vs LAC",
+   "num": "24",
+   "pos": "SF,PF",
+   "grade": "B",
+   "line": {
+    "pts": 23,
+    "reb": 13,
+    "ast": 6,
+    "st": 0,
+    "blk": 1,
+    "tpm": 1,
+    "to": 0,
+    "fgm": 7,
+    "fga": 22,
+    "ftm": 8,
+    "fta": 9,
+    "min": 31
+   },
+   "badges": [
+    "🧱 13 ribaund",
+    "🥶 7/22 FG"
+   ],
+   "streaks": []
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "nba": "NOP",
+   "vs": "vs NYK",
+   "num": 17,
+   "pos": "SG,SF,PF",
+   "grade": "B",
+   "line": {
+    "pts": 15,
+    "reb": 5,
+    "ast": 1,
+    "st": 0,
+    "blk": 1,
+    "tpm": 3,
+    "to": 0,
+    "fgm": 5,
+    "fga": 9,
+    "ftm": 2,
+    "fta": 3,
+    "min": 31
+   },
+   "badges": [],
+   "streaks": []
+  },
+  {
+   "name": "Brice Sensabaugh",
+   "nba": "UTA",
+   "vs": "@CHI",
+   "num": "28",
+   "pos": "SG,SF,PF",
+   "grade": "B",
+   "line": {
+    "pts": 13,
+    "reb": 13,
+    "ast": 0,
+    "st": 0,
+    "blk": 0,
+    "tpm": 1,
+    "to": 0,
+    "fgm": 5,
+    "fga": 13,
+    "ftm": 2,
+    "fta": 2,
+    "min": 24
+   },
+   "badges": [
+    "🧱 13 ribaund"
+   ],
+   "streaks": []
+  },
+  {
+   "name": "Ryan Rollins",
+   "nba": "MIL",
+   "vs": "@HOU",
+   "num": 13,
+   "pos": "PG,SG",
+   "grade": "C",
+   "line": {
+    "pts": 16,
+    "reb": 3,
+    "ast": 5,
+    "st": 1,
+    "blk": 1,
+    "tpm": 1,
+    "to": 5,
+    "fgm": 6,
+    "fga": 10,
+    "ftm": 3,
+    "fta": 3,
+    "min": 22
+   },
+   "badges": [
+    "🗑️ 5 top kaybı"
+   ],
+   "streaks": []
+  },
+  {
+   "name": "Zach Edey",
+   "nba": "MEM",
+   "vs": "vs MIA",
+   "num": 14,
+   "pos": "C",
+   "grade": "C",
+   "line": {
+    "pts": 6,
+    "reb": 6,
+    "ast": 0,
+    "st": 0,
+    "blk": 1,
+    "tpm": 0,
+    "to": 0,
+    "fgm": 2,
+    "fga": 5,
+    "ftm": 2,
+    "fta": 2,
+    "min": 25
+   },
+   "badges": [],
+   "streaks": []
+  },
+  {
+   "name": "Nic Claxton",
+   "nba": "CHI",
+   "vs": "vs UTA",
+   "num": "9",
+   "pos": "C",
+   "grade": "C",
+   "line": {
+    "pts": 6,
+    "reb": 5,
+    "ast": 1,
+    "st": 0,
+    "blk": 1,
+    "tpm": 0,
+    "to": 1,
+    "fgm": 3,
+    "fga": 4,
+    "ftm": 0,
+    "fta": 0,
+    "min": 18
+   },
+   "badges": [],
+   "streaks": []
+  },
+  {
+   "name": "Ziaire Williams",
+   "nba": "LAL",
+   "vs": "@MIN",
+   "num": null,
+   "pos": "SG,SF",
+   "grade": "D",
+   "line": {
+    "pts": 3,
+    "reb": 3,
+    "ast": 0,
+    "st": 0,
+    "blk": 0,
+    "tpm": 1,
+    "to": 0,
+    "fgm": 1,
+    "fga": 1,
+    "ftm": 0,
+    "fta": 0,
+    "min": 12
+   },
+   "badges": [],
+   "streaks": []
+  },
+  {
+   "name": "Tristan da Silva",
+   "nba": "ORL",
+   "vs": "vs CLE",
+   "num": "23",
+   "pos": "SF,PF",
+   "grade": "F",
+   "line": {
+    "pts": 7,
+    "reb": 1,
+    "ast": 0,
+    "st": 0,
+    "blk": 0,
+    "tpm": 1,
+    "to": 1,
+    "fgm": 3,
+    "fga": 11,
+    "ftm": 0,
+    "fta": 0,
+    "min": 25
+   },
+   "badges": [
+    "🥶 3/11 FG"
+   ],
+   "streaks": []
+  }
+ ],
+ "idle": [
+  "Aaron Gordon (oynamadı)",
+  "VJ Edgecombe (maçı yoktu)",
+  "Isaiah Hartenstein (oynamadı)",
+  "De'Aaron Fox (IL)",
+  "Chet Holmgren (IL)",
+  "Anthony Edwards (IL)"
+ ],
+ "mvp": {
+  "name": "Ayo Dosunmu",
+  "nba": "MIN",
+  "line": {
+   "pts": 28,
+   "reb": 10,
+   "ast": 3,
+   "st": 2,
+   "blk": 1,
+   "tpm": 1,
+   "to": 2,
+   "fgm": 12,
+   "fga": 19,
+   "ftm": 3,
+   "fta": 4,
+   "min": 42
+  },
+  "note": "28 sayı, 10 ribaund, 3 asist. Gecenin adamı.",
+  "say": "Gecenin yıldızı Ayo Dosunmu! 28 sayı."
+ },
+ "flop": {
+  "name": "Tristan da Silva",
+  "nba": "ORL",
+  "line": {
+   "pts": 7,
+   "reb": 1,
+   "ast": 0,
+   "st": 0,
+   "blk": 0,
+   "tpm": 1,
+   "to": 1,
+   "fgm": 3,
+   "fga": 11,
+   "ftm": 0,
+   "fta": 0,
+   "min": 25
+  },
+  "note": "3/11 şutla zor bir gece.",
+  "say": "Gecenin hayal kırıklığı Tristan da Silva."
+ },
+ "bench": null,
+ "rival": {
+  "name": "Cooper Flagg",
+  "nba": "DAL",
+  "team": "Batı Can't",
+  "line": {
+   "pts": 35,
+   "reb": 7,
+   "ast": 13,
+   "st": 4,
+   "blk": 1,
+   "tpm": 1,
+   "to": 3,
+   "fgm": 8,
+   "fga": 16,
+   "ftm": 18,
+   "fta": 20,
+   "min": 41
+  },
+  "note": "Rakibin silahı oydu: 35 sayı.",
+  "say": "Rakibin yıldızı Cooper Flagg."
+ },
+ "cats": [
+  {
+   "k": "FG%",
+   "me": 0.471,
+   "opp": 0.451,
+   "lead": "me"
+  },
+  {
+   "k": "FT%",
+   "me": 0.892,
+   "opp": 0.818,
+   "lead": "me"
+  },
+  {
+   "k": "3PTM",
+   "me": 30,
+   "opp": 34,
+   "lead": "opp"
+  },
+  {
+   "k": "PTS",
+   "me": 275,
+   "opp": 290,
+   "lead": "opp"
+  },
+  {
+   "k": "REB",
+   "me": 114,
+   "opp": 80,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 50,
+   "opp": 57,
+   "lead": "opp"
+  },
+  {
+   "k": "ST",
+   "me": 19,
+   "opp": 23,
+   "lead": "opp"
+  },
+  {
+   "k": "BLK",
+   "me": 10,
+   "opp": 14,
+   "lead": "opp"
+  },
+  {
+   "k": "TO",
+   "me": 25,
+   "opp": 32,
+   "lead": "me"
+  }
+ ],
+ "prevCats": null,
+ "tonight": {
+  "games": [
+   {
+    "name": "VJ Edgecombe",
+    "nba": "PHI",
+    "num": 77,
+    "vs": "vs DAL",
+    "time": "03:00"
+   }
+  ],
+  "tip": "Bu gece 1 oyuncunun maçı var, 9 yer boş kalıyor.",
+  "pick": null,
+  "say": "Bu gece 1 oyuncumuz sahada."
+ },
+ "weekly": null,
+ "looks": {},
+ "sig": "281a8be23ec2631bfd2d428ab87ff835ea4eee64",
+ "headline": "Sahada ateş vardı",
+ "intro": "Batı Can't karşısında tabela 4–5. Geriden geliyoruz, daha hafta bitmedi.",
+ "catsSay": "4–5 gerideyiz.",
+ "outro": "Kahveni al, maç bitmedi."
+}
