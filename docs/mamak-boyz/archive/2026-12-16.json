@@ -41,8 +41,8 @@
     "🚫 4 blok"
    ],
    "streaks": [],
-   "note": "Pota altında kendi krallığını kurdu, rakip oyuncular onun gölgesinde kaldı. Bu gece tahtanın padişahı o.",
-   "say": "Queta pota altında kral gibiydi. Tahtayı ona bırakın!"
+   "note": "Queta tahtada da sahada da kendi mahallesindeymiş gibi davrandı, herkese selam verdi.",
+   "say": "Neemias Queta bu gece tam bir yıldızdı, her hareketi dikkat çekiciydi."
   },
   {
    "name": "Fred VanVleet",
@@ -67,8 +67,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Asistleriyle kumandan, üçlükleriyle nişancı gibiydi. Tek derdi bu tempoyu bir sonraki maça da taşımak.",
-   "say": "Fred hem pas makinesi hem nişancı gibiydi. Tempo bozulmasın!"
+   "note": "Fred VanVleet hem şut hem pas tarafında denge kurdu, sanki iki işi tek başına yapıyor.",
+   "say": "Fred VanVleet bu gece hem atış hem pas tarafında iş bitirdi, ekip arkadaşları ona teşekkür borçlu."
   },
   {
    "name": "De'Andre Hunter",
@@ -95,8 +95,8 @@
     "🔥 4 üçlük"
    ],
    "streaks": [],
-   "note": "Üçlük hattında yağmur gibi düştü, ama top kayıpları canını sıktırdı. Ayaklarınızı yere sağlam basın.",
-   "say": "Hunter sıcak elini gösterdi, ama top kayıpları biraz dikkat ister."
+   "note": "De'Andre Hunter üçlüklerle sahayı boyadı, ressam ruhu bu gece tavan yaptı.",
+   "say": "De'Andre Hunter üç sayılıklarla sahayı renklendirdi, iyi bir ressam gibi çalıştı."
   },
   {
    "name": "Josh Giddey",
@@ -121,8 +121,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Tahtanın efendisiydi ama hücumda biraz çekingen kaldı. Bu tatlı sessizlik bir sonraki gecede bozulsun.",
-   "say": "Giddey tahtayı yerden yere vurdu, hücumda biraz daha cesaret lazım."
+   "note": "Josh Giddey tahtayı kendi mahallesi gibi gördü, her ribaund ona selam verdi.",
+   "say": "Josh Giddey tahtada kendi evindeymiş gibiydi, paslar tatlı bir dans gibi akıyordu."
   },
   {
    "name": "Saddiq Bey",
@@ -147,8 +147,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sahaya sanki kahve içmeye gelmiş gibiydi, serinkanlılığı çok değerli. Böyle sakin oyuncu takımın sigortası.",
-   "say": "Saddiq sakin ve dengeli bir gece geçirdi. Serin kafa, güzel oyun."
+   "note": "Saddiq Bey sakin bir kahve gibiydi, az konuştu ama her şutu yerine oturdu.",
+   "say": "Saddiq Bey sessiz ama etkiliydi, her şutunda rahat bir gülümseme vardı."
   },
   {
    "name": "Jalen Brunson",
@@ -175,8 +175,8 @@
     "🧠 12 asist"
    ],
    "streaks": [],
-   "note": "Oyun kuruculuğunu sanat seviyesine çıkardı, bir double-double daha ekledi. Top kayıplarına bakalım, ama bu yaratıcılığa kim kızabilir?",
-   "say": "Brunson oyunu kurdu, sahanın beyni o! Top kayıplarına biraz dikkat."
+   "note": "Jalen Brunson pası kuyumcu titizliğiyle dağıttı, sadece topu bir türlü bırakmadı.",
+   "say": "Jalen Brunson pas dağıtmakta usta bir kuyumcu gibiydi, ama top kayıpları biraz gözümüzü aldı."
   },
   {
    "name": "Derik Queen",
@@ -201,8 +201,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Blokla kapıyı kapattı, pota altına gelen rakipler çekindi. Şutlarda biraz sabır lazım, enerjisi tavan.",
-   "say": "Derik blokla kapıyı kapattı. Şutlarda biraz sabır!"
+   "note": "Derik Queen blokla sahanın kapısını kapattı, misafirlere de kilidin nerede olduğunu gösterdi.",
+   "say": "Derik Queen bu gece kapıyı kilitlemekte iyiydi, fazla hızlı değildi ama sağlamdı."
   },
   {
    "name": "Yves Missi",
@@ -227,8 +227,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Serbest atışta hiç sorun yaşamadı ama sahada gölgede kaldı. Belki bir sonraki gece ateşi yakar.",
-   "say": "Yves serbest atışta kusursuzdu, ama sahada biraz gölgede kaldı. Umutluyum!"
+   "note": "Yves Missi bu gece biraz sis gibiydi, göründü ama fazla yer kaplamadı.",
+   "say": "Yves Missi bu gece gaz pedalına hafif bastı, motor biraz mırıldandı."
   }
  ],
  "idle": [
@@ -258,8 +258,8 @@
    "fta": 8,
    "min": 28
   },
-  "note": "Bu gece parkeyi kendi evi gibi kullandı, rakip savunması onun önünde yalpaladı. Adı artık Mamak Boyz'un çınarı.",
-  "say": "Queta bu gece tam bir şovdu! Alkışlar bu adama!"
+  "note": "Queta bu gece sahayı kendi evi gibi yönetti, rakip pivotlar bile adresini sormaya başladı.",
+  "say": "Neemias Queta bu gece bambaşka bir dünyadaydı, sahada tek başına bir fabrika gibi çalıştı. Çift dabl yapınca da herkes ayağa kalktı."
  },
  "flop": {
   "name": "Yves Missi",
@@ -278,8 +278,8 @@
    "fta": 2,
    "min": 20
   },
-  "note": "Serbest atışta kusursuzdu ama sahada hayal ettiğiniz kadar parlayamadı. Belki bir sonraki gece ateşi yakar.",
-  "say": "Yves serbest atışta kusursuzdu, ama sahada biraz gölgede kaldı. Umutluyum!"
+  "note": "Yves Missi bu gece biraz sis gibiydi, göründü ama fazla yer kaplamadı.",
+  "say": "Yves Missi bu gece gaz pedalına hafif bastı, motor biraz mırıldandı. Kalbi yerinde, bir sonraki maçta toparlar."
  },
  "bench": null,
  "rival": {
@@ -304,8 +304,8 @@
    "fta": 8,
    "min": 39
   },
-  "note": "Rakibin yıldızı bu gece sokak basketbolu ustası gibiydi. Ona hakkını teslim etmek lazım.",
-  "say": "Reaves bu gece rakibin en büyük silahıydı. Hakkını teslim edelim."
+  "note": "Austin Reaves rakibin fişeğini boşaltmış, yanına gidip bir kahve ısmarlamak istedik.",
+  "say": "Austin Reaves rakip cephede gecenin ateşiydi. Sevsek de bizi biraz yaktı, ama gözümüz hâlâ ondaydı."
  },
  "roster": [
   {
@@ -340,7 +340,7 @@
    "pos": "PG,SG",
    "num": null,
    "slot": "G",
-   "status": "O",
+   "status": "Q",
    "hist": []
   },
   {
@@ -513,7 +513,7 @@
    "pos": "SG,SF",
    "num": "17",
    "slot": "IL",
-   "status": "O",
+   "status": "Q",
    "hist": []
   }
  ],
@@ -1012,13 +1012,6 @@
  ],
  "injured": [
   {
-   "name": "Bones Hyland",
-   "nba": "MIN",
-   "num": null,
-   "kind": "O",
-   "status": "O"
-  },
-  {
    "name": "Jalen Johnson",
    "nba": "ATL",
    "num": "1",
@@ -1037,7 +1030,14 @@
    "nba": "DET",
    "num": "17",
    "kind": "O",
-   "status": "O"
+   "status": "Q"
+  },
+  {
+   "name": "Bones Hyland",
+   "nba": "MIN",
+   "num": null,
+   "kind": "Q",
+   "status": "Q"
   }
  ],
  "tonight": {
@@ -1102,20 +1102,20 @@
    }
   ],
   "empty": 6,
-  "say": "Bu gece dört oyuncu sahada, altı yer ise boş kalıyor; boş yerleri akıllıca doldurun."
+  "say": "Bu gece dört oyuncumuz sahada, altı yerimiz boş ama heyecan bol."
  },
  "weekly": null,
  "looks": {},
- "sig": "5a2ca5b5c4c72a8e05ceab43b85d13104656d98c",
- "headline": "Queta Şov, Skor Dar",
- "intro": "Günaydın Mamak Boyz sahibi! Dün gece saha bizim çocuklarındı, Queta tam bir şovdu.",
- "catsSay": "Dört kategoride öndeyiz, ama FG%, 3PTM, PTS, BLK ve TO'da henüz geride kaldık.",
- "outro": "Hafta daha bitmedi, rakip de henüz kıpırdamadı. Kahveni al, gülümseyerek devam edelim.",
+ "sig": "3dfadc838aa0be7d65e88b2705ec74fdc18a3418",
+ "headline": "Queta Sahneyi Aldı",
+ "intro": "Günaydın patron! Dün gece Queta sahneye çıkıp çift dabl yaptı, bizde keyif vardı. Skor 4-5, hafta hâlâ devam ediyor, kimse koltuğunu bırakmasın.",
+ "catsSay": "Kategorilerde dört alanda önde, beş alanda gerideyiz, yani maç henüz yazılmadı.",
+ "outro": "Bugünkü kahveni iyi iç, gerisini sahadan bekleriz.",
  "push": {
   "title": "Mamak Boyz 4-5 Hattusha Monkeys 🏀",
-  "body": "Queta parkede hükmetti, Brunson da oyunu kurdu. Skor dar ama hafta hâlâ sizin elinizde, iyi bir sabah!"
+  "body": "Queta çift dabl yaptı, Mamak Boyz sahada iddialı ama rakip de kapıdan girmeyi biliyor, dikkat et."
  },
- "freeSay": "Boşta Naji Marshall 24 sayıyla, Trey Lyles 21 sayıyla dikkat çekti; sen bu isimlere bir göz at. Ama bunlar tek gecelik patlama olabilir, sen bunu aklından çıkarma.",
- "injSay": "Revirdeki arkadaşlarımız iyileşme yolunda; sabırla dönmelerini bekleyelim, şimdilik kulübeyi sıcak tutalım.",
+ "freeSay": "Sen boşta bakınca Naji Marshall 24 sayıyla göz kırptı, Trey Lyles 21 sayıyla da hızlı bir tur attı. Ama unutma, bu tek gecelik bir patlama da olabilir, kadroya almadan önce bir daha düşün.",
+ "injSay": "Revirdeki arkadaşlarımız kendi koltuklarında dinlenip toparlanıyor, biz de sabırla kapıda bekliyoruz.",
  "yorumKaynak": "claude"
 }
