@@ -1,0 +1,625 @@
+{
+ "sample": false,
+ "nightDate": "2026-12-16",
+ "reportDate": "2026-12-17",
+ "team": "Mamak Destroyers",
+ "week": 8,
+ "opponent": "BURSA Gorillas",
+ "score": {
+  "before": [
+   0,
+   0
+  ],
+  "after": [
+   7,
+   2
+  ]
+ },
+ "players": [
+  {
+   "name": "Cam Spencer",
+   "nba": "MEM",
+   "vs": "vs MIA",
+   "num": "24",
+   "pos": "PG,SG",
+   "grade": "A",
+   "line": {
+    "pts": 20,
+    "reb": 4,
+    "ast": 11,
+    "st": 3,
+    "blk": 0,
+    "tpm": 3,
+    "to": 2,
+    "fgm": 5,
+    "fga": 15,
+    "ftm": 7,
+    "fta": 8,
+    "min": 32
+   },
+   "badges": [
+    "🧠 11 asist",
+    "🧤 3 top çalma"
+   ],
+   "streaks": [],
+   "note": "20 sayı, 11 asist ve 4 ribaundla double-double yaptı.",
+   "say": "Cam Spencer yirmi sayı ve on bir asistle geceyi taşıdı."
+  },
+  {
+   "name": "Bam Adebayo",
+   "nba": "MIA",
+   "vs": "@MEM",
+   "num": "13",
+   "pos": "PF,C",
+   "grade": "A",
+   "line": {
+    "pts": 30,
+    "reb": 5,
+    "ast": 1,
+    "st": 2,
+    "blk": 0,
+    "tpm": 2,
+    "to": 2,
+    "fgm": 10,
+    "fga": 19,
+    "ftm": 8,
+    "fta": 8,
+    "min": 38
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "30 sayı attı, 8/8 serbest atışla sahada sakindi.",
+   "say": "Bam Adebayo otuz sayı attı, serbest atışlarında hata yapmadı."
+  },
+  {
+   "name": "Jaden McDaniels",
+   "nba": "MIN",
+   "vs": "vs LAL",
+   "num": "3",
+   "pos": "SF",
+   "grade": "B",
+   "line": {
+    "pts": 15,
+    "reb": 5,
+    "ast": 4,
+    "st": 1,
+    "blk": 2,
+    "tpm": 1,
+    "to": 2,
+    "fgm": 7,
+    "fga": 14,
+    "ftm": 0,
+    "fta": 0,
+    "min": 39
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "15 sayı, 5 ribaund ve 4 asist kaydetti, 2 blok da attı.",
+   "say": "Jaden McDaniels on beş sayı attı ve iki blok yaptı."
+  },
+  {
+   "name": "Karl-Anthony Towns",
+   "nba": "NYK",
+   "vs": "@NOP",
+   "num": "32",
+   "pos": "PF,C",
+   "grade": "B",
+   "line": {
+    "pts": 16,
+    "reb": 11,
+    "ast": 4,
+    "st": 0,
+    "blk": 1,
+    "tpm": 1,
+    "to": 2,
+    "fgm": 5,
+    "fga": 9,
+    "ftm": 5,
+    "fta": 6,
+    "min": 36
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "16 sayı ve 11 ribaundla double-double yaptı.",
+   "say": "Karl-Anthony Towns on altı sayı ve on bir ribaundla double-double yaptı."
+  },
+  {
+   "name": "Jalen Slawson",
+   "nba": "IND",
+   "vs": "vs GSW",
+   "num": null,
+   "pos": "SF,PF",
+   "grade": "B",
+   "line": {
+    "pts": 5,
+    "reb": 7,
+    "ast": 4,
+    "st": 2,
+    "blk": 1,
+    "tpm": 1,
+    "to": 2,
+    "fgm": 2,
+    "fga": 3,
+    "ftm": 0,
+    "fta": 0,
+    "min": 21
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "5 sayı, 7 ribaund ve 4 asist yaptı, bu gece vs POR maçı var.",
+   "say": "Jalen Slawson beş sayı, yedi ribaund aldı. Bu gece sahada olacak."
+  },
+  {
+   "name": "Tari Eason",
+   "nba": "HOU",
+   "vs": "vs MIL",
+   "num": "17",
+   "pos": "SG,SF,PF",
+   "grade": "B",
+   "bench": true,
+   "line": {
+    "pts": 15,
+    "reb": 5,
+    "ast": 3,
+    "st": 1,
+    "blk": 0,
+    "tpm": 1,
+    "to": 1,
+    "fgm": 6,
+    "fga": 7,
+    "ftm": 2,
+    "fta": 3,
+    "min": 20
+   },
+   "badges": [
+    "🪑 yedekteydi"
+   ],
+   "streaks": [],
+   "note": "Yedekteydi ama 15 sayı ve 5 ribaundla dikkat çekti.",
+   "say": "Tari Eason yedekten on beş sayı attı."
+  },
+  {
+   "name": "Zaccharie Risacher",
+   "nba": "DAL",
+   "vs": "@BKN",
+   "num": "10",
+   "pos": "SF,PF",
+   "grade": "B",
+   "line": {
+    "pts": 13,
+    "reb": 3,
+    "ast": 1,
+    "st": 1,
+    "blk": 0,
+    "tpm": 1,
+    "to": 0,
+    "fgm": 5,
+    "fga": 6,
+    "ftm": 2,
+    "fta": 3,
+    "min": 26
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "13 sayı attı, bu gece @PHI maçı var.",
+   "say": "Zaccharie Risacher on üç sayı attı. Bu gece sahaya çıkıyor."
+  },
+  {
+   "name": "Khaman Maluach",
+   "nba": "PHX",
+   "vs": "@DET",
+   "num": "15",
+   "pos": "C",
+   "grade": "B",
+   "line": {
+    "pts": 15,
+    "reb": 7,
+    "ast": 0,
+    "st": 0,
+    "blk": 0,
+    "tpm": 0,
+    "to": 0,
+    "fgm": 6,
+    "fga": 6,
+    "ftm": 3,
+    "fta": 4,
+    "min": 21
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "15 sayı ve 7 ribaund yaptı, şutlarının tamamı isabetli oldu.",
+   "say": "Khaman Maluach on beş sayı attı, altı şutunun hepsi isabetli oldu."
+  },
+  {
+   "name": "Jared McCain",
+   "nba": "OKC",
+   "vs": "vs SAC",
+   "num": null,
+   "pos": "PG,SG",
+   "grade": "B",
+   "bench": true,
+   "line": {
+    "pts": 16,
+    "reb": 1,
+    "ast": 1,
+    "st": 1,
+    "blk": 0,
+    "tpm": 2,
+    "to": 2,
+    "fgm": 6,
+    "fga": 9,
+    "ftm": 2,
+    "fta": 2,
+    "min": 29
+   },
+   "badges": [
+    "🪑 yedekteydi"
+   ],
+   "streaks": [],
+   "note": "16 sayı attı, yedekteydi ama 6/9 şutla etkili oldu.",
+   "say": "Jared McCain on altı sayı attı, yedekte olmasına rağmen etkiliydi."
+  },
+  {
+   "name": "Bilal Coulibaly",
+   "nba": "WAS",
+   "vs": "@BOS",
+   "num": "0",
+   "pos": "SG,SF",
+   "grade": "C",
+   "line": {
+    "pts": 6,
+    "reb": 3,
+    "ast": 1,
+    "st": 3,
+    "blk": 0,
+    "tpm": 0,
+    "to": 1,
+    "fgm": 3,
+    "fga": 7,
+    "ftm": 0,
+    "fta": 0,
+    "min": 24
+   },
+   "badges": [
+    "🧤 3 top çalma"
+   ],
+   "streaks": [],
+   "note": "6 sayı ve 3 top çalma ile savunmada katkı verdi.",
+   "say": "Bilal Coulibaly altı sayı attı ve üç top çaldı."
+  },
+  {
+   "name": "Amen Thompson",
+   "nba": "HOU",
+   "vs": "vs MIL",
+   "num": "1",
+   "pos": "PG,SG,SF",
+   "grade": "C",
+   "line": {
+    "pts": 10,
+    "reb": 4,
+    "ast": 5,
+    "st": 1,
+    "blk": 0,
+    "tpm": 1,
+    "to": 1,
+    "fgm": 4,
+    "fga": 7,
+    "ftm": 1,
+    "fta": 4,
+    "min": 21
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "10 sayı, 4 ribaund ve 5 asist yaptı.",
+   "say": "Amen Thompson on sayı attı ve beş asist yaptı."
+  },
+  {
+   "name": "Ivica Zubac",
+   "nba": "IND",
+   "vs": "vs GSW",
+   "num": "40",
+   "pos": "C",
+   "grade": "D",
+   "bench": true,
+   "line": {
+    "pts": 7,
+    "reb": 8,
+    "ast": 2,
+    "st": 1,
+    "blk": 0,
+    "tpm": 0,
+    "to": 3,
+    "fgm": 3,
+    "fga": 5,
+    "ftm": 1,
+    "fta": 2,
+    "min": 24
+   },
+   "badges": [
+    "🪑 yedekteydi"
+   ],
+   "streaks": [],
+   "note": "7 sayı ve 8 ribaund yaptı, bu gece vs POR maçı var.",
+   "say": "Ivica Zubac yedi sayı ve sekiz ribaund aldı. Bu gece sahaya çıkıyor."
+  },
+  {
+   "name": "Trae Young",
+   "nba": "WAS",
+   "vs": "@BOS",
+   "num": "11",
+   "pos": "PG",
+   "grade": "D",
+   "line": {
+    "pts": 17,
+    "reb": 2,
+    "ast": 12,
+    "st": 1,
+    "blk": 0,
+    "tpm": 0,
+    "to": 6,
+    "fgm": 5,
+    "fga": 12,
+    "ftm": 7,
+    "fta": 9,
+    "min": 36
+   },
+   "badges": [
+    "🧠 12 asist",
+    "🗑️ 6 top kaybı"
+   ],
+   "streaks": [],
+   "note": "17 sayı ve 12 asistle double-double yaptı ama 6 top kaybı verdi.",
+   "say": "Trae Young on yedi sayı ve on iki asist yaptı, altı top kaybı da var."
+  }
+ ],
+ "idle": [
+  "CJ McCollum (IL)"
+ ],
+ "mvp": {
+  "name": "Cam Spencer",
+  "nba": "MEM",
+  "line": {
+   "pts": 20,
+   "reb": 4,
+   "ast": 11,
+   "st": 3,
+   "blk": 0,
+   "tpm": 3,
+   "to": 2,
+   "fgm": 5,
+   "fga": 15,
+   "ftm": 7,
+   "fta": 8,
+   "min": 32
+  },
+  "note": "Cam Spencer 20 sayı ve 11 asistle double-double yaptı. Dün gece takımın gerçek lideriydi.",
+  "say": "Cam Spencer dün gece yirmi sayı ve on bir asistle double-double yaptı. Harika bir geceydi."
+ },
+ "flop": {
+  "name": "Trae Young",
+  "nba": "WAS",
+  "line": {
+   "pts": 17,
+   "reb": 2,
+   "ast": 12,
+   "st": 1,
+   "blk": 0,
+   "tpm": 0,
+   "to": 6,
+   "fgm": 5,
+   "fga": 12,
+   "ftm": 7,
+   "fta": 9,
+   "min": 36
+  },
+  "note": "Trae Young 17 sayı ve 12 asist yaptı ama 6 top kaybı verdi, şutları 5/12 kaldı.",
+  "say": "Trae Young on yedi sayı ve on iki asist yaptı. Ama altı top kaybı verdi, bu hayal kırıklığıydı."
+ },
+ "bench": {
+  "name": "Tari Eason",
+  "nba": "HOU",
+  "line": {
+   "pts": 15,
+   "reb": 5,
+   "ast": 3,
+   "st": 1,
+   "blk": 0,
+   "tpm": 1,
+   "to": 1,
+   "fgm": 6,
+   "fga": 7,
+   "ftm": 2,
+   "fta": 3,
+   "min": 20
+  },
+  "note": "Tari Eason yedekteydi ama 15 sayı, 5 ribaund ve 3 asistle kendini hatırlattı.",
+  "say": "Tari Eason yedekten çıkıp on beş sayı attı. Kulübede bırakmak pişmanlık oldu."
+ },
+ "rival": {
+  "name": "Brandin Podziemski",
+  "nba": "GSW",
+  "team": "BURSA Gorillas",
+  "line": {
+   "pts": 26,
+   "reb": 4,
+   "ast": 4,
+   "st": 3,
+   "blk": 0,
+   "tpm": 2,
+   "to": 3,
+   "fgm": 7,
+   "fga": 11,
+   "ftm": 10,
+   "fta": 11,
+   "min": 31
+  },
+  "note": "BURSA Gorillas'ın yıldızı Brandin Podziemski 26 sayı, 4 ribaund ve 4 asist attı.",
+  "say": "BURSA Gorillas'ta Brandin Podziemski yirmi altı sayı attı. Yine de yedi kategoride öndeyiz."
+ },
+ "cats": [
+  {
+   "k": "FG%",
+   "me": 0.558,
+   "opp": 0.44,
+   "lead": "me"
+  },
+  {
+   "k": "FT%",
+   "me": 0.826,
+   "opp": 0.755,
+   "lead": "me"
+  },
+  {
+   "k": "3PTM",
+   "me": 23,
+   "opp": 24,
+   "lead": "opp",
+   "close": true
+  },
+  {
+   "k": "PTS",
+   "me": 300,
+   "opp": 215,
+   "lead": "me"
+  },
+  {
+   "k": "REB",
+   "me": 118,
+   "opp": 82,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 75,
+   "opp": 45,
+   "lead": "me"
+  },
+  {
+   "k": "ST",
+   "me": 17,
+   "opp": 16,
+   "lead": "me"
+  },
+  {
+   "k": "BLK",
+   "me": 7,
+   "opp": 5,
+   "lead": "me"
+  },
+  {
+   "k": "TO",
+   "me": 38,
+   "opp": 32,
+   "lead": "opp"
+  }
+ ],
+ "prevCats": null,
+ "free": [
+  {
+   "name": "Trey Lyles",
+   "nba": "MIN",
+   "pos": "PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "41",
+   "tonight": null,
+   "line": {
+    "fgm": 7,
+    "fga": 9,
+    "ftm": 3,
+    "fta": 4,
+    "tpm": 4,
+    "pts": 21,
+    "reb": 7,
+    "ast": 2,
+    "st": 1,
+    "blk": 2,
+    "to": 3,
+    "min": 25
+   }
+  },
+  {
+   "name": "Naji Marshall",
+   "nba": "DAL",
+   "pos": "SG,SF,PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "3",
+   "tonight": "@PHI",
+   "line": {
+    "fgm": 7,
+    "fga": 11,
+    "ftm": 7,
+    "fta": 8,
+    "tpm": 3,
+    "pts": 24,
+    "reb": 0,
+    "ast": 1,
+    "st": 3,
+    "blk": 0,
+    "to": 2,
+    "min": 29
+   }
+  },
+  {
+   "name": "Obi Toppin",
+   "nba": "IND",
+   "pos": "SF,PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "1",
+   "tonight": "vs POR",
+   "line": {
+    "fgm": 6,
+    "fga": 7,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 3,
+    "pts": 15,
+    "reb": 4,
+    "ast": 2,
+    "st": 1,
+    "blk": 1,
+    "to": 1,
+    "min": 23
+   }
+  }
+ ],
+ "tonight": {
+  "games": [
+   {
+    "name": "Jalen Slawson",
+    "nba": "IND",
+    "num": null,
+    "vs": "vs POR",
+    "time": "03:00"
+   },
+   {
+    "name": "Ivica Zubac",
+    "nba": "IND",
+    "num": "40",
+    "vs": "vs POR",
+    "time": "03:00"
+   },
+   {
+    "name": "Zaccharie Risacher",
+    "nba": "DAL",
+    "num": "10",
+    "vs": "@PHI",
+    "time": "03:00"
+   }
+  ],
+  "tip": "Bu gece 3 oyuncunun maçı var, 7 yer boş kalıyor.",
+  "pick": null,
+  "say": "Bu gece üç oyuncumuz sahaya çıkıyor, yedi yer boş kalıyor."
+ },
+ "weekly": null,
+ "looks": {},
+ "sig": "2795834da9915668c4b3d3bc847e30d295f45818",
+ "headline": "Mamak Destroyers yedi kategoride önde",
+ "intro": "Günaydın, Mamak Destroyers sahibi! Dün gece Cam Spencer ve Karl-Anthony Towns double-double yaptı, takımın önü açık.",
+ "catsSay": "Yedi kategoride öndeyiz, üç sayısalda ve top kaybında geride kalıyoruz, hafta devam ediyor.",
+ "outro": "Keyfini çıkar, ama hafta bitmeden kutlamayı erteleyelim.",
+ "freeSay": "Sen Naji Marshall'a bir göz at, dün 24 sayı ve 3 üçlük attı. Ama bu tek gecelik bir patlama olabilir, acele etme.",
+ "yorumKaynak": "claude"
+}

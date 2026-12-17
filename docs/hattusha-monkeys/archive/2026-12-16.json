@@ -1,0 +1,580 @@
+{
+ "sample": false,
+ "nightDate": "2026-12-16",
+ "reportDate": "2026-12-17",
+ "team": "Hattusha Monkeys",
+ "week": 8,
+ "opponent": "Mamak Boyz",
+ "score": {
+  "before": [
+   0,
+   0
+  ],
+  "after": [
+   5,
+   4
+  ]
+ },
+ "players": [
+  {
+   "name": "Austin Reaves",
+   "nba": "LAL",
+   "vs": "@MIN",
+   "num": "15",
+   "pos": "PG,SG,SF",
+   "grade": "A",
+   "line": {
+    "pts": 35,
+    "reb": 10,
+    "ast": 4,
+    "st": 0,
+    "blk": 0,
+    "tpm": 5,
+    "to": 2,
+    "fgm": 11,
+    "fga": 22,
+    "ftm": 8,
+    "fta": 8,
+    "min": 39
+   },
+   "badges": [
+    "🔥 5 üçlük"
+   ],
+   "streaks": [],
+   "note": "35 sayı ve 10 ribaundla çift-çift yaptı, 4 asist de ekledi.",
+   "say": "Reaves dün gece otuz beş sayı attı. On ribaund da alarak çift-çifti tamamladı."
+  },
+  {
+   "name": "Matas Buzelis",
+   "nba": "CHI",
+   "vs": "vs UTA",
+   "num": "14",
+   "pos": "SF,PF",
+   "grade": "A",
+   "line": {
+    "pts": 19,
+    "reb": 3,
+    "ast": 4,
+    "st": 0,
+    "blk": 2,
+    "tpm": 3,
+    "to": 1,
+    "fgm": 6,
+    "fga": 12,
+    "ftm": 4,
+    "fta": 4,
+    "min": 28
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "19 sayı, 4 asist ve 3 üçlükle iyi bir gece geçirdi.",
+   "say": "Buzelis on dokuz sayıyla iyi bir gece geçirdi. Üç üçlük de tuttu."
+  },
+  {
+   "name": "Quentin Grimes",
+   "nba": "LAL",
+   "vs": "@MIN",
+   "num": null,
+   "pos": "SG,SF",
+   "grade": "B",
+   "line": {
+    "pts": 14,
+    "reb": 4,
+    "ast": 1,
+    "st": 2,
+    "blk": 0,
+    "tpm": 3,
+    "to": 2,
+    "fgm": 3,
+    "fga": 6,
+    "ftm": 5,
+    "fta": 5,
+    "min": 32
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "14 sayı, 3 üçlük ve 2 top çalma; serbest atışlarda 5 de 5.",
+   "say": "Grimes on dört sayı attı, iki top çaldı. Serbest atışlarda hata yapmadı."
+  },
+  {
+   "name": "Shai Gilgeous-Alexander",
+   "nba": "OKC",
+   "vs": "vs SAC",
+   "num": "2",
+   "pos": "PG",
+   "grade": "B",
+   "bench": true,
+   "line": {
+    "pts": 27,
+    "reb": 5,
+    "ast": 5,
+    "st": 1,
+    "blk": 0,
+    "tpm": 2,
+    "to": 1,
+    "fgm": 6,
+    "fga": 18,
+    "ftm": 13,
+    "fta": 16,
+    "min": 30
+   },
+   "badges": [
+    "🪑 yedekteydi",
+    "🥶 6/18 FG"
+   ],
+   "streaks": [],
+   "note": "Yedekte başladı; 27 sayı, 5 ribaund, 5 asist ve 13 serbest atış isabeti.",
+   "say": "Gilgeous-Alexander yirmi yedi sayıyla yedekten çıktı. Pişmanlık biraz büyüdü."
+  },
+  {
+   "name": "Walker Kessler",
+   "nba": "LAL",
+   "vs": "@MIN",
+   "num": null,
+   "pos": "C",
+   "grade": "B",
+   "line": {
+    "pts": 7,
+    "reb": 12,
+    "ast": 4,
+    "st": 0,
+    "blk": 4,
+    "tpm": 0,
+    "to": 4,
+    "fgm": 3,
+    "fga": 7,
+    "ftm": 1,
+    "fta": 1,
+    "min": 34
+   },
+   "badges": [
+    "🧱 12 ribaund",
+    "🚫 4 blok"
+   ],
+   "streaks": [],
+   "note": "12 ribaund ve 4 blokla dominant oynadı, ama 7 sayıda kaldı ve 4 top kaybetti.",
+   "say": "Kessler on iki ribaund aldı ve dört blok attı. Hücumda biraz daha cesur olmalı."
+  },
+  {
+   "name": "Darius Garland",
+   "nba": "LAC",
+   "vs": "@CHA",
+   "num": "10",
+   "pos": "PG",
+   "grade": "B",
+   "bench": true,
+   "line": {
+    "pts": 10,
+    "reb": 1,
+    "ast": 6,
+    "st": 3,
+    "blk": 0,
+    "tpm": 2,
+    "to": 2,
+    "fgm": 3,
+    "fga": 9,
+    "ftm": 2,
+    "fta": 3,
+    "min": 23
+   },
+   "badges": [
+    "🪑 yedekteydi",
+    "🧤 3 top çalma"
+   ],
+   "streaks": [],
+   "note": "Yedekte kaldı; 10 sayı, 6 asist ve 3 top çalma ile katkı verdi.",
+   "say": "Garland on sayı attı, altı asist dağıttı, üç top da çaldı."
+  },
+  {
+   "name": "Zion Williamson",
+   "nba": "NOP",
+   "vs": "vs NYK",
+   "num": "1",
+   "pos": "PF,C",
+   "grade": "C",
+   "line": {
+    "pts": 28,
+    "reb": 5,
+    "ast": 2,
+    "st": 0,
+    "blk": 1,
+    "tpm": 0,
+    "to": 4,
+    "fgm": 9,
+    "fga": 16,
+    "ftm": 10,
+    "fta": 12,
+    "min": 36
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "28 sayı attı ve serbest atışlarda 10 de 12 yaptı, ama 4 top kaybı var.",
+   "say": "Zion yirmi sekiz sayı attı. Top kayıpları ise biraz fazla kaçtı."
+  },
+  {
+   "name": "Miles Bridges",
+   "nba": "PHX",
+   "vs": "@DET",
+   "num": null,
+   "pos": "PF",
+   "grade": "C",
+   "line": {
+    "pts": 12,
+    "reb": 5,
+    "ast": 3,
+    "st": 0,
+    "blk": 0,
+    "tpm": 3,
+    "to": 1,
+    "fgm": 4,
+    "fga": 10,
+    "ftm": 1,
+    "fta": 2,
+    "min": 25
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "12 sayı, 5 ribaund ve 3 üçlükle dengeli bir gece geçirdi.",
+   "say": "Bridges on iki sayı attı ve beş ribaund aldı. İş çıkardı."
+  },
+  {
+   "name": "Klay Thompson",
+   "nba": "MIA",
+   "vs": "@MEM",
+   "num": null,
+   "pos": "SG,SF",
+   "grade": "C",
+   "line": {
+    "pts": 11,
+    "reb": 2,
+    "ast": 2,
+    "st": 0,
+    "blk": 0,
+    "tpm": 3,
+    "to": 0,
+    "fgm": 4,
+    "fga": 11,
+    "ftm": 0,
+    "fta": 0,
+    "min": 22
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "11 sayı ve 3 üçlük attı; şut isabeti 11 denemede 4 oldu.",
+   "say": "Klay on bir sayı attı, üç üçlük tuttu. Şutları biraz soğuktu."
+  },
+  {
+   "name": "Ace Bailey",
+   "nba": "UTA",
+   "vs": "@CHI",
+   "num": "19",
+   "pos": "SF,PF",
+   "grade": "C",
+   "line": {
+    "pts": 14,
+    "reb": 1,
+    "ast": 1,
+    "st": 1,
+    "blk": 0,
+    "tpm": 1,
+    "to": 1,
+    "fgm": 6,
+    "fga": 12,
+    "ftm": 1,
+    "fta": 3,
+    "min": 30
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "14 sayı ve 1 top çalma; 12 şutta 6 isabet.",
+   "say": "Bailey on dört sayı attı. Sağlam bir gece oldu."
+  },
+  {
+   "name": "Al Horford",
+   "nba": "GSW",
+   "vs": "@IND",
+   "num": "20",
+   "pos": "PF,C",
+   "grade": "D",
+   "line": {
+    "pts": 5,
+    "reb": 0,
+    "ast": 1,
+    "st": 1,
+    "blk": 0,
+    "tpm": 1,
+    "to": 1,
+    "fgm": 2,
+    "fga": 4,
+    "ftm": 0,
+    "fta": 0,
+    "min": 15
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "15 dakikada 5 sayı, 1 asist ve 1 top çalma.",
+   "say": "Horford beş sayı attı. Kısa ama işe yarar bir gece oldu."
+  },
+  {
+   "name": "Jerami Grant",
+   "nba": "MEM",
+   "vs": "vs MIA",
+   "num": null,
+   "pos": "SF,PF",
+   "grade": "D",
+   "line": {
+    "pts": 11,
+    "reb": 0,
+    "ast": 3,
+    "st": 0,
+    "blk": 0,
+    "tpm": 1,
+    "to": 1,
+    "fgm": 4,
+    "fga": 10,
+    "ftm": 2,
+    "fta": 3,
+    "min": 21
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "11 sayı ve 3 asist; 10 şutta 4 isabet, ribaund yok.",
+   "say": "Grant on bir sayıyla kaldı. Bu gece telafi zamanı."
+  }
+ ],
+ "idle": [
+  "Cameron Johnson (maçı yoktu)"
+ ],
+ "mvp": {
+  "name": "Austin Reaves",
+  "nba": "LAL",
+  "line": {
+   "pts": 35,
+   "reb": 10,
+   "ast": 4,
+   "st": 0,
+   "blk": 0,
+   "tpm": 5,
+   "to": 2,
+   "fgm": 11,
+   "fga": 22,
+   "ftm": 8,
+   "fta": 8,
+   "min": 39
+  },
+  "note": "Reaves 35 sayı, 10 ribaund ve 4 asistle dün gecenin en parlak ismi. Double-double yaptı.",
+  "say": "Austin Reaves dün gece otuz beş sayı attı, on ribaund da aldı. Tam bir çift-çift gösterisi."
+ },
+ "flop": {
+  "name": "Jerami Grant",
+  "nba": "MEM",
+  "line": {
+   "pts": 11,
+   "reb": 0,
+   "ast": 3,
+   "st": 0,
+   "blk": 0,
+   "tpm": 1,
+   "to": 1,
+   "fgm": 4,
+   "fga": 10,
+   "ftm": 2,
+   "fta": 3,
+   "min": 21
+  },
+  "note": "Jerami Grant 10 şutta 4 isabet ile 11 sayıda kaldı, hiç ribaund almadı.",
+  "say": "Jerami Grant dün gece beklentinin altında kaldı. On bir sayı, üç asist, ribaund yok."
+ },
+ "bench": {
+  "name": "Shai Gilgeous-Alexander",
+  "nba": "OKC",
+  "line": {
+   "pts": 27,
+   "reb": 5,
+   "ast": 5,
+   "st": 1,
+   "blk": 0,
+   "tpm": 2,
+   "to": 1,
+   "fgm": 6,
+   "fga": 18,
+   "ftm": 13,
+   "fta": 16,
+   "min": 30
+  },
+  "note": "Gilgeous-Alexander yedekte başladı ama 27 sayı, 5 ribaund, 5 asist ve 13 serbest atış isabetiyle öne çıktı.",
+  "say": "Gilgeous-Alexander yirmi yedi sayıyla yedekten çıktı. Onu bırakmanın pişmanlığı biraz büyüdü."
+ },
+ "rival": {
+  "name": "Neemias Queta",
+  "nba": "BOS",
+  "team": "Mamak Boyz",
+  "line": {
+   "pts": 18,
+   "reb": 11,
+   "ast": 6,
+   "st": 2,
+   "blk": 4,
+   "tpm": 0,
+   "to": 1,
+   "fgm": 6,
+   "fga": 12,
+   "ftm": 6,
+   "fta": 8,
+   "min": 28
+  },
+  "note": "Neemias Queta 18 sayı ve 11 ribaundla çift-çift yaptı, 4 blokla da boyası dar tuttu.",
+  "say": "Mamak Boyz'un yıldızı Neemias Queta on sekiz sayı ve on bir ribaund yaptı. Çift-çift, ama üçlü değil."
+ },
+ "cats": [
+  {
+   "k": "FG%",
+   "me": 0.507,
+   "opp": 0.481,
+   "lead": "me"
+  },
+  {
+   "k": "FT%",
+   "me": 0.782,
+   "opp": 0.831,
+   "lead": "opp"
+  },
+  {
+   "k": "3PTM",
+   "me": 41,
+   "opp": 25,
+   "lead": "me"
+  },
+  {
+   "k": "PTS",
+   "me": 320,
+   "opp": 274,
+   "lead": "me"
+  },
+  {
+   "k": "REB",
+   "me": 90,
+   "opp": 110,
+   "lead": "opp"
+  },
+  {
+   "k": "AST",
+   "me": 54,
+   "opp": 79,
+   "lead": "opp"
+  },
+  {
+   "k": "ST",
+   "me": 10,
+   "opp": 17,
+   "lead": "opp"
+  },
+  {
+   "k": "BLK",
+   "me": 20,
+   "opp": 14,
+   "lead": "me"
+  },
+  {
+   "k": "TO",
+   "me": 34,
+   "opp": 39,
+   "lead": "me"
+  }
+ ],
+ "prevCats": null,
+ "free": [
+  {
+   "name": "Trey Lyles",
+   "nba": "MIN",
+   "pos": "PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "41",
+   "tonight": null,
+   "line": {
+    "fgm": 7,
+    "fga": 9,
+    "ftm": 3,
+    "fta": 4,
+    "tpm": 4,
+    "pts": 21,
+    "reb": 7,
+    "ast": 2,
+    "st": 1,
+    "blk": 2,
+    "to": 3,
+    "min": 25
+   }
+  },
+  {
+   "name": "Naji Marshall",
+   "nba": "DAL",
+   "pos": "SG,SF,PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "3",
+   "tonight": "@PHI",
+   "line": {
+    "fgm": 7,
+    "fga": 11,
+    "ftm": 7,
+    "fta": 8,
+    "tpm": 3,
+    "pts": 24,
+    "reb": 0,
+    "ast": 1,
+    "st": 3,
+    "blk": 0,
+    "to": 2,
+    "min": 29
+   }
+  },
+  {
+   "name": "Obi Toppin",
+   "nba": "IND",
+   "pos": "SF,PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "1",
+   "tonight": "vs POR",
+   "line": {
+    "fgm": 6,
+    "fga": 7,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 3,
+    "pts": 15,
+    "reb": 4,
+    "ast": 2,
+    "st": 1,
+    "blk": 1,
+    "to": 1,
+    "min": 23
+   }
+  }
+ ],
+ "tonight": {
+  "games": [
+   {
+    "name": "Cameron Johnson",
+    "nba": "DEN",
+    "num": "23",
+    "vs": "vs ATL",
+    "time": "05:00"
+   }
+  ],
+  "tip": "Bu gece 1 oyuncunun maçı var, 9 yer boş kalıyor.",
+  "pick": null,
+  "say": "Bu gece sahada tek adamımız Cameron Johnson var, dokuz yer de boş duruyor."
+ },
+ "weekly": null,
+ "looks": {},
+ "sig": "329fa1f5024c701074f99b1914a538e9b013a96d",
+ "headline": "Reaves Şov Yaptı",
+ "intro": "Günaydın Hattusha Monkeys sahibi! Dün gece Austin Reaves ortalığı yıktı ve takımın kategori tablosu beş üstünlükle ayakta duruyor.",
+ "catsSay": "Beş kategoride önde, dört kategoride geride gidiyoruz ve hafta henüz devam ediyor.",
+ "outro": "Rakip Mamak Boyz'u hafife almayın, hafta daha bitmedi. Boşta gezenlere de bir göz atmayı unutmayın!",
+ "freeSay": "Sen de boşa bakma: Naji Marshall 24 sayı attı, Trey Lyles 21 sayı ve 7 ribaundla dikkat çekti, Obi Toppin 15 sayı ile iş çıkardı. Ama bunlar tek gecelik patlama olabilir, kadroya almadan önce bir kez daha bak.",
+ "yorumKaynak": "claude"
+}

@@ -1,0 +1,519 @@
+{
+ "sample": false,
+ "nightDate": "2026-12-16",
+ "reportDate": "2026-12-17",
+ "team": "Ankara Brickers",
+ "week": 8,
+ "opponent": "Toprakofis Yaylakspor",
+ "score": {
+  "before": [
+   0,
+   0
+  ],
+  "after": [
+   5,
+   4
+  ]
+ },
+ "players": [
+  {
+   "name": "Anthony Davis",
+   "nba": "WAS",
+   "vs": "@BOS",
+   "num": "3",
+   "pos": "PF,C",
+   "grade": "A",
+   "line": {
+    "pts": 31,
+    "reb": 19,
+    "ast": 3,
+    "st": 1,
+    "blk": 1,
+    "tpm": 1,
+    "to": 2,
+    "fgm": 12,
+    "fga": 26,
+    "ftm": 6,
+    "fta": 7,
+    "min": 38
+   },
+   "badges": [
+    "🧱 19 ribaund"
+   ],
+   "streaks": [],
+   "note": "31 sayı, 19 ribaund, 3 asist; dünün yıldızı.",
+   "say": "Anthony Davis çift-double yaptı, savunmada da bir blok ekledi."
+  },
+  {
+   "name": "Mitchell Robinson",
+   "nba": "BOS",
+   "vs": "vs WAS",
+   "num": "4",
+   "pos": "C",
+   "grade": "B",
+   "line": {
+    "pts": 9,
+    "reb": 5,
+    "ast": 2,
+    "st": 1,
+    "blk": 4,
+    "tpm": 0,
+    "to": 1,
+    "fgm": 1,
+    "fga": 1,
+    "ftm": 7,
+    "fta": 10,
+    "min": 20
+   },
+   "badges": [
+    "🚫 4 blok"
+   ],
+   "streaks": [],
+   "note": "9 sayı, 5 ribaund, 4 blok ile boyaya hakim oldu.",
+   "say": "Mitchell Robinson dört blokla savunmada iz bıraktı."
+  },
+  {
+   "name": "Ausar Thompson",
+   "nba": "DET",
+   "vs": "vs PHX",
+   "num": "9",
+   "pos": "SG,SF,PF",
+   "grade": "B",
+   "line": {
+    "pts": 12,
+    "reb": 11,
+    "ast": 5,
+    "st": 2,
+    "blk": 0,
+    "tpm": 0,
+    "to": 2,
+    "fgm": 5,
+    "fga": 8,
+    "ftm": 2,
+    "fta": 4,
+    "min": 28
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "12 sayı, 11 ribaund, 5 asist ile çift-double yaptı.",
+   "say": "Ausar Thompson on iki sayı ve on bir ribaundla sahayı dengeledi."
+  },
+  {
+   "name": "Wendell Carter Jr.",
+   "nba": "ORL",
+   "vs": "vs CLE",
+   "num": "34",
+   "pos": "C",
+   "grade": "B",
+   "line": {
+    "pts": 11,
+    "reb": 8,
+    "ast": 0,
+    "st": 0,
+    "blk": 0,
+    "tpm": 3,
+    "to": 0,
+    "fgm": 4,
+    "fga": 6,
+    "ftm": 0,
+    "fta": 0,
+    "min": 21
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "11 sayı, 8 ribaund ve 3 üçlükle iyi bir gece geçirdi.",
+   "say": "Wendell Carter Jr. on bir sayı attı, üç üçlük de isabetli geldi."
+  },
+  {
+   "name": "Peyton Watson",
+   "nba": "CLE",
+   "vs": "@ORL",
+   "num": "8",
+   "pos": "SF,PF",
+   "grade": "C",
+   "line": {
+    "pts": 7,
+    "reb": 4,
+    "ast": 1,
+    "st": 2,
+    "blk": 0,
+    "tpm": 1,
+    "to": 1,
+    "fgm": 2,
+    "fga": 8,
+    "ftm": 2,
+    "fta": 2,
+    "min": 18
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "7 sayı, 4 ribaund, 2 top çalma; 2/8 sahadan isabet kötü geçti.",
+   "say": "Peyton Watson yedi sayı attı, iki top da çaldı."
+  },
+  {
+   "name": "Goga Bitadze",
+   "nba": "ORL",
+   "vs": "vs CLE",
+   "num": "35",
+   "pos": "C",
+   "grade": "C",
+   "line": {
+    "pts": 9,
+    "reb": 9,
+    "ast": 0,
+    "st": 0,
+    "blk": 1,
+    "tpm": 0,
+    "to": 0,
+    "fgm": 4,
+    "fga": 10,
+    "ftm": 1,
+    "fta": 2,
+    "min": 32
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "9 sayı, 9 ribaund, 1 blok; ribaundda çok iyiydi.",
+   "say": "Goga Bitadze dokuz sayı ve dokuz ribaundla tahtada ağırlığını koydu."
+  },
+  {
+   "name": "Rudy Gobert",
+   "nba": "MIN",
+   "vs": "vs LAL",
+   "num": "27",
+   "pos": "C",
+   "grade": "C",
+   "line": {
+    "pts": 5,
+    "reb": 5,
+    "ast": 3,
+    "st": 1,
+    "blk": 0,
+    "tpm": 0,
+    "to": 0,
+    "fgm": 2,
+    "fga": 4,
+    "ftm": 1,
+    "fta": 2,
+    "min": 18
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "5 sayı, 5 ribaund, 3 asist; sessiz ama dengeli.",
+   "say": "Rudy Gobert beş sayı, beş ribaund ve üç asist yaptı."
+  },
+  {
+   "name": "Matisse Thybulle",
+   "nba": "LAL",
+   "vs": "@MIN",
+   "num": null,
+   "pos": "SG,SF",
+   "grade": "C",
+   "line": {
+    "pts": 0,
+    "reb": 4,
+    "ast": 2,
+    "st": 2,
+    "blk": 0,
+    "tpm": 0,
+    "to": 0,
+    "fgm": 0,
+    "fga": 2,
+    "ftm": 0,
+    "fta": 0,
+    "min": 25
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Sayı bulamadı ama 4 ribaund ve 2 top çalmayla savunmada katkı verdi.",
+   "say": "Matisse Thybulle sayı üretemedi ama iki top çaldı."
+  },
+  {
+   "name": "Alex Caruso",
+   "nba": "OKC",
+   "vs": "vs SAC",
+   "num": "9",
+   "pos": "SG,SF",
+   "grade": "C",
+   "line": {
+    "pts": 4,
+    "reb": 3,
+    "ast": 1,
+    "st": 1,
+    "blk": 0,
+    "tpm": 0,
+    "to": 0,
+    "fgm": 2,
+    "fga": 5,
+    "ftm": 0,
+    "fta": 0,
+    "min": 8
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Sekiz dakikada 4 sayı, 3 ribaund; kısa ama verimli.",
+   "say": "Alex Caruso kısa sürede dört sayı attı."
+  },
+  {
+   "name": "Kris Dunn",
+   "nba": "DEN",
+   "vs": "",
+   "num": null,
+   "pos": "PG,SG",
+   "grade": "D",
+   "line": {
+    "pts": 0,
+    "reb": 2,
+    "ast": 3,
+    "st": 1,
+    "blk": 0,
+    "tpm": 0,
+    "to": 0,
+    "fgm": 0,
+    "fga": 3,
+    "ftm": 0,
+    "fta": 0,
+    "min": 16
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "0 sayı, 2 ribaund, 3 asist; 0/3 sahadan isabet kötüydü.",
+   "say": "Kris Dunn sayı bulamadı, üç asistle idare etti."
+  }
+ ],
+ "idle": [
+  "Dyson Daniels (maçı yoktu)",
+  "Donovan Clingan (maçı yoktu)",
+  "Joan Beringer (oynamadı)",
+  "Jalen Duren (IL)",
+  "Paul Reed (IL)",
+  "Kawhi Leonard (IL)"
+ ],
+ "mvp": {
+  "name": "Anthony Davis",
+  "nba": "WAS",
+  "line": {
+   "pts": 31,
+   "reb": 19,
+   "ast": 3,
+   "st": 1,
+   "blk": 1,
+   "tpm": 1,
+   "to": 2,
+   "fgm": 12,
+   "fga": 26,
+   "ftm": 6,
+   "fta": 7,
+   "min": 38
+  },
+  "note": "Davis 31 sayı ve 19 ribaundla çift-double yaptı; üçlü değil ama ortalığı kasıp kavurdu.",
+  "say": "Anthony Davis dün gece otuz bir sayı ve on dokuz ribaund attı; tam bir çift-double!"
+ },
+ "flop": {
+  "name": "Kris Dunn",
+  "nba": "DEN",
+  "line": {
+   "pts": 0,
+   "reb": 2,
+   "ast": 3,
+   "st": 1,
+   "blk": 0,
+   "tpm": 0,
+   "to": 0,
+   "fgm": 0,
+   "fga": 3,
+   "ftm": 0,
+   "fta": 0,
+   "min": 16
+  },
+  "note": "Dunn sahada sayı bulamadı, 0/3 atış kaçırdı.",
+  "say": "Kris Dunn dün gece sayı bulamadı, üç asistle idare etti."
+ },
+ "bench": null,
+ "rival": {
+  "name": "Desmond Bane",
+  "nba": "ORL",
+  "team": "Toprakofis Yaylakspor",
+  "line": {
+   "pts": 22,
+   "reb": 3,
+   "ast": 3,
+   "st": 0,
+   "blk": 0,
+   "tpm": 7,
+   "to": 2,
+   "fgm": 7,
+   "fga": 12,
+   "ftm": 1,
+   "fta": 2,
+   "min": 31
+  },
+  "note": "Toprakofis Yaylakspor'un yıldızı Desmond Bane 22 sayı ve 7 üçlükle rakibe can suyu verdi.",
+  "say": "Desmond Bane yirmi iki sayı attı ve yedi üçlük isabetiyle rakibimizin en büyük silahı oldu."
+ },
+ "cats": [
+  {
+   "k": "FG%",
+   "me": 0.5,
+   "opp": 0.432,
+   "lead": "me"
+  },
+  {
+   "k": "FT%",
+   "me": 0.789,
+   "opp": 0.854,
+   "lead": "opp"
+  },
+  {
+   "k": "3PTM",
+   "me": 7,
+   "opp": 34,
+   "lead": "opp"
+  },
+  {
+   "k": "PTS",
+   "me": 196,
+   "opp": 241,
+   "lead": "opp"
+  },
+  {
+   "k": "REB",
+   "me": 148,
+   "opp": 82,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 47,
+   "opp": 53,
+   "lead": "opp"
+  },
+  {
+   "k": "ST",
+   "me": 20,
+   "opp": 15,
+   "lead": "me"
+  },
+  {
+   "k": "BLK",
+   "me": 13,
+   "opp": 8,
+   "lead": "me"
+  },
+  {
+   "k": "TO",
+   "me": 20,
+   "opp": 27,
+   "lead": "me"
+  }
+ ],
+ "prevCats": null,
+ "free": [
+  {
+   "name": "Trey Lyles",
+   "nba": "MIN",
+   "pos": "PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "41",
+   "tonight": null,
+   "line": {
+    "fgm": 7,
+    "fga": 9,
+    "ftm": 3,
+    "fta": 4,
+    "tpm": 4,
+    "pts": 21,
+    "reb": 7,
+    "ast": 2,
+    "st": 1,
+    "blk": 2,
+    "to": 3,
+    "min": 25
+   }
+  },
+  {
+   "name": "Naji Marshall",
+   "nba": "DAL",
+   "pos": "SG,SF,PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "3",
+   "tonight": "@PHI",
+   "line": {
+    "fgm": 7,
+    "fga": 11,
+    "ftm": 7,
+    "fta": 8,
+    "tpm": 3,
+    "pts": 24,
+    "reb": 0,
+    "ast": 1,
+    "st": 3,
+    "blk": 0,
+    "to": 2,
+    "min": 29
+   }
+  },
+  {
+   "name": "Obi Toppin",
+   "nba": "IND",
+   "pos": "SF,PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "1",
+   "tonight": "vs POR",
+   "line": {
+    "fgm": 6,
+    "fga": 7,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 3,
+    "pts": 15,
+    "reb": 4,
+    "ast": 2,
+    "st": 1,
+    "blk": 1,
+    "to": 1,
+    "min": 23
+   }
+  }
+ ],
+ "tonight": {
+  "games": [
+   {
+    "name": "Donovan Clingan",
+    "nba": "POR",
+    "num": "23",
+    "vs": "@IND",
+    "time": "03:00"
+   },
+   {
+    "name": "Kris Dunn",
+    "nba": "DEN",
+    "num": null,
+    "vs": "vs ATL",
+    "time": "05:00"
+   },
+   {
+    "name": "Dyson Daniels",
+    "nba": "ATL",
+    "num": "5",
+    "vs": "@DEN",
+    "time": "05:00"
+   }
+  ],
+  "tip": "Bu gece 3 oyuncunun maçı var, 7 yer boş kalıyor.",
+  "pick": null,
+  "say": "Bu gece üç oyuncumuzun maçı var, yedi yer boş kalıyor."
+ },
+ "weekly": null,
+ "looks": {},
+ "sig": "407e4bdf76d955574ac39422d729123aec734c07",
+ "headline": "Davis Ortalığı Yıktı",
+ "intro": "Hafta 8 hâlâ devam ediyor ve skor şu an beşe dört bizim lehimize. Dün gece Anthony Davis resmen sahneye damga vurdu.",
+ "catsSay": "Dokuz kategoriden beşinde öndeyiz, dördünde geriden geliyoruz; hafta henüz bitmedi.",
+ "outro": "Kadro hâlâ iyi görünüyor, rakibe nefes aldırmayın. Yarın sabah yine buradayız!",
+ "freeSay": "Naji Marshall 24 sayı ve 7/8 serbest atışla, Trey Lyles 21 sayı ve 4 üçlükle, Obi Toppin 15 sayı ve 6/7 sahadan isabetle sen boşta bile dikkat çektiler. Bunlar tek gecelik patlamalar olabilir, acele etmeden düşün.",
+ "yorumKaynak": "claude"
+}

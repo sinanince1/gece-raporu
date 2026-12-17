@@ -1,0 +1,478 @@
+{
+ "sample": false,
+ "nightDate": "2026-12-16",
+ "reportDate": "2026-12-17",
+ "team": "Mamak Boyz",
+ "week": 8,
+ "opponent": "Hattusha Monkeys",
+ "score": {
+  "before": [
+   0,
+   0
+  ],
+  "after": [
+   4,
+   5
+  ]
+ },
+ "players": [
+  {
+   "name": "Neemias Queta",
+   "nba": "BOS",
+   "vs": "vs WAS",
+   "num": "88",
+   "pos": "C",
+   "grade": "A+",
+   "line": {
+    "pts": 18,
+    "reb": 11,
+    "ast": 6,
+    "st": 2,
+    "blk": 4,
+    "tpm": 0,
+    "to": 1,
+    "fgm": 6,
+    "fga": 12,
+    "ftm": 6,
+    "fta": 8,
+    "min": 28
+   },
+   "badges": [
+    "🚫 4 blok"
+   ],
+   "streaks": [],
+   "note": "18 sayı, 11 ribaund, 6 asist, 4 blok; double-double yaptı.",
+   "say": "On sekiz sayı, on bir ribaund. Dün gecenin en iyisi!"
+  },
+  {
+   "name": "Fred VanVleet",
+   "nba": "HOU",
+   "vs": "vs MIL",
+   "num": "5",
+   "pos": "PG",
+   "grade": "A",
+   "line": {
+    "pts": 11,
+    "reb": 3,
+    "ast": 5,
+    "st": 2,
+    "blk": 1,
+    "tpm": 3,
+    "to": 0,
+    "fgm": 4,
+    "fga": 8,
+    "ftm": 0,
+    "fta": 0,
+    "min": 24
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "11 sayı, 5 asist, 3 üçlük; iyi bir gece ama double-double yok.",
+   "say": "On bir sayı, beş asist, üç üçlük. Sağlam bir gece."
+  },
+  {
+   "name": "De'Andre Hunter",
+   "nba": "SAC",
+   "vs": "@OKC",
+   "num": null,
+   "pos": "SF,PF",
+   "grade": "B",
+   "line": {
+    "pts": 14,
+    "reb": 7,
+    "ast": 1,
+    "st": 0,
+    "blk": 1,
+    "tpm": 4,
+    "to": 2,
+    "fgm": 5,
+    "fga": 10,
+    "ftm": 0,
+    "fta": 0,
+    "min": 33
+   },
+   "badges": [
+    "🔥 4 üçlük"
+   ],
+   "streaks": [],
+   "note": "14 sayı, 7 ribaund, 4 üçlük; 33 dakika sahadaydı.",
+   "say": "On dört sayı, dört üçlük. Düzgün bir performans."
+  },
+  {
+   "name": "Josh Giddey",
+   "nba": "CHI",
+   "vs": "vs UTA",
+   "num": "3",
+   "pos": "PG,SG",
+   "grade": "B",
+   "line": {
+    "pts": 9,
+    "reb": 10,
+    "ast": 6,
+    "st": 1,
+    "blk": 0,
+    "tpm": 1,
+    "to": 2,
+    "fgm": 4,
+    "fga": 6,
+    "ftm": 0,
+    "fta": 0,
+    "min": 26
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "9 sayı, 10 ribaund, 6 asist; ribaund ve asistte ağırlık koydu.",
+   "say": "Dokuz sayı, on ribaund, altı asist. Tahtada iş çıkardı."
+  },
+  {
+   "name": "Saddiq Bey",
+   "nba": "NOP",
+   "vs": "vs NYK",
+   "num": null,
+   "pos": "SF,PF",
+   "grade": "B",
+   "line": {
+    "pts": 15,
+    "reb": 5,
+    "ast": 1,
+    "st": 0,
+    "blk": 0,
+    "tpm": 2,
+    "to": 0,
+    "fgm": 6,
+    "fga": 11,
+    "ftm": 1,
+    "fta": 1,
+    "min": 24
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "15 sayı, 5 ribaund, 6 isabetli şut 11 denemede.",
+   "say": "On beş sayı, beş ribaund. Verimli bir gece."
+  },
+  {
+   "name": "Jalen Brunson",
+   "nba": "NYK",
+   "vs": "@NOP",
+   "num": "11",
+   "pos": "PG",
+   "grade": "B",
+   "line": {
+    "pts": 25,
+    "reb": 1,
+    "ast": 12,
+    "st": 0,
+    "blk": 0,
+    "tpm": 1,
+    "to": 4,
+    "fgm": 8,
+    "fga": 16,
+    "ftm": 8,
+    "fta": 9,
+    "min": 39
+   },
+   "badges": [
+    "🧠 12 asist"
+   ],
+   "streaks": [],
+   "note": "25 sayı, 12 asist ile double-double; 4 top kaybı var.",
+   "say": "Yirmi beş sayı, on iki asist. Muhteşem bir double-double!"
+  },
+  {
+   "name": "Derik Queen",
+   "nba": "NOP",
+   "vs": "vs NYK",
+   "num": "22",
+   "pos": "PF,C",
+   "grade": "C",
+   "line": {
+    "pts": 6,
+    "reb": 5,
+    "ast": 1,
+    "st": 1,
+    "blk": 2,
+    "tpm": 0,
+    "to": 1,
+    "fgm": 2,
+    "fga": 7,
+    "ftm": 2,
+    "fta": 2,
+    "min": 18
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "6 sayı, 5 ribaund, 2 blok; sessiz bir gece.",
+   "say": "Altı sayı, beş ribaund, iki blok. Fena değil."
+  },
+  {
+   "name": "Yves Missi",
+   "nba": "NOP",
+   "vs": "vs NYK",
+   "num": "21",
+   "pos": "C",
+   "grade": "C",
+   "line": {
+    "pts": 4,
+    "reb": 1,
+    "ast": 0,
+    "st": 1,
+    "blk": 1,
+    "tpm": 0,
+    "to": 0,
+    "fgm": 1,
+    "fga": 2,
+    "ftm": 2,
+    "fta": 2,
+    "min": 20
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "4 sayı, 1 ribaund, 1 blok; 20 dakikada etkisiz kaldı.",
+   "say": "Dört sayı, bir ribaund. Beklenenin altında."
+  }
+ ],
+ "idle": [
+  "Bones Hyland (oynamadı)",
+  "Deni Avdija (maçı yoktu)",
+  "Kingston Flemings (maçı yoktu)",
+  "Ja Morant (maçı yoktu)",
+  "Robert Williams III (maçı yoktu)",
+  "Isaiah Joe (IL)",
+  "Jalen Johnson (IL)",
+  "Franz Wagner (IL)"
+ ],
+ "mvp": {
+  "name": "Neemias Queta",
+  "nba": "BOS",
+  "line": {
+   "pts": 18,
+   "reb": 11,
+   "ast": 6,
+   "st": 2,
+   "blk": 4,
+   "tpm": 0,
+   "to": 1,
+   "fgm": 6,
+   "fga": 12,
+   "ftm": 6,
+   "fta": 8,
+   "min": 28
+  },
+  "note": "Neemias Queta 18 sayı, 11 ribaund, 6 asist ve 4 blokla dün gecenin yıldızı oldu. Double-double yaptı.",
+  "say": "On sekiz sayı, on bir ribaund, dün gecenin en iyisi! Bravo sana!"
+ },
+ "flop": {
+  "name": "Yves Missi",
+  "nba": "NOP",
+  "line": {
+   "pts": 4,
+   "reb": 1,
+   "ast": 0,
+   "st": 1,
+   "blk": 1,
+   "tpm": 0,
+   "to": 0,
+   "fgm": 1,
+   "fga": 2,
+   "ftm": 2,
+   "fta": 2,
+   "min": 20
+  },
+  "note": "Yves Missi 4 sayı ve 1 ribaundla 20 dakikada iz bırakamadı.",
+  "say": "Dört sayı, bir ribaund; bu gece Yves Missi beklenenin altındaydı. Yarın yeni bir şans var."
+ },
+ "bench": null,
+ "rival": {
+  "name": "Austin Reaves",
+  "nba": "LAL",
+  "team": "Hattusha Monkeys",
+  "line": {
+   "pts": 35,
+   "reb": 10,
+   "ast": 4,
+   "st": 0,
+   "blk": 0,
+   "tpm": 5,
+   "to": 2,
+   "fgm": 11,
+   "fga": 22,
+   "ftm": 8,
+   "fta": 8,
+   "min": 39
+  },
+  "note": "Hattusha Monkeys'in Austin Reaves'i 35 sayı, 10 ribaund ve 5 üçlükle double-double yaptı.",
+  "say": "Rakipte Austin Reaves otuz beş sayıyla fırtına estirdi. Bu bizim için de bir uyarı."
+ },
+ "cats": [
+  {
+   "k": "FG%",
+   "me": 0.481,
+   "opp": 0.507,
+   "lead": "opp"
+  },
+  {
+   "k": "FT%",
+   "me": 0.831,
+   "opp": 0.782,
+   "lead": "me"
+  },
+  {
+   "k": "3PTM",
+   "me": 25,
+   "opp": 41,
+   "lead": "opp"
+  },
+  {
+   "k": "PTS",
+   "me": 274,
+   "opp": 320,
+   "lead": "opp"
+  },
+  {
+   "k": "REB",
+   "me": 110,
+   "opp": 90,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 79,
+   "opp": 54,
+   "lead": "me"
+  },
+  {
+   "k": "ST",
+   "me": 17,
+   "opp": 10,
+   "lead": "me"
+  },
+  {
+   "k": "BLK",
+   "me": 14,
+   "opp": 20,
+   "lead": "opp"
+  },
+  {
+   "k": "TO",
+   "me": 39,
+   "opp": 34,
+   "lead": "opp"
+  }
+ ],
+ "prevCats": null,
+ "free": [
+  {
+   "name": "Trey Lyles",
+   "nba": "MIN",
+   "pos": "PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "41",
+   "tonight": null,
+   "line": {
+    "fgm": 7,
+    "fga": 9,
+    "ftm": 3,
+    "fta": 4,
+    "tpm": 4,
+    "pts": 21,
+    "reb": 7,
+    "ast": 2,
+    "st": 1,
+    "blk": 2,
+    "to": 3,
+    "min": 25
+   }
+  },
+  {
+   "name": "Naji Marshall",
+   "nba": "DAL",
+   "pos": "SG,SF,PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "3",
+   "tonight": "@PHI",
+   "line": {
+    "fgm": 7,
+    "fga": 11,
+    "ftm": 7,
+    "fta": 8,
+    "tpm": 3,
+    "pts": 24,
+    "reb": 0,
+    "ast": 1,
+    "st": 3,
+    "blk": 0,
+    "to": 2,
+    "min": 29
+   }
+  },
+  {
+   "name": "Obi Toppin",
+   "nba": "IND",
+   "pos": "SF,PF",
+   "own": "FA",
+   "grade": "A",
+   "num": "1",
+   "tonight": "vs POR",
+   "line": {
+    "fgm": 6,
+    "fga": 7,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 3,
+    "pts": 15,
+    "reb": 4,
+    "ast": 2,
+    "st": 1,
+    "blk": 1,
+    "to": 1,
+    "min": 23
+   }
+  }
+ ],
+ "tonight": {
+  "games": [
+   {
+    "name": "Ja Morant",
+    "nba": "POR",
+    "num": "12",
+    "vs": "@IND",
+    "time": "03:00"
+   },
+   {
+    "name": "Deni Avdija",
+    "nba": "POR",
+    "num": "8",
+    "vs": "@IND",
+    "time": "03:00"
+   },
+   {
+    "name": "Robert Williams III",
+    "nba": "POR",
+    "num": "35",
+    "vs": "@IND",
+    "time": "03:00"
+   },
+   {
+    "name": "Kingston Flemings",
+    "nba": "ATL",
+    "num": "4",
+    "vs": "@DEN",
+    "time": "05:00"
+   }
+  ],
+  "tip": "Bu gece 4 oyuncunun maçı var, 6 yer boş kalıyor.",
+  "pick": null,
+  "say": "Bu gece Ja Morant, Deni Avdija ve Robert Williams III Indiana maçında, Kingston Flemings de Denver'da sahaya çıkıyor."
+ },
+ "weekly": null,
+ "looks": {},
+ "sig": "58768b52f0221dbb545c427f69cf58c27c0f5847",
+ "headline": "Queta Ateşledi, Hafta Sürüyor",
+ "intro": "Günaydın Mamak Boyz sahibi! Dün gece Neemias Queta, Hattusha Monkeys karşısında 18 sayı ve 11 ribaundla double-double yaptı.",
+ "catsSay": "Skor dört-beş, dört kategoride önde gidiyoruz ama hafta henüz bitmedi.",
+ "outro": "Sabırlı ol, hafta 8 daha bitmedi. Kadro iyi, sıra bizde olabilir!",
+ "freeSay": "Boşta parlayanlara bak: Naji Marshall 24 sayı, Trey Lyles 21 sayı ve 7 ribaund attı. Bunlar tek gecelik patlama olabilir, o yüzden acele edip hemen kadroya almadan önce bir düşün.",
+ "yorumKaynak": "claude"
+}
