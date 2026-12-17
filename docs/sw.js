@@ -1,5 +1,5 @@
 // Gece Raporu: rapor verisi her açılışta ağdan, diğer dosyalar önbellekten (çevrimdışı da açılır).
-const C='gr-v4',CORE=['./','index.html','players.json','logo.png','logo-s.png','icon-192.png','manifest.webmanifest'];
+const C='gr-v5',CORE=['./','index.html','players.json','logo.png','logo-s.png','icon-192.png','manifest.webmanifest'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
