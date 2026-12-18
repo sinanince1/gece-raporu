@@ -35,14 +35,14 @@
     "fga": 13,
     "ftm": 1,
     "fta": 2,
-    "min": 39
+    "min": 40
    },
    "badges": [
     "🧤 4 top çalma"
    ],
    "streaks": [],
-   "note": "Sahaya çıktığında pota bile ona selam verdi, tam bir gece kuşu performansı.",
-   "say": "VJ Edgecombe dün gece adeta sahanın patronu gibiydi, tebrikler!"
+   "note": "Hızlı ellerle top çalmak onun için kahvaltı gibi, rakip şaşkın.",
+   "say": "VJ Edgecombe bu gece Adana Heat için ayrı bir enerjiydi. Sahadan çıkmak istemedi."
   }
  ],
  "idle": [
@@ -77,10 +77,10 @@
    "fga": 13,
    "ftm": 1,
    "fta": 2,
-   "min": 39
+   "min": 40
   },
-  "note": "Dün gece parkede ateş püskürttü, sanki Adana'nın yaz güneşi sahaya inmiş gibiydi. Rakip savunma ne yapacağını şaşırdı.",
-  "say": "VJ Edgecombe dün gece müthiş bir gösteri yaptı, ekranı yaktı!"
+  "note": "Sahada tam bir süpürge gibiydi, rakip önündeki tozu bile göremedi. Bu adamın enerjisi sanki kafeinle çalışıyor.",
+  "say": "VJ Edgecombe bu gece adeta fırtına gibi esti. Tabloda hâlâ sıkı bir maç var ama o sahneyi çaldı."
  },
  "flop": null,
  "bench": null,
@@ -106,8 +106,8 @@
    "fta": 2,
    "min": 27
   },
-  "note": "Batı Can't'in bu gecelik en parlak ismi, kendi takımında bile işini sıkı tutan bir bekçi gibi davrandı.",
-  "say": "Batı Can't'in yıldızı Daniel Gafford, dün gece takımının en güvenilir adamıydı."
+  "note": "Batı Can't'in lokomotifi bu gece tam gaz gitti, ama bizim vagonlar da raydan çıkmadı.",
+  "say": "Daniel Gafford bu gece rakibin lokomotifi oldu. Tren yoluna devam ediyor ama biz de kendi vagonumuzu toparlarız."
  },
  "roster": [
   {
@@ -1074,20 +1074,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece 11 oyuncunun maçı var; 1 kişi yedekte kalacak, dizilişe bak."
+  "say": "Bu gece 11 oyuncunun maçı var, 1 isim yedekte kalacak, dizilişi iyi düşün."
  },
  "weekly": null,
  "looks": {},
- "sig": "85ea262f64f03dac413f94140c00f6cd7b52fdbb",
- "headline": "Edgecombe Ateşte, Skor Dengede",
- "intro": "Günaydın, Adana Heat'in sahibi! Dün gece VJ Edgecombe sahneye çıktı ve Adana'nın sıcağını parkeye taşıdı.",
- "catsSay": "Dokuz kategorinin dördünde öndeyiz, beşinde rakip Batı Can't bizi geride bırakıyor; hafta devam ediyor.",
- "outro": "Kadroyu bir kez daha gözden geçir, küçük bir hamleyle bu skor kolayca değişebilir. Hadi bakalım, iyi şanslar!",
+ "sig": "74fec98375cbc93fcee8ace32f71d26a6bb218c1",
+ "headline": "Kıl Payı Geride Kaldık",
+ "intro": "Günaydın Adana Heat ailesi, tabela 4-5 ve ortalık biraz gergin. Ama bu hafta daha bitmedi, maşallah sende hâlâ umut var.",
+ "catsSay": "Hafta 8 devam ediyor, 4 kategoride öndeyiz ve 5 kategoride gerideyiz.",
+ "outro": "Kolları sıvayın, sabah kahvesini iç, gece sahaya dönüyoruz.",
  "push": {
-  "title": "Adana Heat 4-5 Batı Can't 🔥",
-  "body": "Edgecombe parkeyi yaktı, skor 4-5 ama hafta henüz bitmedi; yerinden kalkma zamanı!"
+  "title": "Adana Heat 4-5 Batı Can't 🏀",
+  "body": "Edgecombe sahayı süpürdü ama Batı Can't skor tabelasında hâlâ önde, rövanşı bu hafta alacağız."
  },
- "freeSay": "Santi Aldama'yı sen de gördün mü, 23 sayı ve 9 ribaund ile boşta bile ekranı kapattı. Ama unutma, bu tek gecelik bir patlama olabilir, almadan önce bir kez daha düşün.",
- "injSay": "Revirde dört dostumuz var; Anthony Edwards'a geçmiş olsun, koltuğundan sabırla alkışlayacağız.",
+ "freeSay": "Sen boşta parlayanlara bir bak, Santi Aldama 23 sayı ve 9 ribaundla gözleri üzerine çekti. Trevon Brazile 9 ribaund ve 2 blokla kenarda bile kendini belli etti. Ama unutma, bunlar tek gecelik patlamalar olabilir.",
+ "injSay": "Revirde dört yıldız dinleniyor, Anthony Edwards bile ritmini kaybetmemek için yan odadan izliyor olabilir ama acele etmesin, sağlık önce gelir.",
  "yorumKaynak": "claude"
 }

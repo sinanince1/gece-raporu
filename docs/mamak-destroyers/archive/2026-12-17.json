@@ -39,8 +39,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Slawson sahada adeta bir kuş gibi süzüldü, rakip savunması yerde kalan bir kağıt parçası gibiydi.",
-   "say": "Jalen Slawson pantolonunu ütüleyip sahaya çıkmış gibiydi, herkesi şaşırttı."
+   "note": "Slawson kasada gözünü hiç kırpmadan çalıştı, rakip savunması onu durduramadı.",
+   "say": "Jalen Slawson kasanın tam adamıydı. Savunmada da hücumda da yerini sağlam tuttu."
   },
   {
    "name": "Ivica Zubac",
@@ -61,12 +61,12 @@
     "fga": 12,
     "ftm": 2,
     "fta": 2,
-    "min": 27
+    "min": 28
    },
    "badges": [],
    "streaks": [],
-   "note": "Zubac pota altında adeta bir kale gibi durdu, rakip oraya girmek için vize almak zorunda kaldı.",
-   "say": "Zubac pota altında kapıyı kilitledi, rakip onu geçemedi."
+   "note": "Zubac ağır abiler gibi sahayı sırtladı, boyada adeta bir kale gibiydi.",
+   "say": "Ivica Zubac boyayı tek başına tuttu. Çift haneli ribaundla bir duvar gibi dimdik durdu."
   },
   {
    "name": "Zaccharie Risacher",
@@ -87,12 +87,12 @@
     "fga": 8,
     "ftm": 2,
     "fta": 2,
-    "min": 21
+    "min": 22
    },
    "badges": [],
    "streaks": [],
-   "note": "Risacher dün gece üçlük kuyruğunda biraz kayboldu, sanki pusula almayı unutmuş gibiydi.",
-   "say": "Risacher bu gece sahada biraz dalgındı, bir sonraki maçta yerine oturur."
+   "note": "Risacher bu gece biraz sessiz kaldı, ama üçlükleriyle bizi umutlandırdı.",
+   "say": "Zaccharie Risacher bu gece geri planda kalsa da üçlüklerle umut verdi."
   }
  ],
  "idle": [
@@ -125,8 +125,8 @@
    "fta": 2,
    "min": 27
   },
-  "note": "Slawson dün gece sahada adeta bir ustanın elinden çıkmış gibi oynadı, rakip savunması da ona yetişemedi.",
-  "say": "Jalen Slawson bu gece gerçek bir şova imza attı, alkışlar tamamen onun olsun."
+  "note": "Bu gecenin yıldızı Jalen Slawson, sahanın ortasında adeta bir kasap gibi çalıştı.",
+  "say": "Jalen Slawson bu gece sahanın efendisiydi. Asistlerle arkadaşlarını da unutmadı."
  },
  "flop": {
   "name": "Zaccharie Risacher",
@@ -143,10 +143,10 @@
    "fga": 8,
    "ftm": 2,
    "fta": 2,
-   "min": 21
+   "min": 22
   },
-  "note": "Risacher dün gece sahada biraz dalgın gibiydi, sanki aklı başka bir yerdeydi.",
-  "say": "Risacher bu gece pek parlayamadı, ama her oyuncunun bazı akşamları böyle geçebilir."
+  "note": "Zaccharie Risacher bu gece biraz gölgede kaldı, ama üçlükleriyle umut vermeyi bildi.",
+  "say": "Zaccharie Risacher bu gece geri planda kaldı. Yine de üçlükleriyle ufak bir umut ışığı yaktı."
  },
  "bench": null,
  "rival": {
@@ -171,8 +171,8 @@
    "fta": 8,
    "min": 33
   },
-  "note": "Maxey rakip tarafta ateş püskürttü, ama bizim takım yine de çoğu kategoride önde kalmayı başardı.",
-  "say": "Tyrese Maxey rakipte ateş püskürtse de skor tabelası bizden yana konuşuyor."
+  "note": "Tyrese Maxey bu gece fırtına gibi esti, ama fırtınalar da bir yerde biter.",
+  "say": "Tyrese Maxey bu gece adeta bir sihirbazdı. Otuz bir sayıyla rakibin gözbebeği oldu."
  },
  "roster": [
   {
@@ -1123,20 +1123,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece tam kadro sahada, herkes hazır olsun."
+  "say": "Bu gece tam kadro sahada, kollar sıvansın!"
  },
  "weekly": null,
  "looks": {},
- "sig": "f9acbd3760829ee72c15d3c590b8721a24ee2089",
- "headline": "Mamak Destroyers Önde",
- "intro": "Mamak Destroyers hafta 8'de 7-2 önde ve tabela bizden yana konuşuyor. Dün gece Slawson sahneye çıktı, Zubac pota altında duvar oldu.",
- "catsSay": "Yedi kategoride öndeyiz; üçlükte ve top kaybında geride kalıyoruz.",
- "outro": "Hafta henüz bitmedi, bu tempoyu koruyalım ve rakibin keyfini kaçıralım.",
+ "sig": "bb2367eecc9127592882bfc78a6f72276db69def",
+ "headline": "Yedi kategoride önde",
+ "intro": "Mamak Destroyers bu gece BURSA Gorillas'ı 7-2 gönderdi. Sahada hava bizimdi, kasada ise ayrı bir keyif vardı.",
+ "catsSay": "Dokuz kategoriden yedisinde öndeyiz, üçlükte ve top kaybında ise biraz geriden geliyoruz.",
+ "outro": "Kısa bir nefes alın, hafta daha bitmedi. Kadro dolu, kafa dik!",
  "push": {
-  "title": "Mamak Destroyers 7-2 önde 🔥",
-  "body": "Slawson dün gece sahanın kralıydı, BURSA Gorillas bugün bizi uyandırmak için epey uğraşmalı."
+  "title": "Mamak Destroyers 7-2 BURSA Gorillas 🏀",
+  "body": "Yedi kategoride önündeyiz, Slawson kasada adeta duvar oldu! Gorillas bu gece sahada nefes almakta zorlandı."
  },
- "freeSay": "Boşta parlayan Santi Aldama dikkatini çekti, 23 sayısıyla sen de ona bir bakmak istersin. Ama bunun tek gecelik bir patlama olabileceğini de aklında tut.",
- "injSay": "Revirdeki McCollum'a geçmiş olsun diyoruz, kendi temposunda sağlığına kavuşsun.",
+ "freeSay": "Santi Aldama 23 sayıyla boşta dikkat çekti, Trevon Brazile da 9 ribaundla ortalığı topladı. Sen bu parlamalara sevinebilirsin ama tek gecelik patlama olabileceğini de aklında tut.",
+ "injSay": "Revirdeki CJ McCollum'a geçmiş olsun, sabırla bekleyelim, en iyi ilacın zaman olduğunu hep söylerler.",
  "yorumKaynak": "claude"
 }

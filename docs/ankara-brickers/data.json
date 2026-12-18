@@ -41,8 +41,8 @@
     "🧤 5 top çalma"
    ],
    "streaks": [],
-   "note": "Daniels dün gece topa dokunduğu her an sanki tahtanın sahibi olmuş gibiydi. Çift dublin tadını çıkar.",
-   "say": "Dyson Daniels dün gece resmen şov yaptı. Sen de bu sabah gülümsemeye hakkın var."
+   "note": "Her sayfada adı geçiyor, sanki takımın yönetmeni o.",
+   "say": "Dyson Daniels bu gece sahanın patronuydu. Böyle devam ederse kadro yöneticileri onu sevecek."
   },
   {
    "name": "Donovan Clingan",
@@ -69,8 +69,8 @@
     "🚫 5 blok"
    ],
    "streaks": [],
-   "note": "Clingan blok yaparken kapıyı kilitleyen bekçi gibiydi ama hücuma geçince yolunu kaybetti. Bir dahaki sefere harita alsın.",
-   "say": "Donovan Clingan kapıyı sıkı tuttu ama skor tarafında biraz dalgındı. Bu gece biraz daha hücuma kafa yorsun."
+   "note": "Blok rekorları kırmaya hazır gibi, hücumda biraz daha iştah lazım.",
+   "say": "Donovan Clingan dün gece boyada duvar gibiydi. Biraz daha hücum cesareti ona çok yakışır."
   }
  ],
  "idle": [
@@ -106,8 +106,8 @@
    "fta": 2,
    "min": 35
   },
-  "note": "Daniels dün gece tahtada sanki kendine ayrı bir kapı açmış gibiydi. Top kapmak onun için sabah egzersizi.",
-  "say": "Dyson Daniels dün gece sahanın her köşesinde iş başındaydı. Sen de bu sabah bu performansın keyfini çıkar."
+  "note": "Sahada hem top toplayan hem pas dağıtan bir süpermarket gibiydi, raflar hiç boş kalmadı.",
+  "say": "Dyson Daniels dün gece sahneyi tamamen kendine aldı. Rakip hocası bile not almaya başlamıştır."
  },
  "flop": {
   "name": "Donovan Clingan",
@@ -126,8 +126,8 @@
    "fta": 4,
    "min": 30
   },
-  "note": "Clingan tahtayı yine dev gibi sallamış ama sayı tarafında biraz tatile çıkmış. Skor tabelası ona sanki çok uzak bir ülke gibi görünmüş.",
-  "say": "Donovan Clingan dün gece tahtada dev adam gibiydi. Sayı tarafında ise biraz kafası karışmış, bir dahaki sefere yanına bir sayı makinesi alsın."
+  "note": "Potada kalkan gibi duran Clingan, hücumda biraz çekingen kaldı ama savunmada bizi sırtladı.",
+  "say": "Donovan Clingan dün gece bloklarla rakibin hayallerini geri gönderdi. Hücumda biraz daha cesur olması lazım, ona kolay gelsin."
  },
  "bench": null,
  "rival": {
@@ -152,8 +152,8 @@
    "fta": 7,
    "min": 39
   },
-  "note": "Jamal Murray rakibin bütün şovunu tek başına üstlenmiş gibiydi. Sanki sahada üç kişi varmış gibi oynadı.",
-  "say": "Jamal Murray rakibin en büyük kozu. Ama sen onu biraz sakin tut, çünkü bu hafta her sayı hesap edilecek."
+  "note": "Murray dün gece tam bir gösteri yaptı, ama bu lig sadece bir gecelik değil.",
+  "say": "Jamal Murray dün gece parladı ama hafta sonunda bu sahneyi bizim takım tutabilir."
  },
  "roster": [
   {
@@ -175,19 +175,19 @@
    "hist": []
   },
   {
-   "name": "Alex Caruso",
-   "nba": "OKC",
-   "pos": "SG,SF",
+   "name": "Ausar Thompson",
+   "nba": "DET",
+   "pos": "SG,SF,PF",
    "num": "9",
    "slot": "G",
-   "status": "O",
+   "status": "",
    "hist": [
     {
      "d": "2026-12-16",
-     "g": "C",
-     "pts": 4,
-     "reb": 3,
-     "ast": 1
+     "g": "B",
+     "pts": 12,
+     "reb": 11,
+     "ast": 5
     }
    ]
   },
@@ -303,6 +303,23 @@
    ]
   },
   {
+   "name": "Alex Caruso",
+   "nba": "OKC",
+   "pos": "SG,SF",
+   "num": "9",
+   "slot": "BN",
+   "status": "O",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 4,
+     "reb": 3,
+     "ast": 1
+    }
+   ]
+  },
+  {
    "name": "Dyson Daniels",
    "nba": "ATL",
    "pos": "SG,SF",
@@ -337,29 +354,12 @@
    ]
   },
   {
-   "name": "Ausar Thompson",
-   "nba": "DET",
-   "pos": "SG,SF,PF",
-   "num": "9",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-16",
-     "g": "B",
-     "pts": 12,
-     "reb": 11,
-     "ast": 5
-    }
-   ]
-  },
-  {
    "name": "Kris Dunn",
    "nba": "DEN",
    "pos": "PG,SG",
    "num": null,
    "slot": "IL",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-16",
@@ -1019,7 +1019,7 @@
    "nba": "DEN",
    "num": null,
    "kind": "O",
-   "status": "O"
+   "status": "Q"
   },
   {
    "name": "Paul Reed",
@@ -1053,6 +1053,13 @@
     "time": "03:00"
    },
    {
+    "name": "Ausar Thompson",
+    "nba": "DET",
+    "num": "9",
+    "vs": "vs CLE",
+    "time": "03:30"
+   },
+   {
     "name": "Peyton Watson",
     "nba": "CLE",
     "num": "8",
@@ -1081,13 +1088,6 @@
     "time": "03:30"
    },
    {
-    "name": "Ausar Thompson",
-    "nba": "DET",
-    "num": "9",
-    "vs": "vs CLE",
-    "time": "03:30"
-   },
-   {
     "name": "Kris Murray",
     "nba": "MEM",
     "num": null,
@@ -1113,20 +1113,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece tam kadro sahada, o yüzden ekrandan gözünü ayırma."
+  "say": "Bu gece tam kadro sahada, her şey açık ve sahne bizi bekliyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "156c1f13c3e1ce1ef642b662e50c1c5da8d8f2e8",
- "headline": "Brickers Beşe Dört Önde",
- "intro": "Günaydın Brickers sahibi! Dün gece Dyson Daniels sahneyi resmen aldı, ama skor hâlâ çekişmeli.",
- "catsSay": "Beş kategoride önde, dört kategoride gerideyiz; skor beşe dört ve hafta henüz devam ediyor.",
- "outro": "Bu gece revirdeki boşluklar belli, sen de kolları sıvamaya hazır ol.",
+ "sig": "545341b1ddad169b0461eb7201849419602595a6",
+ "headline": "Dengeli Ama Önde Biz",
+ "intro": "Günaydın patron, Brickers dün gece sahada harika bir iş çıkardı. Hafta devam ediyor ve skor şu an 5-4 bizim lehimize.",
+ "catsSay": "Beş kategoride önde, dört kategoride geride gidiyoruz ve hafta daha bitmedi.",
+ "outro": "Gözler bu geceki maçlarda, kadro tam ve heyecan yüksek. Keyifli bir gün dileriz!",
  "push": {
-  "title": "Brickers 5-4 Toprakofis Yaylakspor 🏀",
-  "body": "Daniels sahanın sahibiydi, Clingan'a da tatlı bir hatırlatma: blok iyi de sayı da lazım, hadi bakalım!"
+  "title": "Brickers 5-4 Yaylakspor 🏀",
+  "body": "Daniels çift-dublesiyle sahneyi aldı, Clingan'ın bloklarına da şapka çıkarılır. Hava bizde, ama rakip Murray'in gecesi de unutulmaz!"
  },
- "freeSay": "Sen Santi Aldama'ya bir bak: 23 sayı, 9 ribaund ve 5 asistle dünkü gecenin en parlak ismiydi. Ama bu tek gecelik bir patlama da olabilir, Brazile ve Ejiofor de boşta bekliyor.",
- "injSay": "Revirde dört isim var, ama sen onları iyi bir moralle yatak başına bekle, yakında sahaya dönerler.",
+ "freeSay": "Santi Aldama dün gece 23 sayı ve 9 ribaundla ortalığı yıktı, sen de dikkatle bakmalısın. Ama bu tek bir gecelik bir patlama olabilir, o yüzden acele etmeden karar ver.",
+ "injSay": "Revir biraz kalabalık ama dostlarımız iyileşmeye odaklansın, sahaya dönüş kapısı açık kalsın.",
  "yorumKaynak": "claude"
 }
