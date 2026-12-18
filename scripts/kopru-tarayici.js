@@ -83,7 +83,7 @@
     // Sütun başlığı "Opp AA/GG" gecenin tarihi değilse liste atlanır (yanlış gün verisi yazılmasın).
     const md = night.slice(5).replace('-', '/'); let fr = [];
     for (const c of [0, 25]) { const d = await page(`/nba/${LEAGUE}/players?status=A&pos=P&stat1=S_L&sort=12&sdir=1&count=${c}`);
-      const hd = (d.querySelector('#players-table table, table.Table') || { innerText: '' }).innerText.match(/Opp (\d+\/\d+)/);
+      const hd = (d.querySelector('#players-table table, table.Table') || { innerText: '' }).innerText.match(/Opp:?\s*(\d+\/\d+)/);
       if (!hd || hd[1].padStart(5, '0') !== md) { K.log.push('boştakiler atlandı: sayfa ' + (hd ? hd[1] : '?') + ', gece ' + md); break; }
       fr = fr.concat(free(d)); }
     G.free = fr.sort((a, b) => score(b.line) - score(a.line)).slice(0, 15);
