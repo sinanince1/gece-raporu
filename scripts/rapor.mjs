@@ -27,7 +27,8 @@ const addDays = (s, n) => { const d = new Date(s + 'T12:00:00Z'); d.setUTCDate(d
 const today = process.env.REPORT_DATE || trDate(new Date());
 // Köprü modu: Yahoo API onayı gelene kadar bilgisayardaki Chrome'un okuduğu veri (state/girdi.json)
 // girdi.json: {night, free, teams: {"<takım no>": {...}}}; eski biçimde (teams yok) sadece Adana Heat'in verisi
-const GRAW = (g => { // v2 kısa biçimi eski yapıya aç
+let GRAW_SRC = '';
+const GRAW = (g => { GRAW_SRC = (g && g.src) || ''; // v2 kısa biçimi eski yapıya aç
   if (!g || g.v !== 2) return g;
   const L = a => a ? { fgm: a[0], fga: a[1], ftm: a[2], fta: a[3], tpm: a[4], pts: a[5], reb: a[6], ast: a[7], st: a[8], blk: a[9], to: a[10] } : null;
   const ros = (no, d) => (g.rosters[no + d] || []).map(a => d === '_n' ? { name: a[0], nba: a[1], pos: a[2], slot: a[3], status: a[4], min: a[5], line: L(a[6]) } : { name: a[0], nba: a[1], pos: a[2], slot: a[3], status: a[4] });
@@ -40,7 +41,7 @@ const GIRDI = !GRAW ? null : GRAW.teams ? (GRAW.teams[String(T.no)] ? { ...GRAW.
 const night = process.env.NIGHT_DATE || (GRAW && process.env.GITHUB_EVENT_NAME === 'push' ? GRAW.night : addDays(today, -1));
 const useGirdi = !!(GIRDI && GIRDI.night === night);
 const tonight = addDays(night, 1);
-console.log(T.name, '· rapor', today, '· gece', night, useGirdi ? '· kaynak: bilgisayar (girdi.json)' : '· kaynak: Yahoo API');
+console.log(T.name, '· rapor', today, '· gece', night, useGirdi ? (GRAW_SRC === 'acik' ? '· kaynak: Yahoo açık okuma (GitHub)' : '· kaynak: bilgisayar (girdi.json)') : '· kaynak: Yahoo API');
 
 // ---------- yardımcılar ----------
 const NB = { GS: 'GSW', NY: 'NYK', SA: 'SAS', NO: 'NOP', PHO: 'PHX', UTAH: 'UTA', UTH: 'UTA', WSH: 'WAS', BRK: 'BKN', CHO: 'CHA', NJ: 'BKN', OKL: 'OKC' };

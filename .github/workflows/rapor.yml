@@ -5,7 +5,7 @@ on:
     - cron: '40 6 * * *'   # TR 09:40 — ilk çalışma gecikirse ya da maç geç bittiyse
     - cron: '10 9 * * *'   # TR 12:10 — geç biten batı yakası maçları için kontrol
   push:
-    paths: ['state/girdi.json', 'data/oyuncular.csv', 'config.json', 'scripts/rapor.mjs', 'scripts/yorum.mjs']
+    paths: ['state/tetik.txt', 'state/girdi.json', 'data/oyuncular.csv', 'config.json', 'scripts/rapor.mjs', 'scripts/yorum.mjs']
   workflow_dispatch:
     inputs:
       night:
@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: Yahoo'dan veriyi oku (lig herkese açık, giriş gerekmez)
-        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[oku]')
+        if: github.event_name != 'push' || contains(github.event.head_commit.message, '[oku]') || contains(github.event.head_commit.message, 'tetik')
         env:
           NIGHT_DATE: ${{ inputs.night }}
         run: npm ci --silent && node scripts/yahoo-acik.mjs
