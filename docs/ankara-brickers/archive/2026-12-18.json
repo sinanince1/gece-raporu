@@ -1,0 +1,893 @@
+{
+ "sample": false,
+ "nightDate": "2026-12-18",
+ "reportDate": "2026-12-19",
+ "team": "Ankara Brickers",
+ "week": 8,
+ "opponent": "Toprakofis Yaylakspor",
+ "score": {
+  "before": [
+   5,
+   4
+  ],
+  "after": [
+   5,
+   4
+  ]
+ },
+ "players": [
+  {
+   "name": "Peyton Watson",
+   "nba": "CLE",
+   "vs": "@DET",
+   "num": "8",
+   "pos": "SF,PF",
+   "grade": "B",
+   "line": {
+    "pts": 17,
+    "reb": 3,
+    "ast": 0,
+    "st": 1,
+    "blk": 2,
+    "tpm": 2,
+    "to": 0,
+    "fgm": 7,
+    "fga": 11,
+    "ftm": 1,
+    "fta": 4,
+    "min": 30
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Watson sahaya girdiğinde parti başladı, ortalık ona kaldı.",
+   "say": "Peyton Watson, sahanın ateşli adamıydı. Ona alkışlar!"
+  },
+  {
+   "name": "Goga Bitadze",
+   "nba": "ORL",
+   "vs": "@BKN",
+   "num": "35",
+   "pos": "C",
+   "grade": "B",
+   "line": {
+    "pts": 11,
+    "reb": 12,
+    "ast": 1,
+    "st": 0,
+    "blk": 2,
+    "tpm": 0,
+    "to": 1,
+    "fgm": 4,
+    "fga": 5,
+    "ftm": 3,
+    "fta": 4,
+    "min": 34
+   },
+   "badges": [
+    "🧱 12 ribaund"
+   ],
+   "streaks": [],
+   "note": "Bitadze tahtayı kendi evi gibi kullandı, boya onun mahallesiydi.",
+   "say": "Goga Bitadze, boyada duvar gibiydi. Harika bir gece geçirdi."
+  },
+  {
+   "name": "Ausar Thompson",
+   "nba": "DET",
+   "vs": "vs CLE",
+   "num": "9",
+   "pos": "SG,SF,PF",
+   "grade": "B",
+   "line": {
+    "pts": 18,
+    "reb": 13,
+    "ast": 4,
+    "st": 1,
+    "blk": 0,
+    "tpm": 0,
+    "to": 3,
+    "fgm": 6,
+    "fga": 9,
+    "ftm": 6,
+    "fta": 8,
+    "min": 31
+   },
+   "badges": [
+    "🧱 13 ribaund"
+   ],
+   "streaks": [],
+   "note": "Thompson hem oynadı hem organize etti, sahada orkestra şefi gibiydi.",
+   "say": "Ausar Thompson, hem skor hem pas tarafında iş bitirdi. Şapka çıkarılır!"
+  },
+  {
+   "name": "Bennett Stirtz",
+   "nba": "OKC",
+   "vs": "@CHA",
+   "num": null,
+   "pos": "PG",
+   "grade": "C",
+   "line": {
+    "pts": 7,
+    "reb": 3,
+    "ast": 0,
+    "st": 2,
+    "blk": 0,
+    "tpm": 1,
+    "to": 0,
+    "fgm": 3,
+    "fga": 11,
+    "ftm": 0,
+    "fta": 0,
+    "min": 26
+   },
+   "badges": [
+    "🥶 3/11 FG"
+   ],
+   "streaks": [],
+   "note": "Stirtz bu gece atışlarını tek tek seçti, çember bazen mektup bile kabul etmedi.",
+   "say": "Bennett Stirtz, bu gece çemberle küslük yaşadı. Yarın barışırsınız."
+  },
+  {
+   "name": "Rudy Gobert",
+   "nba": "MIN",
+   "vs": "vs LAL",
+   "num": "27",
+   "pos": "C",
+   "grade": "C",
+   "line": {
+    "pts": 13,
+    "reb": 10,
+    "ast": 1,
+    "st": 0,
+    "blk": 1,
+    "tpm": 0,
+    "to": 2,
+    "fgm": 5,
+    "fga": 9,
+    "ftm": 3,
+    "fta": 6,
+    "min": 40
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Gobert boyada hâlâ kapı görevlisi gibi, rakipler ona uğramadan pota altına giremedi.",
+   "say": "Rudy Gobert, boyanın kapısını kapattı. Sağlam bir gece!"
+  },
+  {
+   "name": "Matisse Thybulle",
+   "nba": "LAL",
+   "vs": "@MIN",
+   "num": null,
+   "pos": "SG,SF",
+   "grade": "D",
+   "line": {
+    "pts": 0,
+    "reb": 0,
+    "ast": 0,
+    "st": 2,
+    "blk": 0,
+    "tpm": 0,
+    "to": 1,
+    "fgm": 0,
+    "fga": 0,
+    "ftm": 0,
+    "fta": 0,
+    "min": 6
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Thybulle kısa süre sahadaydı ama dikkatini hiç dağıtmadı, sessiz bir bekçi gibiydi.",
+   "say": "Matisse Thybulle, kısa süre sahadaydı ama dikkati hiç dağılmadı."
+  },
+  {
+   "name": "Kris Murray",
+   "nba": "MEM",
+   "vs": "vs HOU",
+   "num": null,
+   "pos": "SG,SF",
+   "grade": "F",
+   "line": {
+    "pts": 0,
+    "reb": 2,
+    "ast": 0,
+    "st": 0,
+    "blk": 0,
+    "tpm": 0,
+    "to": 2,
+    "fgm": 0,
+    "fga": 2,
+    "ftm": 0,
+    "fta": 0,
+    "min": 23
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Kris Murray bu gece dakikalarını koltukta arayan bir türdü, sahaya çıktığında top ondan kaçtı.",
+   "say": "Kris Murray bu gece hiç ısınamadı. Yarın sahada yeniden göreceğiz."
+  }
+ ],
+ "idle": [
+  "Anthony Davis (oynamadı)",
+  "Jalen Duren (oynamadı)",
+  "Wendell Carter Jr. (oynamadı)",
+  "Dyson Daniels (maçı yoktu)",
+  "Donovan Clingan (maçı yoktu)",
+  "Kris Dunn (maçı yoktu)",
+  "Alex Caruso (IL)",
+  "Paul Reed (IL)",
+  "Kawhi Leonard (IL)"
+ ],
+ "mvp": {
+  "name": "Peyton Watson",
+  "nba": "CLE",
+  "line": {
+   "pts": 17,
+   "reb": 3,
+   "ast": 0,
+   "st": 1,
+   "blk": 2,
+   "tpm": 2,
+   "to": 0,
+   "fgm": 7,
+   "fga": 11,
+   "ftm": 1,
+   "fta": 4,
+   "min": 30
+  },
+  "note": "Peyton Watson bu gece sahanın reklam panosu gibiydi, herkes ona bakmak zorunda kaldı.",
+  "say": "Peyton Watson, gecenin yıldızı. Tebrikler, bu gece sen de parladın."
+ },
+ "flop": {
+  "name": "Kris Murray",
+  "nba": "MEM",
+  "line": {
+   "pts": 0,
+   "reb": 2,
+   "ast": 0,
+   "st": 0,
+   "blk": 0,
+   "tpm": 0,
+   "to": 2,
+   "fgm": 0,
+   "fga": 2,
+   "ftm": 0,
+   "fta": 0,
+   "min": 23
+  },
+  "note": "Kris Murray bu gece sahaya misafir gibi geldi, top ona bir kere bile samimi davranmadı.",
+  "say": "Kris Murray bu gece biraz kayıp düştü. Sıradaki maçta toparlayacağına eminim."
+ },
+ "bench": null,
+ "rival": {
+  "name": "Trey Murphy III",
+  "nba": "BKN",
+  "pos": "SG,SF",
+  "num": "25",
+  "vs": "vs ORL",
+  "grade": "B",
+  "team": "Toprakofis Yaylakspor",
+  "line": {
+   "pts": 13,
+   "reb": 5,
+   "ast": 2,
+   "st": 2,
+   "blk": 1,
+   "tpm": 3,
+   "to": 1,
+   "fgm": 5,
+   "fga": 13,
+   "ftm": 0,
+   "fta": 1,
+   "min": 35
+  },
+  "note": "Trey Murphy üçlüklerle rakibin müziğini açtı ama dans pistinde yalnız kaldı.",
+  "say": "Rakipte Trey Murphy üçlüklerle ateş açtı, ama sen kalkanı sağlam tuttun."
+ },
+ "roster": [
+  {
+   "name": "Kris Dunn",
+   "nba": "DEN",
+   "pos": "PG,SG",
+   "num": null,
+   "slot": "PG",
+   "status": "Q",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "D",
+     "pts": 0,
+     "reb": 2,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Kris Murray",
+   "nba": "MEM",
+   "pos": "SG,SF",
+   "num": null,
+   "slot": "SG",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "F",
+     "pts": 0,
+     "reb": 2,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Bennett Stirtz",
+   "nba": "OKC",
+   "pos": "PG",
+   "num": null,
+   "slot": "G",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 7,
+     "reb": 3,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Dyson Daniels",
+   "nba": "ATL",
+   "pos": "SG,SF",
+   "num": "5",
+   "slot": "SF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-17",
+     "g": "A+",
+     "pts": 12,
+     "reb": 11,
+     "ast": 8
+    }
+   ]
+  },
+  {
+   "name": "Peyton Watson",
+   "nba": "CLE",
+   "pos": "SF,PF",
+   "num": "8",
+   "slot": "PF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 17,
+     "reb": 3,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 7,
+     "reb": 4,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Matisse Thybulle",
+   "nba": "LAL",
+   "pos": "SG,SF",
+   "num": null,
+   "slot": "F",
+   "status": "Q",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "D",
+     "pts": 0,
+     "reb": 0,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 0,
+     "reb": 4,
+     "ast": 2
+    }
+   ]
+  },
+  {
+   "name": "Goga Bitadze",
+   "nba": "ORL",
+   "pos": "C",
+   "num": "35",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 11,
+     "reb": 12,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 9,
+     "reb": 9,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Donovan Clingan",
+   "nba": "POR",
+   "pos": "C",
+   "num": "23",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-17",
+     "g": "A",
+     "pts": 9,
+     "reb": 9,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Rudy Gobert",
+   "nba": "MIN",
+   "pos": "C",
+   "num": "27",
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 13,
+     "reb": 10,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 5,
+     "reb": 5,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Wendell Carter Jr.",
+   "nba": "ORL",
+   "pos": "C",
+   "num": "34",
+   "slot": "Util",
+   "status": "Q",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 11,
+     "reb": 8,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Ausar Thompson",
+   "nba": "DET",
+   "pos": "SG,SF,PF",
+   "num": "9",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 18,
+     "reb": 13,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 12,
+     "reb": 11,
+     "ast": 5
+    }
+   ]
+  },
+  {
+   "name": "Anthony Davis",
+   "nba": "WAS",
+   "pos": "PF,C",
+   "num": "3",
+   "slot": "BN",
+   "status": "Q",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 31,
+     "reb": 19,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Jalen Duren",
+   "nba": "DET",
+   "pos": "C",
+   "num": "0",
+   "slot": "BN",
+   "status": "Q",
+   "hist": []
+  },
+  {
+   "name": "Paul Reed",
+   "nba": "DET",
+   "pos": "PF,C",
+   "num": "7",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Kawhi Leonard",
+   "nba": "TOR",
+   "pos": "SG,SF,PF",
+   "num": "2",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Alex Caruso",
+   "nba": "OKC",
+   "pos": "SG,SF",
+   "num": "9",
+   "slot": "IL",
+   "status": "Q",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 4,
+     "reb": 3,
+     "ast": 1
+    }
+   ]
+  }
+ ],
+ "league": [
+  {
+   "no": 8,
+   "name": "Mamak Destroyers",
+   "record": "37-26-0",
+   "rank": 1
+  },
+  {
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "35-28-0",
+   "rank": 2
+  },
+  {
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "34-28-1",
+   "rank": 3
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "34-29-0",
+   "rank": 4
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "34-29-0",
+   "rank": 5
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "34-29-0",
+   "rank": 6
+  },
+  {
+   "no": 5,
+   "name": "ZONGUL DUCKS",
+   "record": "33-30-0",
+   "rank": 7
+  },
+  {
+   "no": 3,
+   "name": "Hattusha Monkeys",
+   "record": "33-30-0",
+   "rank": 8
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "30-33-0",
+   "rank": 9
+  },
+  {
+   "no": 2,
+   "name": "Ankara Brickers",
+   "record": "29-34-0",
+   "rank": 10,
+   "me": true
+  },
+  {
+   "no": 10,
+   "name": "Toprakofis Yaylakspor",
+   "record": "28-34-1",
+   "rank": 11
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "28-35-0",
+   "rank": 12
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "26-37-0",
+   "rank": 13
+  },
+  {
+   "no": 12,
+   "name": "Besiktas Fire",
+   "record": "25-38-0",
+   "rank": 14
+  }
+ ],
+ "cats": [
+  {
+   "k": "FG%",
+   "me": 0.507,
+   "opp": 0.434,
+   "lead": "me"
+  },
+  {
+   "k": "FT%",
+   "me": 0.741,
+   "opp": 0.77,
+   "lead": "opp"
+  },
+  {
+   "k": "3PTM",
+   "me": 10,
+   "opp": 57,
+   "lead": "opp"
+  },
+  {
+   "k": "PTS",
+   "me": 283,
+   "opp": 382,
+   "lead": "opp"
+  },
+  {
+   "k": "REB",
+   "me": 211,
+   "opp": 141,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 64,
+   "opp": 92,
+   "lead": "opp"
+  },
+  {
+   "k": "ST",
+   "me": 32,
+   "opp": 25,
+   "lead": "me"
+  },
+  {
+   "k": "BLK",
+   "me": 23,
+   "opp": 17,
+   "lead": "me"
+  },
+  {
+   "k": "TO",
+   "me": 31,
+   "opp": 46,
+   "lead": "me"
+  }
+ ],
+ "prevCats": [
+  {
+   "k": "FG%",
+   "me": 0.5,
+   "opp": 0.432,
+   "lead": "me"
+  },
+  {
+   "k": "FT%",
+   "me": 0.794,
+   "opp": 0.873,
+   "lead": "opp"
+  },
+  {
+   "k": "3PTM",
+   "me": 7,
+   "opp": 44,
+   "lead": "opp"
+  },
+  {
+   "k": "PTS",
+   "me": 217,
+   "opp": 294,
+   "lead": "opp"
+  },
+  {
+   "k": "REB",
+   "me": 168,
+   "opp": 96,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 58,
+   "opp": 66,
+   "lead": "opp"
+  },
+  {
+   "k": "ST",
+   "me": 26,
+   "opp": 18,
+   "lead": "me"
+  },
+  {
+   "k": "BLK",
+   "me": 18,
+   "opp": 9,
+   "lead": "me"
+  },
+  {
+   "k": "TO",
+   "me": 22,
+   "opp": 33,
+   "lead": "me"
+  }
+ ],
+ "free": [],
+ "freePool": [],
+ "injured": [
+  {
+   "name": "Paul Reed",
+   "nba": "DET",
+   "num": "7",
+   "kind": "O",
+   "status": "O"
+  },
+  {
+   "name": "Kawhi Leonard",
+   "nba": "TOR",
+   "num": "2",
+   "kind": "O",
+   "status": "O"
+  },
+  {
+   "name": "Alex Caruso",
+   "nba": "OKC",
+   "num": "9",
+   "kind": "O",
+   "status": "Q"
+  },
+  {
+   "name": "Kris Dunn",
+   "nba": "DEN",
+   "num": null,
+   "kind": "Q",
+   "status": "Q"
+  },
+  {
+   "name": "Matisse Thybulle",
+   "nba": "LAL",
+   "num": null,
+   "kind": "Q",
+   "status": "Q"
+  },
+  {
+   "name": "Wendell Carter Jr.",
+   "nba": "ORL",
+   "num": "34",
+   "kind": "Q",
+   "status": "Q"
+  },
+  {
+   "name": "Anthony Davis",
+   "nba": "WAS",
+   "num": "3",
+   "kind": "Q",
+   "status": "Q"
+  },
+  {
+   "name": "Jalen Duren",
+   "nba": "DET",
+   "num": "0",
+   "kind": "Q",
+   "status": "Q"
+  }
+ ],
+ "tonight": {
+  "games": [
+   {
+    "name": "Donovan Clingan",
+    "nba": "POR",
+    "num": "23",
+    "vs": "@CHA",
+    "time": "02:00"
+   },
+   {
+    "name": "Dyson Daniels",
+    "nba": "ATL",
+    "num": "5",
+    "vs": "vs ORL",
+    "time": "03:00"
+   },
+   {
+    "name": "Goga Bitadze",
+    "nba": "ORL",
+    "num": "35",
+    "vs": "@ATL",
+    "time": "03:00"
+   },
+   {
+    "name": "Wendell Carter Jr.",
+    "nba": "ORL",
+    "num": "34",
+    "vs": "@ATL",
+    "time": "03:00"
+   },
+   {
+    "name": "Kris Dunn",
+    "nba": "DEN",
+    "num": null,
+    "vs": "vs LAL",
+    "time": "05:00"
+   },
+   {
+    "name": "Matisse Thybulle",
+    "nba": "LAL",
+    "num": null,
+    "vs": "@DEN",
+    "time": "05:00"
+   }
+  ],
+  "tip": "Bu gece 6 oyuncunun maçı var, 4 yer boş kalıyor.",
+  "pick": null,
+  "stream": [],
+  "empty": 4,
+  "say": "Bu gece altı oyuncunun maçı var, dört yer boş kalıyor, boş yerleri akıllıca doldur."
+ },
+ "weekly": null,
+ "looks": {},
+ "sig": "34c6e26b0fd43c0c38ad5ac4a282efbecbc1ac5b",
+ "headline": "Watson Parladı, Brickers Önde",
+ "intro": "Günaydın Brickers ailesi, kahve hazır mı? Dün gece sahada güzel bir hikaye yazıldı ve haftalık skor beşe dörtle bizde.",
+ "catsSay": "Kategorilerde beşe dörtle önde gidiyoruz; FG%, ribaund, top çalma, blok ve top kaybında üstünüz, üçlük, sayı, asist ve FT%'de ise rakip biraz daha ter döküyor.",
+ "outro": "Hafta daha bitmedi, rakip de kolay pes etmez. Kahveni iç, kadroyu gözden geçir ve kendine iyi bir gün dile.",
+ "push": {
+  "title": "Brickers 5-4 Toprakofis Yaylakspor 🏀",
+  "body": "Watson sahneyi yaktı, Brickers'ın yıldızı o! Kris Murray ise bu gece sahada kayboldu, yine de öndeyiz, hafif tutun."
+ },
+ "injSay": "Revir kalabalık ama kimse ortada bırakılmadı, iyileşen herkes kadroya dönecek, sabırla bekleyelim.",
+ "yorumKaynak": "claude"
+}
