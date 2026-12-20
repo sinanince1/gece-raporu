@@ -1,0 +1,848 @@
+{
+ "sample": false,
+ "nightDate": "2026-12-19",
+ "reportDate": "2026-12-20",
+ "team": "Adana Heat",
+ "week": 8,
+ "opponent": "Batı Can't",
+ "score": {
+  "before": [
+   4,
+   5
+  ],
+  "after": [
+   3,
+   6
+  ]
+ },
+ "players": [
+  {
+   "name": "Ziaire Williams",
+   "nba": "LAL",
+   "vs": "@DEN",
+   "num": null,
+   "pos": "SG,SF",
+   "grade": "A",
+   "line": {
+    "pts": 14,
+    "reb": 6,
+    "ast": 3,
+    "st": 2,
+    "blk": 1,
+    "tpm": 3,
+    "to": 1,
+    "fgm": 5,
+    "fga": 7,
+    "ftm": 1,
+    "fta": 1,
+    "min": 32
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Gecenin yıldızı, sanki sahada ışıklar onun için açılmış. Bu gece kendini kutlamayı fazlasıyla hak ediyor.",
+   "say": "Ziaire Williams sahada bir sanatçı gibiydi, alkışlar ona!"
+  },
+  {
+   "name": "Brandon Miller",
+   "nba": "CHA",
+   "vs": "vs POR",
+   "num": "24",
+   "pos": "SF,PF",
+   "grade": "B",
+   "line": {
+    "pts": 18,
+    "reb": 2,
+    "ast": 4,
+    "st": 1,
+    "blk": 0,
+    "tpm": 2,
+    "to": 1,
+    "fgm": 6,
+    "fga": 18,
+    "ftm": 4,
+    "fta": 4,
+    "min": 38
+   },
+   "badges": [
+    "🥶 6/18 FG"
+   ],
+   "streaks": [
+    {
+     "text": "🥶 3 maçtır FG% .40 altı",
+     "kind": "cold"
+    }
+   ],
+   "note": "Ateşi biraz geç yakaladı, ama serbest atışta tam bir sakinlik gösterdi. Bir sonraki gece top daha çok ona gülümser.",
+   "say": "Brandon Miller serbest atışta kusursuzdu, ama ateşi biraz daha bekletti."
+  },
+  {
+   "name": "Tristan da Silva",
+   "nba": "ORL",
+   "vs": "@ATL",
+   "num": "23",
+   "pos": "SF,PF",
+   "grade": "C",
+   "line": {
+    "pts": 17,
+    "reb": 4,
+    "ast": 2,
+    "st": 0,
+    "blk": 0,
+    "tpm": 3,
+    "to": 1,
+    "fgm": 5,
+    "fga": 12,
+    "ftm": 4,
+    "fta": 6,
+    "min": 36
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Üçlükleriyle rakip savunmaya tatlı bir sürpriz yaptı. Her atışı sanki küçük bir hediye paketi gibiydi.",
+   "say": "Tristan da Silva üçlüklerle rakibe güzel bir sürpriz yaptı."
+  },
+  {
+   "name": "Nic Claxton",
+   "nba": "CHI",
+   "vs": "@DAL",
+   "num": "9",
+   "pos": "C",
+   "grade": "D",
+   "line": {
+    "pts": 6,
+    "reb": 4,
+    "ast": 1,
+    "st": 0,
+    "blk": 0,
+    "tpm": 0,
+    "to": 1,
+    "fgm": 2,
+    "fga": 5,
+    "ftm": 2,
+    "fta": 2,
+    "min": 22
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Bu gece biraz ağır çekimde oynadı, ama faul çizgisinde yine sakindi. Bir sonraki maç için ısınma turu şart.",
+   "say": "Nic Claxton bu gece biraz ağır çekimdeydi, ama bir sonraki maçta hız alacak."
+  }
+ ],
+ "idle": [
+  "Ryan Rollins (maçı yoktu)",
+  "Ayo Dosunmu (maçı yoktu)",
+  "Aaron Gordon (maçı yoktu)",
+  "Zach Edey (maçı yoktu)",
+  "Brice Sensabaugh (maçı yoktu)",
+  "Michael Porter Jr. (maçı yoktu)",
+  "Isaiah Hartenstein (maçı yoktu)",
+  "VJ Edgecombe (maçı yoktu)",
+  "Sam Merrill (maçı yoktu)",
+  "De'Aaron Fox (IL)",
+  "Chet Holmgren (IL)",
+  "Anthony Edwards (IL)"
+ ],
+ "mvp": {
+  "name": "Ziaire Williams",
+  "nba": "LAL",
+  "line": {
+   "pts": 14,
+   "reb": 6,
+   "ast": 3,
+   "st": 2,
+   "blk": 1,
+   "tpm": 3,
+   "to": 1,
+   "fgm": 5,
+   "fga": 7,
+   "ftm": 1,
+   "fta": 1,
+   "min": 32
+  },
+  "note": "Bu gecenin kahramanı, sahaya çıkıp herkesi kendi maçına hapsetti sanki. Rakibin savunmasına bile ışık tutan adam.",
+  "say": "Ziaire Williams bu gece sahanın patronuydu, alkışlar ona!"
+ },
+ "flop": {
+  "name": "Nic Claxton",
+  "nba": "CHI",
+  "line": {
+   "pts": 6,
+   "reb": 4,
+   "ast": 1,
+   "st": 0,
+   "blk": 0,
+   "tpm": 0,
+   "to": 1,
+   "fgm": 2,
+   "fga": 5,
+   "ftm": 2,
+   "fta": 2,
+   "min": 22
+  },
+  "note": "Nic Claxton bu gece biraz soğuk sularda dolaştı, sanki sahanın buz pistinde takıldı. Serbest atışlardaki sakinliği ise hepimize bir teselli oldu.",
+  "say": "Nic Claxton bu gece biraz üşüdü, ama serbest atışta yine de güven verdi."
+ },
+ "bench": null,
+ "rival": {
+  "name": "Cooper Flagg",
+  "nba": "DAL",
+  "pos": "SG,SF,PF",
+  "num": "32",
+  "vs": "vs CHI",
+  "grade": "A+",
+  "team": "Batı Can't",
+  "line": {
+   "pts": 48,
+   "reb": 7,
+   "ast": 8,
+   "st": 3,
+   "blk": 2,
+   "tpm": 2,
+   "to": 4,
+   "fgm": 18,
+   "fga": 24,
+   "ftm": 10,
+   "fta": 12,
+   "min": 33
+  },
+  "note": "Cooper Flagg bu gece sanki kendi ligine geçmiş gibiydi, tek başına bir takım işi yaptı. Rakip tarafın gözbebeği olmayı gayet hak etti.",
+  "say": "Cooper Flagg bu gece rakibin en büyük silahıydı. Sahada tek başına bir takım gibi oynadı."
+ },
+ "roster": [
+  {
+   "name": "Ryan Rollins",
+   "nba": "MIL",
+   "pos": "PG,SG",
+   "num": 13,
+   "slot": "PG",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 19,
+     "reb": 5,
+     "ast": 7
+    },
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 16,
+     "reb": 3,
+     "ast": 5
+    }
+   ]
+  },
+  {
+   "name": "Sam Merrill",
+   "nba": "CLE",
+   "pos": "SG,SF",
+   "num": "5",
+   "slot": "SG",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 6,
+     "reb": 3,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 12,
+     "reb": 3,
+     "ast": 2
+    }
+   ]
+  },
+  {
+   "name": "Brice Sensabaugh",
+   "nba": "UTA",
+   "pos": "SG,SF,PF",
+   "num": "28",
+   "slot": "G",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 20,
+     "reb": 1,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 13,
+     "reb": 13,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "nba": "NOP",
+   "pos": "SG,SF,PF",
+   "num": 17,
+   "slot": "SF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "A",
+     "pts": 24,
+     "reb": 6,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 15,
+     "reb": 5,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Brandon Miller",
+   "nba": "CHA",
+   "pos": "SF,PF",
+   "num": "24",
+   "slot": "PF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "g": "B",
+     "pts": 18,
+     "reb": 2,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 7,
+     "reb": 5,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 23,
+     "reb": 13,
+     "ast": 6
+    }
+   ]
+  },
+  {
+   "name": "Ziaire Williams",
+   "nba": "LAL",
+   "pos": "SG,SF",
+   "num": null,
+   "slot": "F",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "g": "A",
+     "pts": 14,
+     "reb": 6,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-18",
+     "g": "D",
+     "pts": 3,
+     "reb": 1,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-16",
+     "g": "D",
+     "pts": 3,
+     "reb": 3,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Zach Edey",
+   "nba": "MEM",
+   "pos": "C",
+   "num": 14,
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 9,
+     "reb": 6,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 6,
+     "reb": 6,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Isaiah Hartenstein",
+   "nba": "OKC",
+   "pos": "C",
+   "num": "55",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 11,
+     "reb": 5,
+     "ast": 4
+    }
+   ]
+  },
+  {
+   "name": "Ayo Dosunmu",
+   "nba": "MIN",
+   "pos": "PG,SG",
+   "num": null,
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 16,
+     "reb": 4,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 28,
+     "reb": 10,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Nic Claxton",
+   "nba": "CHI",
+   "pos": "C",
+   "num": "9",
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "g": "D",
+     "pts": 6,
+     "reb": 4,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 8,
+     "reb": 4,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 6,
+     "reb": 5,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Aaron Gordon",
+   "nba": "LAC",
+   "pos": "PF,C",
+   "num": null,
+   "slot": "BN",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Tristan da Silva",
+   "nba": "ORL",
+   "pos": "SF,PF",
+   "num": "23",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "g": "C",
+     "pts": 17,
+     "reb": 4,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 12,
+     "reb": 4,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-16",
+     "g": "F",
+     "pts": 7,
+     "reb": 1,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "VJ Edgecombe",
+   "nba": "PHI",
+   "pos": "PG,SG",
+   "num": "77",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-17",
+     "g": "A",
+     "pts": 16,
+     "reb": 5,
+     "ast": 4
+    }
+   ]
+  },
+  {
+   "name": "De'Aaron Fox",
+   "nba": "SAS",
+   "pos": "PG",
+   "num": "4",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Chet Holmgren",
+   "nba": "OKC",
+   "pos": "PF,C",
+   "num": "7",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Anthony Edwards",
+   "nba": "MIN",
+   "pos": "PG,SG",
+   "num": "5",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  }
+ ],
+ "league": [
+  {
+   "no": 8,
+   "name": "Mamak Destroyers",
+   "record": "37-26-0",
+   "rank": 1
+  },
+  {
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "35-28-0",
+   "rank": 2
+  },
+  {
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "34-28-1",
+   "rank": 3,
+   "me": true
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "34-29-0",
+   "rank": 4
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "34-29-0",
+   "rank": 5
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "34-29-0",
+   "rank": 6
+  },
+  {
+   "no": 5,
+   "name": "ZONGUL DUCKS",
+   "record": "33-30-0",
+   "rank": 7
+  },
+  {
+   "no": 3,
+   "name": "Hattusha Monkeys",
+   "record": "33-30-0",
+   "rank": 8
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "30-33-0",
+   "rank": 9
+  },
+  {
+   "no": 2,
+   "name": "Ankara Brickers",
+   "record": "29-34-0",
+   "rank": 10
+  },
+  {
+   "no": 10,
+   "name": "Toprakofis Yaylakspor",
+   "record": "28-34-1",
+   "rank": 11
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "28-35-0",
+   "rank": 12
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "26-37-0",
+   "rank": 13
+  },
+  {
+   "no": 12,
+   "name": "Besiktas Fire",
+   "record": "25-38-0",
+   "rank": 14
+  }
+ ],
+ "cats": [
+  {
+   "k": "FG%",
+   "me": 0.465,
+   "opp": 0.476,
+   "lead": "opp"
+  },
+  {
+   "k": "FT%",
+   "me": 0.848,
+   "opp": 0.808,
+   "lead": "me"
+  },
+  {
+   "k": "3PTM",
+   "me": 59,
+   "opp": 61,
+   "lead": "opp",
+   "close": true
+  },
+  {
+   "k": "PTS",
+   "me": 461,
+   "opp": 536,
+   "lead": "opp"
+  },
+  {
+   "k": "REB",
+   "me": 178,
+   "opp": 158,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 93,
+   "opp": 108,
+   "lead": "opp"
+  },
+  {
+   "k": "ST",
+   "me": 34,
+   "opp": 40,
+   "lead": "opp"
+  },
+  {
+   "k": "BLK",
+   "me": 15,
+   "opp": 20,
+   "lead": "opp"
+  },
+  {
+   "k": "TO",
+   "me": 43,
+   "opp": 62,
+   "lead": "me"
+  }
+ ],
+ "prevCats": [
+  {
+   "k": "FG%",
+   "me": 0.47,
+   "opp": 0.464,
+   "lead": "me",
+   "close": true
+  },
+  {
+   "k": "FT%",
+   "me": 0.849,
+   "opp": 0.809,
+   "lead": "me"
+  },
+  {
+   "k": "3PTM",
+   "me": 51,
+   "opp": 58,
+   "lead": "opp"
+  },
+  {
+   "k": "PTS",
+   "me": 406,
+   "opp": 473,
+   "lead": "opp"
+  },
+  {
+   "k": "REB",
+   "me": 162,
+   "opp": 136,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 83,
+   "opp": 98,
+   "lead": "opp"
+  },
+  {
+   "k": "ST",
+   "me": 31,
+   "opp": 36,
+   "lead": "opp"
+  },
+  {
+   "k": "BLK",
+   "me": 14,
+   "opp": 18,
+   "lead": "opp"
+  },
+  {
+   "k": "TO",
+   "me": 39,
+   "opp": 54,
+   "lead": "me"
+  }
+ ],
+ "free": [],
+ "freePool": [],
+ "injured": [
+  {
+   "name": "Aaron Gordon",
+   "nba": "LAC",
+   "num": null,
+   "kind": "O",
+   "status": "O"
+  },
+  {
+   "name": "De'Aaron Fox",
+   "nba": "SAS",
+   "num": "4",
+   "kind": "O",
+   "status": "O"
+  },
+  {
+   "name": "Chet Holmgren",
+   "nba": "OKC",
+   "num": "7",
+   "kind": "O",
+   "status": "O"
+  },
+  {
+   "name": "Anthony Edwards",
+   "nba": "MIN",
+   "num": "5",
+   "kind": "O",
+   "status": "O"
+  }
+ ],
+ "tonight": {
+  "games": [
+   {
+    "name": "Zach Edey",
+    "nba": "MEM",
+    "num": 14,
+    "vs": "vs PHX",
+    "time": "00:00"
+   },
+   {
+    "name": "Sam Merrill",
+    "nba": "CLE",
+    "num": "5",
+    "vs": "vs UTA",
+    "time": "02:00"
+   },
+   {
+    "name": "Brice Sensabaugh",
+    "nba": "UTA",
+    "num": "28",
+    "vs": "@CLE",
+    "time": "02:00"
+   },
+   {
+    "name": "Michael Porter Jr.",
+    "nba": "NOP",
+    "num": 17,
+    "vs": "vs SAS",
+    "time": "03:00"
+   },
+   {
+    "name": "Isaiah Hartenstein",
+    "nba": "OKC",
+    "num": "55",
+    "vs": "@ATL",
+    "time": "03:00"
+   },
+   {
+    "name": "Ryan Rollins",
+    "nba": "MIL",
+    "num": 13,
+    "vs": "vs GSW",
+    "time": "04:00"
+   }
+  ],
+  "tip": "Bu gece 6 oyuncunun maçı var, 4 yer boş kalıyor.",
+  "pick": null,
+  "stream": [],
+  "empty": 4,
+  "say": "Bu gece ekranda altı maç var, dört yer boş; gözünüz ekrandan ayrılmasın."
+ },
+ "weekly": null,
+ "looks": {},
+ "sig": "0a36ea2ed92846cad3a17b3064238dfc4df7bad0",
+ "headline": "Williams Gecenin Yıldızı",
+ "intro": "Günaydın sayın sahip, dün gece tabelada 3-6 yazıyor ama kalbimiz hâlâ Adana'da! Ziaire Williams sahaya çıkıp kendi filmini çekti.",
+ "catsSay": "FT%, ribaund ve top kaybında öndeyiz, ama FG%, sayı, asist ve blokta rakip bizi geride bırakıyor, üçlükte ise fark çok küçük.",
+ "outro": "Hafta henüz bitmedi, rövanşı tam zamanında alacağız; kahvenizi alın, dönüş yakın.",
+ "push": {
+  "title": "Adana Heat 3-6 Batı Can't 🏀",
+  "body": "Ziaire Williams sahneyi yaktı! Batı Can't bu gece önde ama hafta daha bitmedi, intikam için vaktimiz var."
+ },
+ "injSay": "Revirde dört dostumuz dinleniyor, Anthony Edwards dahil; geçmiş olsun, hepsi sağlıkla dönsün ve sahalar yine onlarındır.",
+ "yorumKaynak": "claude"
+}

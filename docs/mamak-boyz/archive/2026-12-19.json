@@ -1,0 +1,849 @@
+{
+ "sample": false,
+ "nightDate": "2026-12-19",
+ "reportDate": "2026-12-20",
+ "team": "Mamak Boyz",
+ "week": 8,
+ "opponent": "Hattusha Monkeys",
+ "score": {
+  "before": [
+   4,
+   5
+  ],
+  "after": [
+   3,
+   6
+  ]
+ },
+ "players": [
+  {
+   "name": "Ja Morant",
+   "nba": "POR",
+   "vs": "@CHA",
+   "num": "12",
+   "pos": "PG",
+   "grade": "A",
+   "line": {
+    "pts": 31,
+    "reb": 3,
+    "ast": 7,
+    "st": 1,
+    "blk": 0,
+    "tpm": 4,
+    "to": 4,
+    "fgm": 11,
+    "fga": 19,
+    "ftm": 5,
+    "fta": 5,
+    "min": 39
+   },
+   "badges": [
+    "🔥 4 üçlük"
+   ],
+   "streaks": [],
+   "note": "Gece boyunca kontrol tamamen onda, sanki maç onun canlı yayınıydı.",
+   "say": "Ja Morant dün gece sahanın tam ortasında dans etti. Alkışlar ona!"
+  },
+  {
+   "name": "Robert Williams III",
+   "nba": "POR",
+   "vs": "@CHA",
+   "num": "35",
+   "pos": "C",
+   "grade": "B",
+   "line": {
+    "pts": 10,
+    "reb": 10,
+    "ast": 2,
+    "st": 1,
+    "blk": 2,
+    "tpm": 0,
+    "to": 1,
+    "fgm": 5,
+    "fga": 6,
+    "ftm": 0,
+    "fta": 2,
+    "min": 21
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Sahada sessiz ama etkili bir duvar gibiydi, boyada kimseye yer bırakmadı.",
+   "say": "Robert Williams dün gece boyada duvar gibi durdu. Sessiz ama çok konuşturan bir performans oldu."
+  },
+  {
+   "name": "Kingston Flemings",
+   "nba": "ATL",
+   "vs": "vs ORL",
+   "num": "4",
+   "pos": "PG",
+   "grade": "B",
+   "line": {
+    "pts": 12,
+    "reb": 2,
+    "ast": 6,
+    "st": 0,
+    "blk": 0,
+    "tpm": 2,
+    "to": 1,
+    "fgm": 5,
+    "fga": 8,
+    "ftm": 0,
+    "fta": 0,
+    "min": 33
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Pası kolay gelen bir kurye gibi topu doğru adreslere ulaştırdı.",
+   "say": "Kingston Flemings dün gece pas trafiğini yönetti. Yolu açık bir oyuncu olmuş."
+  },
+  {
+   "name": "Deni Avdija",
+   "nba": "POR",
+   "vs": "@CHA",
+   "num": "8",
+   "pos": "SG,SF,PF",
+   "grade": "C",
+   "line": {
+    "pts": 16,
+    "reb": 12,
+    "ast": 9,
+    "st": 0,
+    "blk": 0,
+    "tpm": 2,
+    "to": 4,
+    "fgm": 5,
+    "fga": 17,
+    "ftm": 4,
+    "fta": 7,
+    "min": 40
+   },
+   "badges": [
+    "🧠 9 asist",
+    "🧱 12 ribaund"
+   ],
+   "streaks": [],
+   "note": "Tek kişilik fabrika gibi çalıştı, her köşeye izini bıraktı.",
+   "say": "Deni Avdija dün gece her yerdeydi. Bu performans gerçekten göz kamaştırıcıydı."
+  },
+  {
+   "name": "Josh Giddey",
+   "nba": "CHI",
+   "vs": "@DAL",
+   "num": "3",
+   "pos": "PG,SG",
+   "grade": "F",
+   "line": {
+    "pts": 2,
+    "reb": 4,
+    "ast": 6,
+    "st": 0,
+    "blk": 0,
+    "tpm": 0,
+    "to": 3,
+    "fgm": 1,
+    "fga": 11,
+    "ftm": 0,
+    "fta": 0,
+    "min": 24
+   },
+   "badges": [
+    "🥶 1/11 FG"
+   ],
+   "streaks": [],
+   "note": "Dün gece sahada dolaşan biri değildi, sanki kenarda bekleyen bir park bankıydı.",
+   "say": "Josh Giddey dün gece formunu bulamadı. Bir sonraki gecede gözümüz sizde olacak."
+  }
+ ],
+ "idle": [
+  "Bones Hyland (maçı yoktu)",
+  "Saddiq Bey (maçı yoktu)",
+  "De'Andre Hunter (maçı yoktu)",
+  "Derik Queen (maçı yoktu)",
+  "Neemias Queta (maçı yoktu)",
+  "Jalen Brunson (maçı yoktu)",
+  "Fred VanVleet (maçı yoktu)",
+  "Isaiah Joe (maçı yoktu)",
+  "Jalen Johnson (IL)",
+  "Franz Wagner (IL)"
+ ],
+ "mvp": {
+  "name": "Ja Morant",
+  "nba": "POR",
+  "line": {
+   "pts": 31,
+   "reb": 3,
+   "ast": 7,
+   "st": 1,
+   "blk": 0,
+   "tpm": 4,
+   "to": 4,
+   "fgm": 11,
+   "fga": 19,
+   "ftm": 5,
+   "fta": 5,
+   "min": 39
+  },
+  "note": "Morant dün gece parkede kendi frekansında yayın yaptı, rakip savunma onun önünde şemsiye arayıp durdu.",
+  "say": "Ja Morant dün gece sahanın kralı gibiydi. Rakip savunma ona çare bulamadı, bravo ona!"
+ },
+ "flop": {
+  "name": "Josh Giddey",
+  "nba": "CHI",
+  "line": {
+   "pts": 2,
+   "reb": 4,
+   "ast": 6,
+   "st": 0,
+   "blk": 0,
+   "tpm": 0,
+   "to": 3,
+   "fgm": 1,
+   "fga": 11,
+   "ftm": 0,
+   "fta": 0,
+   "min": 24
+  },
+  "note": "Giddey dün gece basketbolun sanki başka bir modundaydı, formu galiba kafede unutulmuştu.",
+  "say": "Josh Giddey dün gece biraz yorgun düştü. Bir sonraki maçta daha tatlı bir ritim tutturur umarım."
+ },
+ "bench": null,
+ "rival": {
+  "name": "Matas Buzelis",
+  "nba": "CHI",
+  "pos": "SF,PF",
+  "num": "14",
+  "vs": "@DAL",
+  "grade": "A",
+  "team": "Hattusha Monkeys",
+  "line": {
+   "pts": 19,
+   "reb": 3,
+   "ast": 0,
+   "st": 2,
+   "blk": 1,
+   "tpm": 3,
+   "to": 1,
+   "fgm": 5,
+   "fga": 8,
+   "ftm": 6,
+   "fta": 6,
+   "min": 25
+  },
+  "note": "Buzelis rakip cephede ateş püskürttü, bizim savunma bir an ne yapacağını şaşırdı.",
+  "say": "Matas Buzelis dün gece rakip tarafta fırtına gibi esti. Tebrikler ona, bizi bir kez daha uyandırdı."
+ },
+ "roster": [
+  {
+   "name": "Fred VanVleet",
+   "nba": "HOU",
+   "pos": "PG",
+   "num": "5",
+   "slot": "PG",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "A",
+     "pts": 9,
+     "reb": 3,
+     "ast": 7
+    },
+    {
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 11,
+     "reb": 3,
+     "ast": 5
+    }
+   ]
+  },
+  {
+   "name": "Isaiah Joe",
+   "nba": "DET",
+   "pos": "SG,SF",
+   "num": "17",
+   "slot": "SG",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Bones Hyland",
+   "nba": "MIN",
+   "pos": "PG,SG",
+   "num": null,
+   "slot": "G",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 8,
+     "reb": 0,
+     "ast": 7
+    }
+   ]
+  },
+  {
+   "name": "Deni Avdija",
+   "nba": "POR",
+   "pos": "SG,SF,PF",
+   "num": "8",
+   "slot": "SF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "g": "C",
+     "pts": 16,
+     "reb": 12,
+     "ast": 9
+    },
+    {
+     "d": "2026-12-17",
+     "g": "C",
+     "pts": 22,
+     "reb": 10,
+     "ast": 7
+    }
+   ]
+  },
+  {
+   "name": "Saddiq Bey",
+   "nba": "NOP",
+   "pos": "SF,PF",
+   "num": null,
+   "slot": "PF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "A",
+     "pts": 16,
+     "reb": 3,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 15,
+     "reb": 5,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "De'Andre Hunter",
+   "nba": "SAC",
+   "pos": "SF,PF",
+   "num": null,
+   "slot": "F",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 12,
+     "reb": 6,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 14,
+     "reb": 7,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Robert Williams III",
+   "nba": "POR",
+   "pos": "C",
+   "num": "35",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "g": "B",
+     "pts": 10,
+     "reb": 10,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-17",
+     "g": "B",
+     "pts": 10,
+     "reb": 7,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Derik Queen",
+   "nba": "NOP",
+   "pos": "PF,C",
+   "num": "22",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "D",
+     "pts": 4,
+     "reb": 5,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 6,
+     "reb": 5,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Kingston Flemings",
+   "nba": "ATL",
+   "pos": "PG",
+   "num": "4",
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "g": "B",
+     "pts": 12,
+     "reb": 2,
+     "ast": 6
+    },
+    {
+     "d": "2026-12-17",
+     "g": "B",
+     "pts": 19,
+     "reb": 6,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Neemias Queta",
+   "nba": "BOS",
+   "pos": "C",
+   "num": "88",
+   "slot": "Util",
+   "status": "Q",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 2,
+     "reb": 5,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-16",
+     "g": "A+",
+     "pts": 18,
+     "reb": 11,
+     "ast": 6
+    }
+   ]
+  },
+  {
+   "name": "Ja Morant",
+   "nba": "POR",
+   "pos": "PG",
+   "num": "12",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "g": "A",
+     "pts": 31,
+     "reb": 3,
+     "ast": 7
+    },
+    {
+     "d": "2026-12-17",
+     "g": "B",
+     "pts": 21,
+     "reb": 5,
+     "ast": 13
+    }
+   ]
+  },
+  {
+   "name": "Josh Giddey",
+   "nba": "CHI",
+   "pos": "PG,SG",
+   "num": "3",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "g": "F",
+     "pts": 2,
+     "reb": 4,
+     "ast": 6
+    },
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 13,
+     "reb": 10,
+     "ast": 10
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 9,
+     "reb": 10,
+     "ast": 6
+    }
+   ]
+  },
+  {
+   "name": "Jalen Brunson",
+   "nba": "NYK",
+   "pos": "PG",
+   "num": "11",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 28,
+     "reb": 1,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 25,
+     "reb": 1,
+     "ast": 12
+    }
+   ]
+  },
+  {
+   "name": "Jalen Johnson",
+   "nba": "ATL",
+   "pos": "SF,PF",
+   "num": "1",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Franz Wagner",
+   "nba": "ORL",
+   "pos": "SF,PF",
+   "num": "22",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  }
+ ],
+ "league": [
+  {
+   "no": 8,
+   "name": "Mamak Destroyers",
+   "record": "37-26-0",
+   "rank": 1
+  },
+  {
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "35-28-0",
+   "rank": 2
+  },
+  {
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "34-28-1",
+   "rank": 3
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "34-29-0",
+   "rank": 4,
+   "me": true
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "34-29-0",
+   "rank": 5
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "34-29-0",
+   "rank": 6
+  },
+  {
+   "no": 5,
+   "name": "ZONGUL DUCKS",
+   "record": "33-30-0",
+   "rank": 7
+  },
+  {
+   "no": 3,
+   "name": "Hattusha Monkeys",
+   "record": "33-30-0",
+   "rank": 8
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "30-33-0",
+   "rank": 9
+  },
+  {
+   "no": 2,
+   "name": "Ankara Brickers",
+   "record": "29-34-0",
+   "rank": 10
+  },
+  {
+   "no": 10,
+   "name": "Toprakofis Yaylakspor",
+   "record": "28-34-1",
+   "rank": 11
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "28-35-0",
+   "rank": 12
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "26-37-0",
+   "rank": 13
+  },
+  {
+   "no": 12,
+   "name": "Besiktas Fire",
+   "record": "25-38-0",
+   "rank": 14
+  }
+ ],
+ "cats": [
+  {
+   "k": "FG%",
+   "me": 0.477,
+   "opp": 0.486,
+   "lead": "opp",
+   "close": true
+  },
+  {
+   "k": "FT%",
+   "me": 0.727,
+   "opp": 0.838,
+   "lead": "opp"
+  },
+  {
+   "k": "3PTM",
+   "me": 46,
+   "opp": 78,
+   "lead": "opp"
+  },
+  {
+   "k": "PTS",
+   "me": 518,
+   "opp": 603,
+   "lead": "opp"
+  },
+  {
+   "k": "REB",
+   "me": 206,
+   "opp": 164,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 174,
+   "opp": 103,
+   "lead": "me"
+  },
+  {
+   "k": "ST",
+   "me": 37,
+   "opp": 24,
+   "lead": "me"
+  },
+  {
+   "k": "BLK",
+   "me": 20,
+   "opp": 37,
+   "lead": "opp"
+  },
+  {
+   "k": "TO",
+   "me": 75,
+   "opp": 57,
+   "lead": "opp"
+  }
+ ],
+ "prevCats": [
+  {
+   "k": "FG%",
+   "me": 0.483,
+   "opp": 0.483,
+   "lead": "me",
+   "flipped": true
+  },
+  {
+   "k": "FT%",
+   "me": 0.74,
+   "opp": 0.847,
+   "lead": "opp"
+  },
+  {
+   "k": "3PTM",
+   "me": 38,
+   "opp": 67,
+   "lead": "opp"
+  },
+  {
+   "k": "PTS",
+   "me": 447,
+   "opp": 506,
+   "lead": "opp"
+  },
+  {
+   "k": "REB",
+   "me": 175,
+   "opp": 136,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 144,
+   "opp": 88,
+   "lead": "me"
+  },
+  {
+   "k": "ST",
+   "me": 35,
+   "opp": 18,
+   "lead": "me"
+  },
+  {
+   "k": "BLK",
+   "me": 18,
+   "opp": 31,
+   "lead": "opp"
+  },
+  {
+   "k": "TO",
+   "me": 62,
+   "opp": 47,
+   "lead": "opp"
+  }
+ ],
+ "free": [],
+ "freePool": [],
+ "injured": [
+  {
+   "name": "Jalen Johnson",
+   "nba": "ATL",
+   "num": "1",
+   "kind": "O",
+   "status": "O"
+  },
+  {
+   "name": "Franz Wagner",
+   "nba": "ORL",
+   "num": "22",
+   "kind": "O",
+   "status": "O"
+  },
+  {
+   "name": "Neemias Queta",
+   "nba": "BOS",
+   "num": "88",
+   "kind": "Q",
+   "status": "Q"
+  }
+ ],
+ "tonight": {
+  "games": [
+   {
+    "name": "Fred VanVleet",
+    "nba": "HOU",
+    "num": "5",
+    "vs": "@TOR",
+    "time": "23:30"
+   },
+   {
+    "name": "De'Andre Hunter",
+    "nba": "SAC",
+    "num": null,
+    "vs": "@MIA",
+    "time": "02:00"
+   },
+   {
+    "name": "Saddiq Bey",
+    "nba": "NOP",
+    "num": null,
+    "vs": "vs SAS",
+    "time": "03:00"
+   },
+   {
+    "name": "Derik Queen",
+    "nba": "NOP",
+    "num": "22",
+    "vs": "vs SAS",
+    "time": "03:00"
+   },
+   {
+    "name": "Kingston Flemings",
+    "nba": "ATL",
+    "num": "4",
+    "vs": "vs OKC",
+    "time": "03:00"
+   },
+   {
+    "name": "Isaiah Joe",
+    "nba": "DET",
+    "num": "17",
+    "vs": "@BOS",
+    "time": "04:00"
+   },
+   {
+    "name": "Neemias Queta",
+    "nba": "BOS",
+    "num": "88",
+    "vs": "vs DET",
+    "time": "04:00"
+   }
+  ],
+  "tip": "Bu gece 7 oyuncunun maçı var, 3 yer boş kalıyor.",
+  "pick": null,
+  "stream": [],
+  "empty": 3,
+  "say": "Bu gece yedi oyuncu sahaya çıkıyor, üç yer boş kalıyor, o boşluklara da bir göz atalım."
+ },
+ "weekly": null,
+ "looks": {},
+ "sig": "2036beb950038c40ee34a46226bb9c871a5f2ecd",
+ "headline": "Morant Şov, Kategoriler Yarışta",
+ "intro": "Günaydın Mamak Boyz ekibi! Dün gece Ja Morant sahayı kendi evi gibi gezdi, ama skor şu an 3-6 gösteriyor.",
+ "catsSay": "Ribaund, asist ve top çalmada öndeyiz, ama sayı, üçlük, blok ve top kaybında geride kalıyoruz, hafta henüz bitmedi.",
+ "outro": "Hafta bitmedi, kalan günlerde hamle yapmak için kapı açık.",
+ "push": {
+  "title": "Mamak Boyz 3-6 Hattusha Monkeys 🏀",
+  "body": "Morant 31 sayıyla şov yaptı, Giddey ise biraz üşendi. Kategorilerde hâlâ kapışma var!"
+ },
+ "injSay": "Revirdeki arkadaşlarımıza şifalar diliyoruz, koltukta bekleyen Neemias'a da biraz sabır diliyoruz.",
+ "yorumKaynak": "claude"
+}
