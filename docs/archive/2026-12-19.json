@@ -39,8 +39,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Gecenin yıldızı, sanki sahada ışıklar onun için açılmış. Bu gece kendini kutlamayı fazlasıyla hak ediyor.",
-   "say": "Ziaire Williams sahada bir sanatçı gibiydi, alkışlar ona!"
+   "note": "Dün gece gözü hiç şaşmadı, sanki sahaya kendi sokağında çıkmış gibiydi.",
+   "say": "Ziaire Williams dün gece adeta sahanın patronuydu. Bu formu korursa defterler hep onun adına açılır."
   },
   {
    "name": "Brandon Miller",
@@ -72,8 +72,8 @@
      "kind": "cold"
     }
    ],
-   "note": "Ateşi biraz geç yakaladı, ama serbest atışta tam bir sakinlik gösterdi. Bir sonraki gece top daha çok ona gülümser.",
-   "say": "Brandon Miller serbest atışta kusursuzdu, ama ateşi biraz daha bekletti."
+   "note": "Potaya bakışı biraz soğuk kaldı ama serbest atış çizgisinde buz gibi bir hassasiyet vardı.",
+   "say": "Brandon Miller dün gece serbest atışta kusursuzdu. Atışları tutmaya devam et, potalar da yakında ısınır."
   },
   {
    "name": "Tristan da Silva",
@@ -98,8 +98,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Üçlükleriyle rakip savunmaya tatlı bir sürpriz yaptı. Her atışı sanki küçük bir hediye paketi gibiydi.",
-   "say": "Tristan da Silva üçlüklerle rakibe güzel bir sürpriz yaptı."
+   "note": "Sahada nazik bir ev sahibi gibi dolaştı, üçlükleri de masayı süsleyen çiçekler gibiydi.",
+   "say": "Tristan da Silva dün gece sakin ve zarif bir oyun çıkardı. Üçlükleri de takımın süsü oldu."
   },
   {
    "name": "Nic Claxton",
@@ -124,8 +124,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Bu gece biraz ağır çekimde oynadı, ama faul çizgisinde yine sakindi. Bir sonraki maç için ısınma turu şart.",
-   "say": "Nic Claxton bu gece biraz ağır çekimdeydi, ama bir sonraki maçta hız alacak."
+   "note": "Dün gece sanki ayakkabılarının bağcıklarını sahaya bırakmış gibi hareket etti, ama pes etmek yok.",
+   "say": "Nic Claxton dün gece biraz yavaş ısındı. Bu gece ayakkabı bağlarını sıkı bağlamasını söyle."
   }
  ],
  "idle": [
@@ -159,8 +159,8 @@
    "fta": 1,
    "min": 32
   },
-  "note": "Bu gecenin kahramanı, sahaya çıkıp herkesi kendi maçına hapsetti sanki. Rakibin savunmasına bile ışık tutan adam.",
-  "say": "Ziaire Williams bu gece sahanın patronuydu, alkışlar ona!"
+  "note": "Ziaire Williams dün gece sahayı kendi mahallesi gibi gezdi. Rakip savunması ona yol tarifi sormak zorunda kaldı.",
+  "say": "Ziaire Williams dün gece sahayı kendi mahallesi gibi gezdi. Sen de bu keyfin tadını çıkar."
  },
  "flop": {
   "name": "Nic Claxton",
@@ -179,8 +179,8 @@
    "fta": 2,
    "min": 22
   },
-  "note": "Nic Claxton bu gece biraz soğuk sularda dolaştı, sanki sahanın buz pistinde takıldı. Serbest atışlardaki sakinliği ise hepimize bir teselli oldu.",
-  "say": "Nic Claxton bu gece biraz üşüdü, ama serbest atışta yine de güven verdi."
+  "note": "Nic Claxton dün gece tahtada cesurdu ama potaya giden yol biraz dolambaçlıydı.",
+  "say": "Nic Claxton dün gece biraz yavaş ısındı. Her kötü gece, iyi bir hikayenin ilk sayfasıdır."
  },
  "bench": null,
  "rival": {
@@ -205,8 +205,8 @@
    "fta": 12,
    "min": 33
   },
-  "note": "Cooper Flagg bu gece sanki kendi ligine geçmiş gibiydi, tek başına bir takım işi yaptı. Rakip tarafın gözbebeği olmayı gayet hak etti.",
-  "say": "Cooper Flagg bu gece rakibin en büyük silahıydı. Sahada tek başına bir takım gibi oynadı."
+  "note": "Cooper Flagg dün gece sahada tek kişilik bir fırtına gibi esti. Fırtınalar geçer, sen de sabırlı ol.",
+  "say": "Cooper Flagg dün gece rakibin en büyük silahıydı. Sen yine de sakin kal, hafta daha bitmedi."
  },
  "roster": [
   {
@@ -306,35 +306,13 @@
    ]
   },
   {
-   "name": "Brandon Miller",
-   "nba": "CHA",
-   "pos": "SF,PF",
-   "num": "24",
+   "name": "Aaron Gordon",
+   "nba": "LAC",
+   "pos": "PF,C",
+   "num": null,
    "slot": "PF",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-19",
-     "g": "B",
-     "pts": 18,
-     "reb": 2,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-18",
-     "g": "C",
-     "pts": 7,
-     "reb": 5,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-16",
-     "g": "B",
-     "pts": 23,
-     "reb": 13,
-     "ast": 6
-    }
-   ]
+   "status": "O",
+   "hist": []
   },
   {
    "name": "Ziaire Williams",
@@ -464,13 +442,35 @@
    ]
   },
   {
-   "name": "Aaron Gordon",
-   "nba": "LAC",
-   "pos": "PF,C",
-   "num": null,
+   "name": "Brandon Miller",
+   "nba": "CHA",
+   "pos": "SF,PF",
+   "num": "24",
    "slot": "BN",
-   "status": "O",
-   "hist": []
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-19",
+     "g": "B",
+     "pts": 18,
+     "reb": 2,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 7,
+     "reb": 5,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 23,
+     "reb": 13,
+     "ast": 6
+    }
+   ]
   },
   {
    "name": "Tristan da Silva",
@@ -830,19 +830,19 @@
   "pick": null,
   "stream": [],
   "empty": 4,
-  "say": "Bu gece ekranda altı maç var, dört yer boş; gözünüz ekrandan ayrılmasın."
+  "say": "Bu gece altı oyuncunun maçı var ve dört yer boş kalıyor, boşluklar yeni fırsat kapısı."
  },
  "weekly": null,
  "looks": {},
- "sig": "0a36ea2ed92846cad3a17b3064238dfc4df7bad0",
- "headline": "Williams Gecenin Yıldızı",
- "intro": "Günaydın sayın sahip, dün gece tabelada 3-6 yazıyor ama kalbimiz hâlâ Adana'da! Ziaire Williams sahaya çıkıp kendi filmini çekti.",
- "catsSay": "FT%, ribaund ve top kaybında öndeyiz, ama FG%, sayı, asist ve blokta rakip bizi geride bırakıyor, üçlükte ise fark çok küçük.",
- "outro": "Hafta henüz bitmedi, rövanşı tam zamanında alacağız; kahvenizi alın, dönüş yakın.",
+ "sig": "8a0e4de73af7f3369c2b609ac630a41d88148341",
+ "headline": "Adana Heat'te Sıcak Gece",
+ "intro": "Günaydın Adana Heat sahibi! Dün gece sahada ateş vardı, ama rakip de pek sırıtıyordu.",
+ "catsSay": "Hafta devam ediyor; kategorilerde üçü biz, altısını rakip aldı ve üçlükte fark sadece 59'a 61.",
+ "outro": "Bu gece yeni bir sayfa açılıyor, kolları sıvayalım!",
  "push": {
-  "title": "Adana Heat 3-6 Batı Can't 🏀",
-  "body": "Ziaire Williams sahneyi yaktı! Batı Can't bu gece önde ama hafta daha bitmedi, intikam için vaktimiz var."
+  "title": "Adana Heat 3-6 Batı Can't 🔥",
+  "body": "Ziaire Williams gecenin yıldızıydı, Claxton'a da sıcak bir gece dileriz. Hafta hâlâ açık!"
  },
- "injSay": "Revirde dört dostumuz dinleniyor, Anthony Edwards dahil; geçmiş olsun, hepsi sağlıkla dönsün ve sahalar yine onlarındır.",
+ "injSay": "Revirde dostlarımız dinleniyor; Anthony Edwards'a geçmiş olsun, kadro toparlanınca sahalar yine bizim.",
  "yorumKaynak": "claude"
 }
