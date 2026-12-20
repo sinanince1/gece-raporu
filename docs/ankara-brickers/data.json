@@ -41,8 +41,8 @@
     "🧤 4 top çalma"
    ],
    "streaks": [],
-   "note": "Sahada kendi evindeymiş gibi koştu, her top onun eline geldi.",
-   "say": "Dyson Daniels dün gece sahayı kendi evi gibi kullandı. Sen de keyfini çıkar!"
+   "note": "Her yere yetişip her topa dokunmuş, rakip hücum planları ona sorsun.",
+   "say": "Dyson Daniels bu gece adeta her yerdeydi. Bravo ona, koçunu gururlandırdı."
   },
   {
    "name": "Wendell Carter Jr.",
@@ -69,8 +69,8 @@
     "🥶 3/10 FG"
    ],
    "streaks": [],
-   "note": "Boyayı tamamen kendine ait saydı, rakipler tahtaya bakmaya gelmiş gibiydi.",
-   "say": "Wendell Carter Jr. dün gece tahtaları bizim için topladı. Aferin ona."
+   "note": "Tahtada duvar gibiydi, hücumda ise biraz daha cesur olması gerekiyor.",
+   "say": "Wendell Carter Junior tahtada kendi evindeymiş gibi oynadı. Hücumda biraz daha cesur olsun."
   },
   {
    "name": "Donovan Clingan",
@@ -95,8 +95,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Tahtalarda dev gibiydi, atışlarda ise biraz yorgun bir kaplan gibi kaldı.",
-   "say": "Donovan Clingan dün gece pota altında iş çıkardı."
+   "note": "Tahtayı tek başına rakibe dar etti, skor tablosuna ise biraz selam bile vermedi.",
+   "say": "Donovan Clingan tahtanın sahibi gibiydi. Skor tablosuna da bir bakış atsın."
   },
   {
    "name": "Goga Bitadze",
@@ -123,8 +123,8 @@
     "🧱 12 ribaund"
    ],
    "streaks": [],
-   "note": "Tahtayı kendi mülkü sanıp emlak vergisi ödemesi gerekiyordu.",
-   "say": "Goga Bitadze dün gece tahtaların kralıydı."
+   "note": "Tahtayı kucaklamış ama topu takım arkadaşına vermeyi unutmuş gibi.",
+   "say": "Goga Bitadze tahtayı kucaklamış. Bir sonraki pasında biraz daha cömert olsun."
   },
   {
    "name": "Kris Dunn",
@@ -149,8 +149,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Dün gece biraz sessiz kaldı, sanki ses ayarı kısık çalıştı.",
-   "say": "Kris Dunn dün gece biraz sessiz kaldı. Bir sonraki maçta sesini duyuracak."
+   "note": "Sahada sanki uyku modundaydı, biraz daha tempo bekliyorduk.",
+   "say": "Kris Dunn bu gece ağır çekimdeydi. Yeni maçta gaza basmasını bekliyoruz."
   }
  ],
  "idle": [
@@ -182,8 +182,8 @@
    "fta": 2,
    "min": 33
   },
-  "note": "Sahadan dünya bizim havasıyla çıktı, bu gece kutlamayı fazlasıyla hak etti.",
-  "say": "Dyson Daniels dün gecenin yıldızıydı. Alkışlar ona!"
+  "note": "Bu gece sahanın kumandası gibiydi, her pası ve her hamleyi kendi planına göre çizdi.",
+  "say": "Dyson Daniels bu gece maçın kontrol merkeziydi. Alkışlar ona, gerçek bir yıldız gibi oynadı."
  },
  "flop": {
   "name": "Kris Dunn",
@@ -202,8 +202,8 @@
    "fta": 0,
    "min": 16
   },
-  "note": "Dün gece bir ara sahada kayboldu sanki, Google'da aratmak lazım.",
-  "say": "Kris Dunn dün gece beklediğimiz gibi parlamadı. Ama bir sonraki maçta toparlanır, tatlı bir gece geçirdi."
+  "note": "Bu gece sanki sabah kahvesini unutmuş gibiydi, enerjisi biraz düşük kaldı.",
+  "say": "Kris Dunn bu gece biraz ağır çekimdeydi. Kendini toparlarsa yine iş çıkarır."
  },
  "bench": null,
  "rival": {
@@ -228,8 +228,8 @@
    "fta": 8,
    "min": 39
   },
-  "note": "Jamal Murray dün gece fırın gibiydi, sahayı ateşe verdi.",
-  "say": "Toprakofis Yaylakspor'un Jamal Murray'i dün gece ateş gibiydi. Biraz da bizi yaktı."
+  "note": "Bu gece tek başına rakibe maç kazandırmaya çalıştı, takım arkadaşları kenarda alkış tuttu.",
+  "say": "Jamal Murray bu gece rakip tarafın ateşiydi. Ama bu hafta tahtada ve skorda söz sahibi biziz."
  },
  "roster": [
   {
@@ -368,7 +368,7 @@
    "pos": "C",
    "num": "0",
    "slot": "C",
-   "status": "Q",
+   "status": "O",
    "hist": []
   },
   {
@@ -466,7 +466,7 @@
    "pos": "SG,SF",
    "num": null,
    "slot": "BN",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-18",
@@ -490,7 +490,7 @@
    "pos": "C",
    "num": "35",
    "slot": "BN",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-19",
@@ -744,16 +744,9 @@
    "status": "O"
   },
   {
-   "name": "Matisse Thybulle",
-   "nba": "LAL",
-   "num": null,
-   "kind": "O",
-   "status": "O"
-  },
-  {
-   "name": "Goga Bitadze",
-   "nba": "ORL",
-   "num": "35",
+   "name": "Jalen Duren",
+   "nba": "DET",
+   "num": "0",
    "kind": "O",
    "status": "O"
   },
@@ -772,16 +765,23 @@
    "status": "O"
   },
   {
-   "name": "Jalen Duren",
-   "nba": "DET",
-   "num": "0",
+   "name": "Anthony Davis",
+   "nba": "WAS",
+   "num": "3",
    "kind": "Q",
    "status": "Q"
   },
   {
-   "name": "Anthony Davis",
-   "nba": "WAS",
-   "num": "3",
+   "name": "Matisse Thybulle",
+   "nba": "LAL",
+   "num": null,
+   "kind": "Q",
+   "status": "Q"
+  },
+  {
+   "name": "Goga Bitadze",
+   "nba": "ORL",
+   "num": "35",
    "kind": "Q",
    "status": "Q"
   }
@@ -822,32 +822,25 @@
     "num": "9",
     "vs": "@BOS",
     "time": "04:00"
-   },
-   {
-    "name": "Jalen Duren",
-    "nba": "DET",
-    "num": "0",
-    "vs": "@BOS",
-    "time": "04:00"
    }
   ],
-  "tip": "Bu gece 6 oyuncunun maçı var, 4 yer boş kalıyor.",
+  "tip": "Bu gece 5 oyuncunun maçı var, 5 yer boş kalıyor.",
   "pick": null,
   "stream": [],
-  "empty": 4,
-  "say": "Bu gece Anthony Davis ve Jalen Duren sahaya çıkıyor, Dyson Daniels da üçte tekrar sahnede olacak."
+  "empty": 5,
+  "say": "Bu gece beş oyuncunun maçı var, beş yer boş kalıyor, boş yerlere de dikkat etmek lazım."
  },
  "weekly": null,
  "looks": {},
- "sig": "d9e0cea834ec9f06aebe3866634512507f222769",
- "headline": "Brickers 5-4 önde",
- "intro": "Günaydın Brickers ailesi! Dün gece Dyson Daniels sahada resmen ev sahibi gibiydi, takımın yıldızı olarak parladı.",
- "catsSay": "Beş kategoride öndeyiz, dört kategoride geride kaldık ve hafta hâlâ devam ediyor.",
- "outro": "Kahveni al, sahaya bakmaya devam et. Bu hafta daha çok sürpriz var!",
+ "sig": "49b77cb688171509fa36b414883e27be712e1b10",
+ "headline": "Daniels Parladı, Brickers Önde",
+ "intro": "Ankara Brickers, Toprakofis Yaylakspor karşısında haftayı 5-4 önde sürdürüyor. Dün gece sahada iyi bir enerji vardı ve kategorilerin çoğunda biz gülüyoruz.",
+ "catsSay": "Ribaund, top çalma, blok, top kaybı ve FG% kategorilerinde öndeyiz, ama üçlük, sayı, asist ve FT% tarafında rakip biraz homurdanıyor.",
+ "outro": "Hafta devam ediyor, koltuklarınızı sıkı tutun ve pota altında kimse gözünüzü kırpmasın!",
  "push": {
-  "title": "Ankara Brickers 5-4 önde! 🏀",
-  "body": "Daniels sahada evindeymiş gibiydi, Dunn ise maça ayakkabısız çıkmış gibiydi; yine de 5-4 bizde!"
+  "title": "Brickers 5-4 önde 🏀",
+  "body": "Daniels sahanın patronuydu, Dunn'a da bir sonraki maçta bol şans! Hafta henüz bitmedi, rakip uyansın."
  },
- "injSay": "Revirdekiler şimdilik dinlensin, dönünce sahayı yine onlar süpürecek.",
+ "injSay": "Revir kalabalık ama moral yerinde, şüpheliler koltukta sabırla dönüşünü bekliyor.",
  "yorumKaynak": "claude"
 }
