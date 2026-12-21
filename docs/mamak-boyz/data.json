@@ -41,8 +41,8 @@
     "🔥 6 üçlük"
    ],
    "streaks": [],
-   "note": "Fred dün gece topu her yere taşıdı, üçlük atarken sanki kendi arkadaşlarını yalnız bırakmadı.",
-   "say": "Fred VanVleet dün gece parladı. Üçlükleri yağmur gibi yağdı, izlemesi keyifliydi."
+   "note": "Fred bu gece sahanın dansçısıydı, her hareketi bir sahne gibiydi.",
+   "say": "Fred VanVleet bu gece takımın lokomotifiydi, rakipleri peşinden sürükledi."
   },
   {
    "name": "De'Andre Hunter",
@@ -67,8 +67,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Hunter dün gece serbest atışta tertemiz bir gece geçirdi, sanki çizgi ona hiç yabancı değildi.",
-   "say": "De'Andre Hunter dün gece sakin ve etkiliydi. Serbest atışta da ustalık gösterdi."
+   "note": "Hunter bu gece sağlam bir Türk lokantası menüsü gibiydi, her şey yerinde ama tatlıya kimse yetişemedi.",
+   "say": "De'Andre Hunter bu gece sakin ve sağlam bir oyun çıkardı."
   },
   {
    "name": "Kingston Flemings",
@@ -93,8 +93,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Flemings dün gece pasörlüğü tam yaptı, sanki sahada herkese servis yapan bir garsondu.",
-   "say": "Kingston Flemings dün gece asist makinesi gibiydi. Sahada hep arkadaşını gördü."
+   "note": "Flemings bu gece orkestra şefi gibiydi, herkesi yönlendirdi ama kendi solosunu biraz kısık tuttu.",
+   "say": "Kingston Flemings bu gece takımın şefiydi, pas dağıtımı bir sanat gibiydi."
   },
   {
    "name": "Saddiq Bey",
@@ -119,8 +119,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Bey dün gece sahada kısa kaldı, ama kısa süre içinde bile gözünü kapatmadı.",
-   "say": "Saddiq Bey dün gece kısa süre sahadaydı. Yine de sahaya girdiğinde çalışkan göründü."
+   "note": "Saddiq Bey bu gece kulübede kahve molası veriyor gibiydi, az dakika, az söz.",
+   "say": "Saddiq Bey bu gece kısa bir cameo yaptı ve sahneden çabuk indi."
   },
   {
    "name": "Derik Queen",
@@ -145,8 +145,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Queen dün gece tahtayı kendi evi gibi gördü, rakip oyuncular onu rahat bırakmadı.",
-   "say": "Derik Queen dün gece ribaundda kendini gösterdi. Tahtada resmen duvar gibiydi."
+   "note": "Queen tahtada hükmetti ama atış hattında biraz tembel davrandı, ribaundla kendini affettirdi.",
+   "say": "Derik Queen tahtada devler gibi çalıştı, atışlarda ise biraz kavga etti."
   },
   {
    "name": "Isaiah Joe",
@@ -171,8 +171,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Joe dün gece atışlarını kaçırdı ama serbest atışta dürüst kaldı, bu da bir teselli.",
-   "say": "Isaiah Joe dün gece biraz hayal kırıklığı yarattı. Yine de serbest atışta yüzünü güldürdü."
+   "note": "Joe bu gece sahada bir kuş gibi kanat çırptı ama yere inmeyi unuttu.",
+   "say": "Isaiah Joe bu gece beklediğimiz parıltıyı gösteremedi."
   }
  ],
  "idle": [
@@ -203,8 +203,8 @@
    "fta": 0,
    "min": 34
   },
-  "note": "Fred dün gece sahneyi tek başına tuttu, rakip savunması onu durdurmak için ter döktü.",
-  "say": "Fred VanVleet dün gece resmen sahibi oldu. Bravo, bu adam her kutuda kendini hatırlatıyor."
+  "note": "Kağıt üstünde kusursuz bir gece değildi ama sahada iş bitiren adam buydu, sanki maç boyunca tek başına ısınmıştı.",
+  "say": "Fred VanVleet bu gece sahanın patronuydu, rakip savunma bile ona saygı duydu."
  },
  "flop": {
   "name": "Isaiah Joe",
@@ -223,8 +223,8 @@
    "fta": 4,
    "min": 27
   },
-  "note": "Isaiah Joe'nun atışları ateşlenmedi, ama serbest atış çizgisi ona sadık kaldı.",
-  "say": "Isaiah Joe dün gece biraz soğuk kaldı. Serbest atış çizgisi ona destek oldu, bunu da not ettik."
+  "note": "Isaiah Joe serbest atışlarda gözü pekti ama sahada sanki yolunu kaybetmiş bir turist gibiydi.",
+  "say": "Isaiah Joe bu gece sahada biraz kayboldu, serbest atışlarda ise cesurdu."
  },
  "bench": null,
  "rival": {
@@ -249,8 +249,8 @@
    "fta": 10,
    "min": 38
   },
-  "note": "Shai Gilgeous-Alexander bu gece sanki kendi maçında oynuyordu, tahtada da ayrı bir rahatlık vardı.",
-  "say": "Shai Gilgeous-Alexander dün gece rakibimizin yıldızıydı. Onu durdurmak için ayrıca bir plan yapmalıyız."
+  "note": "Shai bu gece tam bir kasırgaydı, Hattusha'nın hesabı onun sayesinde ayakta kaldı.",
+  "say": "Shai Gilgeous-Alexander bu gece gerçek bir kasırga gibi esti ve sonuç ona yaradı."
  },
  "roster": [
   {
@@ -314,7 +314,7 @@
    "pos": "PG,SG",
    "num": null,
    "slot": "G",
-   "status": "Q",
+   "status": "O",
    "hist": [
     {
      "d": "2026-12-18",
@@ -1241,6 +1241,13 @@
  ],
  "injured": [
   {
+   "name": "Bones Hyland",
+   "nba": "MIN",
+   "num": null,
+   "kind": "O",
+   "status": "O"
+  },
+  {
    "name": "Jalen Brunson",
    "nba": "NYK",
    "num": "11",
@@ -1260,13 +1267,6 @@
    "num": "22",
    "kind": "O",
    "status": "O"
-  },
-  {
-   "name": "Bones Hyland",
-   "nba": "MIN",
-   "num": null,
-   "kind": "Q",
-   "status": "Q"
   },
   {
    "name": "Neemias Queta",
@@ -1314,13 +1314,6 @@
     "time": "03:30"
    },
    {
-    "name": "Bones Hyland",
-    "nba": "MIN",
-    "num": null,
-    "vs": "vs PHX",
-    "time": "04:00"
-   },
-   {
     "name": "Saddiq Bey",
     "nba": "NOP",
     "num": null,
@@ -1342,7 +1335,7 @@
     "time": "04:00"
    }
   ],
-  "tip": "Bu gece 9 oyuncunun maçı var, 1 yer boş kalıyor.",
+  "tip": "Bu gece 8 oyuncunun maçı var, 2 yer boş kalıyor.",
   "pick": null,
   "stream": [
    {
@@ -1385,8 +1378,8 @@
     "ast": 2
    }
   ],
-  "empty": 1,
-  "say": "Bu gece Hunter, Bey ve Queen sahada, Bones Hyland da koltukta bekliyor."
+  "empty": 2,
+  "say": "Bu gece sekiz oyuncunun maçı var, iki yer de boş kalıyor, yani kadroyu iyi düşün."
  },
  "weekly": {
   "week": 8,
@@ -1465,8 +1458,8 @@
     "st": 9,
     "blk": 1
    },
-   "note": "Fred bu hafta üç maçta bir kasırga gibiydi, hem sayıda hem asistte rakibe nefes aldırmadı.",
-   "say": "Fred VanVleet bu haftanın yıldızıydı. Üç maçta kırk iki sayı, on beş asist, on üçlük yaptı, alkışlar ona!"
+   "note": "Fred VanVleet bu hafta sayfaları kendi yazdı, üç maçta sihirbazlığını konuşturdu.",
+   "say": "Fred VanVleet bu haftanın şampiyonu, takımın ruhu bu adamda."
   },
   "best": "Çarşamba, Neemias Queta 18 sayı",
   "awards": [
@@ -1590,20 +1583,20 @@
     "rank": 14
    }
   ],
-  "note": "Hafta 3-6 kaybetmekle bitti, ribaund, asist ve top çalmada öndeydik. Sayı, üçlük ve blokta geride kaldık ama Fred bu haftayı kurtarmak için elinden geleni yaptı.",
-  "say": "Hafta üç dört farkla bitti ama sen başını dik tut, bu kadro daha iyi günler görecek."
+  "note": "Hafta bitti, 3-6 kaybettik ve 37-35-0 rekoruyla 7. sıraya yerleştik. Çarşamba gecesi Neemias Queta 18 sayıyla kulübeyi ayağa kaldırmıştı.",
+  "say": "Hafta bitti, kaybettik ama sahne sizindi. Yedinci sıraya yerleştik."
  },
  "looks": {},
- "sig": "d98a2aba8d077588b21f0592671d4604b14c77cd",
- "headline": "Fred Yine Kralmış",
- "intro": "Günaydın patron, hafta bitti ve skor 3-6 Hattusha Monkeys'in lehine. Ama dün gece Fred VanVleet ddediğin şeyi yaptı, sahibi oldu.",
- "catsSay": "Ribaund, asist ve top çalmada öndeydik, ama sayı, üçlük, serbest atış, blok ve top kaybında geride kaldık.",
- "outro": "Hafta bitti, şimdi kadroyu toparlama vakti. Gözün yine Fred'de olsun, gerisi gelir.",
+ "sig": "5d12ff558365725122cbefac19f581e1cb7a2986",
+ "headline": "Yenilgide Bile Gülümseme Var",
+ "intro": "Günaydın Mamak Boyz sahibi! Hattusha Monkeys bu hafta bizi 3-6 ters köşe etti, ama takımın enerjisi hâlâ yerinde.",
+ "catsSay": "Kategorilerin üçünde öndeyiz, altısında ise rakip kapıyı kilitledi.",
+ "outro": "Kaybettik ama kafayı yemeye gerek yok. Kahveni al, yeni haftaya dişini sıkarak gir.",
  "push": {
   "title": "Mamak Boyz 3-6 Hattusha Monkeys 🏀",
-  "body": "Fred yine sahneyi çaldı ama Hattusha Monkeys bu hafta bizi 3-6 yendi. Gelecek hafta intikam var, hazır ol!"
+  "body": "Fred VanVleet sahada ustaydı ama hafta 3-6 bitti, yine de Mamak Boyz sıcak kalbiyle gülümsüyor."
  },
- "freeSay": "Sen boşta Mitchell Robinson'a bir bak, 11 ribaund ve 5 blokla tahtayı tek başına savundu. Tek gecelik patlama olabilir, ama ilgi çekici bir isim.",
- "injSay": "Revir biraz kalabalık, koltukta bekleyen de var ama sabır en büyük silahımız, kadroyu sağlam tutmaya bakalım.",
+ "freeSay": "Sen Mitchell Robinson'a bir bak, 12 sayı ve 11 ribaundla çift haneli bir gece geçirdi. Jordan Goodwin de 4 üçlükle ortaya çıktı, ama bunlar tek gecelik patlama olabilir, yine de yakından takip et.",
+ "injSay": "Revir biraz kalabalık ama dostlar iyileşmek için orada, sabırlı olun, kadro sizi bekliyor.",
  "yorumKaynak": "claude"
 }
