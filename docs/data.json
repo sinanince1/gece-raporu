@@ -42,8 +42,8 @@
     "🎯 %64 FG"
    ],
    "streaks": [],
-   "note": "Sahada bir usta gibi çalıştı, her hareketi ritim tuttu. Bu gece de aynı tempoyu sürdürürse bizi mutlu etmeye devam eder.",
-   "say": "Ryan Rollins dün gece kusursuzdu. Takımın kalbi gibi attı!"
+   "note": "Gecenin yıldızı olarak tahtayı ve pasörlüğü birlikte taşıdı. Bu performans gece boyunca konuşulacak cinsten.",
+   "say": "Ryan Rollins tam bir gece şovu yaptı. Salon bile ona hayran kaldı."
   },
   {
    "name": "Egor Dëmin",
@@ -70,8 +70,8 @@
     "🔥 5 üçlük"
    ],
    "streaks": [],
-   "note": "Dışarıdan attığı üçlüklerle sanki sahada bir yağmur yağdırdı. Şemsiyeyi rakibe bırakmamak lazım.",
-   "say": "Egor Dëmin dün gece üçlük yağmuru yağdırdı. Rakip ıslandı!"
+   "note": "Üçlük hattında namlusu yağmur gibi düştü, rakip savunması ıslandı. Bu gece dışarıdan ateş böceği gibiydi.",
+   "say": "Egor Dëmin dışarıdan tam bir nişancıydı. Üçlükler yağmur gibi yağdı."
   },
   {
    "name": "Zach Edey",
@@ -92,14 +92,14 @@
     "fga": 6,
     "ftm": 0,
     "fta": 0,
-    "min": 24
+    "min": 25
    },
    "badges": [
     "🚫 4 blok"
    ],
    "streaks": [],
-   "note": "Boyada bir kale gibi durdu, rakip hücumcular ona çarpıp geri döndü. Duvarlar bile bu kadar sağlam olmaz.",
-   "say": "Zach Edey dün gece sahanın duvarıydı. Rakip onu aşamadı."
+   "note": "Boyada dikilen bir duvar gibiydi, rakipler ona çarpıp geri döndü. Bloklarıyla pota altını kendine göre düzenledi.",
+   "say": "Zach Edey pota altında duvar gibiydi. Rakipler ona dokunmadan geçemedi."
   },
   {
    "name": "Isaiah Hartenstein",
@@ -120,14 +120,14 @@
     "fga": 7,
     "ftm": 0,
     "fta": 0,
-    "min": 29
+    "min": 30
    },
    "badges": [
     "🧱 16 ribaund"
    ],
    "streaks": [],
-   "note": "Tahtada tek başına bir tahta fabrikası kurdu, rakibin ribaundları ona emanet kaldı. Bir de çift dublajla süslendi.",
-   "say": "Isaiah Hartenstein tahtaların kralıydı. Çift dublajla gecenin keyfini çıkardı."
+   "note": "Tahtalar onun evi gibiydi, ribaundları kimse kapamadı. Biraz top kaybı da vardı ama bu gece tahtanın kralı oldu.",
+   "say": "Isaiah Hartenstein tahtaların kralıydı. Bu gece sürükleyici bir adamdı."
   },
   {
    "name": "Michael Porter Jr.",
@@ -148,12 +148,12 @@
     "fga": 10,
     "ftm": 4,
     "fta": 4,
-    "min": 29
+    "min": 30
    },
    "badges": [],
    "streaks": [],
-   "note": "Serbest atışlarda bir cerrah titizliğiyle çalıştı, her atış ameliyat gibi kusursuzdu. Hem sayıda hem tahtada işini tam yaptı.",
-   "say": "Michael Porter Jr. dün gece çift dublaj yaptı. Serbest atışlarda da hiç titremedi."
+   "note": "Serbest atışta bile sakinliği tam bir zen ustası gibiydi. Tahtada da köşeyi dönmeyi iyi biliyordu.",
+   "say": "Michael Porter Jr. bu gece tam bir sakin adamdı. Serbest atışlar ona yazılmış gibiydi."
   },
   {
    "name": "Sam Merrill",
@@ -174,12 +174,12 @@
     "fga": 3,
     "ftm": 0,
     "fta": 0,
-    "min": 21
+    "min": 22
    },
    "badges": [],
    "streaks": [],
-   "note": "Asistleriyle takım arkadaşlarını parlattı, sanki bir pas akademisi açtı. Kendi sayılarından çok başkalarını öne çıkardı.",
-   "say": "Sam Merrill dün gece pas ustasıydı. Arkadaşlarını parlatmayı çok iyi biliyor."
+   "note": "Sessiz ama çok etkiliydi, pasörlük yaparak takım arkadaşlarını parlattı. Bazen en sessiz olan en çok iş yapar.",
+   "say": "Sam Merrill sessiz ama etkiliydi. Pasları takımı sırtlayan cinstendi."
   },
   {
    "name": "Brice Sensabaugh",
@@ -204,8 +204,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Hızlı ellerle top çalmaya devam etti, rakibin pası onun için adeta bir davetiye oldu. Hücumda da kendini gösterdi.",
-   "say": "Brice Sensabaugh dün gece hırsızlık yaptı, rakibin toplarını çaldı. Hızı çok etkileyici!"
+   "note": "Ateşle oynadı ama potayı her seferinde tam bulamadı. Yine de top kapmada hızlıydı, hız tarafı iyi çalıştı.",
+   "say": "Brice Sensabaugh ateşle oynadı ama pota bu gece biraz uzaktı. Hızı etkileyiciydi."
   },
   {
    "name": "Bilal Coulibaly",
@@ -226,12 +226,12 @@
     "fga": 1,
     "ftm": 0,
     "fta": 0,
-    "min": 16
+    "min": 17
    },
    "badges": [],
    "streaks": [],
-   "note": "Kısa süre sahadaydı ama her dakikasını dolu dolu kullandı. Bazen en az konuşan oyuncu en çok iş yapar.",
-   "say": "Bilal Coulibaly az konuştu ama iyi iş çıkardı. Sessiz bir kahraman!"
+   "note": "Sahaya çıktı, izleyici olarak kaldı. Bu gece kendini biraz kenardan izlemeyi tercih etmiş gibiydi.",
+   "say": "Bilal Coulibaly sahaya çıktı ama izleyici gibi kaldı. Bir dahaki sefere daha fazla sahne bekleriz."
   },
   {
    "name": "Ryan Conwell",
@@ -252,12 +252,12 @@
     "fga": 9,
     "ftm": 0,
     "fta": 0,
-    "min": 23
+    "min": 24
    },
    "badges": [],
    "streaks": [],
-   "note": "Şutlarının çoğu hedefi bulamadı, sanki basketbol topu bugün başka bir yere gitmek istedi. Herkesin kötü gecesi olur, sen de gülümse.",
-   "say": "Ryan Conwell dün gece şutlarını kaçırdı. Bir dahaki sefer tekrar deneyeceğine eminiz."
+   "note": "Atışlar bu gece tatile çıkmış gibiydi, potayı selamlamayı unutmuştu. Ama her kötü gece bir sonraki parlamanın başlangıcı.",
+   "say": "Ryan Conwell atış kollarını bu gece dinlendirmiş gibiydi. Gelecek hafta yeniden sahne sende!"
   }
  ],
  "idle": [
@@ -286,8 +286,8 @@
    "fta": 2,
    "min": 29
   },
-  "note": "Ryan Rollins dün gece sahneyi tek başına kiraladı, salon ayağa kalkmıştı. Sanki maç değil bir konser izledik.",
-  "say": "Ryan Rollins dün gece sahneyi tamamen kendi adına yazdı. Yirmi dört sayıyla herkesi büyüledi!"
+  "note": "Rollins dün gece potaya ateşle yüklenmişti, sıcaklığı tahtaya bile yansıdı. Bu adam bu gece bütün salonun gözbebeğiydi.",
+  "say": "Ryan Rollins dün gece sahneyi tamamen ele geçirdi. Ateş gibi yandı, tebrikler!"
  },
  "flop": {
   "name": "Ryan Conwell",
@@ -304,10 +304,10 @@
    "fga": 9,
    "ftm": 0,
    "fta": 0,
-   "min": 23
+   "min": 24
   },
-  "note": "Atışları bu gece soğuk bir kış gününü andırdı, sanki sahadaki zemin buz pistiydi. Yine de herkesin başına gelebilecek bir gece.",
-  "say": "Ryan Conwell dün gece biraz üşüdü. Sıcak bir çay gibi bir sonraki maçta toparlanacağına eminiz."
+  "note": "Conwell'ın atışları bu gece pota kenarına bile yaklaşmadı. Ama her kötü gece bir sonrakine hazırlık, merak etme.",
+  "say": "Ryan Conwell bu gece potayla küs gibiydi. Gelecek hafta sıcak bir dönüş bekliyoruz!"
  },
  "bench": null,
  "rival": {
@@ -330,10 +330,10 @@
    "fga": 26,
    "ftm": 9,
    "fta": 11,
-   "min": 35
+   "min": 36
   },
-  "note": "Jayson Tatum sahaya çıkınca rakip takım kendini bir süper kahraman filminde sandı. Biz de izlemekten keyif aldık, itiraf ediyoruz.",
-  "say": "Jayson Tatum dün gece rakibin kalkanı oldu. Otuz beş sayıyla kendi kendini alkışladı."
+  "note": "Tatum bu gece tek başına maç çevirdi, rakip kulübe de sevinç yağdı. Ama bizim tarafta da bir hesap var, unutma.",
+  "say": "Jayson Tatum tek başına fırtına koparttı. Rakip ekip sevindi ama revanş bizde!"
  },
  "roster": [
   {
@@ -464,33 +464,33 @@
    ]
   },
   {
-   "name": "Brice Sensabaugh",
-   "nba": "UTA",
-   "pos": "SG,SF,PF",
-   "num": "28",
+   "name": "Sam Merrill",
+   "nba": "CLE",
+   "pos": "SG,SF",
+   "num": "5",
    "slot": "F",
    "status": "",
    "hist": [
     {
      "d": "2026-12-20",
      "g": "C",
-     "pts": 9,
-     "reb": 2,
-     "ast": 0
+     "pts": 6,
+     "reb": 3,
+     "ast": 4
     },
     {
      "d": "2026-12-18",
-     "g": "B",
-     "pts": 20,
-     "reb": 1,
-     "ast": 3
+     "g": "C",
+     "pts": 6,
+     "reb": 3,
+     "ast": 5
     },
     {
      "d": "2026-12-16",
-     "g": "B",
-     "pts": 13,
-     "reb": 13,
-     "ast": 0
+     "g": "A",
+     "pts": 12,
+     "reb": 3,
+     "ast": 2
     }
    ]
   },
@@ -526,28 +526,13 @@
    ]
   },
   {
-   "name": "Isaiah Hartenstein",
-   "nba": "OKC",
-   "pos": "C",
-   "num": "55",
+   "name": "Aaron Gordon",
+   "nba": "LAC",
+   "pos": "PF,C",
+   "num": null,
    "slot": "C",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-20",
-     "g": "B",
-     "pts": 10,
-     "reb": 16,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-18",
-     "g": "B",
-     "pts": 11,
-     "reb": 5,
-     "ast": 4
-    }
-   ]
+   "status": "O",
+   "hist": []
   },
   {
    "name": "Ayo Dosunmu",
@@ -574,50 +559,66 @@
    ]
   },
   {
-   "name": "Ryan Conwell",
-   "nba": "MIA",
-   "pos": "SG",
+   "name": "Dominick Barlow",
+   "nba": "PHI",
+   "pos": "PF,C",
    "num": null,
    "slot": "Util",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-20",
-     "g": "F",
-     "pts": 3,
-     "reb": 0,
-     "ast": 0
-    }
-   ]
+   "status": "P",
+   "hist": []
   },
   {
-   "name": "Sam Merrill",
-   "nba": "CLE",
-   "pos": "SG,SF",
-   "num": "5",
+   "name": "Brice Sensabaugh",
+   "nba": "UTA",
+   "pos": "SG,SF,PF",
+   "num": "28",
    "slot": "BN",
    "status": "",
    "hist": [
     {
      "d": "2026-12-20",
      "g": "C",
-     "pts": 6,
-     "reb": 3,
-     "ast": 4
+     "pts": 9,
+     "reb": 2,
+     "ast": 0
     },
     {
      "d": "2026-12-18",
-     "g": "C",
-     "pts": 6,
-     "reb": 3,
-     "ast": 5
+     "g": "B",
+     "pts": 20,
+     "reb": 1,
+     "ast": 3
     },
     {
      "d": "2026-12-16",
-     "g": "A",
-     "pts": 12,
-     "reb": 3,
-     "ast": 2
+     "g": "B",
+     "pts": 13,
+     "reb": 13,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Isaiah Hartenstein",
+   "nba": "OKC",
+   "pos": "C",
+   "num": "55",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-20",
+     "g": "B",
+     "pts": 10,
+     "reb": 16,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 11,
+     "reb": 5,
+     "ast": 4
     }
    ]
   },
@@ -637,15 +638,6 @@
      "ast": 1
     }
    ]
-  },
-  {
-   "name": "Aaron Gordon",
-   "nba": "LAC",
-   "pos": "PF,C",
-   "num": null,
-   "slot": "BN",
-   "status": "O",
-   "hist": []
   },
   {
    "name": "De'Aaron Fox",
@@ -679,86 +671,86 @@
   {
    "no": 8,
    "name": "Mamak Destroyers",
-   "record": "37-26-0",
+   "record": "45-27-0",
    "rank": 1
-  },
-  {
-   "no": 14,
-   "name": "Bosphorus Balls",
-   "record": "35-28-0",
-   "rank": 2
-  },
-  {
-   "no": 4,
-   "name": "Adana Heat",
-   "record": "34-28-1",
-   "rank": 3,
-   "me": true
-  },
-  {
-   "no": 1,
-   "name": "Mamak Boyz",
-   "record": "34-29-0",
-   "rank": 4
-  },
-  {
-   "no": 11,
-   "name": "Badankadong",
-   "record": "34-29-0",
-   "rank": 5
-  },
-  {
-   "no": 7,
-   "name": "ALABAMA SWINGERS",
-   "record": "34-29-0",
-   "rank": 6
   },
   {
    "no": 5,
    "name": "ZONGUL DUCKS",
-   "record": "33-30-0",
-   "rank": 7
+   "record": "40-32-0",
+   "rank": 2
+  },
+  {
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "40-32-0",
+   "rank": 3
   },
   {
    "no": 3,
    "name": "Hattusha Monkeys",
-   "record": "33-30-0",
-   "rank": 8
+   "record": "39-33-0",
+   "rank": 4
   },
   {
-   "no": 6,
-   "name": "BURSA Gorillas",
-   "record": "30-33-0",
-   "rank": 9
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "38-33-1",
+   "rank": 5,
+   "me": true
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "38-34-0",
+   "rank": 6
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "37-35-0",
+   "rank": 7
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "36-35-1",
+   "rank": 8
   },
   {
    "no": 2,
    "name": "Ankara Brickers",
-   "record": "29-34-0",
-   "rank": 10
+   "record": "34-38-0",
+   "rank": 9
   },
   {
    "no": 10,
    "name": "Toprakofis Yaylakspor",
-   "record": "28-34-1",
-   "rank": 11
-  },
-  {
-   "no": 13,
-   "name": "Kirkers",
-   "record": "28-35-0",
-   "rank": 12
-  },
-  {
-   "no": 9,
-   "name": "Batı Can't",
-   "record": "26-37-0",
-   "rank": 13
+   "record": "32-39-1",
+   "rank": 10
   },
   {
    "no": 12,
    "name": "Besiktas Fire",
-   "record": "25-38-0",
+   "record": "31-40-1",
+   "rank": 11
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "31-41-0",
+   "rank": 12
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "31-41-0",
+   "rank": 13
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "30-42-0",
    "rank": 14
   }
  ],
@@ -1348,17 +1340,17 @@
     "time": "03:00"
    },
    {
+    "name": "Dominick Barlow",
+    "nba": "PHI",
+    "num": null,
+    "vs": "@CHA",
+    "time": "03:00"
+   },
+   {
     "name": "Egor Dëmin",
     "nba": "BKN",
     "num": "8",
     "vs": "vs POR",
-    "time": "03:30"
-   },
-   {
-    "name": "Ryan Conwell",
-    "nba": "MIA",
-    "num": null,
-    "vs": "vs CHI",
     "time": "03:30"
    },
    {
@@ -1434,7 +1426,7 @@
    }
   ],
   "empty": 1,
-  "say": "Bu gece dokuz oyuncumuz sahada, bir yer boş kalıyor; Anthony Edwards'ın yokluğu hissedilecek."
+  "say": "Bu gece dokuz oyuncumuzun maçı var, bir yer de boş kalıyor, kadroyu dikkatle kur."
  },
  "weekly": {
   "week": 8,
@@ -1443,8 +1435,8 @@
    4,
    5
   ],
-  "record": "34-28-1",
-  "rank": 3,
+  "record": "38-33-1",
+  "rank": 5,
   "cats": [
    {
     "k": "FG%",
@@ -1513,8 +1505,8 @@
     "st": 3,
     "blk": 2
    },
-   "note": "Üç maçta adeta bir basketbol fabrikası çalıştırdı, sahada her şey onun elinden geçti. Hafta yıldızı olmayı tam hak etti.",
-   "say": "Brandon Miller bu hafta haftanın yıldızıydı. Üç maçta yetmiş bir sayı, yirmi dört ribaund ve on sekiz asistle takımın kalbi oldu."
+   "note": "Haftanın yıldızı Brandon Miller oldu, sahnede her gece adını hatırlatıyordu. Bu hafta pota onun olmuştu.",
+   "say": "Haftanın MVP'si Brandon Miller oldu. Pota onun adını fısıldıyordu!"
   },
   "best": "Pazar, Ryan Rollins 24 sayı",
   "awards": [
@@ -1563,103 +1555,103 @@
    {
     "no": 8,
     "name": "Mamak Destroyers",
-    "record": "37-26-0",
+    "record": "45-27-0",
     "rank": 1
-   },
-   {
-    "no": 14,
-    "name": "Bosphorus Balls",
-    "record": "35-28-0",
-    "rank": 2
-   },
-   {
-    "no": 4,
-    "name": "Adana Heat",
-    "record": "34-28-1",
-    "rank": 3,
-    "me": true
-   },
-   {
-    "no": 1,
-    "name": "Mamak Boyz",
-    "record": "34-29-0",
-    "rank": 4
-   },
-   {
-    "no": 11,
-    "name": "Badankadong",
-    "record": "34-29-0",
-    "rank": 5
-   },
-   {
-    "no": 7,
-    "name": "ALABAMA SWINGERS",
-    "record": "34-29-0",
-    "rank": 6
    },
    {
     "no": 5,
     "name": "ZONGUL DUCKS",
-    "record": "33-30-0",
-    "rank": 7
+    "record": "40-32-0",
+    "rank": 2
+   },
+   {
+    "no": 14,
+    "name": "Bosphorus Balls",
+    "record": "40-32-0",
+    "rank": 3
    },
    {
     "no": 3,
     "name": "Hattusha Monkeys",
-    "record": "33-30-0",
-    "rank": 8
+    "record": "39-33-0",
+    "rank": 4
    },
    {
-    "no": 6,
-    "name": "BURSA Gorillas",
-    "record": "30-33-0",
-    "rank": 9
+    "no": 4,
+    "name": "Adana Heat",
+    "record": "38-33-1",
+    "rank": 5,
+    "me": true
+   },
+   {
+    "no": 11,
+    "name": "Badankadong",
+    "record": "38-34-0",
+    "rank": 6
+   },
+   {
+    "no": 1,
+    "name": "Mamak Boyz",
+    "record": "37-35-0",
+    "rank": 7
+   },
+   {
+    "no": 7,
+    "name": "ALABAMA SWINGERS",
+    "record": "36-35-1",
+    "rank": 8
    },
    {
     "no": 2,
     "name": "Ankara Brickers",
-    "record": "29-34-0",
-    "rank": 10
+    "record": "34-38-0",
+    "rank": 9
    },
    {
     "no": 10,
     "name": "Toprakofis Yaylakspor",
-    "record": "28-34-1",
-    "rank": 11
-   },
-   {
-    "no": 13,
-    "name": "Kirkers",
-    "record": "28-35-0",
-    "rank": 12
-   },
-   {
-    "no": 9,
-    "name": "Batı Can't",
-    "record": "26-37-0",
-    "rank": 13
+    "record": "32-39-1",
+    "rank": 10
    },
    {
     "no": 12,
     "name": "Besiktas Fire",
-    "record": "25-38-0",
+    "record": "31-40-1",
+    "rank": 11
+   },
+   {
+    "no": 9,
+    "name": "Batı Can't",
+    "record": "31-41-0",
+    "rank": 12
+   },
+   {
+    "no": 6,
+    "name": "BURSA Gorillas",
+    "record": "31-41-0",
+    "rank": 13
+   },
+   {
+    "no": 13,
+    "name": "Kirkers",
+    "record": "30-42-0",
     "rank": 14
    }
   ],
-  "note": "Hafta sıkı bir mücadeleyle geçti ve son kategoride rakibin gücü önde kaldı. Yine de üçüncü sıradaki yerimiz umut vericiydi.",
-  "say": "Hafta dört ile beş arasında kaybettik. Sıralamada üçüncü olduk, sezon yirmi sekiz kayıp ve otuz dört galibiyetle devam ediyor."
+  "note": "Hafta 4-5 sonuçlandı ve rekorumuz 38-33-1 oldu. Sıralamada beşinci sıradayız, sırada revanş için hazırlık var.",
+  "say": "Hafta 4-5 bitti. Rekorumuz otuz sekiz, otuz üç, bir ve sıramız beş."
  },
  "looks": {},
- "sig": "4a2d6902aaf454667a3e0fbbf82b7a64caf6b4d6",
- "headline": "Dar Kayıp, Büyük Gece",
- "intro": "Günaydın, Adana Heat'in patronu! Hafta dar bir farkla 4-5 kaybetti, ama dün gece sahada güzel anlar yaşandı.",
- "catsSay": "Kategori skoru 4-5 ile bitti; FG%, FT%, REB ve TO'da önde olduk, ama sayı, asist, top çalma ve blokta geride kaldık.",
- "outro": "Revir boşalınca yeniden hücuma geçeriz, bol şans!",
+ "sig": "77a277b52f82c2cb43f076037076cb330e8ce78c",
+ "headline": "Rollins Parladı, Heat Düştü",
+ "intro": "Günaydın Heat sahibi! Hafta sonuçlandı ve maalesef 4-5 geride kaldık, ama dün gece Rollins pota altını ateşe verdi.",
+ "catsSay": "Haftalık eşleşme sonuçlandı; FG%, FT%, REB ve TO'da öndeydik ama PTS, 3PTM, AST, ST ve BLK'da geride kaldık.",
+ "outro": "Kafanı kaldır, revanş için kapılar açık. Yeni haftada kılıçlar yeniden çekilecek!",
  "push": {
-  "title": "Adana Heat 4-5 Batı Can't 🏀",
-  "body": "Rollins 24 sayıyla parladı ama rakip Tatum'a teslim olduk. Bir sonraki hafta intikam zamanı, hazır ol!"
+  "title": "Heat 4-5 Batı Can't 🏀",
+  "body": "Rollins gece fırtına estirdi ama hafta 4-5 kaybettik, rövanş zamanı!"
  },
- "freeSay": "Mitchell Robinson 12 sayı ve 11 ribaundla serbest piyasada bile dikkat çekti, sen de bu blok ustasına göz atabilirsin. Tek gecelik bir patlama olabilir, ama bu tür performanslar bazen gerçek bir fırsatın habercisi olur.",
- "injSay": "Anthony Edwards bu gece sahada yok ama uzaktan da bizi motive etmeye devam ediyor, şimdi tam dinlenme zamanı.",
+ "freeSay": "Mitchell Robinson 12 sayı ve 11 ribaundla tahtada kendine yer açtı, Kevin Huerter ise 15 sayı ve 6 asistle sahneyi aldı. Sen bu patlamaları takip et, ama tek gecelik ateş olabileceğini unutma.",
+ "injSay": "Revirde dinlenen yıldızlarımız sabırla kenarda duruyor, Anthony Edwards için sıcak selamlar gönderelim!",
  "yorumKaynak": "claude"
 }

@@ -41,8 +41,8 @@
     "🔥 6 üçlük"
    ],
    "streaks": [],
-   "note": "Fred sahayı bir satranç tahtası gibi okudu, her hamlesi rakibin canını sıkmaya yetti.",
-   "say": "Fred dün gece sahada tam bir ustalık dersi verdi!"
+   "note": "Üçlük kuyusu gibiydi, top elinde şarkı söylüyordu. Bu adam pota görünce gözleri parlıyor.",
+   "say": "Yirmi iki sayı, altı üçlük. Fred sahada ateş saçtı."
   },
   {
    "name": "De'Andre Hunter",
@@ -63,12 +63,12 @@
     "fga": 11,
     "ftm": 3,
     "fta": 3,
-    "min": 37
+    "min": 38
    },
    "badges": [],
    "streaks": [],
-   "note": "Hunter dengeli bir gece geçirdi, sanki sakin bir ritimle maça yön verdi.",
-   "say": "De'Andre Hunter dün gece sakin ama etkili bir oyun çıkardı."
+   "note": "Sakin, dengeli bir usta gibiydi. Serbest atışta tertemiz kalmak da ayrı bir sanat.",
+   "say": "On sekiz sayı, üç serbest atış isabetli. Sakin bir gece."
   },
   {
    "name": "Kingston Flemings",
@@ -93,8 +93,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Flemings pasörlükte bir sanatçı gibiydi, arkadaşlarına topu tam zamanında verdi.",
-   "say": "Kingston Flemings dün gece pas yağdırdı, arkadaşları ona minnettar olmalı."
+   "note": "Sahada maestro gibiydi, oyunu tek başına dizdi. Pas trafiğinde gözü hiç kapanmadı.",
+   "say": "Sekiz asistle oyunu yönetti, tam bir maestro."
   },
   {
    "name": "Saddiq Bey",
@@ -119,8 +119,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Bey sahada kısa bir tur attı gibiydi, daha uzun bir ısınma onu bekliyor.",
-   "say": "Saddiq Bey dün gece kısa bir süre sahadaydı, sırası yine gelecek."
+   "note": "Dün gece sessiz kaldı, sahada biraz hafif durdu. Ama her gece top çalmak zorunda değil ya.",
+   "say": "Sekiz sayı, az dakika, sakin bir gece."
   },
   {
    "name": "Derik Queen",
@@ -145,8 +145,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Queen tahtada evindeymiş gibi dolaştı, rakip pota altında ona yer bırakmadı.",
-   "say": "Derik Queen dün gece tahtada hakkını verdi, ama serbest atışlarda biraz tökezledi."
+   "note": "Tahtada dev gibiydi, rakipler pota altına girmeye çekindi. Kendisi resmen tahtanın ev sahibiydi.",
+   "say": "On ribaund yakaladı, tahtayı sahiplendi."
   },
   {
    "name": "Isaiah Joe",
@@ -167,12 +167,12 @@
     "fga": 6,
     "ftm": 4,
     "fta": 4,
-    "min": 26
+    "min": 27
    },
    "badges": [],
    "streaks": [],
-   "note": "Joe dün gece şutlarını pota ile tartışmak zorunda kaldı, pota da kazandı.",
-   "say": "Isaiah Joe dün gece şutlarda sıkıntı yaşadı ama serbest atışlarda kendini toparladı."
+   "note": "Serbest atışta dört dörtlük, sahada ise ayağı tutmadı. Biraz ateş düşmüş gibiydi, dert etme.",
+   "say": "Altı sayı, sahada zor bir gece."
   }
  ],
  "idle": [
@@ -203,8 +203,8 @@
    "fta": 0,
    "min": 34
   },
-  "note": "Fred dün gece sahayı kendi evi gibi kullandı, rakip savunmaya adres bırakmadı.",
-  "say": "Fred dün gece sahada ateşi yaktı, bu adam ısınınca salon ısındı!"
+  "note": "Üçlük kuyusu gibiydi, top elinde şarkı söylüyordu. Bu adam pota görünce gözleri parlıyor.",
+  "say": "Yirmi iki sayı, altı üçlük. Fred sahada ateş saçtı."
  },
  "flop": {
   "name": "Isaiah Joe",
@@ -221,10 +221,10 @@
    "fga": 6,
    "ftm": 4,
    "fta": 4,
-   "min": 26
+   "min": 27
   },
-  "note": "Isaiah Joe dün gece üçlük yerine hayal kurmayı tercih etti, pota ise gerçeğe döndü.",
-  "say": "Isaiah Joe dün gece şutlarda biraz hayal kurdu ama serbest atışlarda kendini affettirdi."
+  "note": "Serbest atışta kusursuzdu ama sahada ayağı biraz kaydı. Yine de sabah kahvesi gibi, insanı uyandırdı.",
+  "say": "Altı sayı, sahada zor bir gece. Serbest atış tamam."
  },
  "bench": null,
  "rival": {
@@ -247,57 +247,64 @@
    "fga": 25,
    "ftm": 10,
    "fta": 10,
-   "min": 37
+   "min": 38
   },
-  "note": "Rakibin yıldızı sahada adeta kendi ligini kurmuştu, bizim savunma da bu gece onun önünde eğildi.",
-  "say": "Rakip yıldız Shai Gilgeous-Alexander dün gece sahayı tek başına süpürdü."
+  "note": "Shai rakibi neredeyse tek başına taşıdı. Bu adam sahada orkestra şefi gibi yönetti.",
+  "say": "Otuz dört sayı, on serbest atış kusursuz."
  },
  "roster": [
   {
-   "name": "Fred VanVleet",
-   "nba": "HOU",
+   "name": "Ja Morant",
+   "nba": "POR",
    "pos": "PG",
-   "num": "5",
+   "num": "12",
    "slot": "PG",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-20",
+     "d": "2026-12-19",
      "g": "A",
-     "pts": 22,
-     "reb": 3,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-18",
-     "g": "A",
-     "pts": 9,
+     "pts": 31,
      "reb": 3,
      "ast": 7
     },
     {
-     "d": "2026-12-16",
-     "g": "A",
-     "pts": 11,
-     "reb": 3,
-     "ast": 5
+     "d": "2026-12-17",
+     "g": "B",
+     "pts": 21,
+     "reb": 5,
+     "ast": 13
     }
    ]
   },
   {
-   "name": "Isaiah Joe",
-   "nba": "DET",
-   "pos": "SG,SF",
-   "num": "17",
+   "name": "Josh Giddey",
+   "nba": "CHI",
+   "pos": "PG,SG",
+   "num": "3",
    "slot": "SG",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-20",
-     "g": "D",
-     "pts": 6,
+     "d": "2026-12-19",
+     "g": "F",
+     "pts": 2,
      "reb": 4,
-     "ast": 1
+     "ast": 6
+    },
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 13,
+     "reb": 10,
+     "ast": 10
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 9,
+     "reb": 10,
+     "ast": 6
     }
    ]
   },
@@ -460,11 +467,44 @@
    ]
   },
   {
+   "name": "Neemias Queta",
+   "nba": "BOS",
+   "pos": "C",
+   "num": "88",
+   "slot": "Util",
+   "status": "O",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 2,
+     "reb": 5,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-16",
+     "g": "A+",
+     "pts": 18,
+     "reb": 11,
+     "ast": 6
+    }
+   ]
+  },
+  {
+   "name": "Tobias Harris",
+   "nba": "SAS",
+   "pos": "PF",
+   "num": null,
+   "slot": "Util",
+   "status": "",
+   "hist": []
+  },
+  {
    "name": "Kingston Flemings",
    "nba": "ATL",
    "pos": "PG",
    "num": "4",
-   "slot": "Util",
+   "slot": "BN",
    "status": "",
    "hist": [
     {
@@ -491,81 +531,50 @@
    ]
   },
   {
-   "name": "Neemias Queta",
-   "nba": "BOS",
-   "pos": "C",
-   "num": "88",
-   "slot": "Util",
-   "status": "O",
-   "hist": [
-    {
-     "d": "2026-12-18",
-     "g": "C",
-     "pts": 2,
-     "reb": 5,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-16",
-     "g": "A+",
-     "pts": 18,
-     "reb": 11,
-     "ast": 6
-    }
-   ]
-  },
-  {
-   "name": "Ja Morant",
-   "nba": "POR",
+   "name": "Fred VanVleet",
+   "nba": "HOU",
    "pos": "PG",
-   "num": "12",
+   "num": "5",
    "slot": "BN",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-19",
+     "d": "2026-12-20",
      "g": "A",
-     "pts": 31,
+     "pts": 22,
+     "reb": 3,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-18",
+     "g": "A",
+     "pts": 9,
      "reb": 3,
      "ast": 7
     },
     {
-     "d": "2026-12-17",
-     "g": "B",
-     "pts": 21,
-     "reb": 5,
-     "ast": 13
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 11,
+     "reb": 3,
+     "ast": 5
     }
    ]
   },
   {
-   "name": "Josh Giddey",
-   "nba": "CHI",
-   "pos": "PG,SG",
-   "num": "3",
+   "name": "Isaiah Joe",
+   "nba": "DET",
+   "pos": "SG,SF",
+   "num": "17",
    "slot": "BN",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-19",
-     "g": "F",
-     "pts": 2,
+     "d": "2026-12-20",
+     "g": "D",
+     "pts": 6,
      "reb": 4,
-     "ast": 6
-    },
-    {
-     "d": "2026-12-18",
-     "g": "B",
-     "pts": 13,
-     "reb": 10,
-     "ast": 10
-    },
-    {
-     "d": "2026-12-16",
-     "g": "B",
-     "pts": 9,
-     "reb": 10,
-     "ast": 6
+     "ast": 1
     }
    ]
   },
@@ -616,86 +625,86 @@
   {
    "no": 8,
    "name": "Mamak Destroyers",
-   "record": "37-26-0",
+   "record": "45-27-0",
    "rank": 1
-  },
-  {
-   "no": 14,
-   "name": "Bosphorus Balls",
-   "record": "35-28-0",
-   "rank": 2
-  },
-  {
-   "no": 4,
-   "name": "Adana Heat",
-   "record": "34-28-1",
-   "rank": 3
-  },
-  {
-   "no": 1,
-   "name": "Mamak Boyz",
-   "record": "34-29-0",
-   "rank": 4,
-   "me": true
-  },
-  {
-   "no": 11,
-   "name": "Badankadong",
-   "record": "34-29-0",
-   "rank": 5
-  },
-  {
-   "no": 7,
-   "name": "ALABAMA SWINGERS",
-   "record": "34-29-0",
-   "rank": 6
   },
   {
    "no": 5,
    "name": "ZONGUL DUCKS",
-   "record": "33-30-0",
-   "rank": 7
+   "record": "40-32-0",
+   "rank": 2
+  },
+  {
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "40-32-0",
+   "rank": 3
   },
   {
    "no": 3,
    "name": "Hattusha Monkeys",
-   "record": "33-30-0",
-   "rank": 8
+   "record": "39-33-0",
+   "rank": 4
   },
   {
-   "no": 6,
-   "name": "BURSA Gorillas",
-   "record": "30-33-0",
-   "rank": 9
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "38-33-1",
+   "rank": 5
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "38-34-0",
+   "rank": 6
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "37-35-0",
+   "rank": 7,
+   "me": true
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "36-35-1",
+   "rank": 8
   },
   {
    "no": 2,
    "name": "Ankara Brickers",
-   "record": "29-34-0",
-   "rank": 10
+   "record": "34-38-0",
+   "rank": 9
   },
   {
    "no": 10,
    "name": "Toprakofis Yaylakspor",
-   "record": "28-34-1",
-   "rank": 11
-  },
-  {
-   "no": 13,
-   "name": "Kirkers",
-   "record": "28-35-0",
-   "rank": 12
-  },
-  {
-   "no": 9,
-   "name": "Batı Can't",
-   "record": "26-37-0",
-   "rank": 13
+   "record": "32-39-1",
+   "rank": 10
   },
   {
    "no": 12,
    "name": "Besiktas Fire",
-   "record": "25-38-0",
+   "record": "31-40-1",
+   "rank": 11
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "31-41-0",
+   "rank": 12
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "31-41-0",
+   "rank": 13
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "30-42-0",
    "rank": 14
   }
  ],
@@ -1277,20 +1286,6 @@
     "time": "03:00"
    },
    {
-    "name": "Deni Avdija",
-    "nba": "POR",
-    "num": "8",
-    "vs": "@BKN",
-    "time": "03:30"
-   },
-   {
-    "name": "Robert Williams III",
-    "nba": "POR",
-    "num": "35",
-    "vs": "@BKN",
-    "time": "03:30"
-   },
-   {
     "name": "Ja Morant",
     "nba": "POR",
     "num": "12",
@@ -1302,6 +1297,20 @@
     "nba": "CHI",
     "num": "3",
     "vs": "@MIA",
+    "time": "03:30"
+   },
+   {
+    "name": "Deni Avdija",
+    "nba": "POR",
+    "num": "8",
+    "vs": "@BKN",
+    "time": "03:30"
+   },
+   {
+    "name": "Robert Williams III",
+    "nba": "POR",
+    "num": "35",
+    "vs": "@BKN",
     "time": "03:30"
    },
    {
@@ -1324,9 +1333,16 @@
     "num": "22",
     "vs": "vs MEM",
     "time": "04:00"
+   },
+   {
+    "name": "Tobias Harris",
+    "nba": "SAS",
+    "num": null,
+    "vs": "vs MIL",
+    "time": "04:00"
    }
   ],
-  "tip": "Bu gece 8 oyuncunun maçı var, 2 yer boş kalıyor.",
+  "tip": "Bu gece 9 oyuncunun maçı var, 1 yer boş kalıyor.",
   "pick": null,
   "stream": [
    {
@@ -1369,8 +1385,8 @@
     "ast": 2
    }
   ],
-  "empty": 2,
-  "say": "Bu gece De'Andre Hunter üçte, Bones Hyland ise dörtte sahaya çıkıyor, gözümüz onlarda olsun."
+  "empty": 1,
+  "say": "Bu gece dokuz oyuncumuzun maçı var, bir yer boş kalıyor."
  },
  "weekly": {
   "week": 8,
@@ -1379,8 +1395,8 @@
    3,
    6
   ],
-  "record": "34-29-0",
-  "rank": 4,
+  "record": "37-35-0",
+  "rank": 7,
   "cats": [
    {
     "k": "FG%",
@@ -1449,8 +1465,8 @@
     "st": 9,
     "blk": 1
    },
-   "note": "Fred bu hafta ligin bombası gibiydi, rakip savunmalar onun karşısında çaresiz kaldı.",
-   "say": "Fred hafta boyunca üç maçta ateş gibi yandı, rakip savunmalar onun karşısında çaresiz kaldı."
+   "note": "Üç maçta üçlüklerle ve pasla sahayı süsledi, haftanın gerçek kahramanı odur. Bu hafta kupayı o hak etti.",
+   "say": "Fred VanVleet haftanın yıldızı, alkışlar ona."
   },
   "best": "Çarşamba, Neemias Queta 18 sayı",
   "awards": [
@@ -1491,103 +1507,103 @@
    {
     "no": 8,
     "name": "Mamak Destroyers",
-    "record": "37-26-0",
+    "record": "45-27-0",
     "rank": 1
-   },
-   {
-    "no": 14,
-    "name": "Bosphorus Balls",
-    "record": "35-28-0",
-    "rank": 2
-   },
-   {
-    "no": 4,
-    "name": "Adana Heat",
-    "record": "34-28-1",
-    "rank": 3
-   },
-   {
-    "no": 1,
-    "name": "Mamak Boyz",
-    "record": "34-29-0",
-    "rank": 4,
-    "me": true
-   },
-   {
-    "no": 11,
-    "name": "Badankadong",
-    "record": "34-29-0",
-    "rank": 5
-   },
-   {
-    "no": 7,
-    "name": "ALABAMA SWINGERS",
-    "record": "34-29-0",
-    "rank": 6
    },
    {
     "no": 5,
     "name": "ZONGUL DUCKS",
-    "record": "33-30-0",
-    "rank": 7
+    "record": "40-32-0",
+    "rank": 2
+   },
+   {
+    "no": 14,
+    "name": "Bosphorus Balls",
+    "record": "40-32-0",
+    "rank": 3
    },
    {
     "no": 3,
     "name": "Hattusha Monkeys",
-    "record": "33-30-0",
-    "rank": 8
+    "record": "39-33-0",
+    "rank": 4
    },
    {
-    "no": 6,
-    "name": "BURSA Gorillas",
-    "record": "30-33-0",
-    "rank": 9
+    "no": 4,
+    "name": "Adana Heat",
+    "record": "38-33-1",
+    "rank": 5
+   },
+   {
+    "no": 11,
+    "name": "Badankadong",
+    "record": "38-34-0",
+    "rank": 6
+   },
+   {
+    "no": 1,
+    "name": "Mamak Boyz",
+    "record": "37-35-0",
+    "rank": 7,
+    "me": true
+   },
+   {
+    "no": 7,
+    "name": "ALABAMA SWINGERS",
+    "record": "36-35-1",
+    "rank": 8
    },
    {
     "no": 2,
     "name": "Ankara Brickers",
-    "record": "29-34-0",
-    "rank": 10
+    "record": "34-38-0",
+    "rank": 9
    },
    {
     "no": 10,
     "name": "Toprakofis Yaylakspor",
-    "record": "28-34-1",
-    "rank": 11
-   },
-   {
-    "no": 13,
-    "name": "Kirkers",
-    "record": "28-35-0",
-    "rank": 12
-   },
-   {
-    "no": 9,
-    "name": "Batı Can't",
-    "record": "26-37-0",
-    "rank": 13
+    "record": "32-39-1",
+    "rank": 10
    },
    {
     "no": 12,
     "name": "Besiktas Fire",
-    "record": "25-38-0",
+    "record": "31-40-1",
+    "rank": 11
+   },
+   {
+    "no": 9,
+    "name": "Batı Can't",
+    "record": "31-41-0",
+    "rank": 12
+   },
+   {
+    "no": 6,
+    "name": "BURSA Gorillas",
+    "record": "31-41-0",
+    "rank": 13
+   },
+   {
+    "no": 13,
+    "name": "Kirkers",
+    "record": "30-42-0",
     "rank": 14
    }
   ],
-  "note": "Hafta bitti, Mamak Boyz 3-6 ile rakibe kaldı ve sıralamada dördüncü olduk. Rekor 34-29-0, hafta geride kaldı ama moral yerinde.",
-  "say": "Hafta boyunca üç maçta rakibi zorladık, son sözü rakip söyledi ama moral bozulmadı."
+  "note": "Hafta 8 bitti, 3-6 kaybettik ama rekorumuz 37-35-0 ile yedinci sıradayız. Reb, asist ve top çalmada önde kapattık, bu iyi bir işaret.",
+  "say": "Üçe altı kaybettik, yedinci sıradayız."
  },
  "looks": {},
- "sig": "3e2ce7fbfd928379cb26f6b75be164f6767189b9",
- "headline": "Fred ateş etti, hafta yenildi",
- "intro": "Günaydın Mamak Boyz sahibi! Dün gece Fred VanVleet sahada parlak bir performans sergiledi ama haftalık maç 3-6 sonuçlandı.",
- "catsSay": "Ribaund, asist ve top çalmada önde bitirdik, sayı ve üçlükte ise rakip bizi geride bıraktı.",
- "outro": "Hafta bitti ama moral yüksek kalsın, bir sonraki haftada intikam bizden sorulur!",
+ "sig": "3dbe6a24b79de45b7367efb96438861448e79d77",
+ "headline": "Üçe altı, yine gülüyoruz",
+ "intro": "Hafta 8 bitti ve sonuç 3-6 aleyhimize. Yine de Fred VanVleet dün gece sahneye çıkınca kahvemizi güzel içtik.",
+ "catsSay": "Hafta bitti: reb, asist ve top çalmada önde kaldık, diğer altı kategoride geride kaldık.",
+ "outro": "Önümüzdeki haftalara bakalım, sıcak kalın ve kahvenizi eksik etmeyin.",
  "push": {
-  "title": "Mamak Boyz 3-6 Hattusha Monkeys 🏀",
-  "body": "Fred gecenin yıldızıydı, Isaiah Joe da gecenin kazması oldu. Hafta yine de rakibe kaldı."
+  "title": "Mamak Boyz 3-6 Hattusha 🏀",
+  "body": "Fred gecenin yıldızıydı, Isaiah Joe ise biraz ısınamadı. Hafta 3-6 bitti ama moral bizde."
  },
- "freeSay": "Mitchell Robinson 12 sayı ve 11 ribaundla, Kevin Huerter ise 15 sayıyla sen de dikkat çekmiş olabilirsin. Ama tek gecelik parlamalar bazen söner, o yüzden sakin kal.",
- "injSay": "Revir kalabalık, iyileşmeyi bekleyen arkadaşlarımıza sabır diliyoruz, dönüşleri sağlıklı olsun.",
+ "freeSay": "Sen Mitchell Robinson'a bir bak, 12 sayı ve 11 ribaundla dikkat çekti. Kevin Huerter de 15 sayı ve 6 asistle göz kamaştırdı, ama bunlar tek gecelik patlamalar olabilir, acele etme.",
+ "injSay": "Revirde beş arkadaşımız dinleniyor, sen sabırla bekle, güzel günler yakın.",
  "yorumKaynak": "claude"
 }

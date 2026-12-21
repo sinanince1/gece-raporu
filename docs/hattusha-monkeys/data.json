@@ -35,12 +35,12 @@
     "fga": 25,
     "ftm": 10,
     "fta": 10,
-    "min": 37
+    "min": 38
    },
    "badges": [],
    "streaks": [],
-   "note": "SGA sahada bir orkestra şefi gibi davrandı, takım da notaları tam zamanında çaldı.",
-   "say": "Shai Gilgeous-Alexander dün gece sahayı yaktı. Otuz dört sayıyla rakiplerin hayallerini sildi."
+   "note": "Sahayı sırtına alıp taşıyan bir kaptan gibiydi, herkes ona güvenebilirdi.",
+   "say": "Otuz dört sayı, altı ribaund, altı asist. Gerçek bir yıldız, bu gece sahayı sırtında taşıdı."
   },
   {
    "name": "Ace Bailey",
@@ -61,15 +61,15 @@
     "fga": 13,
     "ftm": 1,
     "fta": 2,
-    "min": 33
+    "min": 34
    },
    "badges": [
     "🔥 5 üçlük",
     "🎯 %69 FG"
    ],
    "streaks": [],
-   "note": "Ace Bailey uzaktan atışta rahatlığını gösterdi, rakip savunma ona çare bulamadı.",
-   "say": "Ace Bailey dün gece alev aldı. Yirmi dört sayıyla rakiplere su taşıttı."
+   "note": "Üçlük ateşi bu gece hiç sönmedi, sanki kendine özel bir koridor açmıştı.",
+   "say": "Yirmi dört sayı, beş üçlük. Ace bu akşam başka bir potada oynuyormuş gibiydi, güzel bir gece!"
   },
   {
    "name": "Miles Bridges",
@@ -90,12 +90,12 @@
     "fga": 13,
     "ftm": 3,
     "fta": 4,
-    "min": 37
+    "min": 38
    },
    "badges": [],
    "streaks": [],
-   "note": "Miles Bridges sahada sanki üç kişilik işi tek başına yaptı, koşturup durdu.",
-   "say": "Miles Bridges dün gece sahada hiç durmadı. On dokuz sayıyla sağlam bir gece geçirdi."
+   "note": "Sessiz ama sağlam bir çalışma yaptı, takımın omzuna yaslanan güvenilir bir isim oldu.",
+   "say": "On dokuz sayı, altı ribaund, iki top çalma. Miles her zaman sağlam bir bölüm sunuyor."
   },
   {
    "name": "Klay Thompson",
@@ -125,8 +125,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Klay Thompson üçlüğü sanki sabah kahvesi gibi içiyor, seri de bunun kanıtı.",
-   "say": "Klay Thompson dün gece üçlük yağmuruna tutuldu. Serisi sürüyor, rakipler şemsiyesini hazırlasın!"
+   "note": "Üçlük ateşi seri halinde devam ediyor, sanki her şut bir önceki maçın devamı.",
+   "say": "On bir sayı, üç üçlük. Klay ateşini sürdürüyor, seriyi bozma Klay!"
   },
   {
    "name": "Zion Williamson",
@@ -147,12 +147,12 @@
     "fga": 16,
     "ftm": 2,
     "fta": 4,
-    "min": 39
+    "min": 40
    },
    "badges": [],
    "streaks": [],
-   "note": "Zion Williamson sahaya tank gibi girdi, rakip savunma onu durdurmak için epey terledi.",
-   "say": "Zion Williamson dün gece sahada güçlü bir gösteri yaptı. On yedi sayı ve iki blokla savunmayı da ihmal etmedi."
+   "note": "Potada bir fırtına gibi esti, rakip savunmaya gerçek bir sürpriz yaşattı.",
+   "say": "On yedi sayı, üç asist, iki blok. Zion yerden göğe çıkan bir tempo tuttu, alkışı hak etti."
   },
   {
    "name": "Jerami Grant",
@@ -177,8 +177,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Jerami Grant serbest atışta tam bir sakinlik abidesiydi, sanki topu hep kendine doğru çekti.",
-   "say": "Jerami Grant dün gece sakin ve dengeli oynadı. Serbest atışlarda tam not aldı."
+   "note": "Bu gece sakin bir mola verdi, sessiz ama faydalı bir kahraman rolündeydi.",
+   "say": "Dokuz sayı, dört serbest atış. Jerami dakikalarını sakin ama işe yarar şekilde kullandı."
   },
   {
    "name": "Darius Garland",
@@ -199,14 +199,14 @@
     "fga": 21,
     "ftm": 1,
     "fta": 1,
-    "min": 36
+    "min": 37
    },
    "badges": [
     "🧠 13 asist"
    ],
    "streaks": [],
-   "note": "Garland bu gece asist sanatını sergiledi, birkaç top kaybıyla da bizi biraz heyecanlandırdı.",
-   "say": "Darius Garland dün gece oyun kurucu koltuğunda muhteşemdi. On üç asistle takımın kalbi oldu, topu biraz daha dikkatli koruyun."
+   "note": "Bu gece oyun kurucu değil, sahanın ev sahibi gibiydi; top herkesin ayağına gitti.",
+   "say": "On sekiz sayı, on üç asist. Darius bu gece çift çift yaptı, sayılar ve paslar birlikte dans etti!"
   },
   {
    "name": "Al Horford",
@@ -227,12 +227,12 @@
     "fga": 6,
     "ftm": 0,
     "fta": 0,
-    "min": 17
+    "min": 18
    },
    "badges": [],
    "streaks": [],
-   "note": "Horford bu gece sahada biraz kaybolmuş gibiydi, ama her ekipte bir sakin gece olur.",
-   "say": "Al Horford dün gece sahada biraz kayboldu. Yarın toparlarsın, kafana takma."
+   "note": "Bu gece sahada hayalet gibiydi, kendi isabetini bir türlü bulamadı.",
+   "say": "İki sayı, bir isabet. Al bir sonraki maça daha çok inançla gelsin!"
   }
  ],
  "idle": [
@@ -257,10 +257,10 @@
    "fga": 25,
    "ftm": 10,
    "fta": 10,
-   "min": 37
+   "min": 38
   },
-  "note": "SGA bu gece orkestra şefi gibiydi, herkes onun ritmine uyup çalmaya devam etti.",
-  "say": "Shai Gilgeous-Alexander dün gece sahayı yaktı. Otuz dört sayıyla gecenin yıldızı oldu."
+  "note": "Sahanın patronu gibiydi, rakipler top görmeye bile korktu.",
+  "say": "Otuz dört sayı, altı ribaund, altı asist. Shai bu gece sahnenin tek yıldızıydı, alkışlar ona!"
  },
  "flop": {
   "name": "Al Horford",
@@ -277,10 +277,10 @@
    "fga": 6,
    "ftm": 0,
    "fta": 0,
-   "min": 17
+   "min": 18
   },
-  "note": "Al Horford bu gece şut hevesini biraz fazla yaşadı, ama bu tip geceler herkese olur.",
-  "say": "Al Horford dün gece sahada biraz kayboldu. Yarın toparlarsın, kafana takma."
+  "note": "Bu gece maç onu bulamadı, sanki sahaya yanlışlıkla gelmiş bir misafir gibiydi.",
+  "say": "İki sayı ve altı denemede bir isabet. Al abi, bir dahaki sefere sahada biraz daha cesur ol!"
  },
  "bench": null,
  "rival": {
@@ -305,8 +305,8 @@
    "fta": 0,
    "min": 34
   },
-  "note": "Fred VanVleet rakip takımın en parlak ismiydi, uzaktan ateş açıp savunmamızı zorladı.",
-  "say": "Fred VanVleet dün gece rakip tarafın gözdesiydi. Yirmi iki sayı ve altı üçlükle akıllara kazındı, ama sonuç bizden yana."
+  "note": "Rakibin yıldızı ateş püskürttü ama maçın sonunda bizim savunma ona nefes aldırmadı.",
+  "say": "Yirmi iki sayı, altı üçlük. Fred üçlük fabrikası gibiydi, yine de maçı kazanamadı."
  },
  "roster": [
   {
@@ -710,86 +710,86 @@
   {
    "no": 8,
    "name": "Mamak Destroyers",
-   "record": "37-26-0",
+   "record": "45-27-0",
    "rank": 1
-  },
-  {
-   "no": 14,
-   "name": "Bosphorus Balls",
-   "record": "35-28-0",
-   "rank": 2
-  },
-  {
-   "no": 4,
-   "name": "Adana Heat",
-   "record": "34-28-1",
-   "rank": 3
-  },
-  {
-   "no": 1,
-   "name": "Mamak Boyz",
-   "record": "34-29-0",
-   "rank": 4
-  },
-  {
-   "no": 11,
-   "name": "Badankadong",
-   "record": "34-29-0",
-   "rank": 5
-  },
-  {
-   "no": 7,
-   "name": "ALABAMA SWINGERS",
-   "record": "34-29-0",
-   "rank": 6
   },
   {
    "no": 5,
    "name": "ZONGUL DUCKS",
-   "record": "33-30-0",
-   "rank": 7
+   "record": "40-32-0",
+   "rank": 2
+  },
+  {
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "40-32-0",
+   "rank": 3
   },
   {
    "no": 3,
    "name": "Hattusha Monkeys",
-   "record": "33-30-0",
-   "rank": 8,
+   "record": "39-33-0",
+   "rank": 4,
    "me": true
   },
   {
-   "no": 6,
-   "name": "BURSA Gorillas",
-   "record": "30-33-0",
-   "rank": 9
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "38-33-1",
+   "rank": 5
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "38-34-0",
+   "rank": 6
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "37-35-0",
+   "rank": 7
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "36-35-1",
+   "rank": 8
   },
   {
    "no": 2,
    "name": "Ankara Brickers",
-   "record": "29-34-0",
-   "rank": 10
+   "record": "34-38-0",
+   "rank": 9
   },
   {
    "no": 10,
    "name": "Toprakofis Yaylakspor",
-   "record": "28-34-1",
-   "rank": 11
-  },
-  {
-   "no": 13,
-   "name": "Kirkers",
-   "record": "28-35-0",
-   "rank": 12
-  },
-  {
-   "no": 9,
-   "name": "Batı Can't",
-   "record": "26-37-0",
-   "rank": 13
+   "record": "32-39-1",
+   "rank": 10
   },
   {
    "no": 12,
    "name": "Besiktas Fire",
-   "record": "25-38-0",
+   "record": "31-40-1",
+   "rank": 11
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "31-41-0",
+   "rank": 12
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "31-41-0",
+   "rank": 13
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "30-42-0",
    "rank": 14
   }
  ],
@@ -1402,7 +1402,7 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece tam kadro sahada, Klay Thompson ve Garland'ı kaçırma."
+  "say": "Bu gece Klay Thompson ve Darius Garland sahaya çıkıyor, Garland'ın pas keyfi bu akşam da sürebilir."
  },
  "weekly": {
   "week": 8,
@@ -1411,8 +1411,8 @@
    6,
    3
   ],
-  "record": "33-30-0",
-  "rank": 8,
+  "record": "39-33-0",
+  "rank": 4,
   "cats": [
    {
     "k": "FG%",
@@ -1481,8 +1481,8 @@
     "st": 3,
     "blk": 2
    },
-   "note": "Austin Reaves bu hafta sanki maç kazanmak için doğmuş gibiydi, ligin en parlak ismi oldu.",
-   "say": "Austin Reaves bu hafta haftanın yıldızıydı. Üç maçta adeta ev sahibi gibi davrandı."
+   "note": "Austin Reaves bu hafta üç maçta bambaşka bir ritim tuttu; üçlükleri ve asistleriyle haftanın konuşulan ismi oldu.",
+   "say": "Haftanın yıldızı Austin Reaves, üç maçta otuz asistle sahayı donattı. Cuma gecesi otuz beş sayıyla taçlandı!"
   },
   "best": "Cuma, Austin Reaves 35 sayı",
   "awards": [
@@ -1531,102 +1531,102 @@
    {
     "no": 8,
     "name": "Mamak Destroyers",
-    "record": "37-26-0",
+    "record": "45-27-0",
     "rank": 1
-   },
-   {
-    "no": 14,
-    "name": "Bosphorus Balls",
-    "record": "35-28-0",
-    "rank": 2
-   },
-   {
-    "no": 4,
-    "name": "Adana Heat",
-    "record": "34-28-1",
-    "rank": 3
-   },
-   {
-    "no": 1,
-    "name": "Mamak Boyz",
-    "record": "34-29-0",
-    "rank": 4
-   },
-   {
-    "no": 11,
-    "name": "Badankadong",
-    "record": "34-29-0",
-    "rank": 5
-   },
-   {
-    "no": 7,
-    "name": "ALABAMA SWINGERS",
-    "record": "34-29-0",
-    "rank": 6
    },
    {
     "no": 5,
     "name": "ZONGUL DUCKS",
-    "record": "33-30-0",
-    "rank": 7
+    "record": "40-32-0",
+    "rank": 2
+   },
+   {
+    "no": 14,
+    "name": "Bosphorus Balls",
+    "record": "40-32-0",
+    "rank": 3
    },
    {
     "no": 3,
     "name": "Hattusha Monkeys",
-    "record": "33-30-0",
-    "rank": 8,
+    "record": "39-33-0",
+    "rank": 4,
     "me": true
    },
    {
-    "no": 6,
-    "name": "BURSA Gorillas",
-    "record": "30-33-0",
-    "rank": 9
+    "no": 4,
+    "name": "Adana Heat",
+    "record": "38-33-1",
+    "rank": 5
+   },
+   {
+    "no": 11,
+    "name": "Badankadong",
+    "record": "38-34-0",
+    "rank": 6
+   },
+   {
+    "no": 1,
+    "name": "Mamak Boyz",
+    "record": "37-35-0",
+    "rank": 7
+   },
+   {
+    "no": 7,
+    "name": "ALABAMA SWINGERS",
+    "record": "36-35-1",
+    "rank": 8
    },
    {
     "no": 2,
     "name": "Ankara Brickers",
-    "record": "29-34-0",
-    "rank": 10
+    "record": "34-38-0",
+    "rank": 9
    },
    {
     "no": 10,
     "name": "Toprakofis Yaylakspor",
-    "record": "28-34-1",
-    "rank": 11
-   },
-   {
-    "no": 13,
-    "name": "Kirkers",
-    "record": "28-35-0",
-    "rank": 12
-   },
-   {
-    "no": 9,
-    "name": "Batı Can't",
-    "record": "26-37-0",
-    "rank": 13
+    "record": "32-39-1",
+    "rank": 10
    },
    {
     "no": 12,
     "name": "Besiktas Fire",
-    "record": "25-38-0",
+    "record": "31-40-1",
+    "rank": 11
+   },
+   {
+    "no": 9,
+    "name": "Batı Can't",
+    "record": "31-41-0",
+    "rank": 12
+   },
+   {
+    "no": 6,
+    "name": "BURSA Gorillas",
+    "record": "31-41-0",
+    "rank": 13
+   },
+   {
+    "no": 13,
+    "name": "Kirkers",
+    "record": "30-42-0",
     "rank": 14
    }
   ],
-  "note": "Hafta 6-3 bitti ve Hattusha Monkeys bu sefer kazandı. Sıramız 8, rekorumuz 33-30-0, sağlam bir sezon gidiyor.",
-  "say": "Hafta altı üç bitti, Hattusha Monkeys kazandı. Sıramız sekiz, rekorumuz otuz üç galibiyet, otuz mağlubiyet."
+  "note": "Hafta bitti ve 6-3 kazandık, rekorumuz 39-33-0, sıralamada dördüncü olduk. Ligde ayakta kalmak güzel, ama sıcak bir ayarla devam edelim.",
+  "say": "Altı üç kazandık, dördüncülük bize yakışıyor. Hafta bizim!"
  },
  "looks": {},
- "sig": "252c7d47f061025d707dcbd39d39b58bbe977433",
- "headline": "Monkeys Haftayı Devirdi",
- "intro": "Hattusha Monkeys haftayı 6-3 kazanarak kapattı, bu sefer kupa bizim tarafa geçti. Dün gece SGA sahada tam bir şov yaptı, arkadaşları da ona eşlik etti.",
- "catsSay": "Altı kategoride önde bitirdik, ribaund, asist ve top çalmada ise geride kaldık.",
- "outro": "Hafta bitti, şimdi dinlenme zamanı. Yeni haftada da aynı enerjiyle geliriz!",
+ "sig": "c5c9f3839a91ac00e1ad763dcb6fe80a0d91d54b",
+ "headline": "Altı Üç Zafer Kokusu",
+ "intro": "Günaydın Hattusha ekibi! Hafta 6-3 bitti ve zafer bizim, Mamak Boyz bu kez tatlı bir yenilgi yaşadı.",
+ "catsSay": "Yüzde atışlarda, üçlüklerde, sayıda ve bloklarda önde kaldık; ribaund, asist ve top çalmada geride kaldık ama hafta yine bizimdi.",
+ "outro": "Revir boş, kadro tam; yeni haftaya gülümseyerek girelim.",
  "push": {
-  "title": "Hattusha Monkeys 6-3 kazandı 🐒",
-  "body": "SGA 34 sayıyla gecenin kralı oldu, Horford ise biraz kayboldu. Hafta 6-3 bizim, keyfini çıkar!"
+  "title": "Hattusha Monkeys 6-3 Mamak Boyz 🐒",
+  "body": "Shai sahayı tek başına taşıdı, Horford hayalet gibi geçti. Hafta 6-3 bitti, zafer bizim!"
  },
- "freeSay": "Sen Mitchell Robinson'a bir göz at, dün gece 11 ribaundla çift-çift yaptı. Ama bu tek gecelik bir patlama olabilir, acele etme.",
+ "freeSay": "Sen Mitchell Robinson'a bir bak: 12 sayı, 11 ribaund ve 5 blokla dikkat çekti. Kevin Huerter 15 sayı, Jordan Goodwin 12 sayı ile boşta parlayanlar arasındaydı; ama tek gecelik patlama olabilir, ihtiyatlı ol.",
  "yorumKaynak": "claude"
 }

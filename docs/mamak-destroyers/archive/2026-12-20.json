@@ -42,8 +42,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Bam bu gece de kendi kendine bir sahne kurdu, rakipler sadece alkış tutabildi.",
-   "say": "Bam dün gece sahayı kiraladı. Rakip savunma izleyici olarak kaldı."
+   "note": "Bam çift-dübl yaparak boyayı kendi evi gibi kullandı, dev gibi oynadı.",
+   "say": "Bam Adebayo dün gece kral gibiydi, gecenin yıldızı o!"
   },
   {
    "name": "Tari Eason",
@@ -68,8 +68,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Tari üçlük hattında ateş püskürtürken rakip savunma kalkanını eritti.",
-   "say": "Tari üçlük hattında ateş püskürttü. Rakip savunması buharlaştı."
+   "note": "Tari sahada kanat takmış gibi uçtu, üçlükleriyle de ortama renk kattı.",
+   "say": "Tari Eason dün gece kanatlandı, keyfi yerine geldi."
   },
   {
    "name": "Ivica Zubac",
@@ -90,14 +90,14 @@
     "fga": 10,
     "ftm": 2,
     "fta": 4,
-    "min": 28
+    "min": 29
    },
    "badges": [
     "🧱 13 ribaund"
    ],
    "streaks": [],
-   "note": "Zubac boyayı adeta kapattı, rakip bu duvarın önünde kendine yol bulamadı.",
-   "say": "Zubac boyayı kapattı. Rakip bu duvarı aşamadı."
+   "note": "Zubac boyada kendi evindeymiş gibi davrandı, ribaund bayramı yaptı.",
+   "say": "Ivica Zubac boyada kale gibiydi, rakip yolunu kaybetti."
   },
   {
    "name": "Jared McCain",
@@ -125,8 +125,8 @@
     "🎯 %67 FG"
    ],
    "streaks": [],
-   "note": "McCain dün gece ateş topu gibiydi, rakip savunma yanmaya başladı.",
-   "say": "McCain dün ateş topuydu. Rakip savunma kül oldu."
+   "note": "McCain dün gece ateş topu gibiydi, ekranın bu tarafından bile sıcaklığı hissettirdi.",
+   "say": "Jared McCain dün gece ateş püskürttü, tebrikler!"
   },
   {
    "name": "Trae Young",
@@ -159,8 +159,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Trae pas dağıtırken rakip savunma kafasını tutmaktan yoruldu.",
-   "say": "Trae pas makinesi gibiydi. Rakip savunma bakmakla yoruldu."
+   "note": "Trae Young pasörlüğüne devam etti, sahada tam bir koordinatör gibi çalıştı.",
+   "say": "Trae Young'ın asist serisi sürüyor, pas makinesi tam gaz çalışıyor."
   },
   {
    "name": "Cam Spencer",
@@ -187,8 +187,8 @@
     "🥶 4/16 FG"
    ],
    "streaks": [],
-   "note": "Cam pas trafiğini yönetti ama şut tarafında biraz kaygan bir gece geçirdi.",
-   "say": "Cam sahada pas trafiğini yönetti. Şut kısmında biraz kaygandı."
+   "note": "Cam Spencer pasla orta sahayı idare etti ama şut tarafında biraz şaşırdı.",
+   "say": "Cam Spencer pasla oynadı ama şutlarda biraz kayboldu."
   },
   {
    "name": "Khaman Maluach",
@@ -209,12 +209,12 @@
     "fga": 7,
     "ftm": 0,
     "fta": 0,
-    "min": 21
+    "min": 22
    },
    "badges": [],
    "streaks": [],
-   "note": "Khaman boyada nöbet tuttu, ama şutları kapıyı bulmakta biraz zorlandı.",
-   "say": "Khaman boyada nöbet tuttu. Şutlar biraz uzak kaldı."
+   "note": "Khaman boyada epey terledi ama mücadeleden hiç kaçmadı, emek belli oluyor.",
+   "say": "Khaman Maluach dün gece mücadele etti, azim güzel bir şey."
   },
   {
    "name": "Jalen Slawson",
@@ -239,8 +239,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Slawson sakin bir gece geçirdi, sahadan çok bankta ısınmaya devam etti.",
-   "say": "Slawson sakin bir gece geçirdi. Bank ısıtıcısı gibiydi."
+   "note": "Slawson kısa bir süre sahada kaldı ve kendini bulamadan gece bitti.",
+   "say": "Jalen Slawson kısa bir gece geçirdi, bir dahakine daha çok şans."
   },
   {
    "name": "Amen Thompson",
@@ -265,8 +265,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Amen ribaundlarda kendini gösterdi ama şutta kapı hiç açılmadı, bu defa şanssızlık da eşlik etti.",
-   "say": "Amen ribaundta canavardı, şutta ise kapıyı bulamadı. Bir sonraki gece kazanmayı umuyoruz."
+   "note": "Amen Thompson hayal kırıklığı oldu, sanki tabakta bir şey eksik kalmış gibi.",
+   "say": "Amen Thompson bu gece geride kaldı, büyük gün yakında."
   }
  ],
  "idle": [
@@ -293,8 +293,8 @@
    "fta": 14,
    "min": 34
   },
-  "note": "Bam dün gece sahayı bir yıldız gibi dolaştı, rakip savunma kenarda izleyici oldu.",
-  "say": "Bam dün gece sahayı tek başına kiraladı. Rakip savunma sadece izleyici kaldı."
+  "note": "Bam Adebayo dün gece sanat eseri gibi bir performans sergiledi, boyada rakiplere ders verdi.",
+  "say": "Bam Adebayo dün gece tam bir gösteri yaptı, alkış ona!"
  },
  "flop": {
   "name": "Amen Thompson",
@@ -313,8 +313,8 @@
    "fta": 2,
    "min": 31
   },
-  "note": "Amen dün gece şutla kavga etti ve bu kavgayı şut kaybetti.",
-  "say": "Amen şutla kavga etti. Şut kazandı, bu sefer rakip değil."
+  "note": "Amen Thompson bu gece sanki yanlış saatte sahaya çıkmış gibiydi. Yine de bir sonraki gece kendini toparlar, emin ol.",
+  "say": "Amen Thompson bu gece biraz kendini bulamadı, sabır diyelim, büyük gün yakın."
  },
  "bench": null,
  "rival": {
@@ -339,8 +339,8 @@
    "fta": 3,
    "min": 30
   },
-  "note": "Ingram rakip tarafın yıldızıydı ama tek başına maçı çevirecek kadar yalnız kalmadı.",
-  "say": "Ingram rakip tarafın yıldızıydı. Ama tek başına maçı çeviremedi."
+  "note": "Brandon Ingram rakibin gecelik ışığıydı ama tek başına maçı çevirmeye yetmedi.",
+  "say": "Brandon Ingram rakibin tek umuduydu, ama bu gece yetmedi."
  },
  "roster": [
   {
@@ -499,33 +499,26 @@
    ]
   },
   {
-   "name": "Tari Eason",
-   "nba": "HOU",
-   "pos": "SG,SF,PF",
-   "num": "17",
+   "name": "Jaden McDaniels",
+   "nba": "MIN",
+   "pos": "SF",
+   "num": "3",
    "slot": "F",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-20",
-     "g": "B",
-     "pts": 13,
-     "reb": 3,
-     "ast": 2
-    },
-    {
      "d": "2026-12-18",
      "g": "A+",
-     "pts": 15,
-     "reb": 7,
-     "ast": 2
+     "pts": 24,
+     "reb": 8,
+     "ast": 4
     },
     {
      "d": "2026-12-16",
      "g": "B",
      "pts": 15,
      "reb": 5,
-     "ast": 3
+     "ast": 4
     }
    ]
   },
@@ -592,11 +585,83 @@
    ]
   },
   {
+   "name": "Trey Lyles",
+   "nba": "MIN",
+   "pos": "PF",
+   "num": "41",
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "D",
+     "pts": 2,
+     "reb": 4,
+     "ast": 4
+    }
+   ]
+  },
+  {
+   "name": "Karl-Anthony Towns",
+   "nba": "NYK",
+   "pos": "PF,C",
+   "num": "32",
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-18",
+     "g": "A",
+     "pts": 23,
+     "reb": 15,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 16,
+     "reb": 11,
+     "ast": 4
+    }
+   ]
+  },
+  {
+   "name": "Tari Eason",
+   "nba": "HOU",
+   "pos": "SG,SF,PF",
+   "num": "17",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-20",
+     "g": "B",
+     "pts": 13,
+     "reb": 3,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-18",
+     "g": "A+",
+     "pts": 15,
+     "reb": 7,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 15,
+     "reb": 5,
+     "ast": 3
+    }
+   ]
+  },
+  {
    "name": "Amen Thompson",
    "nba": "HOU",
    "pos": "PG,SG,SF",
    "num": "1",
-   "slot": "Util",
+   "slot": "BN",
    "status": "",
    "hist": [
     {
@@ -619,23 +684,6 @@
      "pts": 10,
      "reb": 4,
      "ast": 5
-    }
-   ]
-  },
-  {
-   "name": "Trey Lyles",
-   "nba": "MIN",
-   "pos": "PF",
-   "num": "41",
-   "slot": "Util",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-18",
-     "g": "D",
-     "pts": 2,
-     "reb": 4,
-     "ast": 4
     }
    ]
   },
@@ -671,54 +719,6 @@
    ]
   },
   {
-   "name": "Jaden McDaniels",
-   "nba": "MIN",
-   "pos": "SF",
-   "num": "3",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-18",
-     "g": "A+",
-     "pts": 24,
-     "reb": 8,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-16",
-     "g": "B",
-     "pts": 15,
-     "reb": 5,
-     "ast": 4
-    }
-   ]
-  },
-  {
-   "name": "Karl-Anthony Towns",
-   "nba": "NYK",
-   "pos": "PF,C",
-   "num": "32",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-18",
-     "g": "A",
-     "pts": 23,
-     "reb": 15,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-16",
-     "g": "B",
-     "pts": 16,
-     "reb": 11,
-     "ast": 4
-    }
-   ]
-  },
-  {
    "name": "CJ McCollum",
    "nba": "ATL",
    "pos": "PG,SG",
@@ -732,86 +732,86 @@
   {
    "no": 8,
    "name": "Mamak Destroyers",
-   "record": "37-26-0",
+   "record": "45-27-0",
    "rank": 1,
    "me": true
   },
   {
-   "no": 14,
-   "name": "Bosphorus Balls",
-   "record": "35-28-0",
+   "no": 5,
+   "name": "ZONGUL DUCKS",
+   "record": "40-32-0",
    "rank": 2
   },
   {
-   "no": 4,
-   "name": "Adana Heat",
-   "record": "34-28-1",
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "40-32-0",
    "rank": 3
-  },
-  {
-   "no": 1,
-   "name": "Mamak Boyz",
-   "record": "34-29-0",
-   "rank": 4
-  },
-  {
-   "no": 11,
-   "name": "Badankadong",
-   "record": "34-29-0",
-   "rank": 5
-  },
-  {
-   "no": 7,
-   "name": "ALABAMA SWINGERS",
-   "record": "34-29-0",
-   "rank": 6
-  },
-  {
-   "no": 5,
-   "name": "ZONGUL DUCKS",
-   "record": "33-30-0",
-   "rank": 7
   },
   {
    "no": 3,
    "name": "Hattusha Monkeys",
-   "record": "33-30-0",
-   "rank": 8
+   "record": "39-33-0",
+   "rank": 4
   },
   {
-   "no": 6,
-   "name": "BURSA Gorillas",
-   "record": "30-33-0",
-   "rank": 9
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "38-33-1",
+   "rank": 5
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "38-34-0",
+   "rank": 6
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "37-35-0",
+   "rank": 7
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "36-35-1",
+   "rank": 8
   },
   {
    "no": 2,
    "name": "Ankara Brickers",
-   "record": "29-34-0",
-   "rank": 10
+   "record": "34-38-0",
+   "rank": 9
   },
   {
    "no": 10,
    "name": "Toprakofis Yaylakspor",
-   "record": "28-34-1",
-   "rank": 11
-  },
-  {
-   "no": 13,
-   "name": "Kirkers",
-   "record": "28-35-0",
-   "rank": 12
-  },
-  {
-   "no": 9,
-   "name": "Batı Can't",
-   "record": "26-37-0",
-   "rank": 13
+   "record": "32-39-1",
+   "rank": 10
   },
   {
    "no": 12,
    "name": "Besiktas Fire",
-   "record": "25-38-0",
+   "record": "31-40-1",
+   "rank": 11
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "31-41-0",
+   "rank": 12
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "31-41-0",
+   "rank": 13
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "30-42-0",
    "rank": 14
   }
  ],
@@ -1379,6 +1379,13 @@
     "time": "04:00"
    },
    {
+    "name": "Jaden McDaniels",
+    "nba": "MIN",
+    "num": "3",
+    "vs": "vs PHX",
+    "time": "04:00"
+   },
+   {
     "name": "Khaman Maluach",
     "nba": "PHX",
     "num": "15",
@@ -1389,13 +1396,6 @@
     "name": "Trey Lyles",
     "nba": "MIN",
     "num": "41",
-    "vs": "vs PHX",
-    "time": "04:00"
-   },
-   {
-    "name": "Jaden McDaniels",
-    "nba": "MIN",
-    "num": "3",
     "vs": "vs PHX",
     "time": "04:00"
    },
@@ -1458,7 +1458,7 @@
    }
   ],
   "empty": 2,
-  "say": "Bu gece 8 oyuncumuzun maçı var, 2 yer boş kalıyor, bakalım kim sahneye çıkacak."
+  "say": "Bu gece sekiz oyuncumuz sahada, iki yer ise boş kalıyor, bunu gözden kaçırma."
  },
  "weekly": {
   "week": 8,
@@ -1467,7 +1467,7 @@
    8,
    1
   ],
-  "record": "37-26-0",
+  "record": "45-27-0",
   "rank": 1,
   "cats": [
    {
@@ -1537,8 +1537,8 @@
     "st": 6,
     "blk": 3
    },
-   "note": "Bam bu hafta sahanın hakimiydi, rakipler onun gölgesinde sadece izleyici kaldı.",
-   "say": "Bam bu hafta haftanın adamıydı. Rakipler önünde sadece izleyici kaldı."
+   "note": "Bam Adebayo haftanın MVP'si oldu, sanki maç yapmak yerine kalıp koymuş gibi.",
+   "say": "Bam Adebayo haftanın MVP'si, kupa onun için hazır."
   },
   "best": "Cuma, Jaden McDaniels 24 sayı",
   "awards": [
@@ -1587,103 +1587,103 @@
    {
     "no": 8,
     "name": "Mamak Destroyers",
-    "record": "37-26-0",
+    "record": "45-27-0",
     "rank": 1,
     "me": true
    },
    {
-    "no": 14,
-    "name": "Bosphorus Balls",
-    "record": "35-28-0",
+    "no": 5,
+    "name": "ZONGUL DUCKS",
+    "record": "40-32-0",
     "rank": 2
    },
    {
-    "no": 4,
-    "name": "Adana Heat",
-    "record": "34-28-1",
+    "no": 14,
+    "name": "Bosphorus Balls",
+    "record": "40-32-0",
     "rank": 3
-   },
-   {
-    "no": 1,
-    "name": "Mamak Boyz",
-    "record": "34-29-0",
-    "rank": 4
-   },
-   {
-    "no": 11,
-    "name": "Badankadong",
-    "record": "34-29-0",
-    "rank": 5
-   },
-   {
-    "no": 7,
-    "name": "ALABAMA SWINGERS",
-    "record": "34-29-0",
-    "rank": 6
-   },
-   {
-    "no": 5,
-    "name": "ZONGUL DUCKS",
-    "record": "33-30-0",
-    "rank": 7
    },
    {
     "no": 3,
     "name": "Hattusha Monkeys",
-    "record": "33-30-0",
-    "rank": 8
+    "record": "39-33-0",
+    "rank": 4
    },
    {
-    "no": 6,
-    "name": "BURSA Gorillas",
-    "record": "30-33-0",
-    "rank": 9
+    "no": 4,
+    "name": "Adana Heat",
+    "record": "38-33-1",
+    "rank": 5
+   },
+   {
+    "no": 11,
+    "name": "Badankadong",
+    "record": "38-34-0",
+    "rank": 6
+   },
+   {
+    "no": 1,
+    "name": "Mamak Boyz",
+    "record": "37-35-0",
+    "rank": 7
+   },
+   {
+    "no": 7,
+    "name": "ALABAMA SWINGERS",
+    "record": "36-35-1",
+    "rank": 8
    },
    {
     "no": 2,
     "name": "Ankara Brickers",
-    "record": "29-34-0",
-    "rank": 10
+    "record": "34-38-0",
+    "rank": 9
    },
    {
     "no": 10,
     "name": "Toprakofis Yaylakspor",
-    "record": "28-34-1",
-    "rank": 11
-   },
-   {
-    "no": 13,
-    "name": "Kirkers",
-    "record": "28-35-0",
-    "rank": 12
-   },
-   {
-    "no": 9,
-    "name": "Batı Can't",
-    "record": "26-37-0",
-    "rank": 13
+    "record": "32-39-1",
+    "rank": 10
    },
    {
     "no": 12,
     "name": "Besiktas Fire",
-    "record": "25-38-0",
+    "record": "31-40-1",
+    "rank": 11
+   },
+   {
+    "no": 9,
+    "name": "Batı Can't",
+    "record": "31-41-0",
+    "rank": 12
+   },
+   {
+    "no": 6,
+    "name": "BURSA Gorillas",
+    "record": "31-41-0",
+    "rank": 13
+   },
+   {
+    "no": 13,
+    "name": "Kirkers",
+    "record": "30-42-0",
     "rank": 14
    }
   ],
-  "note": "Hafta bitti ve 8-1 kazandık. 37-26-0 rekorla ligde birinci sıradayız.",
-  "say": "Hafta sekiz bire bitti, ligde birinci sıradayız."
+  "note": "Hafta sekize bir kazanarak bitti ve sıralamada zirveye yerleştik. Bam Adebayo bu haftanın yıldızıydı, kupa onun için hazırlanıyor.",
+  "say": "Hafta bitti, sekize bir kazandık ve sıralamada birinciyiz. Tebrikler, bu başarıda en büyük pay sende."
  },
  "looks": {},
- "sig": "e515cdfa9cfee4ca4f2c42e4ec23ac1e5bd7f6f2",
- "headline": "Bam Kral, Gorillas Yerde",
- "intro": "Günaydın Mamak Destroyers sahibi, hafta bitti ve sonuç 8-1! Dün gece sahada herkes kendi payına düşeni yaptı, bazıları biraz fazlasını.",
- "catsSay": "Dokuz kategoriden sekizinde öndeyiz, tek geride kaldığımız alan top kaybı.",
- "outro": "Ekranı kapatmadan önce gözünü bu gecenin maçlarına dik, iyi maçlar ve iyi uykular.",
+ "sig": "a4b386f5030e3e0a3d6f3de92d99c49beb6a7462",
+ "headline": "Sekiz-Bir Büyük Zafer",
+ "intro": "Günaydın, Mamak Destroyers sahibi! Hafta bitti ve tabelada 8-1 yazıyor, rakip BURSA Gorillas bu kez hiç şansını bulamadı.",
+ "catsSay": "Dokuz kategorinin sekizinde önde kaldık, yalnızca top kaybında biraz geriye düştük.",
+ "outro": "Hafta bitti ama keyif sürüyor. Sıradaki haftada da bu enerjiyi koru, sahne senin!",
  "push": {
-  "title": "Mamak Destroyers 8-1 kazandı 🏀",
-  "body": "Bam dün gece sahanın kralıydı, Amen ise kapıyı bulamadı. BURSA Gorillas bu sefer hiç şansı olmadı."
+  "title": "Mamak Destroyers 8-1 BURSA Gorillas 🏀",
+  "body": "Bam Adebayo dün gece sahneyi sırtladı, sen de sabah keyfine bak, kupa rafı ısınıyor!"
  },
- "freeSay": "Sen boşta gözünü Mitchell Robinson'a dik, 12 sayı ve 11 ribaundla çift haneli bir gece geçirdi. Ama bunun tek gecelik bir patlama olabileceğini unutma.",
- "injSay": "CJ McCollum revirde yatıyor, ona bol şifalar diliyoruz, sabırla dönüşünü bekleriz.",
+ "freeSay": "Sen Mitchell Robinson'a bir göz at, 12 sayı ve 11 ribaundla ortalığı karıştırdı. Tek gecelik patlama da olabilir, yine de kulağını açık tut.",
+ "injSay": "Revirde CJ McCollum var, dinlen dostum, herkes seni bekliyor.",
  "yorumKaynak": "claude"
 }
