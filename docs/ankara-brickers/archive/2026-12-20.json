@@ -42,8 +42,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Davis dün gece sahanın komutanı gibiydi, herkes onun emrine girdi.",
-   "say": "Anthony Davis dün gece sahanın komutanıydı, bravo!"
+   "note": "Davis bu gece ringin kralıydı, rakip savunma onun önünde kapı gibi açıldı.",
+   "say": "Anthony Davis bugün şov yaptı, takımın gurur kaynağı!"
   },
   {
    "name": "Dyson Daniels",
@@ -70,8 +70,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Daniels dün gece orkestra şefi gibiydi, pasları hep ritme uygun attı.",
-   "say": "Dyson Daniels dün gece orkestra şefi gibiydi, pasları hep yerinde."
+   "note": "Daniels bu gece bir pas ustası gibiydi, top ona gelince sanki sihirli bir çubuk tutuyor.",
+   "say": "Dyson Daniels asist makinesi gibiydi, pasları altın gibi parladı."
   },
   {
    "name": "Kris Murray",
@@ -96,8 +96,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Murray dün gece nişancı gözlüğünü takmış gibiydi, üçlükler de sana selam verdi.",
-   "say": "Kris Murray dün gece keskin nişancıydı, tebrik ederiz."
+   "note": "Murray bu gece ince işçilik yaptı, sahada usta bir terzi gibi dikiş attı.",
+   "say": "Kris Murray bu gece sahada usta bir terzi gibiydi."
   },
   {
    "name": "Ausar Thompson",
@@ -122,8 +122,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Thompson dün gece sahanın her köşesinde koşturan bir kurye gibiydi, paketler hep ulaştı.",
-   "say": "Ausar Thompson dün gece koşturmacanın tam ortasındaydı, güzel iş çıkardı."
+   "note": "Thompson bu gece bilgisayar gibi çalıştı, her pası hesaplayıp tam yerine koydu.",
+   "say": "Ausar Thompson strateji kitabını yeniden yazdı gibi oynadı."
   },
   {
    "name": "Peyton Watson",
@@ -148,8 +148,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Watson dün gece basketin sahibi gibi davrandı, potaya bile sesleniyormuş gibiydi.",
-   "say": "Peyton Watson dün gece potayla kanka gibiydi, çok iyi."
+   "note": "Watson bu gece sakin bir rüzgar gibi esti, ama potada koca bir fırtına kopardı.",
+   "say": "Peyton Watson bu gece pota başında fırtına gibiydi!"
   },
   {
    "name": "Paul Reed",
@@ -174,8 +174,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Reed dün gece sahaya çıkıp bir türlü ritmini bulamayan bir davul gibiydi.",
-   "say": "Paul Reed dün gece ritmini bulamadı, bir sonraki maçta toparlayacağına eminim."
+   "note": "Reed tahtada yardımcı oldu ama potaya gelince şans onu kıskandı galiba. Bir dahaki maçta sihirli dokunuşunu bulur.",
+   "say": "Paul Reed sahada çalıştı ama şutlar onu kıskandı galiba, bir dahaki sefere!"
   }
  ],
  "idle": [
@@ -205,8 +205,8 @@
    "fta": 8,
    "min": 35
   },
-  "note": "Davis dün gece parkeye vitrin açtı, rakip savunması ona bakıp yorum yapamadı.",
-  "say": "Anthony Davis dün gece sahnenin tek kralıydı, tebrikler!"
+  "note": "Bu gece ringin kralıydı, rakip savunması onun önünde kapı gibi açıldı. Tam bir süper kahraman performansı.",
+  "say": "Anthony Davis bu gece tam bir şov yaptı. Takımın gurur kaynağı oldu!"
  },
  "flop": {
   "name": "Paul Reed",
@@ -225,8 +225,8 @@
    "fta": 0,
    "min": 18
   },
-  "note": "Paul Reed dün gece sahada kendini arayan bir fizik ödevi gibiydi, potaya nişan tutmadı.",
-  "say": "Paul Reed dün gece biraz kayıp gibiydi, bir sonraki maçta sana sıcak bir kahve ısmarlayalım."
+  "note": "Paul Reed bu gece şutlarını evde unutmuş galiba. Pota ona bir dahaki sefere biraz daha yakın olsun.",
+  "say": "Paul Reed bu gece şutlarını evde unutmuş galiba. Bir dahaki maça daha iyi hazırlansın."
  },
  "bench": null,
  "rival": {
@@ -251,8 +251,8 @@
    "fta": 6,
    "min": 33
   },
-  "note": "Murphy dün gece rakip tarafın sıcak kahvesiydi, herkes ona bakıp ısındı.",
-  "say": "Trey Murphy dün gece rakibin sihirbazıydı, ama bu sefer hakkımız daha ağır bastı."
+  "note": "Trey Murphy III parkede ateş püskürttü, rakibimizin yıldızı nişancı gibi vurdu. Ama son sözü biz söyledik.",
+  "say": "Trey Murphy III bu gece ateş gibiydi. Ama son sözü biz söyledik!"
  },
  "roster": [
   {
@@ -565,7 +565,7 @@
    "pos": "SG,SF",
    "num": "9",
    "slot": "IL",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-16",
@@ -591,7 +591,7 @@
    "pos": "C",
    "num": "0",
    "slot": "IL",
-   "status": "O",
+   "status": "Q",
    "hist": []
   }
  ],
@@ -1218,7 +1218,7 @@
    "nba": "OKC",
    "num": "9",
    "kind": "O",
-   "status": "O"
+   "status": "Q"
   },
   {
    "name": "Kawhi Leonard",
@@ -1232,7 +1232,7 @@
    "nba": "DET",
    "num": "0",
    "kind": "O",
-   "status": "O"
+   "status": "Q"
   },
   {
    "name": "Matisse Thybulle",
@@ -1345,7 +1345,7 @@
    }
   ],
   "empty": 2,
-  "say": "Bu gece sekiz oyuncunun maçı var, iki yer boş kalıyor, kadroyu dikkatle dizmelisin."
+  "say": "Bu gece sekiz oyuncunun maçı var, iki yer boş kalıyor, kadronu kontrol etmeyi unutma."
  },
  "weekly": {
   "week": 8,
@@ -1424,8 +1424,8 @@
     "st": 13,
     "blk": 2
    },
-   "note": "Dyson Daniels bu hafta sahanın fırıldak sihirbazı oldu, pas topları ona yapışmış gibiydi.",
-   "say": "Dyson Daniels bu haftanın yıldızı oldu, sen de onunla gurur duy! Pasları bu hafta tam bir şölendi."
+   "note": "Daniels bu hafta bir asist fabrikası gibi çalıştı, pasları kulaklarımızda bile yankılanıyor.",
+   "say": "Dyson Daniels haftanın yıldızı ilan edildi, alkışlar onun için!"
   },
   "best": "Pazar, Anthony Davis 23 sayı",
   "awards": [
@@ -1549,20 +1549,20 @@
     "rank": 14
    }
   ],
-  "note": "Hafta bitti, Brickers beşe dörtlük skorla Toprakofis Yaylakspor'u geçti. Dört kategoride geride kaldık ama beş kategoride önde bitirmek tatlı bir zafer demek.",
-  "say": "Hafta bitti, beşe dört bizim, Ankara Brickers'a bravo!"
+  "note": "Hafta bitti ve beş-dört kazandık. 34-38-0 rekorla dokuzuncu sırada kapattık, alkışlar takıma!",
+  "say": "Hafta bitti, beşe dörtle kazandık ve dokuzuncu sırada bitirdik."
  },
  "looks": {},
- "sig": "366ff40724518c56cc09006c4b2b14093a00c385",
- "headline": "Dar Ama Tatlı Zafer",
- "intro": "Sabah sabah sana güzel haber var, Ankara Brickers Toprakofis Yaylakspor karşısında 5-4 kazandı. Hafta bitti ve dün gece Anthony Davis tek başına sahneyi aldı.",
- "catsSay": "Beş kategoride önde bitirdik, dört kategoride geride kaldık ama hafta bu şekilde kapandı.",
- "outro": "Bir sonraki haftada kadroyu biraz daha sıkılaştıralım, Brickers'ın bu tatlı ruhu devam etsin!",
+ "sig": "93a179a4bb4a35fd86c379d95ed6b7cabb74fe16",
+ "headline": "Brickers Yaylakspor'u Devirdi",
+ "intro": "Günaydın Ankara Brickers sahibi! Hafta bitti ve Toprakofis Yaylakspor'u 5-4 devirdik.",
+ "catsSay": "Beş kategoride önde bitirdik, dört kategoride geride kalsak da maçı kazandık.",
+ "outro": "Keyifli bir sabah olsun, bir sonraki haftada yine kafa kafaya gireceğiz.",
  "push": {
-  "title": "Brickers 5-4 kazandı 🏀",
-  "body": "Dar ama tatlı! Anthony Davis dün gece şov yaptı, Paul Reed ise biraz kayıp kaldı, ama zafer bizim."
+  "title": "Brickers 5-4 Kazandı! 🏀",
+  "body": "Anthony Davis sahneyi aldı, biz kazandık, Toprakofis iç çekti. Sen de bu sabah keyfini çıkar, hak ettin!"
  },
- "freeSay": "Mitchell Robinson dün gece sana on iki sayı ve on bir ribaundla göz kırptı, ama tek gecelik bir patlama da olabilir, hemen kanma. Kevin Huerter 15 sayı ve 6 asistle parladı, Jordan Goodwin de 4 üçlükle sana selam verdi.",
- "injSay": "Revirdeki arkadaşlarımıza geçmiş olsun, onlar biraz dinlensin, sen de sabırla bekle.",
+ "freeSay": "Sen Kevin Huerter'a bir bak, 15 sayı ve 6 asistle mutfağı yönetti. Mitchell Robinson de 12 sayı ve 11 ribaundla çift haneye ulaştı, ama bunlar tek gecelik patlama olabilir, o yüzden acele edip kadroya almadan önce birkaç maça daha bak.",
+ "injSay": "Revirdeki dostlarımıza geçmiş olsun, sıcak bir çorba ve bol sabır diliyoruz.",
  "yorumKaynak": "claude"
 }
