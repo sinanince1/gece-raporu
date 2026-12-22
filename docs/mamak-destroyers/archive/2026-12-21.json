@@ -47,8 +47,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Towns pota altında kendi krallığını ilan etti, rakip ribaund hayali kurmaya bile cesaret edemedi.",
-   "say": "Karl-Anthony Towns dün gece pota altında efsane gibiydi. Üç maçtır süren seriyi sürdürmesi bizim için büyük bir umut."
+   "note": "Towns tahtayı kendi evi sanıyor, rakip pota altında misafir gibi dolaşıyor.",
+   "say": "Karl-Anthony Towns resmen tahtanın kiracısı oldu. Sen de bu performansı yüksek sesle kutla!"
   },
   {
    "name": "Khaman Maluach",
@@ -75,8 +75,8 @@
     "🚫 4 blok"
    ],
    "streaks": [],
-   "note": "Maluach pota altında koruma meleği gibi dikildi, rakiplerin hayallerini bozdu.",
-   "say": "Khaman Maluach dün gece pota altında duvar gibiydi. Rakipler onun yanından geçmeye bile korktu."
+   "note": "Maluach pota altında bir bekçi gibi durdu, rakip hücumlarına kapıyı kapattı.",
+   "say": "Khaman Maluach bloklarla sahaya kilit vurdu. Sen de ona güzel bir teşekkür yolla!"
   },
   {
    "name": "Bam Adebayo",
@@ -97,14 +97,14 @@
     "fga": 13,
     "ftm": 8,
     "fta": 13,
-    "min": 35
+    "min": 36
    },
    "badges": [
     "🎯 %62 FG"
    ],
    "streaks": [],
-   "note": "Adebayo sahada sakin bir usta gibi sayı üretti, serbest atışlarda hiç titremedi.",
-   "say": "Bam Adebayo dün gece sakin bir usta gibiydi. Serbest atışta da ustalığını gösterdi."
+   "note": "Adebayo sakin ama sağlam bir kahve gibiydi, sıcak ve etkili oynadı.",
+   "say": "Bam Adebayo dün gece sakin ama çok etkiliydi. Sen de bu usta oyuncuya sıcak bir alkış tut!"
   },
   {
    "name": "Cam Spencer",
@@ -125,15 +125,15 @@
     "fga": 11,
     "ftm": 1,
     "fta": 2,
-    "min": 33
+    "min": 34
    },
    "badges": [
     "🧤 3 top çalma",
     "🗑️ 7 top kaybı"
    ],
    "streaks": [],
-   "note": "Spencer pas tarafında parladı, ama toplarla biraz kafa güreşi yaptı.",
-   "say": "Cam Spencer pas tarafında harikaydı, ama toplarla biraz kafa güreşi yaptı. Bir dahaki sefere topu biraz daha sevgiyle taşısın."
+   "note": "Spencer pas trafiğinde trafik polisi gibiydi, ama top kayıpları biraz kaosa yol açtı.",
+   "say": "Cam Spencer oyunu iyi yönetti ama top kayıpları biraz fazla oldu. Sen ona küçük bir nasihat ver!"
   },
   {
    "name": "Jaden McDaniels",
@@ -154,12 +154,12 @@
     "fga": 7,
     "ftm": 4,
     "fta": 4,
-    "min": 31
+    "min": 32
    },
    "badges": [],
    "streaks": [],
-   "note": "McDaniels serbest atışta kusursuzdu, sanki cebinde gizli bir pota varmış gibi.",
-   "say": "Jaden McDaniels serbest atışta tam bir ustalık sergiledi. Şimdi bu ustalığı sahada da sürdürmesini bekliyoruz."
+   "note": "McDaniels serbest atışta saat gibi işledi, hiç titremeden iş çıkardı.",
+   "say": "Jaden McDaniels serbest atışlarda tam bir saat gibiydi. Sen de bu disiplini takdir et!"
   },
   {
    "name": "Trey Lyles",
@@ -184,8 +184,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Lyles sessiz ama işini yapan bir asker gibiydi, yerini sağlam tuttu.",
-   "say": "Trey Lyles dün gece sessiz kalsa da işini düzgün yaptı. Bazen sessiz kahramanlar en çok iş görür."
+   "note": "Lyles sessiz bir ninja gibi girdi çıktı, kimse fark etmeden köşeyi döndü.",
+   "say": "Trey Lyles sessiz ama işini eksiksiz yaptı. Sen ona yerinde bir alkışı hak ettirdin!"
   },
   {
    "name": "Ivica Zubac",
@@ -210,8 +210,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Zubac pota altında sağlam bir duvar gibi durdu, ribaund tarafında adeta kapıyı kapattı.",
-   "say": "Ivica Zubac pota altında sağlam bir duvar gibi durdu. Ribaundta ustalığını bir kez daha gösterdi."
+   "note": "Zubac tahtada ev sahibi gibiydi, rakipler kapıyı açamadı.",
+   "say": "Ivica Zubac tahtada sağlam bir duvar gibi durdu. Sen de bu duvara bir tebrik yolla!"
   },
   {
    "name": "Jalen Slawson",
@@ -232,12 +232,12 @@
     "fga": 2,
     "ftm": 0,
     "fta": 0,
-    "min": 15
+    "min": 16
    },
    "badges": [],
    "streaks": [],
-   "note": "Slawson dün gece hayal kırıklığı yarattı, ama ayakları henüz uyanmadı gibi.",
-   "say": "Jalen Slawson dün gece beklenen performansı sergileyemedi. Yine de potansiyeli var, sabırla bekleyelim."
+   "note": "Slawson'ın gecesi tam bir ayaklanmaya dönmedi, ama top kayıpları hücum planını biraz bozdu.",
+   "say": "Jalen Slawson dün gece beklenen gücü gösteremedi. Sen ona bir sonraki maçta şans ver, belki toparlar!"
   }
  ],
  "idle": [
@@ -265,8 +265,8 @@
    "fta": 5,
    "min": 36
   },
-  "note": "Towns dün gece pota altında tam bir süper kahraman modundaydı, sahayı kendi evi gibi kullandı.",
-  "say": "Karl-Anthony Towns dün gece bizim gözbebeğimiz oldu, pota altı onun krallığıydı. Bu adamı elimizden bırakmayalım."
+  "note": "Towns sahada tahta canavarı gibiydi, rakip pota altına girmeye bile cesaret edemedi.",
+  "say": "Karl-Anthony Towns dün gece sahanın tek sahibiydi. Sen de bu krala gönülden alkış tut, hak etti!"
  },
  "flop": {
   "name": "Jalen Slawson",
@@ -283,10 +283,10 @@
    "fga": 2,
    "ftm": 0,
    "fta": 0,
-   "min": 15
+   "min": 16
   },
-  "note": "Slawson dün gece biraz kaybolmuş gibiydi, sanki hevesi sahada unutulmuş.",
-  "say": "Jalen Slawson dün gece biraz hevesini kaybetmiş gibi göründü. Ama bu adam bir sonraki maçta şahane bir sürpriz yapabilir."
+  "note": "Slawson'ın gecesi biraz sessiz geçti, sanki sahada değil de kantinde kahve molasındaydı.",
+  "say": "Jalen Slawson bu gece beklenen enerjiyi gösteremedi. Sen ona bir dahaki maçta biraz daha şans ver!"
  },
  "bench": null,
  "rival": {
@@ -309,10 +309,10 @@
    "fga": 13,
    "ftm": 5,
    "fta": 5,
-   "min": 26
+   "min": 27
   },
-  "note": "Bane dün gece rakip tarafında ateş püskürttü, bizim defans planlarımızı tatile gönderdi.",
-  "say": "Desmond Bane rakip tarafında resmen ateş püskürttü. Toprakofis'e bu gece gülümseten bir oyuncu, bize ise dikkat etmemiz gereken bir isim."
+  "note": "Desmond Bane rakibe keyifli bir gece yaşattı, üçlükleri mutfakta patlayan mısır gibiydi.",
+  "say": "Desmond Bane dün gece rakibin gülen yüzü oldu. Sen moralini bozma, bu sadece bir geceydi!"
  },
  "roster": [
   {
@@ -1355,20 +1355,20 @@
   "pick": null,
   "stream": [],
   "empty": 7,
-  "say": "Bu gece üç oyuncunun maçı var, yedi yer boş kalıyor; boşluklara iyi bakalım."
+  "say": "Bu gece üç oyuncumuz sahada, yedi yer ise boş kalıyor; ufak bir sessizlik ama hepsi sıra bekliyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "bb8e2ee4710613954bc1e0d94df648ee3164c19d",
- "headline": "Mamak Destroyers Sahada",
- "intro": "Günaydın Mamak Destroyers sahibi! Dokuzuncu haftada Toprakofis Yaylakspor ile karşı karşıyayız, skor şu an 3-6 ve hafta hâlâ devam ediyor.",
- "catsSay": "FG%, REB ve BLK'te önde gidiyoruz, ama FT%, 3PTM, PTS, AST, ST ve TO'da geride kaldık.",
- "outro": "Hafta devam ediyor, sabırlı olan kazanır. Kolay gelsin!",
+ "sig": "c96d7cb83189a256cd88a61a81c188bd24c612ea",
+ "headline": "Mamak Destroyers Sahada Mücadele",
+ "intro": "Günaydın patron! Dün gece Towns sahneyi tamamen aldı, kategorilerde ise rakip biraz dişini gösterdi.",
+ "catsSay": "Kategorilerin üçünde önde gidiyoruz, altısında ise Toprakofis Yaylakspor biraz fazla iştah yapmış durumda.",
+ "outro": "Hafta henüz bitmedi, kalan maçlar bizim lehimize dönebilir; kahveni al ve kendine güven.",
  "push": {
-  "title": "Mamak Destroyers 3-6 Toprakofis 🏀",
-  "body": "Towns ribaund kralı oldu, ama rakibin Bane'i kafamızı karıştırdı. Gerisi için hâlâ umut var!"
+  "title": "Mamak Destroyers 3-6 Yaylakspor 🏀",
+  "body": "Towns tahtayı kendine kiralamış, Slawson sessiz kaldı; kategorilerde rakip önde ama hafta bitmedi!"
  },
- "freeSay": "Sen Carter Bryant ve Tyler Bilodeau'ya bir bak, ikisi de 19 sayıyla dikkat çekti. Derrick Jones Jr. de 11 ribaundla boşta parlıyor, ama bunlar tek geceliktir, acele etme.",
- "injSay": "CJ McCollum revirde dinleniyor, dostum geçmiş olsun; ona iyi bakalım ve sabırla bekleyelim.",
+ "freeSay": "Sen Carter Bryant'a bir göz at; 19 sayı ve 8 ribaund güzel bir patlamaydı. Bilodeau ve Derrick Jones Jr. de listede, ama bunlar tek gecelik patlama olabilir, sakın kafayı yeme.",
+ "injSay": "CJ McCollum revirde dinleniyor; sen ona geçmiş olsun de ve sabırla sahaya dönmesini bekle.",
  "yorumKaynak": "claude"
 }

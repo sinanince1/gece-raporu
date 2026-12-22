@@ -41,8 +41,8 @@
     "🧤 6 top çalma"
    ],
    "streaks": [],
-   "note": "Dunn bu gece top çalmada tam bir çakal gibiydi, rakip topu görmeden elinden çıkmış. Pas hattında patron kesildi.",
-   "say": "Kris Dunn bu gece sahnenin hırsızı oldu, top çalmada tam bir çakal gibiydi! Alkışlar Dunn'a."
+   "note": "Dunn dün gece adeta sahada bir sihirbaz gibi dolaştı, hepsi onun dansına ayak uydurdu.",
+   "say": "Kris Dunn kaptanlığı tam hakkıyla yaptı. Rakip pasörler onun gölgesinde kaybolup gitti."
   },
   {
    "name": "Kris Murray",
@@ -63,12 +63,12 @@
     "fga": 5,
     "ftm": 0,
     "fta": 0,
-    "min": 27
+    "min": 28
    },
    "badges": [],
    "streaks": [],
-   "note": "Murray bu gece sakin ama düzenli çalışan bir şef gibiydi, mutfakta kimse fark etmeden yemeği pişirdi.",
-   "say": "Kris Murray sakin bir gece geçirdi ama pasla takıma yardım etti. Usta işi bir oyun."
+   "note": "Murray dün gece dengeli bir ayakkabı gibiydi; her yere uyuyor, hiçbir yerde şikayet ettirmiyor.",
+   "say": "Kris Murray dün gece sessiz ama etkili bir iş çıkardı. Dengeli oynayan adamlara selam olsun."
   },
   {
    "name": "Rudy Gobert",
@@ -89,14 +89,14 @@
     "fga": 11,
     "ftm": 3,
     "fta": 4,
-    "min": 35
+    "min": 36
    },
    "badges": [
     "🧱 14 ribaund"
    ],
    "streaks": [],
-   "note": "Gobert bu gece pota altında kendine özel bir apartman kurdu, duvarları sağlam, kapısı herkese açık.",
-   "say": "Rudy Gobert pota altında kocaman bir duvar oldu ve çifte-çifte yaptı! Bizim bu kalemiz çok değerli."
+   "note": "Gobert dün gece boyada bir dağ gibi durdu; rakipler onu aşmak yerine etrafından dolandı.",
+   "say": "Rudy Gobert dün gece boyanın gerçek sahibiydi. Rakip ribaund için sıraya girdi, ama sıra hep ona geldi."
   },
   {
    "name": "Wendell Carter Jr.",
@@ -121,8 +121,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Carter Jr. sahada iş çıkardı ama serbest atış çizgisi ona biraz cilveleşti. Sorun değil, usta bu işi çözer.",
-   "say": "Wendell Carter Jr. bu gece sahada güzel bir iş çıkardı. Serbest atışlarda biraz şaka yaptı ama sonunda gülümsedi."
+   "note": "Carter Jr. dün gece taze bir kahve gibi geldi, skor tabelası da bu tazeliğe ortak oldu.",
+   "say": "Wendell Carter Jr. dün gece sahada pırıl pırıldı. Pota altında oynadı, rakip de köşeye sıkıştı."
   },
   {
    "name": "Matisse Thybulle",
@@ -147,8 +147,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Thybulle bu gece top ile savaşan bir kedi gibiydi, top ona oyun oynadı, o da sabırla bekledi.",
-   "say": "Matisse Thybulle bu gece biraz şaşkın bir çırak gibiydi. Sabır yanında kalsın, yarın daha iyi olacak."
+   "note": "Thybulle dün gece bir kedi gibi sessiz girdi, top kapmada kıvrak davrandı ama hücumda biraz tembellik etti.",
+   "say": "Matisse Thybulle dün gece biraz zorlandı. Top kapma tarafında hâlâ kıvraktı, bir sonraki maç için umut var."
   },
   {
    "name": "Donovan Clingan",
@@ -173,8 +173,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Clingan boyada dev bir kale gibi dikildi, ama serbest atış çizgisinde kapı bir türlü açılmadı.",
-   "say": "Donovan Clingan pota altında kocaman bir kale oldu, serbest atışlarda biraz tökezledi. Yine de gönlü bizde."
+   "note": "Clingan dün gece bir kahraman gibi boyayı tuttu, serbest atışta ise biraz tökezledi.",
+   "say": "Donovan Clingan dün gece boyada güçlüydü. Serbest atışlarda biraz titredi ama boya savaşını kazanmasında sorun yoktu."
   },
   {
    "name": "Jordan Goodwin",
@@ -199,8 +199,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Goodwin bu gece çemberle küs kaldı, pota ona gülmedi. Yarın yeni bir sayfa açılır.",
-   "say": "Jordan Goodwin için bu gece zor geçti ama kapanmış bir hikaye değil. Sıradaki maçta yeniden deneyecek."
+   "note": "Goodwin dün gece sanki alarmı kapatıp tekrar uyumuş gibiydi, uyanmak için biraz zamana ihtiyacı var.",
+   "say": "Jordan Goodwin dün gece uyanamadı gibi duruyordu. Ama bu çocuk pes etmez, bir sonraki maçta yeniden parlar."
   }
  ],
  "idle": [
@@ -231,8 +231,8 @@
    "fta": 2,
    "min": 20
   },
-  "note": "Dunn bu gece sahada tam bir çakal gibiydi, top rakibin elinden fırlayıp ona gidiyordu. Pota altında değil, pas hattında patron kesildi.",
-  "say": "Kris Dunn bu gece sahnenin hırsızı oldu, top çalmada tam bir çakal gibiydi! Alkışlar Dunn'a, Brickers onunla gurur duyuyor."
+  "note": "Dunn adeta sahanın sahibi gibiydi; top onun elindeyken rakip savunma bile şaşkına döndü.",
+  "say": "Kris Dunn dün gece ortamın kralıydı. Rakip ofansı onun önünde bir fırıldak gibi döndü."
  },
  "flop": {
   "name": "Jordan Goodwin",
@@ -251,8 +251,8 @@
    "fta": 4,
    "min": 24
   },
-  "note": "Goodwin bu gece çemberle küs kaldı, pota ona bir türlü gülümsemedi. Bu bir hikaye, kapanmış sayılmaz.",
-  "say": "Jordan Goodwin bu gece çemberle barışamadı ama bu sadece bir sayfa. Gelecek gece yeni bir hikaye yazılır."
+  "note": "Goodwin dün gece beklenen patlamayı yapamadı; rafta unutulmuş bir çikolata gibi kaldı.",
+  "say": "Jordan Goodwin dün gece ısınamadı. Bir sonraki maçta ateşi bulur, bence bu çocuk kendine gelir."
  },
  "bench": null,
  "rival": {
@@ -277,8 +277,8 @@
    "fta": 0,
    "min": 35
   },
-  "note": "Giddey bu gece rakibin sihirbazı oldu, üçlü-çifte yaptığı için sihirbaz şapkası hak ediyor. Yine de sahnenin sahibi biz olabiliriz.",
-  "say": "Josh Giddey resitalini verdi ama bu hafta kimin gülüp kimin ağlayacağı henüz belli değil. Mamak Boyz'a iyi şanslar diyoruz."
+  "note": "Giddey dün gece sahanın hem beyni hem kolu gibiydi, üçlü dübl de yapınca ayrı bir fotoğraf çektirdi.",
+  "say": "Josh Giddey dün gece bir sihirbaz gibi oynadı. Triple-double yapınca rakip tribünü bile alkışa doydu."
  },
  "roster": [
   {
@@ -588,11 +588,37 @@
    ]
   },
   {
+   "name": "Mitchell Robinson",
+   "nba": "BOS",
+   "pos": "C",
+   "num": "4",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 9,
+     "reb": 5,
+     "ast": 2
+    }
+   ]
+  },
+  {
+   "name": "Carter Bryant",
+   "nba": "SAS",
+   "pos": "SF,PF",
+   "num": "11",
+   "slot": "BN",
+   "status": "",
+   "hist": []
+  },
+  {
    "name": "Peyton Watson",
    "nba": "CLE",
    "pos": "SF,PF",
    "num": "8",
-   "slot": "BN",
+   "slot": "IL",
    "status": "O",
    "hist": [
     {
@@ -619,23 +645,6 @@
    ]
   },
   {
-   "name": "Mitchell Robinson",
-   "nba": "BOS",
-   "pos": "C",
-   "num": "4",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-16",
-     "g": "B",
-     "pts": 9,
-     "reb": 5,
-     "ast": 2
-    }
-   ]
-  },
-  {
    "name": "Alex Caruso",
    "nba": "OKC",
    "pos": "SG,SF",
@@ -651,15 +660,6 @@
      "ast": 1
     }
    ]
-  },
-  {
-   "name": "Kawhi Leonard",
-   "nba": "TOR",
-   "pos": "SG,SF,PF",
-   "num": "2",
-   "slot": "IL",
-   "status": "O",
-   "hist": []
   },
   {
    "name": "Jalen Duren",
@@ -1249,13 +1249,6 @@
    "status": "O"
   },
   {
-   "name": "Kawhi Leonard",
-   "nba": "TOR",
-   "num": "2",
-   "kind": "O",
-   "status": "O"
-  },
-  {
    "name": "Jalen Duren",
    "nba": "DET",
    "num": "0",
@@ -1291,20 +1284,20 @@
   "pick": null,
   "stream": [],
   "empty": 7,
-  "say": "Bu gece üç oyuncun sahaya çıkıyor, yedi yer ise boş kalıyor."
+  "say": "Bu gece üç oyuncunun maçı var, yedi yer de boş kalıyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "930b3e7d5e9e17924856dbb5ea2903f377d1b456",
- "headline": "Dunn Sahneyi Aldı",
- "intro": "Günaydın Brickers ailesi, dünkü gece bizim için keyifli geçti. Kris Dunn sahne hırsızı oldu, takım da haftalık eşleşmede öne geçti.",
- "catsSay": "Beş kategoride önündeyiz, dört kategoride geriden kovalıyoruz ve hafta henüz devam ediyor.",
- "outro": "Kahveni al, kategorileri aklında tut ve akşamki maçlara gözünü dik. Hafta daha bitmedi.",
+ "sig": "ca08d9ccf13f837f31ffae85ee6c6a64f48888c1",
+ "headline": "Brickers Öne Geçti",
+ "intro": "Ankara Brickers, Mamak Boyz karşısında 5-4 öne geçti. Sahada keyifli bir hafta sonu havası var, kulisler ısınmış durumda.",
+ "catsSay": "Beş kategoride önde, dört kategoride geride gidiyoruz; hafta henüz bitmedi.",
+ "outro": "Kısa bir nefes al, sonra yeni maça hazır ol. Brickers'ın ruhu bugün de yüksek.",
  "push": {
-  "title": "Brickers 5-4 önde! 🏀",
-  "body": "Dunn kapıyı açtı, Brickers 5-4 önde! Rakibin Giddey'i ayakta alkışladı ama sıra bizde."
+  "title": "Brickers 5-4 Mamak Boyz 🏀",
+  "body": "Kris Dunn kaptanlık yaptı, Brickers öne geçti. Ama rakip hâlâ kuyruğumuzda nefes alıyor, dikkat et!"
  },
- "freeSay": "Boşta gezen yıldızlara da bak: Carter Bryant 19 sayı ve 4 üçlükle parladı, Tyler Bilodeau 19 sayı ve 5/5 serbest atışla ses getirdi, Derrick Jones Jr. 11 ribaundla pota altını süpürdü. Bu tek gecelik patlamalar olabilir, o yüzden sen bu isimleri yakından takip et.",
- "injSay": "Revir kalabalık ama hepsi sağlıklı dönüp bu takımı yeniden tanıştırmak için sabırsızlanıyor gibi.",
+ "freeSay": "Carter Bryant dün gece 19 sayıyla masaya oturdu, Tyler Bilodeau da aynı sayıyla ona eşlik etti. Derrick Jones Jr. 11 ribaund'la tahtada ustalık gösterdi, ama bunlar tek gecelik patlama olabilir, sen bu listeye bir göz at.",
+ "injSay": "Revirdeki üç dostumuz dinlenme modunda, sabır da bu işin en iyi tedavisi.",
  "yorumKaynak": "claude"
 }

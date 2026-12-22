@@ -42,8 +42,8 @@
     "🎯 %64 FG"
    ],
    "streaks": [],
-   "note": "Merrill bu gece kendi sahnesinde ışık saçtı, fener gibi yolumuzu aydınlattı.",
-   "say": "Sam Merrill dün gece tam bir şov yaptı. Kadronun en parlak ismi oydu."
+   "note": "Üçlük hattında serinkanlı bir keskin nişancı, sahada tam bir sinema yönetmeni.",
+   "say": "Sam Merrill sahayı kendi filmine çevirdi, alkışlar onun."
   },
   {
    "name": "Ryan Rollins",
@@ -70,8 +70,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Rollins sahada şef gibi pası dağıttı, mutfağın anahtarı ona emanet gibiydi.",
-   "say": "Ryan Rollins dün gece asist dağıtımında şov yaptı. Mutfağı ona emanet edebilirsin."
+   "note": "Asistleriyle takım arkadaşlarını reklam panosu gibi parlattı.",
+   "say": "Ryan Rollins pasları dağıtırken herkesi güzel gösterdi."
   },
   {
    "name": "Egor Dëmin",
@@ -92,14 +92,14 @@
     "fga": 15,
     "ftm": 4,
     "fta": 4,
-    "min": 29
+    "min": 30
    },
    "badges": [
     "🗑️ 5 top kaybı"
    ],
    "streaks": [],
-   "note": "Dëmin serbest atışta usta gibi davrandı, ama top kaybında biraz dalgındı.",
-   "say": "Egor Dëmin serbest atışta soğukkanlıydı. Top kaybında ise biraz dikkatini toplaması gerekiyor."
+   "note": "Serbest atış çizgisinde soğukkanlı bir profesör gibi davrandı.",
+   "say": "Egor Dëmin serbest atışlarda tam bir kusursuzluk örneği verdi."
   },
   {
    "name": "Zach Edey",
@@ -120,12 +120,12 @@
     "fga": 7,
     "ftm": 1,
     "fta": 3,
-    "min": 14
+    "min": 15
    },
    "badges": [],
    "streaks": [],
-   "note": "Edey boyası kadar sağlam bir duvar gibi durdu, kısa süreye sığdı ama dimdik kaldı.",
-   "say": "Zach Edey sahada dağ gibi durdu. Süresi kısaydı ama gecenin sağlam adamıydı."
+   "note": "Boyanın bekçisi gibi davrandı, toplar onun tarafına doğru akıp durdu.",
+   "say": "Zach Edey boyayı kapattı, bravo sana koca adam."
   },
   {
    "name": "VJ Edgecombe",
@@ -146,12 +146,12 @@
     "fga": 8,
     "ftm": 1,
     "fta": 2,
-    "min": 36
+    "min": 37
    },
    "badges": [],
    "streaks": [],
-   "note": "Edgecombe oyunu yönetmeye çalıştı, ama top kaybında biraz fazla hayalci davrandı.",
-   "say": "VJ Edgecombe oyunu güzel yönetti. Pasların bazıları ise kendi rüyasında kaldı."
+   "note": "Sahada fazla koşturup bazı pasları yanlış adreslere göndermiş.",
+   "say": "VJ Edgecombe enerji doluydu ama pasları biraz kafasına göre yollamış."
   },
   {
    "name": "Brandon Miller",
@@ -176,8 +176,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Miller sakin bir gece geçirdi, sanki kendi tempo ayarında yürüdü.",
-   "say": "Brandon Miller sakin ve dengeli bir gece geçirdi. Takıma istikrar kattı."
+   "note": "Üçlükte yine sakin, bazı şutlar ise kendi kendini kandırmaya çalıştı.",
+   "say": "Brandon Miller dengeli bir gece geçirdi, güzel iş."
   },
   {
    "name": "Michael Porter Jr.",
@@ -198,14 +198,14 @@
     "fga": 20,
     "ftm": 3,
     "fta": 3,
-    "min": 30
+    "min": 31
    },
    "badges": [
     "🥶 3/20 FG"
    ],
    "streaks": [],
-   "note": "Porter Jr. tahtada evinde gibiydi, şut defterinde ise biraz kapalı kaldı.",
-   "say": "Michael Porter Jr. tahtada tam bir ev sahibi gibiydi, on ribaundla kendini gösterdi. Şutlar biraz kapalı kalmış."
+   "note": "Pota altında vinç gibi çalıştı, tahtalar onun için sıraya girmiş gibiydi.",
+   "say": "Michael Porter Jr. resmen tahtaları satın aldı, bravo sana!"
   },
   {
    "name": "Aaron Gordon",
@@ -230,8 +230,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Gordon sahaya ter döken bir işçi gibiydi, kolları hep yukarıdaydı.",
-   "say": "Aaron Gordon çalışkan bir gece geçirdi. Tahtada da hep ter döktü."
+   "note": "Ağır ama kararlı bir kamyon gibi sahada çalıştı, sonlara doğru yorgunluk girdi.",
+   "say": "Aaron Gordon sahada kamyon gibi çalıştı, son dakikalarda biraz yoruldu."
   },
   {
    "name": "Dominick Barlow",
@@ -252,12 +252,12 @@
     "fga": 2,
     "ftm": 0,
     "fta": 0,
-    "min": 13
+    "min": 14
    },
    "badges": [],
    "streaks": [],
-   "note": "Barlow kısa süre sahadaydı ama işini düzgün yaptı, sessiz bir çalışan gibi.",
-   "say": "Dominick Barlow kısa süre sahada kaldı ama işini düzgün yaptı."
+   "note": "Kısa süre sahadaydı ama minik bir kurşun kalem gibi düzenli bir katkı verdi.",
+   "say": "Dominick Barlow kısa süresinde düzenli bir iş çıkardı."
   },
   {
    "name": "Ayo Dosunmu",
@@ -282,8 +282,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Dosunmu'nun gecesi biraz sis içinde kaldı, bir sonraki maç için umut hâlâ var.",
-   "say": "Ayo Dosunmu dün gece ritmini bulamadı. Ama yakında kendine gelir."
+   "note": "Sahada bir sis bulutu gibi dolaştı, ama enerjisini hiç bulamadı.",
+   "say": "Ayo Dosunmu dün gece biraz kasvetli bir ruh haliyle oynadı."
   }
  ],
  "idle": [
@@ -311,8 +311,8 @@
    "fta": 0,
    "min": 34
   },
-  "note": "Merrill dün gece ateşe benzer bir ritimle sahayı ısıttı, rakip defansı sigara dumanı gibi dağıldı.",
-  "say": "Sam Merrill dün gece sahanın ateşiydi, yirmi altı sayı ve sekiz üçlükle kürsüye çıktı. Takımın gülen yüzü bu gece o oldu."
+  "note": "Sahaya ateş hattı kurmuş gibi, rakip savunma her çıkışta kendini yanmış hissetti.",
+  "say": "Sam Merrill dün gece sahneyi tamamen ele geçirdi, bravo sana!"
  },
  "flop": {
   "name": "Ayo Dosunmu",
@@ -331,8 +331,8 @@
    "fta": 0,
    "min": 24
   },
-  "note": "Dosunmu'nun gecesi biraz sis içinde kaldı, sanki sahaya sabah kahvesiz çıkmış gibiydi.",
-  "say": "Ayo Dosunmu dün gece istediği ritmi tutturamadı, yedi sayıyla kaldı. Ama yakında kendine gelir, buna eminiz."
+  "note": "Dosunmu dün gece sahaya gelmiş ama enerjisini evde unutmuş gibi duruyordu.",
+  "say": "Ayo Dosunmu biraz ısınamadı, yarın daha iyi bir gece olacağına eminim."
  },
  "bench": null,
  "rival": {
@@ -357,8 +357,8 @@
    "fta": 2,
    "min": 35
   },
-  "note": "LaMelo Ball sahaya kendi gösterisi için çıkmış gibiydi, rakip tribünler de ona alkış tuttu.",
-  "say": "Rakibin LaMelo Ball'u dün gece otuz dokuz sayıyla bizi terletti. Ama o da sadece bir adam, biz takım olarak toparlanabiliriz."
+  "note": "LaMelo dün gece kendi gösterisini yaptı, rakibin köşesinde resmen ateş yandı.",
+  "say": "Rakip LaMelo Ball, savunmamızı adeta oyuncağa çevirdi."
  },
  "roster": [
   {
@@ -1370,20 +1370,20 @@
   "pick": null,
   "stream": [],
   "empty": 8,
-  "say": "Bu gece sahaya Bilal Coulibaly ve Isaiah Hartenstein çıkıyor, sekiz yer de boş kalıyor."
+  "say": "Bu gece sadece iki oyuncu sahaya çıkıyor ve sekiz yer boş; kadroda boşluk açmak için güzel bir fırsat."
  },
  "weekly": null,
  "looks": {},
- "sig": "1c58937da122efd2f561798f9e19da0d63526c12",
- "headline": "Ribaund Bizde, Gerisi Zor",
- "intro": "Günaydın Adana Heat patronu! Dün gece biraz yorucuydu ama hafta henüz bitmedi, toparlanmak için yeterince vaktimiz var.",
- "catsSay": "Dokuz kategorinin sadece ribaundunda öndeyiz, diğer sekizinde rakibimiz hâlâ ter döküyor.",
- "outro": "Kafanı dik tut, bir sonraki gece tahtayı bize bırakırsın.",
+ "sig": "b48bcb4155959b18679844cf1887e5b65eabe9f4",
+ "headline": "Tahtalar Bizde, Skor Değil",
+ "intro": "Günaydın Adana Heat sahibi! Dün gece tahtalar bizdeydi ama skor 1-8, rakip biraz fazla keyifli görünüyor.",
+ "catsSay": "Sekiz kategoride geridesin, sadece ribaundda öndesin ve hafta hâlâ devam ediyor.",
+ "outro": "Kahveni al, kolları sıvıyoruz. Bu hafta son sözü henüz kimse söylemedi.",
  "push": {
   "title": "🏀 Adana Heat 1-8 ALABAMA SWINGERS",
-  "body": "Ribaundda önde kaldık ama LaMelo rüzgarı bizi serinletti; Merrill ateşliydi, hadi toparlanalım!"
+  "body": "Sekiz kategoride geridesin ama Merrill ateş açtı, Porter Jr. tahtaları süpürdü. Sakin ol, hafta daha bitmedi!"
  },
- "freeSay": "Sen boşta gözünü aç: Carter Bryant dün gece 19 sayı ve 8 ribaundla dikkat çekti, Tyler Bilodeau da 19 sayıyla yerinde duramadı. Derrick Jones Jr. 11 ribaund ve 3 blokla listeye girebilir, ama bunların tek gecelik patlama olabileceğini de aklında tut.",
- "injSay": "Revirde Anthony Edwards dinleniyor, favorimiz iyileşince sahaya geri dönecek. Sabırlı olalım, o iyi bir sürpriz için hazırlanıyor.",
+ "freeSay": "Sen boşta kalan Carter Bryant'a bakabilirsin, 19 sayı ve 8 ribaund ile gözleri üzerine çekti. Tyler Bilodeau da 19 sayıyla dikkat çekti ama bunların tek gecelik patlama olabileceğini aklından çıkarma.",
+ "injSay": "Revirdeki arkadaşlar kendilerine iyi baksın, sabırlı olmak da bu ligde gizli bir taktik.",
  "yorumKaynak": "claude"
 }

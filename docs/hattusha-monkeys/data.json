@@ -35,7 +35,7 @@
     "fga": 10,
     "ftm": 4,
     "fta": 4,
-    "min": 29
+    "min": 30
    },
    "badges": [
     "🔥 4 üçlük",
@@ -47,8 +47,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Dün gece ateş topu gibiydi, rakip savunması bile ısındı.",
-   "say": "Klay Thompson dün gece resmen ateş püskürttü, üçlük serisi de sürüyor."
+   "note": "Hem hücumda hem savunmada top onun dilindeydi, kasa resmen dolup taştı.",
+   "say": "Klay Thompson bu gece gerçek bir kral gibiydi. Yıldız olmanın tadını çıkarın!"
   },
   {
    "name": "Walker Kessler",
@@ -76,8 +76,8 @@
     "🚫 3 blok"
    ],
    "streaks": [],
-   "note": "Ribaund sahasında adeta ev sahibi, tahta ona emanet.",
-   "say": "Walker Kessler tahtada dev gibiydi, yirmi ribaundla çift haneyi kanıtladı."
+   "note": "Tahtalarda tam bir kale gibi durdu, kimse ona kolay kolay yaklaşamadı.",
+   "say": "Walker Kessler tahtada resmen bir kale gibiydi. Ribaundlar neredeyse onun cebindeydi, tebrikler!"
   },
   {
    "name": "Miles Bridges",
@@ -102,8 +102,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sayı makinesi gibi çalıştı, rakibin ruhunu sahaya serdi.",
-   "say": "Miles Bridges yirmi üç sayıyla rakibin defansını kırdı."
+   "note": "Hücumda terbiyeli bir yangın gibiydi, rakip savunma bile ne yapacağını şaşırdı.",
+   "say": "Miles Bridges bu gece hücumda gerçek bir yangın gibiydi. Rakip savunma bile şaşkına döndü!"
   },
   {
    "name": "Jerami Grant",
@@ -124,12 +124,12 @@
     "fga": 9,
     "ftm": 0,
     "fta": 0,
-    "min": 25
+    "min": 26
    },
    "badges": [],
    "streaks": [],
-   "note": "Atışlar biraz küstü ama üçlükler onu kurtardı.",
-   "say": "Jerami Grant bu gece atışlarla biraz kavga etti, üçlüklerle barıştı."
+   "note": "Sanki sayılarını saklı tutuyordu, biraz daha cesaret lazım Jerami.",
+   "say": "Jerami Grant bu gece biraz sessiz kaldı. Ama bir kaplan da yavaş başlar, sabret."
   },
   {
    "name": "Matas Buzelis",
@@ -154,8 +154,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Asist dağıtırken usta bir şef gibi sahneyi kurdu.",
-   "say": "Matas Buzelis asistlerle sahneyi kuran bir şef gibiydi."
+   "note": "Pas makinesi gibi çalıştı, tempoyu hiç düşürmeden orkestrayı yönetti.",
+   "say": "Matas Buzelis bu gece pas makinesiydi. Sahada bir orkestra şefi gibi temposunu hiç kaybetmedi."
   },
   {
    "name": "Cameron Johnson",
@@ -180,8 +180,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sessiz ama etkili, verimliliğin sakin bir yaz pikniği gibiydi.",
-   "say": "Cameron Johnson sessiz ama çok etkiliydi, verimlilik şampiyonu."
+   "note": "Kısa bir süre sahadaydı ama her atışı kahve gibi sıcak ve tazeydi.",
+   "say": "Cameron Johnson kısa bir süre sahadaydı. Ama her atışı yerine oturdu, sıcacık bir gece!"
   },
   {
    "name": "Zion Williamson",
@@ -202,14 +202,14 @@
     "fga": 5,
     "ftm": 4,
     "fta": 4,
-    "min": 28
+    "min": 29
    },
    "badges": [
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Topu sahiplenmekte biraz dağınık dolaştı, ama serbest atışta sakin kaldı.",
-   "say": "Zion Williamson topu tutmakta zorlandı ama serbest atışta sakin kaldı."
+   "note": "Sahaya fırtına gibi girdi ama top bazen ellerinden kayıp gitti.",
+   "say": "Zion Williamson sahada fırtına gibi esti. Top ellerinden biraz kaysa da enerjisi tavan yaptı."
   },
   {
    "name": "Austin Reaves",
@@ -236,8 +236,8 @@
     "🥶 5/16 FG"
    ],
    "streaks": [],
-   "note": "Asist sanatında usta ama şutlar bu gece tatile çıkmış.",
-   "say": "Austin Reaves asistlerle oyun kurdu ama şutlar kayboldu."
+   "note": "Pas tarafında usta bir oyun kurucuydu, şut tarafında ise sabırsız bir avcı gibiydi.",
+   "say": "Austin Reaves pas tarafında usta bir oyun kurucuydu. Şut tarafında biraz sabırsızlandı ama pas dedik mi her şey tamam!"
   },
   {
    "name": "Quentin Grimes",
@@ -258,12 +258,12 @@
     "fga": 2,
     "ftm": 1,
     "fta": 2,
-    "min": 19
+    "min": 20
    },
    "badges": [],
    "streaks": [],
-   "note": "Bu gecenin hayal kırıklığı oldu ama defansta yara almadı.",
-   "say": "Quentin Grimes bu gece biraz soğuk kaldı, tabii yarın yeni bir sayfa açılır."
+   "note": "Bu gece kendini bulamamış gibiydi ama yolu daha bitmedi.",
+   "say": "Quentin Grimes bu gece kendini bulamadı. Ama bir sonraki maçta kesin dönüş yapar!"
   }
  ],
  "idle": [
@@ -287,10 +287,10 @@
    "fga": 10,
    "ftm": 4,
    "fta": 4,
-   "min": 29
+   "min": 30
   },
-  "note": "Bu gece sahanın kralı oydu, rakip savunması ona kapı açmak zorunda kaldı.",
-  "say": "Klay Thompson dün gece resmen ateş püskürttü, dört maçtır süren üçlük seriniz de devam ediyor."
+  "note": "Bu gece parkede resmen bir sihirbaz gibi dolaştı, üçlük hattı alev almış gibiydi.",
+  "say": "Klay Thompson bu gece sahanın kralıydı. Üçlükler tek tek girdi, tribünler ayağa kalktı!"
  },
  "flop": {
   "name": "Quentin Grimes",
@@ -307,10 +307,10 @@
    "fga": 2,
    "ftm": 1,
    "fta": 2,
-   "min": 19
+   "min": 20
   },
-  "note": "Bu gece biraz soğuk bir akşam geçirdi, hayal kırıklığı tatlı bir kış manzarası gibiydi.",
-  "say": "Quentin Grimes bu gece biraz üşüdü, ama yarın yeni bir sayfa açılır."
+  "note": "Sahada vardı ama top ona bir türlü uğramadı, sanki birbirlerinden kaçıyorlardı.",
+  "say": "Quentin Grimes bu gece biraz sessiz kaldı. Ama bir sonraki maçta kendine güzel bir dönüş yapacağından eminiz."
  },
  "bench": null,
  "rival": {
@@ -335,8 +335,8 @@
    "fta": 8,
    "min": 29
   },
-  "note": "Rakibin en parlak ismi oldu ama şutlar biraz kararsız kaldı.",
-  "say": "Kelly Oubre Junior koca bloklarla dikkat çekti ama şutlar bu sefer sekmedi."
+  "note": "Rakibin en parlak ismi çok çalıştı ama çemberin önünde bizim savunmaya takıldı.",
+  "say": "Kelly Oubre Junior rakibin en parlak ismiydi. Ama bizim savunma da ona nefes aldırmadı."
  },
  "roster": [
   {
@@ -1398,20 +1398,20 @@
   "pick": null,
   "stream": [],
   "empty": 8,
-  "say": "Bu gece iki oyuncumuz sahada, sekiz yer boş; Shai Gilgeous-Alexander 04:00'te sahneye çıkıyor."
+  "say": "Bu gece 2 oyuncumuz sahada, Shai Gilgeous-Alexander ve Al Horford, 8 yer de boş kalıyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "16c76d4e8a9787a5f6f17e28544f3bb35efba6e3",
- "headline": "Monkeys Pençeyi Vurdu",
- "intro": "Günaydın patron! Dün gece Hattusha Monkeys, Batı Can't karşısında kafa tutmayı iyi becerdi.",
- "catsSay": "7 kategoride önde, blokta eşitiz, top kaybında biraz geriden geliyoruz; hafta hâlâ devam ediyor.",
- "outro": "Hafta bitmedi patron, sıcak kalmaya devam, toplar hep bizden yana dönsün!",
+ "sig": "f8177a57026ca0463c25f6720b0dd16a791b71d0",
+ "headline": "Maymunlar Havalarda Uçuyor",
+ "intro": "Günaydın patron, Hattusha Monkeys dün gece sahneye çıktı. Batı Can't karşısında kategorilerde gözümüz doldu!",
+ "catsSay": "7 kategoride önde, 1 kategoride eşitiz ve sadece top kaybında geride kaldık.",
+ "outro": "Hafta daha yeni ısınıyor, bu gidişle maymunlar ağaçların zirvesine tırmanır!",
  "push": {
   "title": "Monkeys 7-1 önde! 🐒",
-  "body": "Klay Thompson'ın üçlükleri Batı Can't'i ters köşeye yatırdı, Grimes'a da bir teselli gerek!"
+  "body": "Klay Thompson sahneyi çaldı, Batı Can't hâlâ kendini arıyor. Hafif bir gülümseme bizden, sen de tadını çıkar!"
  },
- "freeSay": "Sen boşta bakarken Carter Bryant 19 sayı ve 8 ribaundla dikkat çekti. Derrick Jones Jr. de 11 ribaundla göz kırptı, bu sefer sen de bir bak. Tek gecelik patlama olabilir, ama bu isimler kapıda bekliyor.",
- "injSay": "Revirde iki dostumuz var, sabırla iyileşsinler, koltuk da onlara sıcak bir yer olsun.",
+ "freeSay": "Carter Bryant 19 sayı ve 8 ribaundla, Tyler Bilodeau 19 sayı ve 4 asistle sen dikkat çektiler. Ama bunlar tek gecelik patlama olabilir, acele etmeden izle.",
+ "injSay": "Revirde Darius Garland dinlenirken Al Horford de koltukta sabırla bekliyor. İkisine de geçmiş olsun, şampiyon ruhuyla dönsünler!",
  "yorumKaynak": "claude"
 }

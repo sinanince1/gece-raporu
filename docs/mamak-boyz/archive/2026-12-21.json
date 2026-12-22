@@ -41,8 +41,8 @@
     "🧠 14 asist"
    ],
    "streaks": [],
-   "note": "Giddey gecenin ilk sahnesini çaldı, sahneden inmeye hiç niyeti yoktu. Kadronun en parlak yıldızı olmaya devam ediyor.",
-   "say": "Josh Giddey gerçek bir sahne adamı."
+   "note": "Üçlü çiftle kendini zirveye taşıdı, bu gece sahada adeta bir orkestra şefi gibiydi.",
+   "say": "Josh Giddey, gecenin en parlak ismiydi. Sahada her şey onun ritminde ilerledi."
   },
   {
    "name": "Tobias Harris",
@@ -67,8 +67,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Harris bu gece sakin bir kaptan gibi oynadı, kendi ritmini kendi kurdu. Kenardan izleyen bir kahve gibi keyifli bir performans.",
-   "say": "Tobias Harris sakin ve kararlı oynadı."
+   "note": "Harris bugün sakin bir sahne adamı gibiydi, gösteriyi yüksek perdeden değil, düzenli bir tempoyla sürdürdü.",
+   "say": "Tobias Harris on altı sayıyla düzenli bir performans sergiledi. Sağlam ve güvenilir bir oyun."
   },
   {
    "name": "De'Andre Hunter",
@@ -89,12 +89,12 @@
     "fga": 6,
     "ftm": 6,
     "fta": 7,
-    "min": 26
+    "min": 27
    },
    "badges": [],
    "streaks": [],
-   "note": "Hunter serbest atış çizgisinde adeta bir buz heykeli gibiydi, sakinlikten ödün vermedi. Tahtada değil, çizgide parladı.",
-   "say": "De'Andre Hunter serbest atışta soğukkanlıydı."
+   "note": "Serbest atışta gözleri kapalı gibi isabetliydi, sanki her atış bir usta işiydi.",
+   "say": "De'Andre Hunter on sekiz sayıyla gecenin en güzel ikinci hikâyesi oldu. Serbest atışta kusursuzdu!"
   },
   {
    "name": "Saddiq Bey",
@@ -119,8 +119,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Bey üçlük hattında sokak lambası gibi parladı, ama şutlarının bir kısmı başka kapıya gitti. Işığı hâlâ yerinde.",
-   "say": "Saddiq Bey üçlüklerle ışıl ışıl."
+   "note": "Üçlük hattında ateş püskürttü, ama şut seçimlerinde biraz daha sabırlı olsa iyi olurdu.",
+   "say": "Saddiq Bey on üç sayıyla skora katkı verdi. Üçlükleri konuşuyor, biraz daha sabırlı olsun."
   },
   {
    "name": "Derik Queen",
@@ -141,12 +141,12 @@
     "fga": 5,
     "ftm": 0,
     "fta": 0,
-    "min": 15
+    "min": 16
    },
    "badges": [],
    "streaks": [],
-   "note": "Queen bu gece sessiz bir kütüphaneci gibiydi, sahada herkesin işini kolaylaştırdı. Kimse fark etmese de her şey onun sayesinde yürüdü.",
-   "say": "Derik Queen sessiz ama işini tam yaptı."
+   "note": "Tahtada ve pasta kendini gösterdi, sayı tarafında ise biraz uyuyan bir kedi gibi kaldı.",
+   "say": "Derik Queen ribaund ve asistle akıllı bir oyun çıkardı. Sayılarda biraz yavaş kaldı ama fikirleri yerindeydi."
   },
   {
    "name": "Ja Morant",
@@ -171,8 +171,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Morant revirden çıkıp sahaya indi, pasları hâlâ yerinde duruyor. Bu gece sahada iyi bir hikaye yazdı.",
-   "say": "Ja Morant sahaya indi ve pasları hâlâ ayakta."
+   "note": "Topu tutunca kendini sahne sihirbazı sanıyor, bu gece pas kısmı ise gerçekten parladı.",
+   "say": "Ja Morant on bir sayı ve beş asistle idare etti. Sağlıklı günlerini sabırsızlıkla bekliyoruz."
   },
   {
    "name": "Robert Williams III",
@@ -193,12 +193,12 @@
     "fga": 3,
     "ftm": 0,
     "fta": 0,
-    "min": 8
+    "min": 9
    },
    "badges": [],
    "streaks": [],
-   "note": "Williams koltukta bekledikten sonra sahaya çıkınca kendi kendine şaşırmış gibiydi. Kısa ama kendini gösteren bir gece oldu.",
-   "say": "Robert Williams kısa ama etkili bir gece geçirdi."
+   "note": "Sahada kısa bir uğrak gibiydi, pota altında iş yaptı ama süresi azdı.",
+   "say": "Robert Williams III dört sayı ve üç ribaundla kısa bir mola verdi. Koltukla sabır arasında gidip gelen tatlı dostumuz."
   },
   {
    "name": "Deni Avdija",
@@ -225,8 +225,8 @@
     "🥶 5/20 FG"
    ],
    "streaks": [],
-   "note": "Avdija bu gece şut defterini biraz fazla açık bıraktı, ama tahtadaki emeği ve pasları alkışı hak ediyor. Şutlarını bir sonraki maça saklasın.",
-   "say": "Deni Avdija pasları ve tahtayla gülümsetti."
+   "note": "Sahada iyi niyet vardı ama şutlar ondan kaçtı, pas ve ribaund tarafında ise hâlâ hayat var.",
+   "say": "Deni Avdija bu gece şutlarıyla boğuştu. Yirmi şuttan beş isabet, hadi bakalım bir dahaki sefere!"
   }
  ],
  "idle": [
@@ -256,8 +256,8 @@
    "fta": 0,
    "min": 35
   },
-  "note": "Giddey sahaya basketbol değil, sanat icra etmeye geldi. Üç dörtlük kadar tutarlı bir yıldız performansı izledik.",
-  "say": "Josh Giddey üçlü çift yaptı, ayağa kalkın! On dört sayı, on ribaund, on dört asist, bu adamın gecesi."
+  "note": "Gece boyunca top onun elinde bir sihirbaz asası gibi dolaştı, rakip savunma da onu durdurmanın yolunu bulamadı.",
+  "say": "Josh Giddey üçlü çift yaptı: on dört sayı, on ribaund ve on dört asistle gecenin adamı oldu. Helal sana Giddey!"
  },
  "flop": {
   "name": "Deni Avdija",
@@ -276,8 +276,8 @@
    "fta": 7,
    "min": 32
   },
-  "note": "Avdija şutlarını bu gece fazla iyimser attı, kapı ona kapalı kalmaya karar verdi. Yine de pasları ve tahtadaki emeği takdir edilmeli.",
-  "say": "Deni Avdija bu gece şutlarda biraz tökezledi. Ama pasları ve emeği hâlâ kıymetli, sağ ol Deni."
+  "note": "Avdija gece boyunca şutlarla biraz kavga etti, ama potaya gelen toplar onun dostu olmadı. İyi niyet vardı, isabet mektubu gelmedi.",
+  "say": "Deni Avdija bu gece şutlarıyla boğuştu. Yirmi şuttan beş isabet, hadi bakalım bir dahaki sefere!"
  },
  "bench": null,
  "rival": {
@@ -302,8 +302,8 @@
    "fta": 2,
    "min": 20
   },
-  "note": "Kris Dunn rakip kampında gerçek bir tren şefi gibi davrandı, herkesi doğru istasyona yönlendirdi. Bizim için biraz sinir bozucu ama izlemesi keyifliydi.",
-  "say": "Kris Dunn yedi asistle rakibin oyun kurucusu oldu. Bu gece hesabı bize kolay vermedi."
+  "note": "Kris Dunn rakipte sessiz bir rüzgar gibi esti, pas ve top kapmada adeta bir dedektif gibi işledi.",
+  "say": "Kris Dunn rakibin en iyi adamı, altı top çalmasıyla orta sahamızı rahatsız etti. Gülümseyip bir sonraki turu bekleyelim."
  },
  "roster": [
   {
@@ -355,21 +355,13 @@
    ]
   },
   {
-   "name": "Bones Hyland",
-   "nba": "MIN",
-   "pos": "PG,SG",
+   "name": "Bennett Stirtz",
+   "nba": "OKC",
+   "pos": "PG",
    "num": null,
    "slot": "G",
-   "status": "O",
-   "hist": [
-    {
-     "d": "2026-12-18",
-     "g": "C",
-     "pts": 8,
-     "reb": 0,
-     "ast": 7
-    }
-   ]
+   "status": "",
+   "hist": []
   },
   {
    "name": "Deni Avdija",
@@ -1302,13 +1294,6 @@
    "status": "O"
   },
   {
-   "name": "Bones Hyland",
-   "nba": "MIN",
-   "num": null,
-   "kind": "O",
-   "status": "O"
-  },
-  {
    "name": "Jalen Brunson",
    "nba": "NYK",
    "num": "11",
@@ -1352,26 +1337,33 @@
     "num": "17",
     "vs": "@OKC",
     "time": "04:00"
+   },
+   {
+    "name": "Bennett Stirtz",
+    "nba": "OKC",
+    "num": null,
+    "vs": "vs DET",
+    "time": "04:00"
    }
   ],
-  "tip": "Bu gece 1 oyuncunun maçı var, 9 yer boş kalıyor.",
+  "tip": "Bu gece 2 oyuncunun maçı var, 8 yer boş kalıyor.",
   "pick": null,
   "stream": [],
-  "empty": 9,
-  "say": "Bu gece sahada sadece Isaiah Joe var, geri kalan kadro koltukta dinlenip gücünü topluyor."
+  "empty": 8,
+  "say": "Bu gece sadece iki oyuncumuz sahaya çıkıyor: Isaiah Joe 04:00'te OKC'de, Bennett Stirtz 04:00'te DET'e karşı."
  },
  "weekly": null,
  "looks": {},
- "sig": "f541c349c8250fcbf087b04097e9d4ce94ca1fb5",
- "headline": "Giddey'nin Gecesi",
- "intro": "Günaydın Mamak Boyz ekibi! Dün gece Josh Giddey sahneyi tamamen kendine çevirdi.",
- "catsSay": "Dokuz kategoriden dördünde öndeyiz, beşinde ise rakip biraz daha keyifli bir hafta geçiriyor.",
- "outro": "Hafta devam ediyor, kahveni al ve sıradaki kategorilere hazır ol.",
+ "sig": "bdab0b286136bbd417ca9633a233160e4fcc2e9e",
+ "headline": "Giddey Gecenin Adamı",
+ "intro": "Günaydın Mamak Boyz sahibi! Dün gece biraz karışık geçti ama Josh Giddey sahneyi tamamen kendine aldı.",
+ "catsSay": "Hafta devam ediyor, skor 4-5; dokuz kategoriden dördünde öndeyiz, beşinde biraz gerideyiz.",
+ "outro": "Hafta henüz bitmedi, sabırlı ol ve ellerini ovuştur. Kahveni al, ikinci yarıda hâlâ şansımız var!",
  "push": {
   "title": "Mamak Boyz 4-5 Ankara Brickers 🏀",
-  "body": "Giddey triple-double yaptı, ayağa kalkın! Skor hâlâ 4-5 ama hafta henüz bitmedi, ters köşe çok yakın."
+  "body": "Giddey üçlü çift yaptı, Avdija şutlarında biraz kayboldu. Hafta sürüyor, rakibe fırsat vermeyelim!"
  },
- "freeSay": "Carter Bryant 19 sayı ve 8 ribaundla boşta bile sahneyi çaldı, sen de ona bir göz at. Tek gecelik bir patlama da olabilir, o yüzden not almayı unutma.",
- "injSay": "Revir kalabalık ama kimse yalnız değil, herkes iyileşme sırasında kendine iyi bakıyor.",
+ "freeSay": "Sen boşta Carter Bryant'a bakmalısın; dün gece on dokuz sayı, sekiz ribaund ve beş top çalmayla ses getirdi. Tyler Bilodeau da 19 sayı ve 4 asistle ona eşlik etti, ama bunlar tek gecelik patlama olabilir, kendini kandırma.",
+ "injSay": "Revirde kalabalık bir kadro var; dostlarımıza geçmiş olsun, şifalı çaylar ve sabırlı bir koltuk bizden.",
  "yorumKaynak": "claude"
 }
