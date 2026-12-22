@@ -1,0 +1,1389 @@
+{
+ "sample": false,
+ "nightDate": "2026-12-21",
+ "reportDate": "2026-12-22",
+ "team": "Adana Heat",
+ "week": 9,
+ "opponent": "ALABAMA SWINGERS",
+ "score": {
+  "before": [
+   0,
+   0
+  ],
+  "after": [
+   1,
+   8
+  ]
+ },
+ "players": [
+  {
+   "name": "Sam Merrill",
+   "nba": "CLE",
+   "vs": "vs NYK",
+   "num": "5",
+   "pos": "SG,SF",
+   "grade": "A+",
+   "line": {
+    "pts": 26,
+    "reb": 2,
+    "ast": 2,
+    "st": 1,
+    "blk": 0,
+    "tpm": 8,
+    "to": 0,
+    "fgm": 9,
+    "fga": 14,
+    "ftm": 0,
+    "fta": 0,
+    "min": 34
+   },
+   "badges": [
+    "🔥 8 üçlük",
+    "🎯 %64 FG"
+   ],
+   "streaks": [],
+   "note": "Merrill bu gece kendi sahnesinde ışık saçtı, fener gibi yolumuzu aydınlattı.",
+   "say": "Sam Merrill dün gece tam bir şov yaptı. Kadronun en parlak ismi oydu."
+  },
+  {
+   "name": "Ryan Rollins",
+   "nba": "MIL",
+   "vs": "@SAS",
+   "num": 13,
+   "pos": "PG,SG",
+   "grade": "B",
+   "line": {
+    "pts": 20,
+    "reb": 3,
+    "ast": 6,
+    "st": 3,
+    "blk": 0,
+    "tpm": 2,
+    "to": 3,
+    "fgm": 8,
+    "fga": 17,
+    "ftm": 2,
+    "fta": 2,
+    "min": 33
+   },
+   "badges": [
+    "🧤 3 top çalma"
+   ],
+   "streaks": [],
+   "note": "Rollins sahada şef gibi pası dağıttı, mutfağın anahtarı ona emanet gibiydi.",
+   "say": "Ryan Rollins dün gece asist dağıtımında şov yaptı. Mutfağı ona emanet edebilirsin."
+  },
+  {
+   "name": "Egor Dëmin",
+   "nba": "BKN",
+   "vs": "vs POR",
+   "num": "8",
+   "pos": "PG,SG",
+   "grade": "B",
+   "line": {
+    "pts": 19,
+    "reb": 2,
+    "ast": 2,
+    "st": 1,
+    "blk": 2,
+    "tpm": 3,
+    "to": 5,
+    "fgm": 6,
+    "fga": 15,
+    "ftm": 4,
+    "fta": 4,
+    "min": 29
+   },
+   "badges": [
+    "🗑️ 5 top kaybı"
+   ],
+   "streaks": [],
+   "note": "Dëmin serbest atışta usta gibi davrandı, ama top kaybında biraz dalgındı.",
+   "say": "Egor Dëmin serbest atışta soğukkanlıydı. Top kaybında ise biraz dikkatini toplaması gerekiyor."
+  },
+  {
+   "name": "Zach Edey",
+   "nba": "MEM",
+   "vs": "@NOP",
+   "num": 14,
+   "pos": "C",
+   "grade": "C",
+   "line": {
+    "pts": 11,
+    "reb": 8,
+    "ast": 1,
+    "st": 0,
+    "blk": 1,
+    "tpm": 0,
+    "to": 2,
+    "fgm": 5,
+    "fga": 7,
+    "ftm": 1,
+    "fta": 3,
+    "min": 14
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Edey boyası kadar sağlam bir duvar gibi durdu, kısa süreye sığdı ama dimdik kaldı.",
+   "say": "Zach Edey sahada dağ gibi durdu. Süresi kısaydı ama gecenin sağlam adamıydı."
+  },
+  {
+   "name": "VJ Edgecombe",
+   "nba": "PHI",
+   "vs": "@CHA",
+   "num": "77",
+   "pos": "PG,SG",
+   "grade": "C",
+   "line": {
+    "pts": 9,
+    "reb": 7,
+    "ast": 5,
+    "st": 2,
+    "blk": 0,
+    "tpm": 0,
+    "to": 4,
+    "fgm": 4,
+    "fga": 8,
+    "ftm": 1,
+    "fta": 2,
+    "min": 36
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Edgecombe oyunu yönetmeye çalıştı, ama top kaybında biraz fazla hayalci davrandı.",
+   "say": "VJ Edgecombe oyunu güzel yönetti. Pasların bazıları ise kendi rüyasında kaldı."
+  },
+  {
+   "name": "Brandon Miller",
+   "nba": "CHA",
+   "vs": "vs PHI",
+   "num": "24",
+   "pos": "SF,PF",
+   "grade": "C",
+   "line": {
+    "pts": 14,
+    "reb": 5,
+    "ast": 3,
+    "st": 0,
+    "blk": 0,
+    "tpm": 2,
+    "to": 3,
+    "fgm": 6,
+    "fga": 12,
+    "ftm": 0,
+    "fta": 1,
+    "min": 31
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Miller sakin bir gece geçirdi, sanki kendi tempo ayarında yürüdü.",
+   "say": "Brandon Miller sakin ve dengeli bir gece geçirdi. Takıma istikrar kattı."
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "nba": "NOP",
+   "vs": "vs MEM",
+   "num": 17,
+   "pos": "SG,SF,PF",
+   "grade": "D",
+   "line": {
+    "pts": 11,
+    "reb": 10,
+    "ast": 4,
+    "st": 1,
+    "blk": 0,
+    "tpm": 2,
+    "to": 3,
+    "fgm": 3,
+    "fga": 20,
+    "ftm": 3,
+    "fta": 3,
+    "min": 30
+   },
+   "badges": [
+    "🥶 3/20 FG"
+   ],
+   "streaks": [],
+   "note": "Porter Jr. tahtada evinde gibiydi, şut defterinde ise biraz kapalı kaldı.",
+   "say": "Michael Porter Jr. tahtada tam bir ev sahibi gibiydi, on ribaundla kendini gösterdi. Şutlar biraz kapalı kalmış."
+  },
+  {
+   "name": "Aaron Gordon",
+   "nba": "LAC",
+   "vs": "vs DEN",
+   "num": null,
+   "pos": "PF,C",
+   "grade": "D",
+   "line": {
+    "pts": 13,
+    "reb": 7,
+    "ast": 1,
+    "st": 0,
+    "blk": 1,
+    "tpm": 0,
+    "to": 3,
+    "fgm": 5,
+    "fga": 14,
+    "ftm": 3,
+    "fta": 4,
+    "min": 23
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Gordon sahaya ter döken bir işçi gibiydi, kolları hep yukarıdaydı.",
+   "say": "Aaron Gordon çalışkan bir gece geçirdi. Tahtada da hep ter döktü."
+  },
+  {
+   "name": "Dominick Barlow",
+   "nba": "PHI",
+   "vs": "@CHA",
+   "num": null,
+   "pos": "PF,C",
+   "grade": "D",
+   "line": {
+    "pts": 4,
+    "reb": 2,
+    "ast": 0,
+    "st": 1,
+    "blk": 0,
+    "tpm": 0,
+    "to": 2,
+    "fgm": 2,
+    "fga": 2,
+    "ftm": 0,
+    "fta": 0,
+    "min": 13
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Barlow kısa süre sahadaydı ama işini düzgün yaptı, sessiz bir çalışan gibi.",
+   "say": "Dominick Barlow kısa süre sahada kaldı ama işini düzgün yaptı."
+  },
+  {
+   "name": "Ayo Dosunmu",
+   "nba": "MIN",
+   "vs": "vs PHX",
+   "num": null,
+   "pos": "PG,SG",
+   "grade": "F",
+   "line": {
+    "pts": 7,
+    "reb": 2,
+    "ast": 1,
+    "st": 0,
+    "blk": 0,
+    "tpm": 1,
+    "to": 3,
+    "fgm": 3,
+    "fga": 8,
+    "ftm": 0,
+    "fta": 0,
+    "min": 24
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Dosunmu'nun gecesi biraz sis içinde kaldı, bir sonraki maç için umut hâlâ var.",
+   "say": "Ayo Dosunmu dün gece ritmini bulamadı. Ama yakında kendine gelir."
+  }
+ ],
+ "idle": [
+  "Brice Sensabaugh (maçı yoktu)",
+  "Isaiah Hartenstein (maçı yoktu)",
+  "Bilal Coulibaly (maçı yoktu)",
+  "De'Aaron Fox (IL)",
+  "Chet Holmgren (IL)",
+  "Anthony Edwards (IL)"
+ ],
+ "mvp": {
+  "name": "Sam Merrill",
+  "nba": "CLE",
+  "line": {
+   "pts": 26,
+   "reb": 2,
+   "ast": 2,
+   "st": 1,
+   "blk": 0,
+   "tpm": 8,
+   "to": 0,
+   "fgm": 9,
+   "fga": 14,
+   "ftm": 0,
+   "fta": 0,
+   "min": 34
+  },
+  "note": "Merrill dün gece ateşe benzer bir ritimle sahayı ısıttı, rakip defansı sigara dumanı gibi dağıldı.",
+  "say": "Sam Merrill dün gece sahanın ateşiydi, yirmi altı sayı ve sekiz üçlükle kürsüye çıktı. Takımın gülen yüzü bu gece o oldu."
+ },
+ "flop": {
+  "name": "Ayo Dosunmu",
+  "nba": "MIN",
+  "line": {
+   "pts": 7,
+   "reb": 2,
+   "ast": 1,
+   "st": 0,
+   "blk": 0,
+   "tpm": 1,
+   "to": 3,
+   "fgm": 3,
+   "fga": 8,
+   "ftm": 0,
+   "fta": 0,
+   "min": 24
+  },
+  "note": "Dosunmu'nun gecesi biraz sis içinde kaldı, sanki sahaya sabah kahvesiz çıkmış gibiydi.",
+  "say": "Ayo Dosunmu dün gece istediği ritmi tutturamadı, yedi sayıyla kaldı. Ama yakında kendine gelir, buna eminiz."
+ },
+ "bench": null,
+ "rival": {
+  "name": "LaMelo Ball",
+  "nba": "MIN",
+  "pos": "PG",
+  "num": "1",
+  "vs": "vs PHX",
+  "grade": "A+",
+  "team": "ALABAMA SWINGERS",
+  "line": {
+   "pts": 39,
+   "reb": 4,
+   "ast": 7,
+   "st": 1,
+   "blk": 1,
+   "tpm": 6,
+   "to": 1,
+   "fgm": 16,
+   "fga": 29,
+   "ftm": 1,
+   "fta": 2,
+   "min": 35
+  },
+  "note": "LaMelo Ball sahaya kendi gösterisi için çıkmış gibiydi, rakip tribünler de ona alkış tuttu.",
+  "say": "Rakibin LaMelo Ball'u dün gece otuz dokuz sayıyla bizi terletti. Ama o da sadece bir adam, biz takım olarak toparlanabiliriz."
+ },
+ "roster": [
+  {
+   "name": "Ryan Rollins",
+   "nba": "MIL",
+   "pos": "PG,SG",
+   "num": 13,
+   "slot": "PG",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "B",
+     "pts": 20,
+     "reb": 3,
+     "ast": 6
+    },
+    {
+     "d": "2026-12-20",
+     "g": "A+",
+     "pts": 24,
+     "reb": 7,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 19,
+     "reb": 5,
+     "ast": 7
+    },
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 16,
+     "reb": 3,
+     "ast": 5
+    }
+   ]
+  },
+  {
+   "name": "Bilal Coulibaly",
+   "nba": "WAS",
+   "pos": "SG,SF",
+   "num": "0",
+   "slot": "SG",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-20",
+     "g": "D",
+     "pts": 2,
+     "reb": 2,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "VJ Edgecombe",
+   "nba": "PHI",
+   "pos": "PG,SG",
+   "num": "77",
+   "slot": "G",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "C",
+     "pts": 9,
+     "reb": 7,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-17",
+     "g": "A",
+     "pts": 16,
+     "reb": 5,
+     "ast": 4
+    }
+   ]
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "nba": "NOP",
+   "pos": "SG,SF,PF",
+   "num": 17,
+   "slot": "SF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "D",
+     "pts": 11,
+     "reb": 10,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-20",
+     "g": "C",
+     "pts": 12,
+     "reb": 11,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-18",
+     "g": "A",
+     "pts": 24,
+     "reb": 6,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 15,
+     "reb": 5,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Brandon Miller",
+   "nba": "CHA",
+   "pos": "SF,PF",
+   "num": "24",
+   "slot": "PF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "C",
+     "pts": 14,
+     "reb": 5,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-19",
+     "g": "B",
+     "pts": 18,
+     "reb": 2,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 7,
+     "reb": 5,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 23,
+     "reb": 13,
+     "ast": 6
+    }
+   ]
+  },
+  {
+   "name": "Sam Merrill",
+   "nba": "CLE",
+   "pos": "SG,SF",
+   "num": "5",
+   "slot": "F",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "A+",
+     "pts": 26,
+     "reb": 2,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-20",
+     "g": "C",
+     "pts": 6,
+     "reb": 3,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 6,
+     "reb": 3,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 12,
+     "reb": 3,
+     "ast": 2
+    }
+   ]
+  },
+  {
+   "name": "Aaron Gordon",
+   "nba": "LAC",
+   "pos": "PF,C",
+   "num": null,
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "D",
+     "pts": 13,
+     "reb": 7,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Isaiah Hartenstein",
+   "nba": "OKC",
+   "pos": "C",
+   "num": "55",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-20",
+     "g": "B",
+     "pts": 10,
+     "reb": 16,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 11,
+     "reb": 5,
+     "ast": 4
+    }
+   ]
+  },
+  {
+   "name": "Ayo Dosunmu",
+   "nba": "MIN",
+   "pos": "PG,SG",
+   "num": null,
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "F",
+     "pts": 7,
+     "reb": 2,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 16,
+     "reb": 4,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 28,
+     "reb": 10,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Dominick Barlow",
+   "nba": "PHI",
+   "pos": "PF,C",
+   "num": null,
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "D",
+     "pts": 4,
+     "reb": 2,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Egor Dëmin",
+   "nba": "BKN",
+   "pos": "PG,SG",
+   "num": "8",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "B",
+     "pts": 19,
+     "reb": 2,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-20",
+     "g": "A",
+     "pts": 17,
+     "reb": 6,
+     "ast": 4
+    }
+   ]
+  },
+  {
+   "name": "Zach Edey",
+   "nba": "MEM",
+   "pos": "C",
+   "num": 14,
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "C",
+     "pts": 11,
+     "reb": 8,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-20",
+     "g": "B",
+     "pts": 6,
+     "reb": 8,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 9,
+     "reb": 6,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-16",
+     "g": "C",
+     "pts": 6,
+     "reb": 6,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Brice Sensabaugh",
+   "nba": "UTA",
+   "pos": "SG,SF,PF",
+   "num": "28",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-20",
+     "g": "C",
+     "pts": 9,
+     "reb": 2,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 20,
+     "reb": 1,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 13,
+     "reb": 13,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "De'Aaron Fox",
+   "nba": "SAS",
+   "pos": "PG",
+   "num": "4",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Chet Holmgren",
+   "nba": "OKC",
+   "pos": "PF,C",
+   "num": "7",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  },
+  {
+   "name": "Anthony Edwards",
+   "nba": "MIN",
+   "pos": "PG,SG",
+   "num": "5",
+   "slot": "IL",
+   "status": "O",
+   "hist": []
+  }
+ ],
+ "league": [
+  {
+   "no": 8,
+   "name": "Mamak Destroyers",
+   "record": "45-27-0",
+   "rank": 1
+  },
+  {
+   "no": 5,
+   "name": "ZONGUL DUCKS",
+   "record": "40-32-0",
+   "rank": 2
+  },
+  {
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "40-32-0",
+   "rank": 3
+  },
+  {
+   "no": 3,
+   "name": "Hattusha Monkeys",
+   "record": "39-33-0",
+   "rank": 4
+  },
+  {
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "38-33-1",
+   "rank": 5,
+   "me": true
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "38-34-0",
+   "rank": 6
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "37-35-0",
+   "rank": 7
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "36-35-1",
+   "rank": 8
+  },
+  {
+   "no": 2,
+   "name": "Ankara Brickers",
+   "record": "34-38-0",
+   "rank": 9
+  },
+  {
+   "no": 10,
+   "name": "Toprakofis Yaylakspor",
+   "record": "32-39-1",
+   "rank": 10
+  },
+  {
+   "no": 12,
+   "name": "Besiktas Fire",
+   "record": "31-40-1",
+   "rank": 11
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "31-41-0",
+   "rank": 12
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "31-41-0",
+   "rank": 13
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "30-42-0",
+   "rank": 14
+  }
+ ],
+ "cats": [
+  {
+   "k": "FG%",
+   "me": 0.436,
+   "opp": 0.477,
+   "lead": "opp"
+  },
+  {
+   "k": "FT%",
+   "me": 0.737,
+   "opp": 0.8,
+   "lead": "opp"
+  },
+  {
+   "k": "3PTM",
+   "me": 18,
+   "opp": 26,
+   "lead": "opp"
+  },
+  {
+   "k": "PTS",
+   "me": 134,
+   "opp": 234,
+   "lead": "opp"
+  },
+  {
+   "k": "REB",
+   "me": 48,
+   "opp": 39,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 25,
+   "opp": 45,
+   "lead": "opp"
+  },
+  {
+   "k": "ST",
+   "me": 9,
+   "opp": 16,
+   "lead": "opp"
+  },
+  {
+   "k": "BLK",
+   "me": 4,
+   "opp": 6,
+   "lead": "opp"
+  },
+  {
+   "k": "TO",
+   "me": 28,
+   "opp": 17,
+   "lead": "opp"
+  }
+ ],
+ "prevCats": null,
+ "free": [
+  {
+   "name": "Carter Bryant",
+   "nba": "SAS",
+   "pos": "SF,PF",
+   "own": "FA",
+   "grade": "A+",
+   "num": "11",
+   "tonight": null,
+   "line": {
+    "fgm": 7,
+    "fga": 9,
+    "ftm": 1,
+    "fta": 1,
+    "tpm": 4,
+    "pts": 19,
+    "reb": 8,
+    "ast": 1,
+    "st": 5,
+    "blk": 0,
+    "to": 1,
+    "min": 27
+   }
+  },
+  {
+   "name": "Tyler Bilodeau",
+   "nba": "BKN",
+   "pos": "PF",
+   "own": "FA",
+   "grade": "A+",
+   "num": null,
+   "tonight": null,
+   "line": {
+    "fgm": 5,
+    "fga": 6,
+    "ftm": 5,
+    "fta": 5,
+    "tpm": 4,
+    "pts": 19,
+    "reb": 6,
+    "ast": 4,
+    "st": 1,
+    "blk": 2,
+    "to": 0,
+    "min": 31
+   }
+  },
+  {
+   "name": "Derrick Jones Jr.",
+   "nba": "DEN",
+   "pos": "SF,PF",
+   "own": "Waiver · Dec 22",
+   "grade": "A",
+   "num": "55",
+   "tonight": null,
+   "line": {
+    "fgm": 3,
+    "fga": 5,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 1,
+    "pts": 9,
+    "reb": 11,
+    "ast": 0,
+    "st": 2,
+    "blk": 3,
+    "to": 1,
+    "min": 18
+   }
+  }
+ ],
+ "freePool": [
+  {
+   "name": "Carter Bryant",
+   "nba": "SAS",
+   "pos": "SF,PF",
+   "own": "FA",
+   "num": "11",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 7,
+    "fga": 9,
+    "ftm": 1,
+    "fta": 1,
+    "tpm": 4,
+    "pts": 19,
+    "reb": 8,
+    "ast": 1,
+    "st": 5,
+    "blk": 0,
+    "to": 1,
+    "min": 27
+   }
+  },
+  {
+   "name": "Tyler Bilodeau",
+   "nba": "BKN",
+   "pos": "PF",
+   "own": "FA",
+   "num": null,
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 5,
+    "fga": 6,
+    "ftm": 5,
+    "fta": 5,
+    "tpm": 4,
+    "pts": 19,
+    "reb": 6,
+    "ast": 4,
+    "st": 1,
+    "blk": 2,
+    "to": 0,
+    "min": 31
+   }
+  },
+  {
+   "name": "Derrick Jones Jr.",
+   "nba": "DEN",
+   "pos": "SF,PF",
+   "own": "Waiver · Dec 22",
+   "num": "55",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 3,
+    "fga": 5,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 1,
+    "pts": 9,
+    "reb": 11,
+    "ast": 0,
+    "st": 2,
+    "blk": 3,
+    "to": 1,
+    "min": 18
+   }
+  },
+  {
+   "name": "Nic Claxton",
+   "nba": "CHI",
+   "pos": "C",
+   "own": "Waiver · Dec 23",
+   "num": "9",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 8,
+    "fga": 12,
+    "ftm": 1,
+    "fta": 2,
+    "tpm": 0,
+    "pts": 17,
+    "reb": 9,
+    "ast": 3,
+    "st": 1,
+    "blk": 2,
+    "to": 1,
+    "min": 31
+   }
+  },
+  {
+   "name": "Nikola Vučević",
+   "nba": "ORL",
+   "pos": "C",
+   "own": "FA",
+   "num": null,
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 7,
+    "fga": 9,
+    "ftm": 2,
+    "fta": 4,
+    "tpm": 2,
+    "pts": 18,
+    "reb": 7,
+    "ast": 3,
+    "st": 1,
+    "blk": 1,
+    "to": 1,
+    "min": 26
+   }
+  },
+  {
+   "name": "Tarris Reed Jr.",
+   "nba": "SAS",
+   "pos": "C",
+   "own": "FA",
+   "num": null,
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 3,
+    "fga": 5,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 0,
+    "pts": 6,
+    "reb": 9,
+    "ast": 2,
+    "st": 2,
+    "blk": 2,
+    "to": 0,
+    "min": 21
+   }
+  },
+  {
+   "name": "Noah Clowney",
+   "nba": "BKN",
+   "pos": "PF,C",
+   "own": "Waiver · Dec 22",
+   "num": "21",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 2,
+    "fga": 5,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 1,
+    "pts": 7,
+    "reb": 4,
+    "ast": 4,
+    "st": 2,
+    "blk": 1,
+    "to": 0,
+    "min": 24
+   }
+  },
+  {
+   "name": "Isaiah Stewart",
+   "nba": "MEM",
+   "pos": "PF,C",
+   "own": "FA",
+   "num": null,
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 5,
+    "fga": 8,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 0,
+    "pts": 12,
+    "reb": 5,
+    "ast": 0,
+    "st": 0,
+    "blk": 3,
+    "to": 0,
+    "min": 20
+   }
+  },
+  {
+   "name": "Patrick Williams",
+   "nba": "CHI",
+   "pos": "SF,PF",
+   "own": "FA",
+   "num": "44",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 3,
+    "fga": 6,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 3,
+    "pts": 9,
+    "reb": 4,
+    "ast": 0,
+    "st": 2,
+    "blk": 0,
+    "to": 0,
+    "min": 18
+   }
+  },
+  {
+   "name": "Jose Alvarado",
+   "nba": "NYK",
+   "pos": "PG",
+   "own": "FA",
+   "num": "15",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 4,
+    "fga": 6,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 2,
+    "pts": 10,
+    "reb": 3,
+    "ast": 5,
+    "st": 1,
+    "blk": 1,
+    "to": 2,
+    "min": 29
+   }
+  },
+  {
+   "name": "AJ Green",
+   "nba": "MIL",
+   "pos": "PG,SG,SF",
+   "own": "FA",
+   "num": "20",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 5,
+    "fga": 14,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 5,
+    "pts": 15,
+    "reb": 4,
+    "ast": 1,
+    "st": 0,
+    "blk": 0,
+    "to": 0,
+    "min": 31
+   }
+  },
+  {
+   "name": "Luke Kennard",
+   "nba": "PHX",
+   "pos": "SG,SF",
+   "own": "FA",
+   "num": "10",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 5,
+    "fga": 8,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 2,
+    "pts": 12,
+    "reb": 2,
+    "ast": 2,
+    "st": 1,
+    "blk": 0,
+    "to": 0,
+    "min": 17
+   }
+  },
+  {
+   "name": "Tristan da Silva",
+   "nba": "ORL",
+   "pos": "SF,PF",
+   "own": "Waiver · Dec 23",
+   "num": "23",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 5,
+    "fga": 13,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 3,
+    "pts": 13,
+    "reb": 4,
+    "ast": 2,
+    "st": 1,
+    "blk": 0,
+    "to": 0,
+    "min": 31
+   }
+  },
+  {
+   "name": "Tidjane Salaün",
+   "nba": "CHA",
+   "pos": "PF,C",
+   "own": "FA",
+   "num": "31",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 3,
+    "fga": 3,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 2,
+    "pts": 10,
+    "reb": 2,
+    "ast": 0,
+    "st": 1,
+    "blk": 0,
+    "to": 0,
+    "min": 15
+   }
+  },
+  {
+   "name": "Noa Essengue",
+   "nba": "CHI",
+   "pos": "PF",
+   "own": "FA",
+   "num": "2",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 4,
+    "fga": 8,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 1,
+    "pts": 9,
+    "reb": 5,
+    "ast": 0,
+    "st": 1,
+    "blk": 1,
+    "to": 0,
+    "min": 14
+   }
+  }
+ ],
+ "injured": [
+  {
+   "name": "De'Aaron Fox",
+   "nba": "SAS",
+   "num": "4",
+   "kind": "O",
+   "status": "O"
+  },
+  {
+   "name": "Chet Holmgren",
+   "nba": "OKC",
+   "num": "7",
+   "kind": "O",
+   "status": "O"
+  },
+  {
+   "name": "Anthony Edwards",
+   "nba": "MIN",
+   "num": "5",
+   "kind": "O",
+   "status": "O"
+  }
+ ],
+ "tonight": {
+  "games": [
+   {
+    "name": "Bilal Coulibaly",
+    "nba": "WAS",
+    "num": "0",
+    "vs": "vs TOR",
+    "time": "03:00"
+   },
+   {
+    "name": "Isaiah Hartenstein",
+    "nba": "OKC",
+    "num": "55",
+    "vs": "vs DET",
+    "time": "04:00"
+   }
+  ],
+  "tip": "Bu gece 2 oyuncunun maçı var, 8 yer boş kalıyor.",
+  "pick": null,
+  "stream": [],
+  "empty": 8,
+  "say": "Bu gece sahaya Bilal Coulibaly ve Isaiah Hartenstein çıkıyor, sekiz yer de boş kalıyor."
+ },
+ "weekly": null,
+ "looks": {},
+ "sig": "1c58937da122efd2f561798f9e19da0d63526c12",
+ "headline": "Ribaund Bizde, Gerisi Zor",
+ "intro": "Günaydın Adana Heat patronu! Dün gece biraz yorucuydu ama hafta henüz bitmedi, toparlanmak için yeterince vaktimiz var.",
+ "catsSay": "Dokuz kategorinin sadece ribaundunda öndeyiz, diğer sekizinde rakibimiz hâlâ ter döküyor.",
+ "outro": "Kafanı dik tut, bir sonraki gece tahtayı bize bırakırsın.",
+ "push": {
+  "title": "🏀 Adana Heat 1-8 ALABAMA SWINGERS",
+  "body": "Ribaundda önde kaldık ama LaMelo rüzgarı bizi serinletti; Merrill ateşliydi, hadi toparlanalım!"
+ },
+ "freeSay": "Sen boşta gözünü aç: Carter Bryant dün gece 19 sayı ve 8 ribaundla dikkat çekti, Tyler Bilodeau da 19 sayıyla yerinde duramadı. Derrick Jones Jr. 11 ribaund ve 3 blokla listeye girebilir, ama bunların tek gecelik patlama olabileceğini de aklında tut.",
+ "injSay": "Revirde Anthony Edwards dinleniyor, favorimiz iyileşince sahaya geri dönecek. Sabırlı olalım, o iyi bir sürpriz için hazırlanıyor.",
+ "yorumKaynak": "claude"
+}
