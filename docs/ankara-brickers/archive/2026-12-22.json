@@ -42,8 +42,8 @@
     "🚫 3 blok"
    ],
    "streaks": [],
-   "note": "Pota altında duvar örmüş, rakip ona bakıp moral bozmaya başlamış.",
-   "say": "Davis dün gece pota altını kapattı. Rakipler artık onun adını duyunca başka kapıya yöneliyor!"
+   "note": "Bu adam sahaya çıkınca maç sanki iki kat ağırlaştı. Kollarında bir tür süper güç var, belli ki dün gece onu kimse durduramadı.",
+   "say": "Anthony Davis, sen dün gece gerçek bir dev gibiydin. Bu performansı kutlamamak olmaz!"
   },
   {
    "name": "Ausar Thompson",
@@ -64,14 +64,14 @@
     "fga": 7,
     "ftm": 4,
     "fta": 4,
-    "min": 30
+    "min": 31
    },
    "badges": [
     "🧠 13 asist"
    ],
    "streaks": [],
-   "note": "Sahaya pas yağdırmış, top sanki onun elinde bir sanat eseri gibi dolaşmış.",
-   "say": "Ausar Thompson paslarla salonu ayağa kaldırdı. Pas makinesi gibi çalışmış, saha ona dar geldi!"
+   "note": "Top onun elinde bale yapıyormuş gibiydi, her pas ayrı bir sanat eseriydi. Biz de artık onu topla yatırmaya hazırlanıyoruz.",
+   "say": "Ausar Thompson, sen bu gece pası bir sanata çevirdin. Ellerin altın, tebrikler!"
   },
   {
    "name": "Paul Reed",
@@ -96,8 +96,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Tahtada iyi bir gece geçirmiş ama skor tablosunda biraz gölgede kalmış.",
-   "say": "Paul Reed dün gece biraz kaybolsa da tahtayı hiç bırakmadı. Kafasını toparlayıp bir sonraki maçta yine ortalıkta olacak."
+   "note": "Kâğıt üzerindeki yükü hafif değildi, biraz sabırla potanın yine onu seveceğini düşünüyorum. Bu gecelik kısa kalmış bir hikâye, devamı gelecek.",
+   "say": "Paul Reed, bu gece hikâyen biraz kısa kaldı. Ama yeni bölümde seni yine görmek istiyoruz!"
   }
  ],
  "idle": [
@@ -132,8 +132,8 @@
    "fta": 2,
    "min": 33
   },
-  "note": "Pota altında tam bir duvar örmüş, rakip ona bakıp moral bozmaya başlamış.",
-  "say": "Anthony Davis dün gece pota altını resmen kapattı. Bu adam ne yapıyor böyle, rakipler şimdiden ona saygı duruşuna geçti!"
+  "note": "Dün gecenin en parlak yıldızı, pota altını kendi salonu gibi kullandı. Rakipler ona yaklaşmaya bile cesaret edemedi, sanki saha kapısında nöbet tutuyordu.",
+  "say": "Anthony Davis dün gece resmen ortalığa kanun koydu. Bravo sana, ev sahibi gibi davrandın!"
  },
  "flop": {
   "name": "Paul Reed",
@@ -152,8 +152,8 @@
    "fta": 2,
    "min": 21
   },
-  "note": "Tahtada kendini bulmuş ama skor tablosunda biraz kaybolmuş, belli ki kafasını toplayıp geri dönecek.",
-  "say": "Paul Reed dün gece biraz gözünü kaçırdı ama pota altında hâlâ herkesin korkulu rüyası. Bir sonraki maça kadar kafasını toplar, merak etme."
+  "note": "Paul Reed sahada koştu ama potaya kendini tam kaptıramadı. Bence ayakları biraz yorgun düşmüş, kazmayı dinlendirmek zamanı gelmiş olabilir.",
+  "say": "Paul Reed, bu gece bizi biraz üzdün ama kalbimiz seninle. Bir dahaki sefere ritmini yakala, eminim yapacaksın!"
  },
  "bench": null,
  "rival": {
@@ -176,10 +176,10 @@
    "fga": 9,
    "ftm": 0,
    "fta": 0,
-   "min": 29
+   "min": 30
   },
-  "note": "Pas çarkını döndürmüş, ama Mamak Boyz bunu yeterli bulmamış gibi duruyor.",
-  "say": "Isaiah Joe sahneyi çok seviyor, bu gece pas oyunuyla alkış topladı. Ona bir tebrik borcumuz var, yine de bizim tarafın şansı vardı."
+  "note": "Isaiah Joe, rakibin beyni gibiydi ve oyunu tek başına yönetti. Ama merak etme, biz de defansta uyanık kalıp ona nefes aldırmayız.",
+  "say": "Isaiah Joe bu gece Mamak Boyz'un kumanda merkeziydi. Ama biz de defansta uyanık kalırız, merak etme!"
  },
  "roster": [
   {
@@ -438,15 +438,6 @@
    ]
   },
   {
-   "name": "Carter Bryant",
-   "nba": "SAS",
-   "pos": "SF,PF",
-   "num": "11",
-   "slot": "Util",
-   "status": "",
-   "hist": []
-  },
-  {
    "name": "Jordan Goodwin",
    "nba": "PHX",
    "pos": "PG,SG",
@@ -534,6 +525,15 @@
      "ast": 1
     }
    ]
+  },
+  {
+   "name": "Nic Claxton",
+   "nba": "CHI",
+   "pos": "C",
+   "num": "9",
+   "slot": "BN",
+   "status": "",
+   "hist": []
   },
   {
    "name": "Peyton Watson",
@@ -1257,17 +1257,17 @@
     "time": "03:30"
    },
    {
-    "name": "Carter Bryant",
-    "nba": "SAS",
-    "num": "11",
-    "vs": "@BKN",
-    "time": "03:30"
-   },
-   {
     "name": "Mitchell Robinson",
     "nba": "BOS",
     "num": "4",
     "vs": "vs POR",
+    "time": "03:30"
+   },
+   {
+    "name": "Nic Claxton",
+    "nba": "CHI",
+    "num": "9",
+    "vs": "@MIA",
     "time": "03:30"
    },
    {
@@ -1310,20 +1310,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece 13 oyuncunun maçı var, 3 kişi yedekte kalacak, dizilişi iyi kur."
+  "say": "Bu gece on üç oyuncunun maçı var, üç kişi yedekte kalacak; dizilişini iyi kur."
  },
  "weekly": null,
  "looks": {},
- "sig": "3a407fc713c8a960bc2724dcb557439a010a3c3f",
+ "sig": "7a7bddaa85d074bbb4d0bf04519038cce8002cf9",
  "headline": "Brickers Öne Geçti",
- "intro": "Günaydın Brickers ailesi, sabah sabah şöyle bir bakalım. Dün gece pota altı bize aitti, skor da bu yüzden altı üç bizden yana.",
- "catsSay": "Dokuz kategoriden altısında öndeyiz, üçünde ise rakip biraz nefes alıyor.",
- "outro": "Bu gece kadroyu tekrar gözden geçir, küçük ayarlar büyük farklar yaratır. İyi şanslar, Brickers!",
+ "intro": "Günaydın Brickers ailesi, sabah sabah güzel haber var: Mamak Boyz'a karşı skor 6-3 bizim tarafta! Tablo dengeli ama üçlük, sayı ve asistte rakibin biraz gerisindeyiz.",
+ "catsSay": "Dokuz kategoriden altısında öndeyiz; üçlük, sayı ve asistte ise rakibin peşindeyiz.",
+ "outro": "Gerisini bu gece maçlarda göreceğiz, kolları bağlı kalsın ve pota bizden yana dönsün.",
  "push": {
-  "title": "Brickers 6-3 önde! 🏀",
-  "body": "Davis pota altında duvar gibiydi, Reed ise dün gece biraz gölgede kaldı. Toparlanma zamanı, hadi bakalım!"
+  "title": "Brickers 6-3 Mamak Boyz 🏀",
+  "body": "Davis ortalığı yıktı, skor 6-3! Paul Reed'e tatlı bir fısıltı: bir dahaki sefere pota da seni tanısın."
  },
- "freeSay": "Max Christie 22 sayı ve 6 üçlükle sahneye çıktı, Gui Santos da 18 sayıyla ona eşlik etti. Sen bu ikiliye bir göz at, ama tek gecelik patlamalar bazen bir sonraki gece kaybolabilir, dikkatli ol.",
- "injSay": "Revir biraz kalabalık ama Watson, Caruso ve Duren'in iyileşmesi için sabırla bekliyoruz, geçmiş olsun dostlar.",
+ "freeSay": "Boşta sen de Max Christie'ye bir göz at; dün gece 22 sayı ve 6 üçlükle sahneyi aldı, Gui Santos da 18 sayıyla ona eşlik etti. Tek gecelik bir patlama da olabilir, o yüzden kadroya almadan önce bir kez daha düşün.",
+ "injSay": "Revirdeki üç arkadaşımız dinlenip toparlanıyor; onlara şifa dolu bir sabah dileyelim ve sahaya dönüşlerini sabırla bekleyelim.",
  "yorumKaynak": "claude"
 }

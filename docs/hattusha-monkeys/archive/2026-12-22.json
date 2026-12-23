@@ -35,14 +35,14 @@
     "fga": 27,
     "ftm": 10,
     "fta": 10,
-    "min": 35
+    "min": 36
    },
    "badges": [
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Atış tablosu biraz gürültülüydü ama sonunda gürültü de kazandı.",
-   "say": "Atış yüzdesi dalgalıydı ama Shai sahada herkesi bitirdi, bu iş böyle olur."
+   "note": "Bu oyuncuya gönül rahat, sahaya çıkınca kağıttaki satırlar bile renkli bir masal anlatır.",
+   "say": "Shai, sen bu takımın kalbisin; dün gece izlerken kalbimiz hızla attı."
   }
  ],
  "idle": [
@@ -74,10 +74,10 @@
    "fga": 27,
    "ftm": 10,
    "fta": 10,
-   "min": 35
+   "min": 36
   },
-  "note": "Shai'nin attığı her top sanki sahibini tanıyormuş gibi fileyle buluştu. Bu gecenin kralı belli.",
-  "say": "Otuz bir sayı attı, serbest atışların hepsini bildi. Gecenin yıldızı Shai, bravo sana!"
+  "note": "Bu adam sahaya çıktığında rakibin defansı bile kendi kendine yorulur, pota onun için baş döndürücü bir kaldırım.",
+  "say": "Shai Gilgeous-Alexander dün gece otuz bir sayı attı, bu adam bugün kahvaltıdan önce kendine alkış tutmalı."
  },
  "flop": null,
  "bench": null,
@@ -103,8 +103,8 @@
    "fta": 9,
    "min": 37
   },
-  "note": "Flagg bu gece sahada bir yerde değil her yerdeydi, sanki takım değil ordu yönetiyordu.",
-  "say": "Rakibin en tehlikeli adamı Cooper Flagg'di. Sen onu bu gece biraz ciddiye al."
+  "note": "Cooper Flagg sahneye çıkıp adeta kılıç gibi savurdu, ama Batı Can't kadrosuna biraz daha destek versin.",
+  "say": "Cooper Flagg dün gece yirmi dokuz sayı attı, Batı Can't bu gece ona biraz arkadaş bulmalı."
  },
  "roster": [
   {
@@ -1269,20 +1269,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece on iki maç var, iki kişi yedekte kalacak, dizilişini Shai'nin maçına göre sağlamlaştır."
+  "say": "Bu gece 12 oyuncunun maçı var, 2 kişi yedekte kalacak; dizilişini şimdiden kontrol et."
  },
  "weekly": null,
  "looks": {},
- "sig": "c1fd1546d9045dba537348b6c5b3e08c748f5f5d",
- "headline": "Shai Sahneyi Aldı",
- "intro": "Günaydın Hattusha ekibi! Dün gece Shai sahneye çıktı ve maçın tapusunu aldı.",
- "catsSay": "Haftalık eşleşmede 6-3 önündeyiz, altı kategoride öndeyiz ve hafta hâlâ devam ediyor.",
- "outro": "Kahvenizi alın, dizilişinizi bir kez daha gözden geçirin ve bu gece sahada iyi şanslar!",
+ "sig": "08b187ced0c2b0228d52a179f99d9898aa7dfbdd",
+ "headline": "Sabah Özeti: Hattusha Önde",
+ "intro": "Günaydın patron! Hafta 9'da skor 6-3, Hattusha Monkeys önde ve sahne hâlâ bizim.",
+ "catsSay": "Altı kategoride önündeyiz; asist, blok ve top kaybında ise ev ödevin var.",
+ "outro": "Gerisi bu gece, Monkeys'in pençesi açık kalsın!",
  "push": {
   "title": "Hattusha 6-3 Batı Can't 🏀",
-  "body": "Gecenin yıldızı Shai, rakibin Flagg'ine rağmen sahayı sallamıştı. Bu gece sen hava at, ama dizilişini de unutma!"
+  "body": "Shai ateş püskürttü, rakibi geride bıraktık; asistte toparlanırsak hafta bizim, sen de rahat uyu!"
  },
- "freeSay": "Max Christie 22 sayı ve 6 üçlükle sen dikkatini üzerine çekiyor, Gui Santos da 18 sayıyla ses veriyor. Ama bunlar tek gecelik patlama olabilir, sen kadroya almadan önce bir kez daha düşün.",
- "injSay": "Al Horford sahalardan uzak, ona bol şifa ve sağlıklı günler diliyoruz, kadroda yeri hep ayrı.",
+ "freeSay": "Max Christie 22 sayı ve 6 üçlükle boşta sahneyi çaldı, sen bu adama bir göz atmalısın. Gui Santos da 18 sayıyla ses getirdi; tek gecelik patlama olabilir, yine de dikkatli ol.",
+ "injSay": "Al Horford revirde dinleniyor; dostum sen iyileş, kulübedeki kahve senin için hazır.",
  "yorumKaynak": "claude"
 }

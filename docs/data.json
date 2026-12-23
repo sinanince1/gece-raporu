@@ -41,8 +41,8 @@
     "🧱 12 ribaund"
    ],
    "streaks": [],
-   "note": "Bu adam sanki takımın tek kişilik fırtınası, pota altında her şey ona çarpıp geri döndü.",
-   "say": "Isaiah Hartenstein dün gece on dokuz sayı ve on iki ribaundla pota altında fırtına gibi esti, tam bir takım kahramanı."
+   "note": "Tahtada bir köy kurdu, rakip onun gölgesinde kaybolup gitti.",
+   "say": "Hartenstein dün gece tahtada tam bir duvar gibiydi. Rakip, onun önünden geçemeden yorulmuş olabilir."
   },
   {
    "name": "Bilal Coulibaly",
@@ -63,12 +63,12 @@
     "fga": 5,
     "ftm": 3,
     "fta": 4,
-    "min": 25
+    "min": 26
    },
    "badges": [],
    "streaks": [],
-   "note": "Serbest atış çizgisi onun için bir sakinlik üssü, sahada ise biraz daha ısınması gerekiyor.",
-   "say": "Bilal Coulibaly dün gece sekiz sayı attı ve serbest atışta sakin bir cerrah gibiydi, diğer işlerde ise hâlâ ısınıyor."
+   "note": "Serbest atışta soğukkanlılığını korudu, ama sahadaki atışlarını kenara bırakmış gibiydi.",
+   "say": "Bilal Coulibaly serbest atışlarda sakin kaldı. Sahada ise biraz gevşek bir gece geçirdi."
   }
  ],
  "idle": [
@@ -104,8 +104,8 @@
    "fta": 4,
    "min": 34
   },
-  "note": "Bu adam pota altında bir kamyon gibi dolaştı, rakibin hayalleri bile ribaund toplamaya çalıştı.",
-  "say": "Isaiah Hartenstein dün gece on dokuz sayı ve on iki ribaundla çift-dublaj yaptı, takımın tek sevinç kaynağı oldu."
+  "note": "Hartenstein dün gece tahtaya öyle bir kurulmuştu ki rakip potanın altında sadece turist gibi dolaşıyordu.",
+  "say": "Isaiah Hartenstein dün gece on dokuz sayı ve on iki ribaundla sahnenin tartışmasız kralıydı. Bu adamı tahtadan indirmek için rakibin bir turnike bulması gerekecek."
  },
  "flop": {
   "name": "Bilal Coulibaly",
@@ -122,10 +122,10 @@
    "fga": 5,
    "ftm": 3,
    "fta": 4,
-   "min": 25
+   "min": 26
   },
-  "note": "Bilal dün gece sahada biraz turist gibi dolaştı, ama bu hikâye daha bitmedi.",
-  "say": "Bilal Coulibaly dün gece sahada biraz kayıpta gibiydi, ama bir sonraki maçta haritayı yeniden çizebilir."
+  "note": "Bilal bu gece sahaya çıktı ama ayakları galiba başka bir maça gitmişti.",
+  "say": "Bilal Coulibaly dün gece biraz yolunu kaybetti. Ama her kötü gece, bir sonraki iyi gece için güzel bir hatırlatıcıdır."
  },
  "bench": null,
  "rival": {
@@ -150,8 +150,8 @@
    "fta": 0,
    "min": 26
   },
-  "note": "Kenrich Williams sanki şutlarını fırında pişirmiş, her atış altın gibi döndü.",
-  "say": "Rakibin Kenrich Williams dün gece on dört sayıyla sahayı süpürdü, bizim tarafta ise bu kadar kolay giren tek şey hayal kırıklığıydı."
+  "note": "Kenrich Williams rakip tarafta potaya bakınca sanki kendi evindeymiş gibi davrandı.",
+  "say": "Rakibin yıldızı Kenrich Williams dün gece on dört sayıyla dikkat çekti. Ama bu sonuç onun tek başına hikayesi değil, skor tabelası da bunu gösteriyor."
  },
  "roster": [
   {
@@ -1286,20 +1286,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece Bilal Coulibaly CLE karşısında sahaya çıkıyor, Isaiah Hartenstein ise NOP'ta forma giyecek."
+  "say": "Bu gece 13 oyuncumuz sahaya çıkıyor, üç kişi de yedekte oturup izleyecek."
  },
  "weekly": null,
  "looks": {},
- "sig": "c14dd82d18b496940f3fa60d475b26acc439d608",
- "headline": "Tabela Sert, Kalp Sıcak",
- "intro": "Günaydın patron! Dün gece tahtada tabela 1-8 yazıyor ama sahadan güzel haberler geldi. Hartenstein ortalığı kasıp kavurdu.",
- "catsSay": "Haftalık eşleşme hâlâ devam ediyor ve dokuz kategoriden sadece ribaundda öndeyiz.",
- "outro": "Kafanızı dik tutun patron, bu lig bir maraton, sprint değil.",
+ "sig": "d03ecc89640213e78c4ca9ae4e949d5ae0832f60",
+ "headline": "Tahtalar bizde, skor değil",
+ "intro": "Günaydın Heat sahibi! Dün gece tahtalarda ciddi bir iş çıkardık, ama skor tabelası rakibe gülümsüyor.",
+ "catsSay": "Dokuz kategoriden yalnızca ribaundda öndeyiz ve hafta hâlâ devam ediyor.",
+ "outro": "Rakip henüz rahat değil, biz de pes etmiyoruz. Kolları sıvayın!",
  "push": {
-  "title": "Adana Heat 1-8 ALABAMA SWINGERS 🏀",
-  "body": "Hartenstein pota altında fırtına gibiydi, ama tabela 1-8 diyor. Biraz daha kafa, biraz daha kalkan!"
+  "title": "Heat 1-8 ALABAMA SWINGERS 🏀",
+  "body": "Hartenstein tahtaya hükmetti, ama skor tablosu rakibe göz kırpıyor. Kolları sıvayın, hafta bitmedi!"
  },
- "freeSay": "Max Christie dün gece yirmi iki sayı ve altı üçlükle boşta bir yıldız gibi parladı, sen de ona bir göz at. Gui Santos da on sekiz sayı ve dört üçlükle dikkat çekti. Ama bunların tek gecelik patlama olabileceğini de aklında tut.",
- "injSay": "Favori oyuncumuz Anthony Edwards revirde biraz dinlenmeye çekilmiş, sabır da kadronun en değerli oyuncusu olsun.",
+ "freeSay": "Max Christie dün gece 22 sayı ve 6 üçlükle dikkat çekti, Gui Santos da 18 sayı ve 4 üçlükle ona eşlik etti. Tek gecelik patlama olabilir, yine de sen bu isimlere bir göz at.",
+ "injSay": "Revirdeki Anthony Edwards, Chet Holmgren ve De'Aaron Fox'a geçmiş olsun diyoruz, sahaya sağlıklı dönsünler Ant!",
  "yorumKaynak": "claude"
 }

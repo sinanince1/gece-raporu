@@ -41,8 +41,8 @@
     "🚫 3 blok"
    ],
    "streaks": [],
-   "note": "Dün gece sahada süper kahraman kostümüyle dolaştı, rakibin hayalleri bloklarla bile ezildi.",
-   "say": "Zaccharie Risacher dün gece skor tabelasını tek başına şişirdi."
+   "note": "Bloklarıyla savunmada ortalığı karıştırdı, rakip hücumcular onu görünce yön değiştirdi.",
+   "say": "Zaccharie Risacher dün gece resmen kapıyı kilitledi, rakip oyuncular yollarını değiştirdi."
   },
   {
    "name": "Trae Young",
@@ -63,7 +63,7 @@
     "fga": 9,
     "ftm": 3,
     "fta": 5,
-    "min": 33
+    "min": 34
    },
    "badges": [
     "🧠 11 asist"
@@ -74,8 +74,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Dün gece sahanın orkestra şefiydi, pas topları resmen melodi gibiydi.",
-   "say": "Trae Young dün gece topu o kadar güzel dağıttı ki arkadaşları bile teşekkür etti, seri de hâlâ canlı."
+   "note": "Trae pas ağını öyle bir örüye çevirdi ki arkadaşları bile neredeyse ayakta alkışladı. Serisi de hâlâ canlı.",
+   "say": "Trae Young bu gece pas şöleni düzenledi, arkadaşları kendini kahraman gibi hissetti ve seri hâlâ devam ediyor."
   },
   {
    "name": "Jared McCain",
@@ -102,8 +102,8 @@
     "🥶 3/11 FG"
    ],
    "streaks": [],
-   "note": "Dün gece biraz sahada kayboldu ama serbest atış çizgisinde sanki başka bir adamdı.",
-   "say": "Jared McCain dün gece sahada zorlandı, ama serbest atış çizgisinde kendine güveni tam yerindeydi."
+   "note": "Atış sahasında biraz kayboldu ama serbest atış çizgisinde sanki başka bir oyuncuydu.",
+   "say": "Jared McCain sahada biraz kaybolmuş gibi görünse de serbest atışta sahneyi tamamen aldı."
   }
  ],
  "idle": [
@@ -136,8 +136,8 @@
    "fta": 2,
    "min": 29
   },
-  "note": "Zaccharie Risacher dün gece sahada süper kahraman gibiydi. Kendine bir heykel diktirmeyi düşünebilir.",
-  "say": "Zaccharie Risacher dün gece sahayı tek başına çevirdi, bu gece de biraz gurur duy."
+  "note": "Risacher sahaya süper kahraman kıyafetiyle çıktı, rakip savunma sadece izleyici kaldı.",
+  "say": "Zaccharie Risacher dün gece maçın patronuydu, blokları savunmayı utandırdı."
  },
  "flop": {
   "name": "Jared McCain",
@@ -156,8 +156,8 @@
    "fta": 7,
    "min": 31
   },
-  "note": "McCain serbest atış çizgisinde bir noter kadar soğukkanlıydı ama sahadan vurduğu atışlarda şans biraz kaçtı.",
-  "say": "Jared McCain dün gece hayal kırıklığı yarattı ama serbest atışta kendine güveni vardı, pes etmeye gerek yok."
+  "note": "McCain serbest atışta sahneyi aldı ama sahadaki atışları sanki başka bir mahallede kalmış gibiydi.",
+  "say": "Jared McCain serbest atışta şov yaptı ama sahada atışlar biraz tatile çıkmış gibi duruyordu, yine de kalbimiz onda."
  },
  "bench": null,
  "rival": null,
@@ -1313,20 +1313,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece on üç oyuncun sahada, üç kişi de yedekte oturup izleyecek, dizilişe iyi bak."
+  "say": "Bu gece on üç oyuncunun maçı var, üç kişi yedekte kalacak, dizilişini iyi kur."
  },
  "weekly": null,
  "looks": {},
- "sig": "ba385182a3fa7111903d06a72a25631567864166",
- "headline": "Mamak Destroyers Önde",
- "intro": "Sabah sabah kahveni al, Mamak Destroyers şu an Toprakofis Yaylakspor'un önünde. Skor altı üç ve gaz hâlâ bizde.",
- "catsSay": "Dokuz kategoriden altısında öndeyiz, üçünde biraz terlememiz gerekiyor ve hafta henüz devam ediyor.",
- "outro": "Pabuçları sıkı bağla, son söz daha söylenmedi.",
+ "sig": "ade2f2855807924594b5e0b101fc7d233323e42a",
+ "headline": "Pas şöleni, blok dansı",
+ "intro": "Günaydın Mamak Destroyers sahibi! Dün gece sahada keyif vardı, kağıt üstünde de öndeyiz.",
+ "catsSay": "Altı kategoride önde, üç kategoride geride gidiyoruz ve hafta henüz devam ediyor.",
+ "outro": "Kalan maçları dikkatle izle, koltukta kimse uyuklamasın.",
  "push": {
-  "title": "Mamak Destroyers 6-3 önde 🏀",
-  "body": "Risacher ve Trae Young geceyi taşıdı, McCain serbest atışta kendine güven verdi. Sabah keyfi bizde!"
+  "title": "Mamak 6-3 Toprakofis 🏀",
+  "body": "Risacher blokta dans etti, Trae pas şöleni yaptı; rakip serbest atışta kurtarıcı çıktı, ama biz hâlâ önde."
  },
- "freeSay": "Max Christie 22 sayı ve 6 üçlükle, Gui Santos da 18 sayıyla boşta bile sana gözdağı verdi. Bu tek gecelik bir patlama olabilir, ama sen bu iki ismi yakından takip et.",
- "injSay": "Revir biraz kalabalık, McCollum yatıyor, Zubac ve Eason da koltukta gözlerini açmış bekliyor. Acele etmeyin dostlar, iyileşin yeter.",
+ "freeSay": "Sen boştaki Max Christie'ye bir bak, 22 sayı ve 6 üçlükle sahneyi ele geçirdi. Gui Santos da 18 sayı ve 4 üçlükle dikkat çekti. Ama unutma, bunlar tek gecelik patlamalar olabilir, kanıtlanmasını bekle.",
+ "injSay": "Revirde üç isim var, biri yatıyor, ikisi koltukta sabırla dönüşünü bekliyor, şifalar olsun.",
  "yorumKaynak": "claude"
 }
