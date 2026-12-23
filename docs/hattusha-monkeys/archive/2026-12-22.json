@@ -41,8 +41,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Bu oyuncuya gönül rahat, sahaya çıkınca kağıttaki satırlar bile renkli bir masal anlatır.",
-   "say": "Shai, sen bu takımın kalbisin; dün gece izlerken kalbimiz hızla attı."
+   "note": "Sahada biraz fazla hırslıydı ama serbest atışta kusursuz çalıştı. Bu adam kendini sepette görmek istiyor.",
+   "say": "Shai Gilgeous-Alexander dün gece takımın motoru oldu. Herkesi sahada ayakta tuttu."
   }
  ],
  "idle": [
@@ -76,8 +76,8 @@
    "fta": 10,
    "min": 36
   },
-  "note": "Bu adam sahaya çıktığında rakibin defansı bile kendi kendine yorulur, pota onun için baş döndürücü bir kaldırım.",
-  "say": "Shai Gilgeous-Alexander dün gece otuz bir sayı attı, bu adam bugün kahvaltıdan önce kendine alkış tutmalı."
+  "note": "Serbest atış çizgisinde buz gibiydi, sahada ise rakiplerin savunmasını adeta kendi partisine davet etti. Monkeys'in kralı bu gece belli oldu.",
+  "say": "Gecenin yıldızı Shai Gilgeous-Alexander oldu. Otuz bir sayıyla sahayı ateşe verdi."
  },
  "flop": null,
  "bench": null,
@@ -103,8 +103,8 @@
    "fta": 9,
    "min": 37
   },
-  "note": "Cooper Flagg sahneye çıkıp adeta kılıç gibi savurdu, ama Batı Can't kadrosuna biraz daha destek versin.",
-  "say": "Cooper Flagg dün gece yirmi dokuz sayı attı, Batı Can't bu gece ona biraz arkadaş bulmalı."
+  "note": "Flagg sahneye çıkmış ama ayakları biraz dolanmış, sanki sabah bağcıklarını yanlış bağlamış gibi.",
+  "say": "Batı Can't'in yıldızı Cooper Flagg iyi oynadı ama dört top kaybı verdi. Bu bize biraz nefes aldırdı."
  },
  "roster": [
   {
@@ -265,7 +265,7 @@
    "pos": "PF,C",
    "num": "20",
    "slot": "PF",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-20",
@@ -1174,8 +1174,8 @@
    "name": "Al Horford",
    "nba": "GSW",
    "num": "20",
-   "kind": "O",
-   "status": "O"
+   "kind": "Q",
+   "status": "Q"
   }
  ],
  "tonight": {
@@ -1258,6 +1258,13 @@
     "time": "06:00"
    },
    {
+    "name": "Al Horford",
+    "nba": "GSW",
+    "num": "20",
+    "vs": "@LAC",
+    "time": "06:30"
+   },
+   {
     "name": "Darius Garland",
     "nba": "LAC",
     "num": "10",
@@ -1265,24 +1272,24 @@
     "time": "06:30"
    }
   ],
-  "tip": "Bu gece 12 oyuncunun maçı var; 2 kişi yedekte kalacak, dizilişe bak.",
+  "tip": "Bu gece 13 oyuncunun maçı var; 3 kişi yedekte kalacak, dizilişe bak.",
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece 12 oyuncunun maçı var, 2 kişi yedekte kalacak; dizilişini şimdiden kontrol et."
+  "say": "Bu gece 13 oyuncumuzun maçı var, 3 kişi yedekte kalacağı için dizilişi bir kez daha kontrol et."
  },
  "weekly": null,
  "looks": {},
- "sig": "08b187ced0c2b0228d52a179f99d9898aa7dfbdd",
- "headline": "Sabah Özeti: Hattusha Önde",
- "intro": "Günaydın patron! Hafta 9'da skor 6-3, Hattusha Monkeys önde ve sahne hâlâ bizim.",
- "catsSay": "Altı kategoride önündeyiz; asist, blok ve top kaybında ise ev ödevin var.",
- "outro": "Gerisi bu gece, Monkeys'in pençesi açık kalsın!",
+ "sig": "0aa51df99e1c325c19d1d6b033575a99b6fe7756",
+ "headline": "Shai Yıldızlaştı, Monkeys Önde",
+ "intro": "Günaydın patron! Hattusha Monkeys, Batı Can't karşısında 6-3 önde ve hafta hâlâ devam ediyor.",
+ "catsSay": "Altı kategoride öndeyiz, asist, blok ve top kaybında ise geride kaldık.",
+ "outro": "Kahveni al, kategorilere bir göz at, gerisini akşam hallederiz.",
  "push": {
-  "title": "Hattusha 6-3 Batı Can't 🏀",
-  "body": "Shai ateş püskürttü, rakibi geride bıraktık; asistte toparlanırsak hafta bizim, sen de rahat uyu!"
+  "title": "Hattusha Monkeys 6-3 önde 🐒",
+  "body": "Shai gecenin yıldızıydı, Batı Can't ise asistte bizi biraz terletti. Hafta bitmedi, kolay olmayacak!"
  },
- "freeSay": "Max Christie 22 sayı ve 6 üçlükle boşta sahneyi çaldı, sen bu adama bir göz atmalısın. Gui Santos da 18 sayıyla ses getirdi; tek gecelik patlama olabilir, yine de dikkatli ol.",
- "injSay": "Al Horford revirde dinleniyor; dostum sen iyileş, kulübedeki kahve senin için hazır.",
+ "freeSay": "Sen boşta gözünü Max Christie ve Gui Santos'tan ayırma. Christie dün gece 22 sayı ve 6 üçlükle patladı, Santos da 18 sayı ve 4 üçlükle ona eşlik etti. Yine de bunun tek gecelik bir patlama olabileceğini aklında tut.",
+ "injSay": "Al Horford bu sabah koltukta biraz dinleniyor, ona sabır ve sağlık dileyelim, yakında sahada görmek güzel olur.",
  "yorumKaynak": "claude"
 }

@@ -42,8 +42,8 @@
     "🚫 3 blok"
    ],
    "streaks": [],
-   "note": "Bu adam sahaya çıkınca maç sanki iki kat ağırlaştı. Kollarında bir tür süper güç var, belli ki dün gece onu kimse durduramadı.",
-   "say": "Anthony Davis, sen dün gece gerçek bir dev gibiydin. Bu performansı kutlamamak olmaz!"
+   "note": "Davis'in tahtası dün gece deniz gibi kabarıktı, rakipler dalgalarına kapılmamak için uğraştı.",
+   "say": "Anthony Davis dün gece tahtada adeta bir fırtınaydı. Rakip takım bunu hâlâ düşünüyor."
   },
   {
    "name": "Ausar Thompson",
@@ -70,8 +70,8 @@
     "🧠 13 asist"
    ],
    "streaks": [],
-   "note": "Top onun elinde bale yapıyormuş gibiydi, her pas ayrı bir sanat eseriydi. Biz de artık onu topla yatırmaya hazırlanıyoruz.",
-   "say": "Ausar Thompson, sen bu gece pası bir sanata çevirdin. Ellerin altın, tebrikler!"
+   "note": "Ausar dün gece pas defterini doldurdu, bu çocuk sahada koca bir orkestra şefi gibi oynadı.",
+   "say": "Ausar dün gece oyunu resmen yönetti. Pas vermeyi gerçekten seviyor."
   },
   {
    "name": "Paul Reed",
@@ -96,8 +96,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Kâğıt üzerindeki yükü hafif değildi, biraz sabırla potanın yine onu seveceğini düşünüyorum. Bu gecelik kısa kalmış bir hikâye, devamı gelecek.",
-   "say": "Paul Reed, bu gece hikâyen biraz kısa kaldı. Ama yeni bölümde seni yine görmek istiyoruz!"
+   "note": "Reed dün gece kendini tahtada gösterdi ama şut kısmında biraz kapris yaptı. Bir sonraki gece tatlı bir intikam bekliyoruz.",
+   "say": "Paul Reed dün gece tahtada çalıştı ama şutlar işbirliği yapmadı. Umarım bir sonraki gece hesabı kapatır."
   }
  ],
  "idle": [
@@ -132,8 +132,8 @@
    "fta": 2,
    "min": 33
   },
-  "note": "Dün gecenin en parlak yıldızı, pota altını kendi salonu gibi kullandı. Rakipler ona yaklaşmaya bile cesaret edemedi, sanki saha kapısında nöbet tutuyordu.",
-  "say": "Anthony Davis dün gece resmen ortalığa kanun koydu. Bravo sana, ev sahibi gibi davrandın!"
+  "note": "Davis dün gece tahtada vinç gibiydi, rakip potaya bakarken bile içi titredi. Tam bir gece şampiyonu havasındaydı.",
+  "say": "Anthony Davis dün gece sahada resmen tahtanın kralıydı. Herkes onun adını konuşuyor."
  },
  "flop": {
   "name": "Paul Reed",
@@ -152,8 +152,8 @@
    "fta": 2,
    "min": 21
   },
-  "note": "Paul Reed sahada koştu ama potaya kendini tam kaptıramadı. Bence ayakları biraz yorgun düşmüş, kazmayı dinlendirmek zamanı gelmiş olabilir.",
-  "say": "Paul Reed, bu gece bizi biraz üzdün ama kalbimiz seninle. Bir dahaki sefere ritmini yakala, eminim yapacaksın!"
+  "note": "Paul Reed büyük sahneye hazırlanmıştı ama şutları biraz inatçı davrandı. Tahtadaki emeğini ise kimse inkar edemez.",
+  "say": "Paul Reed dün gece biraz kıpırdanamadı. Yine de tahtadaki emeği göz ardı edilmez."
  },
  "bench": null,
  "rival": {
@@ -178,8 +178,8 @@
    "fta": 0,
    "min": 30
   },
-  "note": "Isaiah Joe, rakibin beyni gibiydi ve oyunu tek başına yönetti. Ama merak etme, biz de defansta uyanık kalıp ona nefes aldırmayız.",
-  "say": "Isaiah Joe bu gece Mamak Boyz'un kumanda merkeziydi. Ama biz de defansta uyanık kalırız, merak etme!"
+  "note": "Isaiah Joe dün gece üçlük makinesi gibiydi, bizim savunma da bu şovu keyifle izledi. Kendi kendine alkış tutmayı biliyor.",
+  "say": "Isaiah Joe dün gece rakibin en parlak ismiydi. Yine de onu tek başına bırakmamak lazım."
  },
  "roster": [
   {
@@ -407,59 +407,11 @@
    ]
   },
   {
-   "name": "Wendell Carter Jr.",
-   "nba": "ORL",
-   "pos": "C",
-   "num": "34",
-   "slot": "C",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-21",
-     "g": "B",
-     "pts": 15,
-     "reb": 7,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-19",
-     "g": "C",
-     "pts": 7,
-     "reb": 10,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-16",
-     "g": "B",
-     "pts": 11,
-     "reb": 8,
-     "ast": 0
-    }
-   ]
-  },
-  {
-   "name": "Jordan Goodwin",
-   "nba": "PHX",
-   "pos": "PG,SG",
-   "num": null,
-   "slot": "Util",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-21",
-     "g": "C",
-     "pts": 9,
-     "reb": 6,
-     "ast": 2
-    }
-   ]
-  },
-  {
    "name": "Rudy Gobert",
    "nba": "MIN",
    "pos": "C",
    "num": "27",
-   "slot": "BN",
+   "slot": "C",
    "status": "",
    "hist": [
     {
@@ -486,28 +438,11 @@
    ]
   },
   {
-   "name": "Mitchell Robinson",
-   "nba": "BOS",
-   "pos": "C",
-   "num": "4",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-16",
-     "g": "B",
-     "pts": 9,
-     "reb": 5,
-     "ast": 2
-    }
-   ]
-  },
-  {
    "name": "Paul Reed",
    "nba": "DET",
    "pos": "PF,C",
    "num": "7",
-   "slot": "BN",
+   "slot": "Util",
    "status": "",
    "hist": [
     {
@@ -523,6 +458,71 @@
      "pts": 4,
      "reb": 5,
      "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Jordan Goodwin",
+   "nba": "PHX",
+   "pos": "PG,SG",
+   "num": null,
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "C",
+     "pts": 9,
+     "reb": 6,
+     "ast": 2
+    }
+   ]
+  },
+  {
+   "name": "Wendell Carter Jr.",
+   "nba": "ORL",
+   "pos": "C",
+   "num": "34",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "B",
+     "pts": 15,
+     "reb": 7,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-19",
+     "g": "C",
+     "pts": 7,
+     "reb": 10,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 11,
+     "reb": 8,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Mitchell Robinson",
+   "nba": "BOS",
+   "pos": "C",
+   "num": "4",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 9,
+     "reb": 5,
+     "ast": 2
     }
    ]
   },
@@ -1236,17 +1236,17 @@
     "time": "03:00"
    },
    {
-    "name": "Wendell Carter Jr.",
-    "nba": "ORL",
-    "num": "34",
-    "vs": "vs CHA",
-    "time": "03:00"
-   },
-   {
     "name": "Paul Reed",
     "nba": "DET",
     "num": "7",
     "vs": "@ATL",
+    "time": "03:00"
+   },
+   {
+    "name": "Wendell Carter Jr.",
+    "nba": "ORL",
+    "num": "34",
+    "vs": "vs CHA",
     "time": "03:00"
    },
    {
@@ -1310,20 +1310,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece on üç oyuncunun maçı var, üç kişi yedekte kalacak; dizilişini iyi kur."
+  "say": "Bu gece 13 oyuncunun maçı var, dizilişini kontrol etmeyi unutma."
  },
  "weekly": null,
  "looks": {},
- "sig": "7a7bddaa85d074bbb4d0bf04519038cce8002cf9",
- "headline": "Brickers Öne Geçti",
- "intro": "Günaydın Brickers ailesi, sabah sabah güzel haber var: Mamak Boyz'a karşı skor 6-3 bizim tarafta! Tablo dengeli ama üçlük, sayı ve asistte rakibin biraz gerisindeyiz.",
- "catsSay": "Dokuz kategoriden altısında öndeyiz; üçlük, sayı ve asistte ise rakibin peşindeyiz.",
- "outro": "Gerisini bu gece maçlarda göreceğiz, kolları bağlı kalsın ve pota bizden yana dönsün.",
+ "sig": "244d17b840dd8a47125218040953094dfc76a908",
+ "headline": "Brickers Önde, Davis Dev!",
+ "intro": "Günaydın patron, kahveni al ve otur. Dün gece Anthony Davis sahada tam bir gösteri yaptı ve kategorilerde 6-3 önde uyanıyoruz.",
+ "catsSay": "Hafta hâlâ devam ediyor; FG%, FT%, ribaund, top çalma, blok ve top kaybında öndeyiz, üçlükte, sayıda ve asistte ise geride kalıyoruz.",
+ "outro": "Kalan günlerde işi bitirmek bizim elimizde, hadi Brickers!",
  "push": {
-  "title": "Brickers 6-3 Mamak Boyz 🏀",
-  "body": "Davis ortalığı yıktı, skor 6-3! Paul Reed'e tatlı bir fısıltı: bir dahaki sefere pota da seni tanısın."
+  "title": "Brickers 6-3 önde! 🏀",
+  "body": "Davis dün gece tahtanın kralıydı, 6-3 öndeyiz. Paul Reed'in bir sonraki gecede kendini affettirmesi an meselesi."
  },
- "freeSay": "Boşta sen de Max Christie'ye bir göz at; dün gece 22 sayı ve 6 üçlükle sahneyi aldı, Gui Santos da 18 sayıyla ona eşlik etti. Tek gecelik bir patlama da olabilir, o yüzden kadroya almadan önce bir kez daha düşün.",
- "injSay": "Revirdeki üç arkadaşımız dinlenip toparlanıyor; onlara şifa dolu bir sabah dileyelim ve sahaya dönüşlerini sabırla bekleyelim.",
+ "freeSay": "Max Christie dün gece 22 sayı ve 6 üçlükle boşta parlayanların zirvesindeydi, sen bu ismi listene mutlaka ekle. Gui Santos da 18 sayıyla ona eşlik etti, ama bu tür tek gecelik patlamalar bazen sönebilir, dikkatli ol.",
+ "injSay": "Revir biraz kalabalık, üç isim şifa bekliyor. Geçmiş olsun, iyileşince sahaya dönüşlerini sabırsızlıkla bekliyoruz.",
  "yorumKaynak": "claude"
 }
