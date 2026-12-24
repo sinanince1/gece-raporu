@@ -1,197 +1,471 @@
 {
  "sample": false,
- "nightDate": "2026-12-22",
- "reportDate": "2026-12-23",
+ "nightDate": "2026-12-23",
+ "reportDate": "2026-12-24",
  "team": "Mamak Boyz",
  "week": 9,
  "opponent": "Ankara Brickers",
  "score": {
   "before": [
-   4,
-   5
-  ],
-  "after": [
    3,
    6
+  ],
+  "after": [
+   4,
+   5
   ]
  },
  "players": [
   {
-   "name": "Isaiah Joe",
-   "nba": "DET",
-   "vs": "@OKC",
-   "num": "17",
-   "pos": "SG,SF",
-   "grade": "B",
+   "name": "Saddiq Bey",
+   "nba": "NOP",
+   "vs": "vs OKC",
+   "num": null,
+   "pos": "SF,PF",
+   "grade": "A",
+   "bench": true,
    "line": {
-    "pts": 14,
-    "reb": 0,
-    "ast": 8,
-    "st": 0,
-    "blk": 0,
-    "tpm": 4,
-    "to": 0,
-    "fgm": 5,
-    "fga": 9,
+    "pts": 16,
+    "reb": 6,
+    "ast": 2,
+    "st": 4,
+    "blk": 1,
+    "tpm": 2,
+    "to": 1,
+    "fgm": 7,
+    "fga": 15,
     "ftm": 0,
     "fta": 0,
-    "min": 30
+    "min": 31
    },
    "badges": [
-    "🔥 4 üçlük"
+    "🪑 yedekteydi",
+    "🧤 4 top çalma"
    ],
    "streaks": [],
-   "note": "Asist konusunda bu gece tam bir usta, oyun kurmakta da hiç yorulmadı.",
-   "say": "Isaiah Joe asist konusunda tam bir usta. Oyun kurmakta hiç yorulmadı, takımın beyni gibiydi."
+   "note": "Yedekte oturup izlemesi bir kenara, sahaya girince sanki kendini kanıtlamaya gelmişti.",
+   "say": "Saddiq Bey yedekte kaldı ama sahaya girince sahneyi aldı. Kadro kararlarını sorgulatan bir gece oldu."
+  },
+  {
+   "name": "Deni Avdija",
+   "nba": "POR",
+   "vs": "@BOS",
+   "num": "8",
+   "pos": "SG,SF,PF",
+   "grade": "A",
+   "line": {
+    "pts": 27,
+    "reb": 12,
+    "ast": 9,
+    "st": 2,
+    "blk": 1,
+    "tpm": 1,
+    "to": 6,
+    "fgm": 9,
+    "fga": 21,
+    "ftm": 8,
+    "fta": 8,
+    "min": 44
+   },
+   "badges": [
+    "🧠 9 asist",
+    "🧱 12 ribaund"
+   ],
+   "streaks": [],
+   "note": "Dün gece sahada tam bir süpernova gibiydi, rakip savunma ona bakıp ışığı kısmak zorunda kaldı.",
+   "say": "Deni Avdija dün gece tam bir yıldız yağmuru oldu. Savunmalar ona bakıp gözlerini kısmak zorunda kaldı."
+  },
+  {
+   "name": "Derik Queen",
+   "nba": "NOP",
+   "vs": "vs OKC",
+   "num": "22",
+   "pos": "PF,C",
+   "grade": "A",
+   "line": {
+    "pts": 7,
+    "reb": 6,
+    "ast": 3,
+    "st": 3,
+    "blk": 2,
+    "tpm": 1,
+    "to": 2,
+    "fgm": 3,
+    "fga": 6,
+    "ftm": 0,
+    "fta": 0,
+    "min": 25
+   },
+   "badges": [
+    "🧤 3 top çalma"
+   ],
+   "streaks": [],
+   "note": "Sahada çalışkan bir karınca gibi her köşeye yetişti, emeği hiç boşa gitmedi.",
+   "say": "Derik Queen dün gece sessiz ama etkili bir gece geçirdi. Savunmada kapıyı kapattı."
+  },
+  {
+   "name": "Neemias Queta",
+   "nba": "BOS",
+   "vs": "vs POR",
+   "num": "88",
+   "pos": "C",
+   "grade": "B",
+   "line": {
+    "pts": 17,
+    "reb": 16,
+    "ast": 2,
+    "st": 0,
+    "blk": 1,
+    "tpm": 3,
+    "to": 5,
+    "fgm": 7,
+    "fga": 14,
+    "ftm": 0,
+    "fta": 0,
+    "min": 27
+   },
+   "badges": [
+    "🧱 16 ribaund",
+    "🗑️ 5 top kaybı"
+   ],
+   "streaks": [],
+   "note": "İçeride adeta bir duvar kesildi, rakipler onu aşmak için ayrı bir plan yapmak zorunda kalmış olabilir.",
+   "say": "Neemias Queta dün gece boyayı tek başına tuttu. Tahta onun, rakip sadece izledi."
+  },
+  {
+   "name": "Jalen Brunson",
+   "nba": "NYK",
+   "vs": "vs UTA",
+   "num": "11",
+   "pos": "PG",
+   "grade": "B",
+   "line": {
+    "pts": 29,
+    "reb": 2,
+    "ast": 7,
+    "st": 1,
+    "blk": 0,
+    "tpm": 2,
+    "to": 5,
+    "fgm": 9,
+    "fga": 20,
+    "ftm": 9,
+    "fta": 9,
+    "min": 38
+   },
+   "badges": [
+    "🗑️ 5 top kaybı"
+   ],
+   "streaks": [],
+   "note": "Serbest atışlarda hiç titremedi, soğukkanlılığı buzdolabını bile kıskandırır.",
+   "say": "Jalen Brunson serbest atışta buz gibiydi. Sayıları da cebine koyup gitti."
+  },
+  {
+   "name": "Robert Williams III",
+   "nba": "POR",
+   "vs": "@BOS",
+   "num": "35",
+   "pos": "C",
+   "grade": "C",
+   "bench": true,
+   "line": {
+    "pts": 3,
+    "reb": 8,
+    "ast": 0,
+    "st": 0,
+    "blk": 2,
+    "tpm": 0,
+    "to": 0,
+    "fgm": 1,
+    "fga": 1,
+    "ftm": 1,
+    "fta": 2,
+    "min": 19
+   },
+   "badges": [
+    "🪑 yedekteydi"
+   ],
+   "streaks": [],
+   "note": "Kısa süre çıktı ama tahtada hayalet gibi kafa tutmuş, rakipler onu görmezden gelemedi.",
+   "say": "Robert Williams III kısa süre çıktı ama tahtada hayalet gibiydi. Bloklarıyla gözümüzü açtı."
   },
   {
    "name": "Bennett Stirtz",
    "nba": "OKC",
-   "vs": "vs DET",
+   "vs": "@NOP",
    "num": null,
    "pos": "PG",
    "grade": "C",
+   "bench": true,
    "line": {
-    "pts": 5,
-    "reb": 2,
+    "pts": 10,
+    "reb": 5,
     "ast": 3,
     "st": 0,
-    "blk": 1,
-    "tpm": 1,
+    "blk": 0,
+    "tpm": 2,
     "to": 1,
+    "fgm": 4,
+    "fga": 10,
+    "ftm": 0,
+    "fta": 0,
+    "min": 24
+   },
+   "badges": [
+    "🪑 yedekteydi"
+   ],
+   "streaks": [],
+   "note": "Kulübeden çıkıp sahayı ısıtmaya geldi, sanki kaloriferle yarışıyordu.",
+   "say": "Bennett Stirtz yedekten çıkıp sahayı ısıttı. Kalorifer bile ondan çekindi."
+  },
+  {
+   "name": "Tobias Harris",
+   "nba": "SAS",
+   "vs": "@BKN",
+   "num": null,
+   "pos": "PF",
+   "grade": "C",
+   "line": {
+    "pts": 5,
+    "reb": 8,
+    "ast": 4,
+    "st": 0,
+    "blk": 0,
+    "tpm": 0,
+    "to": 0,
     "fgm": 2,
-    "fga": 4,
+    "fga": 8,
+    "ftm": 1,
+    "fta": 1,
+    "min": 23
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Pas tarafında çok çalıştı, şutlar ise adeta yaz tatiline çıkmış gibiydi.",
+   "say": "Tobias Harris'in şutları bu gece kapıyı çalıp içeri giremedi. Pas tarafında ise defteri doldurdu."
+  },
+  {
+   "name": "Kingston Flemings",
+   "nba": "ATL",
+   "vs": "vs DET",
+   "num": "4",
+   "pos": "PG",
+   "grade": "C",
+   "line": {
+    "pts": 11,
+    "reb": 2,
+    "ast": 5,
+    "st": 1,
+    "blk": 0,
+    "tpm": 0,
+    "to": 3,
+    "fgm": 5,
+    "fga": 7,
+    "ftm": 1,
+    "fta": 2,
+    "min": 26
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Sahada nazik bir kaptan gibiydi, sıcak paslarla herkesi ısıttı.",
+   "say": "Kingston Flemings pas atmaktan yorulmadı. Takım arkadaşlarını sıcak tuttu."
+  },
+  {
+   "name": "Josh Giddey",
+   "nba": "CHI",
+   "vs": "@MIA",
+   "num": "3",
+   "pos": "PG,SG",
+   "grade": "C",
+   "line": {
+    "pts": 5,
+    "reb": 7,
+    "ast": 7,
+    "st": 0,
+    "blk": 0,
+    "tpm": 1,
+    "to": 2,
+    "fgm": 2,
+    "fga": 8,
+    "ftm": 0,
+    "fta": 0,
+    "min": 23
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Pas defteri dolup taştı, şutlar ise dalgın bir ağaç gibi kalmıştı.",
+   "say": "Josh Giddey asist yağdırdı ama şutlar beklediğimiz kadar konuşmadı. Paslarıyla yine de gülümsetti."
+  },
+  {
+   "name": "Isaiah Joe",
+   "nba": "DET",
+   "vs": "@ATL",
+   "num": "17",
+   "pos": "SG,SF",
+   "grade": "C",
+   "line": {
+    "pts": 17,
+    "reb": 1,
+    "ast": 2,
+    "st": 0,
+    "blk": 0,
+    "tpm": 2,
+    "to": 3,
+    "fgm": 7,
+    "fga": 14,
+    "ftm": 1,
+    "fta": 1,
+    "min": 24
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Üçlükleriyle sahayı boyadı, gözleri parıldadı; bir sonraki maçta da böyle devam etsin.",
+   "say": "Isaiah Joe dün gece sahada coştu. Üçlükleri bir sonraki maç için ateş gibi."
+  },
+  {
+   "name": "Fred VanVleet",
+   "nba": "HOU",
+   "vs": "@PHI",
+   "num": "5",
+   "pos": "PG",
+   "grade": "D",
+   "line": {
+    "pts": 2,
+    "reb": 3,
+    "ast": 2,
+    "st": 1,
+    "blk": 1,
+    "tpm": 0,
+    "to": 2,
+    "fgm": 1,
+    "fga": 2,
+    "ftm": 0,
+    "fta": 0,
+    "min": 24
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Ufak kıvılcımlar çaktı ama sahada ateşi tutmaya yetmedi.",
+   "say": "Fred VanVleet ufak bir kıvılcım gibiydi. Ateşi ne yazık ki tutturamadı."
+  },
+  {
+   "name": "De'Andre Hunter",
+   "nba": "SAC",
+   "vs": "vs DAL",
+   "num": null,
+   "pos": "SF,PF",
+   "grade": "D",
+   "line": {
+    "pts": 5,
+    "reb": 3,
+    "ast": 1,
+    "st": 0,
+    "blk": 0,
+    "tpm": 1,
+    "to": 2,
+    "fgm": 2,
+    "fga": 6,
     "ftm": 0,
     "fta": 0,
     "min": 25
    },
    "badges": [],
    "streaks": [],
-   "note": "Bu gece biraz sönük kaldı, ama her sönen ateş bir sonraki maçta alev alır.",
-   "say": "Bennett Stirtz bu gece biraz sönük kaldı. Ama her sönen ateş bir sonraki maçta yeniden alev alır."
+   "note": "Dün gece şutlar ona yüz çevirdi, sanki topu sepete değil tavana atıyordu.",
+   "say": "De'Andre Hunter dün gece şutlarla pek barışamadı. Top sepete değil, sanki tavana gitti."
   }
  ],
  "idle": [
-  "Ja Morant (maçı yoktu)",
-  "Deni Avdija (maçı yoktu)",
-  "Saddiq Bey (maçı yoktu)",
-  "De'Andre Hunter (maçı yoktu)",
-  "Robert Williams III (maçı yoktu)",
-  "Derik Queen (maçı yoktu)",
-  "Neemias Queta (maçı yoktu)",
-  "Tobias Harris (maçı yoktu)",
-  "Josh Giddey (maçı yoktu)",
-  "Kingston Flemings (maçı yoktu)",
-  "Fred VanVleet (maçı yoktu)",
-  "Jalen Brunson (IL)",
+  "Ja Morant (IL)",
   "Jalen Johnson (IL)",
   "Franz Wagner (IL)"
  ],
  "mvp": {
-  "name": "Isaiah Joe",
-  "nba": "DET",
+  "name": "Deni Avdija",
+  "nba": "POR",
   "line": {
-   "pts": 14,
-   "reb": 0,
-   "ast": 8,
-   "st": 0,
-   "blk": 0,
-   "tpm": 4,
-   "to": 0,
-   "fgm": 5,
-   "fga": 9,
-   "ftm": 0,
-   "fta": 0,
-   "min": 30
-  },
-  "note": "Joe sahada bir şef gibi oyunu yönetti, asist kasası resmen onun cebinde.",
-  "say": "Isaiah Joe bu gecenin kralı. Sekiz asistle oyunu topa bağladı, sahada tam bir maestro gibiydi."
- },
- "flop": {
-  "name": "Bennett Stirtz",
-  "nba": "OKC",
-  "line": {
-   "pts": 5,
-   "reb": 2,
-   "ast": 3,
-   "st": 0,
+   "pts": 27,
+   "reb": 12,
+   "ast": 9,
+   "st": 2,
    "blk": 1,
    "tpm": 1,
-   "to": 1,
+   "to": 6,
+   "fgm": 9,
+   "fga": 21,
+   "ftm": 8,
+   "fta": 8,
+   "min": 44
+  },
+  "note": "Dün gece sahada tam bir süpernova gibiydi, rakip savunma ona bakıp gözlerini kısmak zorunda kaldı.",
+  "say": "Deni Avdija dün gece tam bir yıldız yağmuru oldu. Savunmalar ona bakıp gözlerini kısmak zorunda kaldı."
+ },
+ "flop": {
+  "name": "De'Andre Hunter",
+  "nba": "SAC",
+  "line": {
+   "pts": 5,
+   "reb": 3,
+   "ast": 1,
+   "st": 0,
+   "blk": 0,
+   "tpm": 1,
+   "to": 2,
    "fgm": 2,
-   "fga": 4,
+   "fga": 6,
    "ftm": 0,
    "fta": 0,
    "min": 25
   },
-  "note": "Stirtz bu gece biraz sessiz kaldı, sanki sahaya moralini unutup gelmiş gibi.",
-  "say": "Bennett Stirtz bu gece biraz sessiz kaldı. Sanki sahaya ayakkabısını değil, cesaretini unutup gelmiş."
+  "note": "Dün gece şutlar ona yüz çevirdi, sanki topu sepete değil tavana atıyordu.",
+  "say": "De'Andre Hunter dün gece şutlarla pek barışamadı. Top sepete değil, sanki tavana gitti."
  },
- "bench": null,
+ "bench": {
+  "name": "Saddiq Bey",
+  "nba": "NOP",
+  "line": {
+   "pts": 16,
+   "reb": 6,
+   "ast": 2,
+   "st": 4,
+   "blk": 1,
+   "tpm": 2,
+   "to": 1,
+   "fgm": 7,
+   "fga": 15,
+   "ftm": 0,
+   "fta": 0,
+   "min": 31
+  },
+  "note": "Yedekte oturup izlemesi bir kenara, sahaya girince sanki kendini kanıtlamaya gelmişti.",
+  "say": "Saddiq Bey yedekte kaldı ama sahaya girince sahneyi aldı. Kadro kararlarını sorgulatan bir gece oldu."
+ },
  "rival": {
-  "name": "Anthony Davis",
-  "nba": "WAS",
-  "pos": "PF,C",
-  "num": "3",
-  "vs": "vs TOR",
+  "name": "Kris Dunn",
+  "nba": "DEN",
+  "pos": "PG,SG",
+  "num": null,
+  "vs": "@LAL",
   "grade": "A",
   "team": "Ankara Brickers",
   "line": {
-   "pts": 15,
-   "reb": 16,
-   "ast": 1,
-   "st": 0,
-   "blk": 3,
-   "tpm": 1,
+   "pts": 11,
+   "reb": 2,
+   "ast": 5,
+   "st": 5,
+   "blk": 0,
+   "tpm": 3,
    "to": 1,
-   "fgm": 6,
-   "fga": 8,
-   "ftm": 2,
-   "fta": 2,
-   "min": 33
+   "fgm": 4,
+   "fga": 6,
+   "ftm": 0,
+   "fta": 0,
+   "min": 20
   },
-  "note": "Davis tahtayı kendi evi gibi kullandı, rakip cephede koca bir kale gibi durdu.",
-  "say": "Anthony Davis tahtayı kendi evi gibi kullandı. Rakip cephenin kapısında koca bir kale gibi durdu, ama aşılmaz değil."
+  "note": "Brickers'ın bu gece yıldızı, savunmamızın içinde çalışkan bir bal arısı gibi dolaştı.",
+  "say": "Kris Dunn rakip tarafın göz bebeğiydi. Top çalmada bizi resmen bunaltmış."
  },
  "roster": [
-  {
-   "name": "Josh Giddey",
-   "nba": "CHI",
-   "pos": "PG,SG",
-   "num": "3",
-   "slot": "PG",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-21",
-     "g": "A",
-     "pts": 14,
-     "reb": 10,
-     "ast": 14
-    },
-    {
-     "d": "2026-12-19",
-     "g": "F",
-     "pts": 2,
-     "reb": 4,
-     "ast": 6
-    },
-    {
-     "d": "2026-12-18",
-     "g": "B",
-     "pts": 13,
-     "reb": 10,
-     "ast": 10
-    },
-    {
-     "d": "2026-12-16",
-     "g": "B",
-     "pts": 9,
-     "reb": 10,
-     "ast": 6
-    }
-   ]
-  },
   {
    "name": "Isaiah Joe",
    "nba": "DET",
@@ -200,6 +474,13 @@
    "slot": "SG",
    "status": "",
    "hist": [
+    {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 17,
+     "reb": 1,
+     "ast": 2
+    },
     {
      "d": "2026-12-22",
      "g": "B",
@@ -217,33 +498,26 @@
    ]
   },
   {
-   "name": "Fred VanVleet",
-   "nba": "HOU",
+   "name": "Bennett Stirtz",
+   "nba": "OKC",
    "pos": "PG",
-   "num": "5",
+   "num": null,
    "slot": "G",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-20",
-     "g": "A",
-     "pts": 22,
-     "reb": 3,
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 10,
+     "reb": 5,
      "ast": 3
     },
     {
-     "d": "2026-12-18",
-     "g": "A",
-     "pts": 9,
-     "reb": 3,
-     "ast": 7
-    },
-    {
-     "d": "2026-12-16",
-     "g": "A",
-     "pts": 11,
-     "reb": 3,
-     "ast": 5
+     "d": "2026-12-22",
+     "g": "C",
+     "pts": 5,
+     "reb": 2,
+     "ast": 3
     }
    ]
   },
@@ -255,6 +529,13 @@
    "slot": "SF",
    "status": "",
    "hist": [
+    {
+     "d": "2026-12-23",
+     "g": "A",
+     "pts": 27,
+     "reb": 12,
+     "ast": 9
+    },
     {
      "d": "2026-12-21",
      "g": "D",
@@ -286,6 +567,13 @@
    "slot": "PF",
    "status": "",
    "hist": [
+    {
+     "d": "2026-12-23",
+     "g": "A",
+     "pts": 16,
+     "reb": 6,
+     "ast": 2
+    },
     {
      "d": "2026-12-21",
      "g": "B",
@@ -325,6 +613,13 @@
    "status": "",
    "hist": [
     {
+     "d": "2026-12-23",
+     "g": "D",
+     "pts": 5,
+     "reb": 3,
+     "ast": 1
+    },
+    {
      "d": "2026-12-21",
      "g": "B",
      "pts": 18,
@@ -355,6 +650,44 @@
    ]
   },
   {
+   "name": "Robert Williams III",
+   "nba": "POR",
+   "pos": "C",
+   "num": "35",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 3,
+     "reb": 8,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-21",
+     "g": "D",
+     "pts": 4,
+     "reb": 3,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-19",
+     "g": "B",
+     "pts": 10,
+     "reb": 10,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-17",
+     "g": "B",
+     "pts": 10,
+     "reb": 7,
+     "ast": 1
+    }
+   ]
+  },
+  {
    "name": "Derik Queen",
    "nba": "NOP",
    "pos": "PF,C",
@@ -362,6 +695,13 @@
    "slot": "C",
    "status": "",
    "hist": [
+    {
+     "d": "2026-12-23",
+     "g": "A",
+     "pts": 7,
+     "reb": 6,
+     "ast": 3
+    },
     {
      "d": "2026-12-21",
      "g": "C",
@@ -397,9 +737,16 @@
    "nba": "BOS",
    "pos": "C",
    "num": "88",
-   "slot": "C",
-   "status": "P",
+   "slot": "Util",
+   "status": "",
    "hist": [
+    {
+     "d": "2026-12-23",
+     "g": "B",
+     "pts": 17,
+     "reb": 16,
+     "ast": 2
+    },
     {
      "d": "2026-12-18",
      "g": "C",
@@ -425,6 +772,13 @@
    "status": "",
    "hist": [
     {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 5,
+     "reb": 8,
+     "ast": 4
+    },
+    {
      "d": "2026-12-21",
      "g": "B",
      "pts": 16,
@@ -434,13 +788,65 @@
    ]
   },
   {
+   "name": "Josh Giddey",
+   "nba": "CHI",
+   "pos": "PG,SG",
+   "num": "3",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 5,
+     "reb": 7,
+     "ast": 7
+    },
+    {
+     "d": "2026-12-21",
+     "g": "A",
+     "pts": 14,
+     "reb": 10,
+     "ast": 14
+    },
+    {
+     "d": "2026-12-19",
+     "g": "F",
+     "pts": 2,
+     "reb": 4,
+     "ast": 6
+    },
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 13,
+     "reb": 10,
+     "ast": 10
+    },
+    {
+     "d": "2026-12-16",
+     "g": "B",
+     "pts": 9,
+     "reb": 10,
+     "ast": 6
+    }
+   ]
+  },
+  {
    "name": "Kingston Flemings",
    "nba": "ATL",
    "pos": "PG",
    "num": "4",
-   "slot": "Util",
+   "slot": "BN",
    "status": "",
    "hist": [
+    {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 11,
+     "reb": 2,
+     "ast": 5
+    },
     {
      "d": "2026-12-20",
      "g": "B",
@@ -465,81 +871,40 @@
    ]
   },
   {
-   "name": "Bennett Stirtz",
-   "nba": "OKC",
+   "name": "Fred VanVleet",
+   "nba": "HOU",
    "pos": "PG",
-   "num": null,
+   "num": "5",
    "slot": "BN",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-22",
-     "g": "C",
-     "pts": 5,
-     "reb": 2,
-     "ast": 3
-    }
-   ]
-  },
-  {
-   "name": "Ja Morant",
-   "nba": "POR",
-   "pos": "PG",
-   "num": "12",
-   "slot": "BN",
-   "status": "D",
-   "hist": [
-    {
-     "d": "2026-12-21",
-     "g": "C",
-     "pts": 11,
-     "reb": 1,
-     "ast": 5
+     "d": "2026-12-23",
+     "g": "D",
+     "pts": 2,
+     "reb": 3,
+     "ast": 2
     },
     {
-     "d": "2026-12-19",
+     "d": "2026-12-20",
      "g": "A",
-     "pts": 31,
+     "pts": 22,
+     "reb": 3,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-18",
+     "g": "A",
+     "pts": 9,
      "reb": 3,
      "ast": 7
     },
     {
-     "d": "2026-12-17",
-     "g": "B",
-     "pts": 21,
-     "reb": 5,
-     "ast": 13
-    }
-   ]
-  },
-  {
-   "name": "Robert Williams III",
-   "nba": "POR",
-   "pos": "C",
-   "num": "35",
-   "slot": "BN",
-   "status": "Q",
-   "hist": [
-    {
-     "d": "2026-12-21",
-     "g": "D",
-     "pts": 4,
+     "d": "2026-12-16",
+     "g": "A",
+     "pts": 11,
      "reb": 3,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-19",
-     "g": "B",
-     "pts": 10,
-     "reb": 10,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-17",
-     "g": "B",
-     "pts": 10,
-     "reb": 7,
-     "ast": 1
+     "ast": 5
     }
    ]
   },
@@ -548,9 +913,16 @@
    "nba": "NYK",
    "pos": "PG",
    "num": "11",
-   "slot": "IL",
-   "status": "Q",
+   "slot": "BN",
+   "status": "",
    "hist": [
+    {
+     "d": "2026-12-23",
+     "g": "B",
+     "pts": 29,
+     "reb": 2,
+     "ast": 7
+    },
     {
      "d": "2026-12-18",
      "g": "C",
@@ -584,6 +956,37 @@
    "slot": "IL",
    "status": "O",
    "hist": []
+  },
+  {
+   "name": "Ja Morant",
+   "nba": "POR",
+   "pos": "PG",
+   "num": "12",
+   "slot": "IL",
+   "status": "O",
+   "hist": [
+    {
+     "d": "2026-12-21",
+     "g": "C",
+     "pts": 11,
+     "reb": 1,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-19",
+     "g": "A",
+     "pts": 31,
+     "reb": 3,
+     "ast": 7
+    },
+    {
+     "d": "2026-12-17",
+     "g": "B",
+     "pts": 21,
+     "reb": 5,
+     "ast": 13
+    }
+   ]
   }
  ],
  "league": [
@@ -676,6 +1079,63 @@
  "cats": [
   {
    "k": "FG%",
+   "me": 0.456,
+   "opp": 0.562,
+   "lead": "opp"
+  },
+  {
+   "k": "FT%",
+   "me": 0.806,
+   "opp": 0.531,
+   "lead": "me",
+   "flipped": true
+  },
+  {
+   "k": "3PTM",
+   "me": 27,
+   "opp": 15,
+   "lead": "me"
+  },
+  {
+   "k": "PTS",
+   "me": 234,
+   "opp": 177,
+   "lead": "me"
+  },
+  {
+   "k": "REB",
+   "me": 98,
+   "opp": 130,
+   "lead": "opp"
+  },
+  {
+   "k": "AST",
+   "me": 85,
+   "opp": 63,
+   "lead": "me"
+  },
+  {
+   "k": "ST",
+   "me": 15,
+   "opp": 31,
+   "lead": "opp"
+  },
+  {
+   "k": "BLK",
+   "me": 9,
+   "opp": 18,
+   "lead": "opp"
+  },
+  {
+   "k": "TO",
+   "me": 43,
+   "opp": 18,
+   "lead": "opp"
+  }
+ ],
+ "prevCats": [
+  {
+   "k": "FG%",
    "me": 0.472,
    "opp": 0.559,
    "lead": "opp"
@@ -730,465 +1190,9 @@
    "lead": "opp"
   }
  ],
- "prevCats": [
-  {
-   "k": "FG%",
-   "me": 0.461,
-   "opp": 0.548,
-   "lead": "opp"
-  },
-  {
-   "k": "FT%",
-   "me": 0.6,
-   "opp": 0.565,
-   "lead": "me"
-  },
-  {
-   "k": "3PTM",
-   "me": 11,
-   "opp": 5,
-   "lead": "me"
-  },
-  {
-   "k": "PTS",
-   "me": 90,
-   "opp": 64,
-   "lead": "me"
-  },
-  {
-   "k": "REB",
-   "me": 36,
-   "opp": 46,
-   "lead": "opp"
-  },
-  {
-   "k": "AST",
-   "me": 32,
-   "opp": 26,
-   "lead": "me"
-  },
-  {
-   "k": "ST",
-   "me": 7,
-   "opp": 10,
-   "lead": "opp"
-  },
-  {
-   "k": "BLK",
-   "me": 3,
-   "opp": 6,
-   "lead": "opp"
-  },
-  {
-   "k": "TO",
-   "me": 12,
-   "opp": 5,
-   "lead": "opp"
-  }
- ],
- "free": [
-  {
-   "name": "Max Christie",
-   "nba": "DAL",
-   "pos": "SG,SF",
-   "own": "FA",
-   "grade": "A",
-   "num": "0",
-   "tonight": "@SAC",
-   "line": {
-    "fgm": 8,
-    "fga": 14,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 6,
-    "pts": 22,
-    "reb": 2,
-    "ast": 3,
-    "st": 0,
-    "blk": 0,
-    "to": 1,
-    "min": 30
-   }
-  },
-  {
-   "name": "Gui Santos",
-   "nba": "GSW",
-   "pos": "SF,PF",
-   "own": "FA",
-   "grade": "B",
-   "num": "15",
-   "tonight": "@LAC",
-   "line": {
-    "fgm": 6,
-    "fga": 11,
-    "ftm": 2,
-    "fta": 2,
-    "tpm": 4,
-    "pts": 18,
-    "reb": 3,
-    "ast": 3,
-    "st": 1,
-    "blk": 0,
-    "to": 2,
-    "min": 27
-   }
-  }
- ],
- "freePool": [
-  {
-   "name": "Max Christie",
-   "nba": "DAL",
-   "pos": "SG,SF",
-   "own": "FA",
-   "num": "0",
-   "tonight": "@SAC",
-   "time": "06:00",
-   "line": {
-    "fgm": 8,
-    "fga": 14,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 6,
-    "pts": 22,
-    "reb": 2,
-    "ast": 3,
-    "st": 0,
-    "blk": 0,
-    "to": 1,
-    "min": 30
-   }
-  },
-  {
-   "name": "Gui Santos",
-   "nba": "GSW",
-   "pos": "SF,PF",
-   "own": "FA",
-   "num": "15",
-   "tonight": "@LAC",
-   "time": "06:30",
-   "line": {
-    "fgm": 6,
-    "fga": 11,
-    "ftm": 2,
-    "fta": 2,
-    "tpm": 4,
-    "pts": 18,
-    "reb": 3,
-    "ast": 3,
-    "st": 1,
-    "blk": 0,
-    "to": 2,
-    "min": 27
-   }
-  },
-  {
-   "name": "Jamison Battle",
-   "nba": "TOR",
-   "pos": "SF,PF",
-   "own": "FA",
-   "num": null,
-   "tonight": "@MEM",
-   "time": "04:00",
-   "line": {
-    "fgm": 4,
-    "fga": 9,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 3,
-    "pts": 11,
-    "reb": 3,
-    "ast": 0,
-    "st": 1,
-    "blk": 0,
-    "to": 0,
-    "min": 24
-   }
-  },
-  {
-   "name": "Ronald Holland II",
-   "nba": "DET",
-   "pos": "SF,PF",
-   "own": "FA",
-   "num": null,
-   "tonight": "@ATL",
-   "time": "03:00",
-   "line": {
-    "fgm": 2,
-    "fga": 5,
-    "ftm": 4,
-    "fta": 4,
-    "tpm": 1,
-    "pts": 9,
-    "reb": 2,
-    "ast": 1,
-    "st": 1,
-    "blk": 1,
-    "to": 0,
-    "min": 11
-   }
-  },
-  {
-   "name": "Graham Ike",
-   "nba": "GSW",
-   "pos": "PF",
-   "own": "FA",
-   "num": null,
-   "tonight": "@LAC",
-   "time": "06:30",
-   "line": {
-    "fgm": 2,
-    "fga": 3,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 0,
-    "pts": 4,
-    "reb": 2,
-    "ast": 4,
-    "st": 2,
-    "blk": 0,
-    "to": 0,
-    "min": 18
-   }
-  },
-  {
-   "name": "Will Riley",
-   "nba": "WAS",
-   "pos": "SF,PF",
-   "own": "FA",
-   "num": "27",
-   "tonight": "vs CLE",
-   "time": "03:00",
-   "line": {
-    "fgm": 6,
-    "fga": 8,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 1,
-    "pts": 13,
-    "reb": 4,
-    "ast": 2,
-    "st": 0,
-    "blk": 1,
-    "to": 2,
-    "min": 25
-   }
-  },
-  {
-   "name": "Nique Clifford",
-   "nba": "OKC",
-   "pos": "SG,SF",
-   "own": "FA",
-   "num": "5",
-   "tonight": "@NOP",
-   "time": "04:00",
-   "line": {
-    "fgm": 5,
-    "fga": 5,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 2,
-    "pts": 12,
-    "reb": 1,
-    "ast": 2,
-    "st": 0,
-    "blk": 0,
-    "to": 1,
-    "min": 19
-   }
-  },
-  {
-   "name": "Will Richard",
-   "nba": "GSW",
-   "pos": "SG,SF",
-   "own": "FA",
-   "num": "3",
-   "tonight": "@LAC",
-   "time": "06:30",
-   "line": {
-    "fgm": 5,
-    "fga": 9,
-    "ftm": 4,
-    "fta": 5,
-    "tpm": 1,
-    "pts": 15,
-    "reb": 2,
-    "ast": 1,
-    "st": 1,
-    "blk": 0,
-    "to": 1,
-    "min": 24
-   }
-  },
-  {
-   "name": "Malevy Leons",
-   "nba": "GSW",
-   "pos": "PF",
-   "own": "FA",
-   "num": null,
-   "tonight": "@LAC",
-   "time": "06:30",
-   "line": {
-    "fgm": 1,
-    "fga": 1,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 0,
-    "pts": 2,
-    "reb": 3,
-    "ast": 0,
-    "st": 0,
-    "blk": 2,
-    "to": 0,
-    "min": 14
-   }
-  },
-  {
-   "name": "Santi Aldama",
-   "nba": "DAL",
-   "pos": "PF",
-   "own": "FA",
-   "num": "34",
-   "tonight": "@SAC",
-   "time": "06:00",
-   "line": {
-    "fgm": 2,
-    "fga": 6,
-    "ftm": 2,
-    "fta": 4,
-    "tpm": 0,
-    "pts": 6,
-    "reb": 3,
-    "ast": 3,
-    "st": 1,
-    "blk": 1,
-    "to": 0,
-    "min": 18
-   }
-  },
-  {
-   "name": "Gary Payton II",
-   "nba": "GSW",
-   "pos": "SG,SF",
-   "own": "FA",
-   "num": "0",
-   "tonight": "@LAC",
-   "time": "06:30",
-   "line": {
-    "fgm": 2,
-    "fga": 8,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 0,
-    "pts": 4,
-    "reb": 3,
-    "ast": 1,
-    "st": 2,
-    "blk": 0,
-    "to": 0,
-    "min": 12
-   }
-  },
-  {
-   "name": "Nikola Topić",
-   "nba": "OKC",
-   "pos": "PG",
-   "own": "FA",
-   "num": "44",
-   "tonight": "@NOP",
-   "time": "04:00",
-   "line": {
-    "fgm": 2,
-    "fga": 6,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 1,
-    "pts": 5,
-    "reb": 2,
-    "ast": 3,
-    "st": 1,
-    "blk": 0,
-    "to": 1,
-    "min": 17
-   }
-  },
-  {
-   "name": "Alijah Martin",
-   "nba": "TOR",
-   "pos": "PG,SG",
-   "own": "FA",
-   "num": null,
-   "tonight": "@MEM",
-   "time": "04:00",
-   "line": {
-    "fgm": 1,
-    "fga": 2,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 1,
-    "pts": 3,
-    "reb": 4,
-    "ast": 0,
-    "st": 1,
-    "blk": 0,
-    "to": 1,
-    "min": 16
-   }
-  },
-  {
-   "name": "Javonte Green",
-   "nba": "DET",
-   "pos": "SG,SF",
-   "own": "FA",
-   "num": "31",
-   "tonight": "@ATL",
-   "time": "03:00",
-   "line": {
-    "fgm": 2,
-    "fga": 5,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 2,
-    "pts": 6,
-    "reb": 0,
-    "ast": 1,
-    "st": 0,
-    "blk": 0,
-    "to": 0,
-    "min": 9
-   }
-  },
-  {
-   "name": "Brandon Williams",
-   "nba": "GSW",
-   "pos": "PG",
-   "own": "FA",
-   "num": "12",
-   "tonight": "@LAC",
-   "time": "06:30",
-   "line": {
-    "fgm": 2,
-    "fga": 9,
-    "ftm": 0,
-    "fta": 0,
-    "tpm": 0,
-    "pts": 4,
-    "reb": 1,
-    "ast": 3,
-    "st": 3,
-    "blk": 0,
-    "to": 2,
-    "min": 16
-   }
-  }
- ],
+ "free": [],
+ "freePool": [],
  "injured": [
-  {
-   "name": "Jalen Brunson",
-   "nba": "NYK",
-   "num": "11",
-   "kind": "O",
-   "status": "Q"
-  },
   {
    "name": "Jalen Johnson",
    "nba": "ATL",
@@ -1207,129 +1211,29 @@
    "name": "Ja Morant",
    "nba": "POR",
    "num": "12",
-   "kind": "Q",
-   "status": "D"
-  },
-  {
-   "name": "Robert Williams III",
-   "nba": "POR",
-   "num": "35",
-   "kind": "Q",
-   "status": "Q"
+   "kind": "O",
+   "status": "O"
   }
  ],
  "tonight": {
-  "games": [
-   {
-    "name": "Isaiah Joe",
-    "nba": "DET",
-    "num": "17",
-    "vs": "@ATL",
-    "time": "03:00"
-   },
-   {
-    "name": "Kingston Flemings",
-    "nba": "ATL",
-    "num": "4",
-    "vs": "vs DET",
-    "time": "03:00"
-   },
-   {
-    "name": "Josh Giddey",
-    "nba": "CHI",
-    "num": "3",
-    "vs": "@MIA",
-    "time": "03:30"
-   },
-   {
-    "name": "Fred VanVleet",
-    "nba": "HOU",
-    "num": "5",
-    "vs": "@PHI",
-    "time": "03:30"
-   },
-   {
-    "name": "Deni Avdija",
-    "nba": "POR",
-    "num": "8",
-    "vs": "@BOS",
-    "time": "03:30"
-   },
-   {
-    "name": "Neemias Queta",
-    "nba": "BOS",
-    "num": "88",
-    "vs": "vs POR",
-    "time": "03:30"
-   },
-   {
-    "name": "Tobias Harris",
-    "nba": "SAS",
-    "num": null,
-    "vs": "@BKN",
-    "time": "03:30"
-   },
-   {
-    "name": "Ja Morant",
-    "nba": "POR",
-    "num": "12",
-    "vs": "@BOS",
-    "time": "03:30"
-   },
-   {
-    "name": "Robert Williams III",
-    "nba": "POR",
-    "num": "35",
-    "vs": "@BOS",
-    "time": "03:30"
-   },
-   {
-    "name": "Saddiq Bey",
-    "nba": "NOP",
-    "num": null,
-    "vs": "vs OKC",
-    "time": "04:00"
-   },
-   {
-    "name": "Derik Queen",
-    "nba": "NOP",
-    "num": "22",
-    "vs": "vs OKC",
-    "time": "04:00"
-   },
-   {
-    "name": "Bennett Stirtz",
-    "nba": "OKC",
-    "num": null,
-    "vs": "@NOP",
-    "time": "04:00"
-   },
-   {
-    "name": "De'Andre Hunter",
-    "nba": "SAC",
-    "num": null,
-    "vs": "vs DAL",
-    "time": "06:00"
-   }
-  ],
-  "tip": "Bu gece 13 oyuncunun maçı var; 3 kişi yedekte kalacak, dizilişe bak.",
+  "games": [],
+  "tip": "Bu gece 0 oyuncunun maçı var, 10 yer boş kalıyor.",
   "pick": null,
   "stream": [],
-  "empty": 0,
-  "say": "Bu gece on üç maç var; dizilişte yedek kalacak üç isme bir göz atın."
+  "empty": 10,
+  "say": "Bu gece sahada kimse yok, on yer boş kalıyor, sanki takım otobüsü kalkmış."
  },
  "weekly": null,
  "looks": {},
- "sig": "48917a9e186e691ef36b249bd284ee2c6c9506c9",
- "headline": "Joe Hava Attı",
- "intro": "Günaydın Mamak Boyz sahibi! Hafta dokuzda skor üç-altı, ama oynanacak çok maç var.",
- "catsSay": "Üç kategoride önde gidiyoruz, altı kategoride ise rakibin peşinde koşuyoruz.",
- "outro": "Kahveni al, hafta bitmedi, savaş devam ediyor!",
+ "sig": "db647ebc4e9f6972301385661dd213832f96ee5d",
+ "headline": "Avdija Ateşledi, Skor 4-5",
+ "intro": "Günaydın Mamak Boyz sahibi! Ankara Brickers karşısında skor 4-5, kıl payı geridesin ama hafta henüz bitmedi.",
+ "catsSay": "Dört kategoride önde, beş kategoride geride gidiyoruz ve hafta hâlâ devam ediyor.",
+ "outro": "Hadi bakalım, kalan günlerde rövanşı alalım, kolları sıvayalım!",
  "push": {
-  "title": "Mamak Boyz 3-6 Ankara Brickers 🏀",
-  "body": "Joe 8 asistle ortalığı yaktı ama Davis tahtaları kapattı; hafta henüz bitmedi, toparlanma zamanı!"
+  "title": "Mamak Boyz 4-5 Ankara Brickers 🏀",
+  "body": "Avdija dün gece ateş püskürttü ama Brickers'a 4-5 yenildik, rövanş için kolları sıvayın!"
  },
- "freeSay": "Max Christie 22 sayı ve 6 üçlükle, Gui Santos 18 sayıyla dikkat çekti. Sen bunların tek gecelik patlama olabileceğini de aklında tut.",
- "injSay": "Revirde beş isim var; hepsi iyileşme odasında sabırla kendi maçını bekliyor, biz de sabırla izleyelim.",
+ "injSay": "Revirdeki arkadaşlarımıza şifalar diliyoruz, koltuklarını sıcak tutmaya devam etsinler.",
  "yorumKaynak": "claude"
 }
