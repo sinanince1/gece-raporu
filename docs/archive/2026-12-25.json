@@ -41,8 +41,8 @@
     "🎯 %67 FG"
    ],
    "streaks": [],
-   "note": "Enerjisi o kadar yüksekti ki sahadan kendi ışığıyla çıktı.",
-   "say": "VJ Edgecombe kendi ışığıyla parladı, ayakları da sabah kahvesi gibi uyanıktı."
+   "note": "Edgecombe bu gece tam bir sahne hırsızıydı, alkışlar ona gitti. Bu performans, lig sahnesinde kimin parladığını herkese gösterdi.",
+   "say": "VJ Edgecombe bu gece sahneyi tamamen ele geçirdi. Böyle bir gecenin tadı uzun süre kalır."
   },
   {
    "name": "Isaiah Hartenstein",
@@ -69,8 +69,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Hartenstein tahtada evindeymiş gibi oynadı, pota altına yuva kurmuş.",
-   "say": "Isaiah Hartenstein tahtada evinde gibiydi. Dokuz ribaund ve üç top çalmayla kendini gösterdi."
+   "note": "Hartenstein tahtada adeta bir kale gibiydi, rakip pota altına girmeye çekindi. Sakin ama etkili bir gece geçirdi.",
+   "say": "Isaiah Hartenstein tahtada duvar gibiydi. Rakip pota altında biraz çekingen kaldı."
   },
   {
    "name": "Ayo Dosunmu",
@@ -95,8 +95,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Dosunmu bu gece basketbolu sıcak çorba gibi servis etti, herkes doydu.",
-   "say": "Ayo Dosunmu basket dolu bir gece geçirdi. Üç üçlükle dikkat çekti."
+   "note": "Dosunmu sahaya coşkuyla girdi ama topu sık sık ellerinden kaçırdı. Genç yürek var, şimdi sadece biraz dizginlemesi lazım.",
+   "say": "Ayo Dosunmu sahada tam bir enerji topuydu. Ama top ona çok sık kaçtı, dikkatli olmalı."
   },
   {
    "name": "Dominick Barlow",
@@ -121,8 +121,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Barlow'un bu gece biraz sessiz kalması, yarın daha yüksek sesle konuşacağının işareti olabilir.",
-   "say": "Dominick Barlow sessiz kaldı ama pes etmedi. Yarın daha iyi bir gösteri bekliyoruz."
+   "note": "Barlow'un ayakları sanki biraz kilitliymiş, ruhu sahada ama vücudu geride kalmış. Güzel bir sürpriz bekliyoruz.",
+   "say": "Dominick Barlow bu gece tam bir sürpriz kaçırdı. Yine de bu çocuk yıldızlığa çok yakın."
   }
  ],
  "idle": [
@@ -156,8 +156,8 @@
    "fta": 5,
    "min": 31
   },
-  "note": "Edgecombe bu gece sahanın patronuydu, sanki kasayı boşaltmaya gelmişti.",
-  "say": "VJ Edgecombe bu gece sahanın patronuydu. Yirmi bir sayıyla herkese ders verdi."
+  "note": "Edgecombe sahada rüzgar gibi esti, rakibin savunmasını delip geçti. Bu gecenin tadı gerçekten damaklarda kaldı.",
+  "say": "Gecenin yıldızı VJ Edgecombe oldu. Alkışlar ona, sahada gerçekten rüzgar gibiydi."
  },
  "flop": {
   "name": "Dominick Barlow",
@@ -176,8 +176,8 @@
    "fta": 2,
    "min": 23
   },
-  "note": "Barlow bu gece biraz kahve molasındaydı galiba, ama serbest atışlarda ayakları yere sağlam bastı.",
-  "say": "Dominick Barlow'a biraz daha enerji lazım. Serbest atışlardaki sakinliği ise takdir edilir."
+  "note": "Barlow bu gece biraz kendi kendine kaldı, sanki sahada park yeri arıyordu. Yine de affettik, gelecek maçta daha çok yuvaya oturur.",
+  "say": "Dominick Barlow bu gece biraz üşendi. Gelecek maçta ona sıcacık bir çay ısmarlıyoruz."
  },
  "bench": null,
  "rival": {
@@ -202,8 +202,8 @@
    "fta": 7,
    "min": 32
   },
-  "note": "LeBron James rakip tarafta bile sahneyi kendine çekti, sanki maç onun için yazılmış bir belgeseldi.",
-  "say": "LeBron James bu gece rakibin en büyük kozuydu. Yine de bizim tarafta da cevaplarımız var."
+  "note": "LeBron bu gece kendi salonunda gibi dolaştı, sanki kaptanlık ona aitmiş gibi. Rakibin yıldızı olması doğal, ama bizim de ayağımız yere basıyor.",
+  "say": "Rakip yıldız LeBron James sahada kral havasındaydı. Yine de bizim çocuklar pes etmedi, bu sevindirici."
  },
  "roster": [
   {
@@ -590,7 +590,7 @@
    "name": "Ryan Rollins",
    "nba": "MIL",
    "pos": "PG,SG",
-   "num": 13,
+   "num": "13",
    "slot": "BN",
    "status": "",
    "hist": [
@@ -1440,20 +1440,20 @@
   "pick": null,
   "stream": [],
   "empty": 3,
-  "say": "Bu gece 7 oyuncumuz sahaya çıkıyor, gözler onlarda."
+  "say": "Bu gece yedi oyuncunun maçı var, üç yer boş kalıyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "e64d08dc4bb2fbbfa866b217ebc2530a1cf94008",
- "headline": "Toparlanma Vakti Geldi",
- "intro": "Günaydın Adana Heat sahibi, kahveni al, yeni güne gülümseyerek başlayalım. Dün gece ALABAMA SWINGERS karşısında skor 3-6, ama hafta hâlâ açık.",
- "catsSay": "Üç kategoride öndeyiz: FG%, ribaund ve blok; altı kategoride ise geride kalıyoruz.",
- "outro": "Kendine iyi bak, bu hafta daha tatlı bitecek, söz veriyorum!",
+ "sig": "edef2c86c99e9f0d0edcb5c6ed18f008508c3bda",
+ "headline": "Edgecombe Gecenin Yıldızı",
+ "intro": "Merhaba sevgili sahip! Dün gece Heat sahada kıyasıya bir mücadele verdi.",
+ "catsSay": "Kategorilerde üçte öndeyiz, altıda rakip önde; hafta devam ediyor.",
+ "outro": "Sabırlı ol, basketbolda son söz son saniyede söylenir.",
  "push": {
-  "title": "Heat 3-6 Swingers 🔥",
-  "body": "Edgecombe'un 21 sayısı güzeldi ama skor 3-6, rakip ortada. Toparlanma vakti!"
+  "title": "Adana Heat 3-6 ALABAMA SWINGERS 🏀",
+  "body": "Edgecombe 21 sayıyla gecenin yıldızı, ama rakip hâlâ önde. Hafta daha bitmedi, Heat'ten umut kesilmez!"
  },
- "freeSay": "Sen bu sabah boşta parlayanlara bakmalısın: Derrick Jones Jr. 10 sayı ve 8 ribaundla dikkat çekti, DiVincenzo 13 sayıyla ortaya çıktı, Alvarado 3 top çalmasıyla göz doldurdu. Tek gecelik patlama olabilir, ama sen yine de bu isimleri takipte tut.",
- "injSay": "Anthony Edwards revirde, ama sen merak etme, favorimiz dinlenirken bile bizim gözümüzde şampiyon gibi duruyor.",
+ "freeSay": "Derrick Jones Jr. 10 sayı ve 8 ribaund ile dikkat çekti, Donte DiVincenzo ise 4 üçlükle alev aldı. Bunlar tek gecelik patlama olabilir, sen yine de bu isimleri radarda tut.",
+ "injSay": "Revirde kalabalık bir aile var, Anthony Edwards'a sevgiler, hepsinin tez toparlanmasını diliyoruz.",
  "yorumKaynak": "claude"
 }
