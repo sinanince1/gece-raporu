@@ -46,8 +46,8 @@
      "kind": "cold"
     }
    ],
-   "note": "Ekibinin ribaund kalkanı olmuş, şutlarda biraz şansı kaçmış gibi duruyor.",
-   "say": "Michael Porter Jr. dün gece kırık şutlara rağmen dev bir iş çıkardı. Kafasını dik tutsun."
+   "note": "Şutlar kapıdan dönmüş ama sanki başka bir sınıfta oynuyordu. Gecenin kahramanı olarak mantığı yerine oturttu.",
+   "say": "Michael Porter Jr. dün gece takımın koltuğunu sırtladı. Şutlar biraz zorlansa da sonunda hakkını aldı."
   },
   {
    "name": "Brandon Miller",
@@ -72,8 +72,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Miller pası ve sahayı okumasıyla oyunun akıl hocası gibiydi.",
-   "say": "Brandon Miller bu gece oyunun beyniydi. Asistlerle ekibe yol gösterdi."
+   "note": "Pas trafiğini yöneten bir şef gibi sahayı ayarladı. Sayılar da geldi, ev sahibi gibi kendini rahat hissetti.",
+   "say": "Brandon Miller dün gece pas dünyasında bir sanatçı gibiydi. Takım arkadaşlarını parlattı."
   },
   {
    "name": "Zach Edey",
@@ -100,8 +100,8 @@
     "🚫 3 blok"
    ],
    "streaks": [],
-   "note": "Edey boyada sağlam bir gece geçirdi, bloklarla rakibe kapı kapattı.",
-   "say": "Zach Edey kısa sürede ama sağlam bir gece geçirdi. Bloklarıyla sahayı korudu."
+   "note": "Boyada nöbet tutan bir bekçi gibi davrandı, rakibin şutlarına uzun kollarıyla set çekti. Hücumda biraz mütevazı kaldı ama defansta ustaydı.",
+   "say": "Zach Edey dün gece boyada kapıyı tuttu. Rakibe geçit vermemek için çok çalıştı."
   },
   {
    "name": "Brice Sensabaugh",
@@ -126,8 +126,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sensabaugh sessiz ama verimli oynadı, takıma sakin bir kahve gibi geldi.",
-   "say": "Brice Sensabaugh sakin ve verimli oynadı. Üçlüğüyle de kendini hatırlattı."
+   "note": "Sessiz sedasız işini yapan bir sabah kahvesi gibi, sakin ama işe yarar. Kimse fark etmese de maça katkısı yerinde.",
+   "say": "Brice Sensabaugh dün gece sessiz bir çalışma yaptı. Pasıyla ve savunmasıyla takıma can verdi."
   },
   {
    "name": "Aaron Gordon",
@@ -152,8 +152,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Gordon sahada koşturan bir enerji topu gibiydi, tempo hiç düşmedi.",
-   "say": "Aaron Gordon enerjisiyle dikkat çekti. Pasları da ekibe yardımcı oldu."
+   "note": "Sayı kuyusu biraz susuzdu ama kenar çizgisinde hep ayaktaydı. Tahtadan topladığı toplarla kendi enerjisini gösterdi.",
+   "say": "Aaron Gordon dün gece tahtadan topları toplamakta usta bir isimdi. Şutlarda biraz zorlanmış ama emeği boşa gitmedi."
   },
   {
    "name": "Egor Dëmin",
@@ -178,8 +178,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Dëmin serbest atışta kusursuz, sahada ise biraz daha cesur olabilir.",
-   "say": "Egor Dëmin serbest atışta çok iyiydi. Sahadaki şutlarda biraz daha güven istiyor."
+   "note": "Serbest atış çizgisinde şov yaptı, sahada ise biraz kapı aradı. Çizgiden gelen puanlarla kendine güvenini topladı.",
+   "say": "Egor Dëmin dün gece serbest atışta kusursuzdu. Sahada ise biraz daha sabırlı olması gerekiyor."
   },
   {
    "name": "Bilal Coulibaly",
@@ -203,7 +203,9 @@
     "min": 19
    },
    "badges": [],
-   "streaks": []
+   "streaks": [],
+   "note": "Sayıya bir türlü ulaşamadı ama pasın dili gayet konuşkanmış, dinleyen herkes hak verdi. Bu gece biraz daha sayıyla konuşsun, biz de dinleriz.",
+   "say": "Bilal Coulibaly dün gece sayılarda sessiz kaldı. Pas yapmakta ise ustalığını gösterdi."
   }
  ],
  "idle": [
@@ -234,8 +236,8 @@
    "fta": 8,
    "min": 32
   },
-  "note": "Porter Jr. bu gece sahanın patronuydu; ribaund bölgesinde adeta kapıyı kilitlemiş.",
-  "say": "Michael Porter Jr. gecenin yıldızı! Ribaundu bizim kalkanımız gibiydi."
+  "note": "Atış yüzdesi biraz tökezledi ama serbest atış çizgisinde buz gibi bir soğukkanlılık vardı. Gecenin tartışmasız yıldızı bu adamdı.",
+  "say": "Michael Porter Jr. dün gecenin yıldızıydı. Şutlar biraz dağınık geçse de serbest atışta kusursuz bir gece geçirdi."
  },
  "flop": {
   "name": "Bilal Coulibaly",
@@ -254,8 +256,8 @@
    "fta": 0,
    "min": 19
   },
-  "note": "Coulibaly bu gece sayı hanesini unutmuş gibi; ama pasları hâlâ kusursuz, kendine acımasın.",
-  "say": "Bilal Coulibaly bu gece sayı tutmadı ama asistlerle hayatımızı kurtardı! Bir sonraki maça daha cömert olsun."
+  "note": "Sayı tahtasında kendini bulamadı ama pas konusunda konuşkanmış, dili çok iyi işliyordu. Bir sonraki sefere kaldığı yerden devam etmesi yeter.",
+  "say": "Bilal Coulibaly dün gece sayı tahtasında biraz gölgede kaldı. Pas tarafında ise kendini hatırlatmayı başardı."
  },
  "bench": null,
  "rival": {
@@ -280,8 +282,8 @@
    "fta": 8,
    "min": 38
   },
-  "note": "Booker bu gece tek kişilik bir yangın gibiydi, hem kendi takımını hem rakibi ısıttı.",
-  "say": "Devin Booker bu gece sahneyi aldı! Alabama Swingers'ın kralı olduğunu herkese gösterdi."
+  "note": "Rakip tarafın yıldızı sahneyi tamamen kendine çevirmiş, alkışı hak etti. Biz de onun parlayan gecesine kendi intikamımızı rakamlarda arayalım.",
+  "say": "Devin Booker dün gece rakibin en parlak ismiydi. Üç sayılık atışlarla tribünleri ateşledi."
  },
  "roster": [
   {
@@ -361,39 +363,39 @@
    ]
   },
   {
-   "name": "Egor Dëmin",
-   "nba": "BKN",
+   "name": "Ayo Dosunmu",
+   "nba": "MIN",
    "pos": "PG,SG",
-   "num": "8",
+   "num": null,
    "slot": "G",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-26",
-     "g": "D",
-     "pts": 9,
-     "reb": 0,
-     "ast": 2
+     "d": "2026-12-25",
+     "g": "B",
+     "pts": 18,
+     "reb": 7,
+     "ast": 4
     },
     {
      "d": "2026-12-23",
-     "g": "C",
-     "pts": 11,
+     "g": "B",
+     "pts": 14,
      "reb": 2,
-     "ast": 0
+     "ast": 6
     },
     {
      "d": "2026-12-21",
-     "g": "B",
-     "pts": 19,
+     "g": "F",
+     "pts": 7,
      "reb": 2,
-     "ast": 2
+     "ast": 1
     },
     {
-     "d": "2026-12-20",
-     "g": "A",
-     "pts": 17,
-     "reb": 6,
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 16,
+     "reb": 4,
      "ast": 4
     }
    ]
@@ -437,47 +439,33 @@
    ]
   },
   {
-   "name": "Brandon Miller",
-   "nba": "CHA",
-   "pos": "SF,PF",
-   "num": "24",
+   "name": "Aaron Gordon",
+   "nba": "LAC",
+   "pos": "PF,C",
+   "num": null,
    "slot": "PF",
    "status": "",
    "hist": [
     {
      "d": "2026-12-26",
-     "g": "B",
-     "pts": 19,
-     "reb": 5,
-     "ast": 7
+     "g": "D",
+     "pts": 10,
+     "reb": 6,
+     "ast": 3
     },
     {
      "d": "2026-12-23",
-     "g": "A+",
-     "pts": 35,
-     "reb": 3,
-     "ast": 3
+     "g": "C",
+     "pts": 19,
+     "reb": 4,
+     "ast": 5
     },
     {
      "d": "2026-12-21",
-     "g": "C",
-     "pts": 14,
-     "reb": 5,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-19",
-     "g": "B",
-     "pts": 18,
-     "reb": 2,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-18",
-     "g": "C",
-     "pts": 7,
-     "reb": 5,
-     "ast": 4
+     "g": "D",
+     "pts": 13,
+     "reb": 7,
+     "ast": 1
     }
    ]
   },
@@ -565,11 +553,163 @@
    ]
   },
   {
+   "name": "Dominick Barlow",
+   "nba": "PHI",
+   "pos": "PF,C",
+   "num": null,
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-25",
+     "g": "C",
+     "pts": 10,
+     "reb": 4,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 4,
+     "reb": 1,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-21",
+     "g": "D",
+     "pts": 4,
+     "reb": 2,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Brice Sensabaugh",
+   "nba": "UTA",
+   "pos": "SG,SF,PF",
+   "num": "28",
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-26",
+     "g": "C",
+     "pts": 7,
+     "reb": 1,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-23",
+     "g": "B",
+     "pts": 8,
+     "reb": 2,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-20",
+     "g": "C",
+     "pts": 9,
+     "reb": 2,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-18",
+     "g": "B",
+     "pts": 20,
+     "reb": 1,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Egor Dëmin",
+   "nba": "BKN",
+   "pos": "PG,SG",
+   "num": "8",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-26",
+     "g": "D",
+     "pts": 9,
+     "reb": 0,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 11,
+     "reb": 2,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-21",
+     "g": "B",
+     "pts": 19,
+     "reb": 2,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-20",
+     "g": "A",
+     "pts": 17,
+     "reb": 6,
+     "ast": 4
+    }
+   ]
+  },
+  {
+   "name": "Brandon Miller",
+   "nba": "CHA",
+   "pos": "SF,PF",
+   "num": "24",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-26",
+     "g": "B",
+     "pts": 19,
+     "reb": 5,
+     "ast": 7
+    },
+    {
+     "d": "2026-12-23",
+     "g": "A+",
+     "pts": 35,
+     "reb": 3,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-21",
+     "g": "C",
+     "pts": 14,
+     "reb": 5,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-19",
+     "g": "B",
+     "pts": 18,
+     "reb": 2,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-18",
+     "g": "C",
+     "pts": 7,
+     "reb": 5,
+     "ast": 4
+    }
+   ]
+  },
+  {
    "name": "Isaiah Hartenstein",
    "nba": "OKC",
    "pos": "C",
    "num": "55",
-   "slot": "C",
+   "slot": "BN",
    "status": "O",
    "hist": [
     {
@@ -606,144 +746,6 @@
      "pts": 11,
      "reb": 5,
      "ast": 4
-    }
-   ]
-  },
-  {
-   "name": "Aaron Gordon",
-   "nba": "LAC",
-   "pos": "PF,C",
-   "num": null,
-   "slot": "Util",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-26",
-     "g": "D",
-     "pts": 10,
-     "reb": 6,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-23",
-     "g": "C",
-     "pts": 19,
-     "reb": 4,
-     "ast": 5
-    },
-    {
-     "d": "2026-12-21",
-     "g": "D",
-     "pts": 13,
-     "reb": 7,
-     "ast": 1
-    }
-   ]
-  },
-  {
-   "name": "Ayo Dosunmu",
-   "nba": "MIN",
-   "pos": "PG,SG",
-   "num": null,
-   "slot": "Util",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-25",
-     "g": "B",
-     "pts": 18,
-     "reb": 7,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-23",
-     "g": "B",
-     "pts": 14,
-     "reb": 2,
-     "ast": 6
-    },
-    {
-     "d": "2026-12-21",
-     "g": "F",
-     "pts": 7,
-     "reb": 2,
-     "ast": 1
-    },
-    {
-     "d": "2026-12-18",
-     "g": "B",
-     "pts": 16,
-     "reb": 4,
-     "ast": 4
-    }
-   ]
-  },
-  {
-   "name": "Brice Sensabaugh",
-   "nba": "UTA",
-   "pos": "SG,SF,PF",
-   "num": "28",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-26",
-     "g": "C",
-     "pts": 7,
-     "reb": 1,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-23",
-     "g": "B",
-     "pts": 8,
-     "reb": 2,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-20",
-     "g": "C",
-     "pts": 9,
-     "reb": 2,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-18",
-     "g": "B",
-     "pts": 20,
-     "reb": 1,
-     "ast": 3
-    }
-   ]
-  },
-  {
-   "name": "Dominick Barlow",
-   "nba": "PHI",
-   "pos": "PF,C",
-   "num": null,
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-25",
-     "g": "C",
-     "pts": 10,
-     "reb": 4,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-23",
-     "g": "C",
-     "pts": 4,
-     "reb": 1,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-21",
-     "g": "D",
-     "pts": 4,
-     "reb": 2,
-     "ast": 0
     }
    ]
   },
@@ -1480,24 +1482,10 @@
     "time": "02:00"
    },
    {
-    "name": "Egor Dëmin",
-    "nba": "BKN",
-    "num": "8",
-    "vs": "@NYK",
-    "time": "02:00"
-   },
-   {
     "name": "Bilal Coulibaly",
     "nba": "WAS",
     "num": "0",
     "vs": "@CLE",
-    "time": "02:00"
-   },
-   {
-    "name": "Brandon Miller",
-    "nba": "CHA",
-    "num": "24",
-    "vs": "@MIA",
     "time": "02:00"
    },
    {
@@ -1515,6 +1503,20 @@
     "time": "02:00"
    },
    {
+    "name": "Egor Dëmin",
+    "nba": "BKN",
+    "num": "8",
+    "vs": "@NYK",
+    "time": "02:00"
+   },
+   {
+    "name": "Brandon Miller",
+    "nba": "CHA",
+    "num": "24",
+    "vs": "@MIA",
+    "time": "02:00"
+   },
+   {
     "name": "Ayo Dosunmu",
     "nba": "MIN",
     "num": null,
@@ -1529,17 +1531,17 @@
     "time": "05:00"
    },
    {
-    "name": "Zach Edey",
-    "nba": "MEM",
-    "num": 14,
-    "vs": "@LAL",
-    "time": "05:00"
-   },
-   {
     "name": "Aaron Gordon",
     "nba": "LAC",
     "num": null,
     "vs": "vs PHI",
+    "time": "05:00"
+   },
+   {
+    "name": "Zach Edey",
+    "nba": "MEM",
+    "num": 14,
+    "vs": "@LAL",
     "time": "05:00"
    },
    {
@@ -1554,20 +1556,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece 11 oyuncu sahada, 1 kişi yedekte; dizilişe bakmayı unutma."
+  "say": "Bu gece on bir oyuncu sahaya çıkıyor, bir kişi yedekte kalacak, o yüzden dizilişi iyi düşün."
  },
  "weekly": null,
  "looks": {},
- "sig": "e326f1e19e9a2111ac816530d3ee1937cc8c0874",
- "headline": "Hafta Hâlâ Açık",
- "intro": "Günaydın Adana Heat sahibi! Dün gece rakip Booker'la ateş açtı, bizim çocuklar biraz şans bekledi.",
- "catsSay": "Ribaund, blok ve top kaybında önde olsak da puanda, asistte ve üçlükte geriyiz.",
- "outro": "Hafta devam ediyor, kılıcı kınından çekmeye daha çok vaktimiz var!",
+ "sig": "536f006c72e42a45856abba99b0b51e7cd3b3343",
+ "headline": "Porter Ateşli, Skor Dar",
+ "intro": "Günaydın Adana Heat sahibi! Dün gece ateş vardı ama skor 3-6 ve ALABAMA SWINGERS önde.",
+ "catsSay": "Haftalık eşleşme hâlâ devam ediyor ve REB, BLK, TO kategorilerinde öndeyiz, geri kalanlarda biraz kıpırdanma gerekiyor.",
+ "outro": "Sabır, biraz strateji ve bolca cesaret; hafta hâlâ senin. Koltuğa geçmeden dizilişi bir kontrol et.",
  "push": {
-  "title": "Adana Heat 3-6 🏀",
-  "body": "Porter Jr. gecenin yıldızı oldu, Booker ateş açtı ama telafi zamanı sende!"
+  "title": "Adana Heat 3-6 ALABAMA SWINGERS 🏀",
+  "body": "Porter çizgiden sakin vurdu ama skor 3-6, kategoriler hâlâ açık. Toparlanma vakti!"
  },
- "freeSay": "Will Riley 24 sayı ve 9 ribaundla boşta gecenin en parlak ismiydi, sen ona bir göz at. Ronald Holland II ve Sion James da 16 ve 15 sayıyla dikkat çekti, ama bu tek gecelik patlama olabilir, sakin kal.",
- "injSay": "Revirde dinlenen Anthony Edwards'a ve ekibine geçmiş olsun; sabırla dönüşünü bekliyoruz.",
+ "freeSay": "Boşta bekleyen Will Riley dün gece yirmi dört sayıyla göz kırptı, sen de bu fırsata bakabilirsin. Tek gecelik bir patlama da olabilir, o yüzden acele etme.",
+ "injSay": "Revirde dört dostumuz dinleniyor, favori Anthony Edwards da dahil; iyileşince hepsi yeniden sahaya dönecek.",
  "yorumKaynak": "claude"
 }
