@@ -35,7 +35,7 @@
     "fga": 17,
     "ftm": 8,
     "fta": 8,
-    "min": 31
+    "min": 32
    },
    "badges": [
     "🥶 5/17 FG"
@@ -46,8 +46,8 @@
      "kind": "cold"
     }
    ],
-   "note": "Bu gecenin kahramanı, sanki serbest atış çizgisini kendi evi gibi kullanıyor.",
-   "say": "Michael Porter Jr. on dokuz sayı ve dokuz ribaundla sahada yer açtı; serbest atışlarda ise tam bir usta gibiydi."
+   "note": "Ekibinin ribaund kalkanı olmuş, şutlarda biraz şansı kaçmış gibi duruyor.",
+   "say": "Michael Porter Jr. dün gece kırık şutlara rağmen dev bir iş çıkardı. Kafasını dik tutsun."
   },
   {
    "name": "Brandon Miller",
@@ -72,8 +72,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Miller oyunu yönetti, sanki kulübün bir sonraki başkan adayı gibi.",
-   "say": "Brandon Miller on dokuz sayı ve yedi pasla iyi bir gece geçirdi; asist tarafında ustaca bir oyun kurucuydu."
+   "note": "Miller pası ve sahayı okumasıyla oyunun akıl hocası gibiydi.",
+   "say": "Brandon Miller bu gece oyunun beyniydi. Asistlerle ekibe yol gösterdi."
   },
   {
    "name": "Zach Edey",
@@ -100,8 +100,8 @@
     "🚫 3 blok"
    ],
    "streaks": [],
-   "note": "Edey boyayı koruyor, rakip hücumlar ona çarpıp geri dönüyor; dev gibi bir kapı görevlisi.",
-   "say": "Zach Edey dokuz sayı ve üç blokla rakibe kapıyı kapattı; boyada karşısında kimse rahat değildi."
+   "note": "Edey boyada sağlam bir gece geçirdi, bloklarla rakibe kapı kapattı.",
+   "say": "Zach Edey kısa sürede ama sağlam bir gece geçirdi. Bloklarıyla sahayı korudu."
   },
   {
    "name": "Brice Sensabaugh",
@@ -126,8 +126,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sensabaugh sessiz ama etkili; kimsenin fark etmediği sağlam bir sigorta poliçesi gibi.",
-   "say": "Brice Sensabaugh yedi sayı ve üç pasla dengeyi korudu; sessiz ama işini bilen bir isim."
+   "note": "Sensabaugh sessiz ama verimli oynadı, takıma sakin bir kahve gibi geldi.",
+   "say": "Brice Sensabaugh sakin ve verimli oynadı. Üçlüğüyle de kendini hatırlattı."
   },
   {
    "name": "Aaron Gordon",
@@ -152,8 +152,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Gordon altı ribaundla tahtada çalıştı, ama potaya bu gece biraz kapalı kaldı.",
-   "say": "Aaron Gordon on sayı, altı ribaund ve üç asistle sağlam bir gece geçirdi; atışlarında biraz daha sabır lazım."
+   "note": "Gordon sahada koşturan bir enerji topu gibiydi, tempo hiç düşmedi.",
+   "say": "Aaron Gordon enerjisiyle dikkat çekti. Pasları da ekibe yardımcı oldu."
   },
   {
    "name": "Egor Dëmin",
@@ -178,8 +178,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Dëmin serbest atışta kusursuzdu, sahada ise pusulasını kaybetmiş gibiydi.",
-   "say": "Egor Dëmin dokuz sayıyla geldi, serbest atışta altı altılık yaptı; sahada biraz daha net bir yön bulmalı."
+   "note": "Dëmin serbest atışta kusursuz, sahada ise biraz daha cesur olabilir.",
+   "say": "Egor Dëmin serbest atışta çok iyiydi. Sahadaki şutlarda biraz daha güven istiyor."
   },
   {
    "name": "Bilal Coulibaly",
@@ -200,12 +200,10 @@
     "fga": 5,
     "ftm": 0,
     "fta": 0,
-    "min": 18
+    "min": 19
    },
    "badges": [],
-   "streaks": [],
-   "note": "Coulibaly sahada iz bırakamadı ama pas tarafında hâlâ gözdeydi.",
-   "say": "Bilal Coulibaly sayı hanesinde boş kaldı, pasla ise tatlı bir gece geçirdi; bir sonraki maçta şut kolun seni bekliyor."
+   "streaks": []
   }
  ],
  "idle": [
@@ -234,10 +232,10 @@
    "fga": 17,
    "ftm": 8,
    "fta": 8,
-   "min": 31
+   "min": 32
   },
-  "note": "Porter bu gece sahanın en parlak ışığıydı; serbest atış çizgisinde soğukkanlılık ustası gibiydi.",
-  "say": "Michael Porter Jr. bu gece harika bir performans sergiledi, serbest atışlarda kusursuzdu; alkışlar senin!"
+  "note": "Porter Jr. bu gece sahanın patronuydu; ribaund bölgesinde adeta kapıyı kilitlemiş.",
+  "say": "Michael Porter Jr. gecenin yıldızı! Ribaundu bizim kalkanımız gibiydi."
  },
  "flop": {
   "name": "Bilal Coulibaly",
@@ -254,10 +252,10 @@
    "fga": 5,
    "ftm": 0,
    "fta": 0,
-   "min": 18
+   "min": 19
   },
-  "note": "Coulibaly potaya ulaşamadı ama pas dağıtmakta hâlâ gözdeydi; bu hayal kırıklığı değil, tatlı bir sınav.",
-  "say": "Bilal Coulibaly bu gece sayı hanesinde boş kaldı ama pas tarafında ustaydı; sıradaki maçta şut kolu seni bekliyor."
+  "note": "Coulibaly bu gece sayı hanesini unutmuş gibi; ama pasları hâlâ kusursuz, kendine acımasın.",
+  "say": "Bilal Coulibaly bu gece sayı tutmadı ama asistlerle hayatımızı kurtardı! Bir sonraki maça daha cömert olsun."
  },
  "bench": null,
  "rival": {
@@ -280,10 +278,10 @@
    "fga": 19,
    "ftm": 5,
    "fta": 8,
-   "min": 37
+   "min": 38
   },
-  "note": "Booker bu gece sanki kendi sahasındaymış gibi oynadı; rakip kampı şimdiden kutlamaya başlamış olabilir.",
-  "say": "Devin Booker otuz bir sayıyla rakibin yıldızı oldu; dört üçlükle de rakibe güzel bir kapak attı."
+  "note": "Booker bu gece tek kişilik bir yangın gibiydi, hem kendi takımını hem rakibi ısıttı.",
+  "say": "Devin Booker bu gece sahneyi aldı! Alabama Swingers'ın kralı olduğunu herkese gösterdi."
  },
  "roster": [
   {
@@ -1556,20 +1554,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece on bir oyuncu sahaya çıkıyor, bir isim de yedekte kalacak; dizilişi iyi düşün."
+  "say": "Bu gece 11 oyuncu sahada, 1 kişi yedekte; dizilişe bakmayı unutma."
  },
  "weekly": null,
  "looks": {},
- "sig": "a4cdd9ee36aff3a98f47e3c30dc2d858dfa2bd63",
- "headline": "Porter Sahneyi Aldı",
- "intro": "Günaydın Adana Heat sahibi! Dün gece Michael Porter Jr. sahneye çıktı, ama haftalık skor 3-6 ve rakip Alabama Swingers önde.",
- "catsSay": "Üç kategoride öndeyiz; rakip altı kategoride önde, ama yüzde farkı kıl payı kadar.",
- "outro": "Hafta devam ediyor, sahadan ayrılmak yok; kadroyu gözden geçirip sabırla bekle.",
+ "sig": "e326f1e19e9a2111ac816530d3ee1937cc8c0874",
+ "headline": "Hafta Hâlâ Açık",
+ "intro": "Günaydın Adana Heat sahibi! Dün gece rakip Booker'la ateş açtı, bizim çocuklar biraz şans bekledi.",
+ "catsSay": "Ribaund, blok ve top kaybında önde olsak da puanda, asistte ve üçlükte geriyiz.",
+ "outro": "Hafta devam ediyor, kılıcı kınından çekmeye daha çok vaktimiz var!",
  "push": {
-  "title": "Adana Heat 3-6 Alabama Swingers 🏀",
-  "body": "Porter ateş gibiydi, ama Booker'ın gecesi de dillere destan. Skor 3-6, hafta uzun, kolay pes etmeyiz!"
+  "title": "Adana Heat 3-6 🏀",
+  "body": "Porter Jr. gecenin yıldızı oldu, Booker ateş açtı ama telafi zamanı sende!"
  },
- "freeSay": "Will Riley bu gece 24 sayı, 9 ribaund ve 4 üçlükle dikkat çekti; sen onu boşta yakalayabilirsin ama tek gecelik patlama olabilir, dikkatli ol.",
- "injSay": "Favori oyuncun Anthony Edwards revirde dinleniyor; sabırlı ol, kapıda bekle.",
+ "freeSay": "Will Riley 24 sayı ve 9 ribaundla boşta gecenin en parlak ismiydi, sen ona bir göz at. Ronald Holland II ve Sion James da 16 ve 15 sayıyla dikkat çekti, ama bu tek gecelik patlama olabilir, sakin kal.",
+ "injSay": "Revirde dinlenen Anthony Edwards'a ve ekibine geçmiş olsun; sabırla dönüşünü bekliyoruz.",
  "yorumKaynak": "claude"
 }

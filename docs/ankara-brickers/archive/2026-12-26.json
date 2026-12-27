@@ -35,15 +35,13 @@
     "fga": 18,
     "ftm": 0,
     "fta": 0,
-    "min": 23
+    "min": 24
    },
    "badges": [
     "🧱 14 ribaund",
     "🚫 4 blok"
    ],
-   "streaks": [],
-   "note": "Boyalı alanda kapı gibi durdu, rakip içeri girmek için sıraya girdi.",
-   "say": "Clingan pota altında gerçek bir duvar gibiydi. Bu performansa sevinmemek mümkün değil."
+   "streaks": []
   },
   {
    "name": "Dyson Daniels",
@@ -64,15 +62,15 @@
     "fga": 16,
     "ftm": 0,
     "fta": 0,
-    "min": 34
+    "min": 35
    },
    "badges": [
     "🧱 14 ribaund",
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Sahada her işin ucundan tuttu, menüyü ezbere bilen bir garson gibi her masaya yetişti.",
-   "say": "Dyson Daniels dün gece kendini ayağa kaldıran bir adam gibiydi. Üç top çalması da ayrı bir keyif."
+   "note": "Sahada takım arkadaşlarına abi gibi yardım eder, saha onun mutfağı gibi.",
+   "say": "Dyson Daniels dün gece takımın omurgası oldu. Çift haneli dublede hiç çekinmedi."
   },
   {
    "name": "Ausar Thompson",
@@ -97,8 +95,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Pasları yerli yerine koydu, ama skor tablosunda biraz daha hırs bekliyoruz.",
-   "say": "Ausar Thompson pasları düzenli dağıttı. Pota önünde biraz daha cesaret görmek isteriz."
+   "note": "Sessiz sedasız çalıştı, sahada pas yolları onun elinde açıldı.",
+   "say": "Ausar Thompson dün gece sessiz sedasız çalıştı. Asistlerle takım arkadaşlarını parlattı."
   },
   {
    "name": "Wendell Carter Jr.",
@@ -125,8 +123,8 @@
     "🧱 12 ribaund"
    ],
    "streaks": [],
-   "note": "Tahtada vinç gibiydi, ama sayı defterinde biraz sessiz kaldı.",
-   "say": "Wendell Carter Jr. tahtayı adeta süpürdü. Sayı tarafında biraz sabır lazım."
+   "note": "Tahtada yine adamdı, ama şut tarafında bazı trenler onu kaçırdı.",
+   "say": "Wendell Carter Junior dün gece tahtada rahat hissetti. Şut tarafında şans biraz uzak durdu, sabır altın getirir."
   },
   {
    "name": "Nic Claxton",
@@ -153,8 +151,8 @@
     "🧱 15 ribaund"
    ],
    "streaks": [],
-   "note": "Serbest atış çizgisi ona biraz küs gibi, ama pota altında mıknatıs gibiydi.",
-   "say": "Nic Claxton dün gece dev gibiydi. Serbest atışlarda biraz kıvrandı ama genel tablo harikaydı."
+   "note": "Boyalı alanda kale gibiydi, serbest atış çizgisinde ise biraz titredi.",
+   "say": "Nic Claxton dün gece yakın mesafede duvar gibiydi. Serbest atış çizgisinde biraz titredi, bu hafta o kısmı düzeltir."
   },
   {
    "name": "Kris Murray",
@@ -175,12 +173,10 @@
     "fga": 5,
     "ftm": 0,
     "fta": 0,
-    "min": 23
+    "min": 24
    },
    "badges": [],
-   "streaks": [],
-   "note": "Kendini bulmaya çalışan bir yolcu gibiydi, yolu ama henüz tam bulamadı.",
-   "say": "Kris Murray dün gece zor bir gece geçirdi. Pes etmek yok, yeniden başlıyoruz."
+   "streaks": []
   }
  ],
  "idle": [
@@ -208,10 +204,10 @@
    "fga": 18,
    "ftm": 0,
    "fta": 0,
-   "min": 23
+   "min": 24
   },
-  "note": "Bu adam dün gece pota altına park yapmış gibiydi, rakipler oraya uğramaya bile cesaret edemedi.",
-  "say": "Donovan Clingan dün gece bambaşka bir adamdı, kendisine kupa hazırlayın. Pota altı onun evi gibiydi."
+  "note": "Bu adam sahaya çıkınca rakip potaları küçülüyor, tahtalar bile kendini çekip savunmaya geçiyor.",
+  "say": "Donovan Clingan dün gece tahtanın kralıydı, sahadaki herkes onun gölgesinde kaldı. Bu performansla kendine bir heykel bile hak etti."
  },
  "flop": {
   "name": "Kris Murray",
@@ -228,10 +224,10 @@
    "fga": 5,
    "ftm": 0,
    "fta": 0,
-   "min": 23
+   "min": 24
   },
-  "note": "Kris Murray dün gece sahada biraz kayıp bir çocuk gibiydi, ama herkes ilk günlerinde böyle bir gece yaşar.",
-  "say": "Kris Murray için dün gece sessiz geçti. Bir sonraki maçta ona bir bardak çay ısmarlayalım."
+  "note": "Dün gece sahada biraz hayalet gibiydi, ama hayaletler de sonunda geri döner.",
+  "say": "Kris Murray dün gece biraz kayboldu, belki otobüsü kaçırdı. Bir sonraki maçta kendini bulacağına eminim."
  },
  "bench": null,
  "rival": {
@@ -254,10 +250,10 @@
    "fga": 17,
    "ftm": 1,
    "fta": 1,
-   "min": 31
+   "min": 32
   },
-  "note": "Mamak Boyz'un bu gece en çok kafa yoran adamı belli, sahada yağmur gibi üçlük yağdırdı.",
-  "say": "Isaiah Joe dün gece üçlük hattında resital verdi. Bu gece onu sakin tutmak için ne gerekiyorsa yapın."
+  "note": "Bu adam üçlük hattında yağmur gibiydi, biz de şemsiyesiz yakalandık.",
+  "say": "Mamak Boyz'un Isaiah Joe'su dün gece resmen çılgına döndü, bizi ıslatmakta gecikmedi. Ama kapışmanın tadı da bu zaten."
  },
  "roster": [
   {
@@ -439,7 +435,7 @@
    "pos": "PF,C",
    "num": "3",
    "slot": "PF",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-22",
@@ -641,21 +637,13 @@
    ]
   },
   {
-   "name": "Alex Caruso",
-   "nba": "OKC",
-   "pos": "SG,SF",
-   "num": "9",
+   "name": "Jalen Duren",
+   "nba": "DET",
+   "pos": "C",
+   "num": "0",
    "slot": "BN",
    "status": "O",
-   "hist": [
-    {
-     "d": "2026-12-25",
-     "g": "F",
-     "pts": 7,
-     "reb": 2,
-     "ast": 5
-    }
-   ]
+   "hist": []
   },
   {
    "name": "Nic Claxton",
@@ -706,13 +694,21 @@
    ]
   },
   {
-   "name": "Jalen Duren",
-   "nba": "DET",
-   "pos": "C",
-   "num": "0",
+   "name": "Alex Caruso",
+   "nba": "OKC",
+   "pos": "SG,SF",
+   "num": "9",
    "slot": "IL",
    "status": "O",
-   "hist": []
+   "hist": [
+    {
+     "d": "2026-12-25",
+     "g": "F",
+     "pts": 7,
+     "reb": 2,
+     "ast": 5
+    }
+   ]
   }
  ],
  "league": [
@@ -1334,9 +1330,9 @@
  ],
  "injured": [
   {
-   "name": "Anthony Davis",
-   "nba": "WAS",
-   "num": "3",
+   "name": "Jalen Duren",
+   "nba": "DET",
+   "num": "0",
    "kind": "O",
    "status": "O"
   },
@@ -1348,15 +1344,22 @@
    "status": "O"
   },
   {
-   "name": "Jalen Duren",
-   "nba": "DET",
-   "num": "0",
-   "kind": "O",
-   "status": "O"
+   "name": "Anthony Davis",
+   "nba": "WAS",
+   "num": "3",
+   "kind": "Q",
+   "status": "Q"
   }
  ],
  "tonight": {
   "games": [
+   {
+    "name": "Anthony Davis",
+    "nba": "WAS",
+    "num": "3",
+    "vs": "@CLE",
+    "time": "02:00"
+   },
    {
     "name": "Wendell Carter Jr.",
     "nba": "ORL",
@@ -1421,64 +1424,24 @@
     "time": "05:00"
    }
   ],
-  "tip": "Bu gece 9 oyuncunun maçı var, 1 yer boş kalıyor.",
+  "tip": "Bu gece tam kadro sahada.",
   "pick": null,
-  "stream": [
-   {
-    "name": "Will Riley",
-    "nba": "WAS",
-    "pos": "SF,PF",
-    "num": "27",
-    "own": "FA",
-    "grade": "A",
-    "vs": "@CLE",
-    "time": "02:00",
-    "pts": 24,
-    "reb": 9,
-    "ast": 2
-   },
-   {
-    "name": "Ronald Holland II",
-    "nba": "DET",
-    "pos": "SF,PF",
-    "num": null,
-    "own": "FA",
-    "grade": "A",
-    "vs": "vs POR",
-    "time": "03:00",
-    "pts": 16,
-    "reb": 8,
-    "ast": 1
-   },
-   {
-    "name": "Sion James",
-    "nba": "CHA",
-    "pos": "SG,SF",
-    "num": "4",
-    "own": "FA",
-    "grade": "B",
-    "vs": "@MIA",
-    "time": "02:00",
-    "pts": 15,
-    "reb": 2,
-    "ast": 1
-   }
-  ],
-  "empty": 1,
-  "say": "Bu gece Carter, Thompson, Daniels, Clingan ve Murray sahada, hepsi senin için koşacak."
+  "stream": [],
+  "empty": 0,
+  "say": "Bu gece tam kadro sahada, Clingan 03:00'te Detroit'te boy gösterecek, sen de koltuğundan kalkma."
  },
  "weekly": null,
  "looks": {},
- "sig": "d1deeaa92e2b3d10e7b3861e8cbc1b5bc085211c",
+ "sig": "2abb79a42220418aef6caa39630bf6ad04b1f069",
  "headline": "Brickers Öne Geçti",
- "intro": "Günaydın patron! Dün gece Brickers sahada iyi bir iş çıkardı ve skor şu an beşe dört bizde.",
- "catsSay": "Beş kategoride önde, dört kategoride geride olduğumuz için skor beşe dört ve hafta henüz bitmedi.",
- "outro": "Kahveni al, bu hafta daha çok şey olabilir. Şimdilik keyfini çıkar patron!",
+ "intro": "Günaydın Ankara Brickers sahibi! Dün gece Mamak Boyz karşısında skor 5-4 bizde ve Clingan sahnenin kralı oldu.",
+ "catsSay": "Skor 5-4 bizde; FG yüzdesi, ribaund, top çalma, blok ve top kaybında öndeyiz, üçlük, serbest atış, sayı ve asistte geride kaldık.",
+ "outro": "Hafta henüz bitmedi, kahveni al ve tetikte kal.",
  "push": {
   "title": "Brickers 5-4 önde! 🏀",
-  "body": "Dün gece Clingan pota altında kral gibiydi, ama Isaiah Joe'ya dikkat! Skor hâlâ bizde, keyfini çıkar."
+  "body": "Clingan tahtayı zapt etti, Mamak Boyz'a nefes aldırmadık. Sabah kahvesi bu sefer tatlı."
  },
- "freeSay": "Will Riley 24 sayı ve 4 üçlükle, Ronald Holland II 16 sayı ve 8 ribaundla, Sion James ise 15 sayı ve 3 üçlükle göz kamaştırdı. Sen bu gösteriye kanıp hemen kadroya almadan önce tek gecelik bir patlama olabileceğini aklında tut.",
- "injSay": "Revirdeki Anthony Davis, Alex Caruso ve Jalen Duren'e geçmiş olsun, dinlensinler ve sağlıklı dönsünler.",
+ "freeSay": "Sen boşta bakmadan geçme, Will Riley 24 sayıyla, Ronald Holland II ise 16 sayı ve 8 ribaundla dikkat çekti. Tek gecelik patlama olabilir, yine de bu isimleri takipte tutmak iyi fikir.",
+ "injSay": "Revirdeki arkadaşlarımıza geçmiş olsun diyoruz, kendilerine iyi baksınlar ki sağlıkla sahaya dönsünler.",
  "yorumKaynak": "claude"
 }

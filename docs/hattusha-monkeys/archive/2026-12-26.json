@@ -41,8 +41,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Zion dün gece fırtına gibi esti, herkes onun ritmine ayak uydurmaya çalıştı.",
-   "say": "Zion Williamson yirmi dokuz sayıyla fırtına gibi esti."
+   "note": "Zion dün gece sanki kendi arenasındaymış gibi oynadı. Rakip savunma ona yetişmekte zorlandı.",
+   "say": "Zion Williamson resmen sahanın hakimi oldu."
   },
   {
    "name": "Miles Bridges",
@@ -63,12 +63,12 @@
     "fga": 13,
     "ftm": 0,
     "fta": 0,
-    "min": 37
+    "min": 38
    },
    "badges": [],
    "streaks": [],
-   "note": "Miles Bridges sahada usta bir şef gibi oyunu yönetti, herkes tabağını aldı.",
-   "say": "Miles Bridges dört asistle takıma yön verdi."
+   "note": "Miles asist yapmakla yetinmedi, üçlükle de maça renk kattı. Gerçek bir pas makinesi gibiydi.",
+   "say": "Miles Bridges asistle ve üçlükle sahneye çıktı, güzel bir gece geçirdi."
   },
   {
    "name": "Jerami Grant",
@@ -93,8 +93,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Jerami Grant az süre aldı ama savunmada kapıyı kilitleyen bekçi gibi davrandı.",
-   "say": "Jerami Grant az süreyle çok iş çıkardı, savunmada kapı bekçisi oldu."
+   "note": "Jerami bloklarla rakibe trafik açtı, yerinden kıpırdamadan koca bir duvar gibiydi.",
+   "say": "Jerami Grant bloklarla rakibin yolunu kesti, sağlam bir performans."
   },
   {
    "name": "Matas Buzelis",
@@ -115,14 +115,14 @@
     "fga": 7,
     "ftm": 4,
     "fta": 5,
-    "min": 26
+    "min": 27
    },
    "badges": [
     "🗑️ 5 top kaybı"
    ],
    "streaks": [],
-   "note": "Matas Buzelis oyun kurmayı severek yaptı, ama top kayıplarında biraz gaza geldi.",
-   "say": "Matas Buzelis oyun kurucu gibi davrandı, topu biraz fazla sevdi."
+   "note": "Matas oyunu kurmakta usta, ama top kaybı listesinde biraz fazla yer kaplamış. Yakında daha temiz oynayacağına eminim.",
+   "say": "Matas Buzelis oyunu güzel kurdu, top kayıplarına biraz dikkat etmeli."
   },
   {
    "name": "Ace Bailey",
@@ -147,8 +147,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Ace Bailey dün gece basketbolla kavga etti, ama bu kavgadan galip çıkamadı.",
-   "say": "Ace Bailey dün gece basketbolla kavga etti, kazananı belli değildi."
+   "note": "Ace tahtada kendini gösterdi ama şutları bu gece sanki tatile çıkmıştı. Ufak bir moladan sonra geri döner.",
+   "say": "Ace Bailey şutlarda zorlandı ama tahtada çalışmasını sürdürdü."
   }
  ],
  "idle": [
@@ -178,8 +178,8 @@
    "fta": 7,
    "min": 39
   },
-  "note": "Zion dün gece sahnenin tek sahibiydi, rakip savunma onu durdurmak için planlı bir kâğıt bile bulamadı.",
-  "say": "Zion Williamson dün gece maymunların kralı oldu, alkışlar ona!"
+  "note": "Zion sahaya çıktığında rakip savunma şemsiye aramaya başladı. Bu adam dün gece basketbolu yeniden icat etti.",
+  "say": "Zion Williamson dün gece gecenin yıldızı oldu. Harika bir performans, tam bir şov!"
  },
  "flop": {
   "name": "Ace Bailey",
@@ -198,8 +198,8 @@
    "fta": 0,
    "min": 33
   },
-  "note": "Ace Bailey dün gece potayla küs kaldı, topların çoğu ona sırtını döndü.",
-  "say": "Ace Bailey dün gece potayla küs kaldı, bir sonraki gece barışacağına eminim."
+  "note": "Ace tahtada ter döktü ama şutlar bu gece uzaktan selam vermeye devam etti. Bir sonraki maçta bu şutlar da kendine gelir.",
+  "say": "Ace Bailey tahtada çalıştı ama şutlarda biraz üşendi. Gelecek gece daha iyisini bekliyoruz."
  },
  "bench": null,
  "rival": {
@@ -222,10 +222,10 @@
    "fga": 18,
    "ftm": 0,
    "fta": 3,
-   "min": 31
+   "min": 32
   },
-  "note": "Alex Sarr rakibin en parlak yıldızıydı, ama tek başına bir takımı sırtlayamadı.",
-  "say": "Alex Sarr rakipte ışıldadı ama takım maçı kazanamadı."
+  "note": "Alex Sarr, Batı Can't'in gözbebeği olduğunu gösterdi. Çift-çiftini yapıp bize kollarını sıvadı, ama biz de pes etmeyiz.",
+  "say": "Alex Sarr rakip kampın yıldızı. Ona biraz yakından bakmakta fayda var."
  },
  "roster": [
   {
@@ -234,7 +234,7 @@
    "pos": "PG",
    "num": "10",
    "slot": "PG",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-23",
@@ -1367,18 +1367,18 @@
  ],
  "injured": [
   {
-   "name": "Darius Garland",
-   "nba": "LAC",
-   "num": "10",
-   "kind": "O",
-   "status": "O"
-  },
-  {
    "name": "S. Gilgeous-Alexander",
    "nba": "OKC",
    "num": null,
    "kind": "O",
    "status": "O"
+  },
+  {
+   "name": "Darius Garland",
+   "nba": "LAC",
+   "num": "10",
+   "kind": "Q",
+   "status": "Q"
   }
  ],
  "tonight": {
@@ -1412,6 +1412,13 @@
     "time": "04:30"
    },
    {
+    "name": "Darius Garland",
+    "nba": "LAC",
+    "num": "10",
+    "vs": "vs PHI",
+    "time": "05:00"
+   },
+   {
     "name": "Quentin Grimes",
     "nba": "LAL",
     "num": null,
@@ -1440,7 +1447,7 @@
     "time": "05:00"
    }
   ],
-  "tip": "Bu gece 8 oyuncunun maçı var, 2 yer boş kalıyor.",
+  "tip": "Bu gece 9 oyuncunun maçı var, 1 yer boş kalıyor.",
   "pick": null,
   "stream": [
    {
@@ -1483,21 +1490,21 @@
     "ast": 1
    }
   ],
-  "empty": 2,
-  "say": "Bu gece sekiz oyuncu sahaya çıkıyor, iki yer boş kalıyor."
+  "empty": 1,
+  "say": "Bu gece Klay Thompson, Ace Bailey ve Austin Reaves sahaya çıkıyor, Garland için de koltuk sıcak tutuluyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "9109da900578b07aa46337d62ba796c315359540",
- "headline": "Maymunlar Zirvede",
- "intro": "Günaydın Hattusha patronu! Dün gece maymunlar sahada şenlik yaptı.",
- "catsSay": "Haftalık eşleşmede 7-2 öndeyiz, hafta devam ediyor, ama asist ve üçlükte biraz geride kaldık.",
- "outro": "Kahveni al, maymunlar hazır, sen de hazır ol.",
+ "sig": "2daba61aff8ac7581332f213ea3e28b2a49a575f",
+ "headline": "Zion Şov Yaptı, 7-2",
+ "intro": "Günaydın Hattusha patronu! Dün gece Zion Williamson sahneyi tamamen kendine aldı. Kategorilerde de keyfimiz yerinde.",
+ "catsSay": "Haftalık eşleşmede 9 kategoriden 7'sinde öndeyiz, ama hafta daha bitmedi, dikkat etmekte fayda var.",
+ "outro": "Kahvenizi alın, bu gece de tribünlerdeki yerinizi kapmayı unutmayın.",
  "push": {
-  "title": "Monkeys 7-2 önde! 🐒",
-  "body": "Zion sahneyi yaktı, ama hafta bitmedi; kategorilerde hâlâ kıvılcım var, dikkatli ol!"
+  "title": "Hattusha Monkeys 7-2 Batı Can't 🏀",
+  "body": "Zion 29 sayıyla sahneyi çaldı, kategorilerde 7-2 önde gidiyoruz. Batı Can't bu akşam biraz dikkat etsin!"
  },
- "freeSay": "Sen Will Riley'e bir göz at, 24 sayı ve 4 üçlükle dün gece herkesi uyandırdı. Ama unutma, bu tek gecelik bir patlama da olabilir.",
- "injSay": "Revirdeki dostlarımız şifa bulsun, sabırla dönmelerini bekliyoruz.",
+ "freeSay": "Will Riley 24 sayı ve 9 ribaundla dün gece dikkat çekti, sen de ona bir göz atabilirsin. Ama tek bir geceye bakıp heyecana kapılma, bu bir patlama da olabilir.",
+ "injSay": "Revir biraz kalabalık ama ekibin şifacıları işbaşında, sabırla bekleyelim.",
  "yorumKaynak": "claude"
 }

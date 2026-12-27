@@ -35,14 +35,14 @@
     "fga": 17,
     "ftm": 1,
     "fta": 1,
-    "min": 31
+    "min": 32
    },
    "badges": [
     "🔥 7 üçlük"
    ],
    "streaks": [],
-   "note": "Üçlükler peş peşe düştü, bu gece hiçbir savunma onu durduramadı.",
-   "say": "Isaiah Joe şut atışlarında tam bir usta gibiydi. Tebrikler sana, bu gece gurur duy."
+   "note": "Parkede ateş yağdırdı, rakip savunma ona dur demeyi unuttu.",
+   "say": "Isaiah Joe bu gece kıvılcım saçtı. Rakip savunma ona dur demeyi unuttu."
   },
   {
    "name": "Saddiq Bey",
@@ -67,8 +67,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Saddiq Bey sessiz sakin ama her işi yerine getirdi, takımın sigortası gibi.",
-   "say": "Saddiq Bey serbest atışlarda kusursuzdu. Böyle sakin oyuncular takımın kalbi olur."
+   "note": "Sessiz sakin ama sahada sıkı bir adam, sanki her hamlesini önceden planlamış.",
+   "say": "Saddiq Bey bu gece sakin ama işini bilen bir oyuncuydu. Serbest atışlarda gözünü kırpmadı, tam bir soğukkanlılık ustası."
   },
   {
    "name": "Ja Morant",
@@ -97,8 +97,8 @@
     "🧠 9 asist"
    ],
    "streaks": [],
-   "note": "Banktan çıkan bu gece sahayı titretti, koçun yüzü sevinçten kıpkırmızıydı.",
-   "say": "Ja Morant yedekten fırlayıp sahanın ortasına kendini attı. Sen ona bir alkış borçlusun."
+   "note": "Kulübede beklemek ona göre değilmiş, sahaya çıkınca herkesin kalbini ele geçirdi.",
+   "say": "Ja Morant yedekte kaldı ama sahaya çıkınca herkesi şaşırttı. Kulübe onun için fazla dardı."
   },
   {
    "name": "Kingston Flemings",
@@ -119,12 +119,12 @@
     "fga": 11,
     "ftm": 0,
     "fta": 0,
-    "min": 34
+    "min": 35
    },
    "badges": [],
    "streaks": [],
-   "note": "Flemings top elinde bir satranç ustası gibiydi, rakip savunma bile kafası karıştı.",
-   "say": "Kingston Flemings pas tarafında harika bir oyun kurdu. Gören herkes gülümsedi."
+   "note": "Pas atmaya bayılan bir adam, sanki asist yapmak için doğmuş.",
+   "say": "Kingston Flemings bu gece oyun kurucu gibi davrandı. Arkadaşlarını parlattı, kendisi de sahada iyi bir iş çıkardı."
   },
   {
    "name": "Robert Williams III",
@@ -145,12 +145,12 @@
     "fga": 3,
     "ftm": 0,
     "fta": 0,
-    "min": 16
+    "min": 17
    },
    "badges": [],
    "streaks": [],
-   "note": "Robert Williams III boyadaki büyük abimiz gibiydi, rakibe rahat nefes aldırmadı.",
-   "say": "Robert Williams III tahtayı tek başına toparlamaya çalıştı. Kısa ama etkili bir gece oldu."
+   "note": "Boyada duvar gibiydi, rakipler ona çarpıp geri döndü.",
+   "say": "Robert Williams III boyada duvar gibiydi. Rakip oyuncular ona çarpıp geri döndü, bu adam kapının bekçisi."
   },
   {
    "name": "Deni Avdija",
@@ -177,8 +177,8 @@
     "🥶 3/11 FG"
    ],
    "streaks": [],
-   "note": "Deni Avdija bu gece şut atışlarında biraz kayboldu ama tekrar parlayacağına inanıyoruz.",
-   "say": "Deni Avdija sahada biraz yorgun düştü. Sen onun bir sonraki maçta toparlanacağını biliyorsun."
+   "note": "Şutları biraz kapalı kaldı ama defansta hep ayaktaydı, çalışmayı ihmal etmedi.",
+   "say": "Deni Avdija bu gece şutlarda zorlandı ama savunmada hep oradaydı. Sabır, şutlar da kendini gösterecek."
   },
   {
    "name": "Derik Queen",
@@ -199,12 +199,12 @@
     "fga": 2,
     "ftm": 4,
     "fta": 6,
-    "min": 14
+    "min": 15
    },
    "badges": [],
    "streaks": [],
-   "note": "Derik Queen serbest atış çizgisinde metronom gibi takıldı, minik bir mucize.",
-   "say": "Derik Queen serbest atışlarda sakin kalmayı biliyor. Ona biraz güven vermeyi unutma."
+   "note": "Serbest atış çizgisinde iyi bir gece geçirdi, belki de çizgiye daha çok aşık.",
+   "say": "Derik Queen bu gece sakin ve kararlı oynadı. Atış çizgisinde kendini çok rahat hissetti."
   },
   {
    "name": "Josh Giddey",
@@ -231,8 +231,8 @@
     "🧠 9 asist"
    ],
    "streaks": [],
-   "note": "Giddey pas yapmayı biliyor ama bu gece toplar elinden kaydı, yine de umudumuz büyük.",
-   "say": "Josh Giddey bu gece sana biraz sabır sınavı yaşattı. Ama o yetenekli, yakında yine şov yapacak."
+   "note": "Pas tarafında kral, şut tarafında ise biraz huysuz bir çocuk gibiydi.",
+   "say": "Josh Giddey bu gece pas tarafında kraldı ama şutlarında huysuzluk yaptı. Bir sonraki maçta bu huysuzluğu geride bırakması yeter."
   }
  ],
  "idle": [
@@ -259,10 +259,10 @@
    "fga": 17,
    "ftm": 1,
    "fta": 1,
-   "min": 31
+   "min": 32
   },
-  "note": "Bu gece saha adeta Isaiah Joe'nun kiralık evi gibiydi, üçlükler kapıdan girip kapıdan çıktı.",
-  "say": "Isaiah Joe bu gece resmen sahanın sahibiydi, tebrikler sana!"
+  "note": "Bu gece sahanın ateşi tek başına o, rakip savunma ısınmak için ona bakmak zorunda kaldı.",
+  "say": "Isaiah Joe bu gece sahada ateş topu gibiydi. Mamak Boyz için bu bir hediye, kendisi için de bir gurur gecesi."
  },
  "flop": {
   "name": "Josh Giddey",
@@ -281,8 +281,8 @@
    "fta": 4,
    "min": 32
   },
-  "note": "Giddey bu gece pasör olarak parladı ama toplarını da rakibe bol bol hediye etti, sabır bizden.",
-  "say": "Josh Giddey bu gece biraz fazla top kaybetti. Yine de asistleriyle seni gülümsetmeye devam etti."
+  "note": "Bu gece sanki iki ayrı adam oynadı, biri pasları dağıttı, diğeri şutları kaçırdı.",
+  "say": "Josh Giddey bu gece pas makinesi gibiydi ama şutlarında biraz aksadı. Bir sonraki maçta kral yine kendisi olacak gibi duruyor."
  },
  "bench": {
   "name": "Ja Morant",
@@ -301,8 +301,8 @@
    "fta": 9,
    "min": 36
   },
-  "note": "Ja Morant banktan çıkıp sahayı yaktı, koçun telefonu bu gece kesin çalmıştır.",
-  "say": "Ja Morant yedekten fırladı ve sahayı yaktı. Bu gece kimin hatası olduğunu sen biliyorsun."
+  "note": "Yedek kulübesinde oturmak ona göre değilmiş, koca bir maç çıkarıp hepimizi ayağa kaldırdı.",
+  "say": "Ja Morant yedekte kaldı ama sahaya çıkınca otuz beş sayıyla herkesi kıskandırdı. Bundan sonra kulübeye giderken ayakkabısını yanında taşısın."
  },
  "rival": {
   "name": "Donovan Clingan",
@@ -324,10 +324,10 @@
    "fga": 18,
    "ftm": 0,
    "fta": 0,
-   "min": 23
+   "min": 24
   },
-  "note": "Donovan Clingan boyada bir dev gibiydi, bizim koca oyunculara bile geçit vermedi.",
-  "say": "Donovan Clingan bu gece boyayı ev sahibi gibi yönetti. Bir sonraki maçta kapıyı sen kapat."
+  "note": "Boyası Clingan'ın kapısı gibiydi, rakip kendi evinde misafir gibi dolandı.",
+  "say": "Donovan Clingan rakip tarafın bekçisiydi, boyayı kendine ev yaptı. Biraz daha gevşek olsaydık bu adam bizi evinden kovardı."
  },
  "roster": [
   {
@@ -1600,20 +1600,20 @@
    }
   ],
   "empty": 1,
-  "say": "Bu gece saat üçte Isaiah Joe POR karşısında sahaya çıkıyor, hazır ol!"
+  "say": "Bu gece dokuz oyuncunun maçı var, bir yer de boş kalıyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "d859b15377a18aea627e9d8d0962eba05ce82118",
- "headline": "Joe Ateş Püskürttü",
- "intro": "Günaydın sahip! Dün gece sahada hem sevinç hem de biraz kahkaha vardı. Skor hâlâ dörtle beş ama hafta daha yeni ısınıyor.",
- "catsSay": "Dört kategoride önde, beş kategoride gerideyiz; hafta hâlâ açık.",
- "outro": "Kahveni al, kadroyu bir daha gözden geçir ve bu akşam için bol şans!",
+ "sig": "8c9f352d697a0ae73f2b344eb2bd9957bbb0a916",
+ "headline": "Joe Ateşledi, Hafta Açık",
+ "intro": "Günaydın Mamak Boyz sahibi! Dün gece saha yine ateşliydi, Isaiah Joe kıvılcım saçtı ama skor hâlâ dengede.",
+ "catsSay": "Dört kategoride önde, beş kategoride gerideyiz; skor 4-5 ve hafta hâlâ devam ediyor.",
+ "outro": "Kulübe kalabalık, sahada ise hâlâ iş var. Dikkatini kaybetme, hafta daha bitmedi.",
  "push": {
   "title": "Mamak Boyz 4-5 Ankara Brickers 🏀",
-  "body": "Joe ateş püskürttü, Morant banktan bakakaldı! Skor 4-5, hafta daha bitmedi, rövanş bizde."
+  "body": "Joe ateş püskürttü, yedekteki Morant 35 sayıyla ortalığı karıştırdı; Giddey şutlarda biraz kaçırdı."
  },
- "freeSay": "Bu gece Will Riley 24 sayı atıp sana bir hatırlatma yaptı: bu tür patlamalar bazen tek geceye aittir. Ronald Holland II 16 sayı ve 8 ribaundla boşta dikkat çekti, Sion James da 15 sayıyla sana kapı araladı. Sen bu isimleri takip listene almayı düşün ama bir gecelik parıltıya da dikkat et.",
- "injSay": "Jalen Johnson ve Franz Wagner revirde dinleniyor, yakında sahaya dönüp bizi yeniden coşturacaklar.",
+ "freeSay": "Sen bu sabah Will Riley'e bir bak: 24 sayı ve 9 ribaundla boşta parlayan bir yıldız çıktı. Yine de bunun tek gecelik bir patlama olabileceğini aklından çıkarma; Ronald Holland II ve Sion James da radarda.",
+ "injSay": "Revirde iki isim var, ikisine de geçmiş olsun diyoruz; sağlıkla sahaya dönsünler.",
  "yorumKaynak": "claude"
 }

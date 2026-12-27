@@ -35,7 +35,7 @@
     "fga": 14,
     "ftm": 3,
     "fta": 3,
-    "min": 30
+    "min": 31
    },
    "badges": [
     "🧠 11 asist",
@@ -47,8 +47,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Spencer'ın asistleri pas defterine dönüşmüş, takım arkadaşları onu takip etmekten yorulmuş.",
-   "say": "Cam Spencer dün gece sahanın kralıydı, asistlerle ortalığı yıktı."
+   "note": "Dün gece top onun elinde şarkı söyledi, pasları bir orkestra şefi gibi yönetti.",
+   "say": "Cam Spencer dün gece parlayan yıldızdı. Bu performans koleksiyonuna altın yaldız!"
   },
   {
    "name": "Trae Young",
@@ -76,8 +76,8 @@
     "🧤 4 top çalma"
    ],
    "streaks": [],
-   "note": "Trae Young bu gece rakip savunmasını yoran bir kedi gibiydi, serbest atışta ise nişangahtaydı.",
-   "say": "Trae Young dün gece on üç sayı ve on asistle takımını taşıdı; serbest atışta da kusursuzdu."
+   "note": "Pasörlük sanatını sergiledi, sahanın şairi gibi oynadı.",
+   "say": "Trae Young dün gece pasörlük dersi verdi. Bu gece de sahneye hazır."
   },
   {
    "name": "Nikola Vučević",
@@ -98,14 +98,14 @@
     "fga": 8,
     "ftm": 0,
     "fta": 0,
-    "min": 27
+    "min": 28
    },
    "badges": [
     "🧱 12 ribaund"
    ],
    "streaks": [],
-   "note": "Vučević tahtada dev gibi duruyordu, ribaundlar ona bağlanmış gibiydi.",
-   "say": "Nikola Vučević dün gece sahada dev gibiydi; ribaund toplamakta ustalığını gösterdi, şut biraz uzak kaldı."
+   "note": "Tahtalarda çalıştı ama skor tabelasında biraz sessiz kaldı; ustalar da bazen mola verir.",
+   "say": "Nikola Vučević tahtalarda dağ gibiydi. Bu gece gözünü sayılara dikmeli."
   },
   {
    "name": "Ivica Zubac",
@@ -126,14 +126,14 @@
     "fga": 9,
     "ftm": 2,
     "fta": 4,
-    "min": 33
+    "min": 34
    },
    "badges": [
     "🧱 14 ribaund"
    ],
    "streaks": [],
-   "note": "Zubac bu gece tahtanın tek hakimiydi, rakipler onu aşmak için sabır ipine dayandı.",
-   "say": "Ivica Zubac dün gece çift haneli sayı ve ribaundla takımına omurga oldu."
+   "note": "Boyayı kendi evi gibi kullandı, rakipler oradan geçmeyi unutsun.",
+   "say": "Ivica Zubac dün gece boyanın efendisiydi. Bu gece de aynı enerji lazım."
   },
   {
    "name": "Khaman Maluach",
@@ -158,8 +158,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Maluach bu gece ağır çekimde bir maç çıkardı, ama serbest atışlarda sağlam kaldı.",
-   "say": "Khaman Maluach dün gece on sayıyla dikkat çekti; serbest atışlarda da güvenilirdi."
+   "note": "Genç enerjiyle koşturdu, dakikası kısaydı ama ateşi hiç sönmedi.",
+   "say": "Khaman Maluach dün gece gençlik gücünü gösterdi. Ona alkış!"
   },
   {
    "name": "Zaccharie Risacher",
@@ -180,12 +180,12 @@
     "fga": 5,
     "ftm": 0,
     "fta": 0,
-    "min": 19
+    "min": 20
    },
    "badges": [],
    "streaks": [],
-   "note": "Risacher bu gece sahada misafir gibiydi, biraz daha kendine güvenmesi gerekiyor.",
-   "say": "Zaccharie Risacher dün gece kendi standardının altında kaldı, sıradaki maça daha iyi hazırlanmalı."
+   "note": "Dün gece sahada biraz kayıp bir tilki gibiydi, ama tilkiler de geri döner.",
+   "say": "Zaccharie Risacher dün gece sahada kayboldu. Bu gece yeniden parlamanın vakti!"
   }
  ],
  "idle": [
@@ -193,9 +193,9 @@
   "Bam Adebayo (maçı yoktu)",
   "Jaden McDaniels (maçı yoktu)",
   "Karl-Anthony Towns (maçı yoktu)",
-  "Trey Lyles (maçı yoktu)",
   "Tari Eason (maçı yoktu)",
-  "Amen Thompson (oynamadı)",
+  "Amen Thompson (maçı yoktu)",
+  "Derrick Jones Jr. (maçı yoktu)",
   "CJ McCollum (IL)"
  ],
  "mvp": {
@@ -213,10 +213,10 @@
    "fga": 14,
    "ftm": 3,
    "fta": 3,
-   "min": 30
+   "min": 31
   },
-  "note": "Spencer bu gece sahada orkestra şefi gibiydi, paslar müzik gibi akıyordu.",
-  "say": "Cam Spencer dün gece müthişti; yirmi sayı ve on bir asistle takımını sırtına aldı."
+  "note": "Dün gece sahanın kralı sanki topu bağlı tutan bir sihirbazdı, her pas bir gösteri gibiydi.",
+  "say": "Cam Spencer dün gece harika oynadı. Alkışlar tamamen ona!"
  },
  "flop": {
   "name": "Zaccharie Risacher",
@@ -233,10 +233,10 @@
    "fga": 5,
    "ftm": 0,
    "fta": 0,
-   "min": 19
+   "min": 20
   },
-  "note": "Risacher bu gece sahada ayağına dolanan bir paspas gibiydi, ama moral bozmak yok; herkesin bir gecesi olur.",
-  "say": "Zaccharie Risacher dün gece sessiz kaldı, ama her yıldız bir gün parlar."
+  "note": "Sahada sanki ışıklar kapanmıştı, Risacher dün gece bir gölge gibi dolaştı.",
+  "say": "Zaccharie Risacher dün gece biraz kayboldu. Yarın yeniden arayacağız, sakin ol."
  },
  "bench": null,
  "rival": {
@@ -261,8 +261,8 @@
    "fta": 7,
    "min": 34
   },
-  "note": "Trey Murphy III bu gece sanki kalibre edilmiş bir üçlük makinesiydi, bizi en çok yakan adam oydu.",
-  "say": "Trey Murphy III rakibimizin en büyük silahıydı; dün gece sahada her şeyi denedi."
+  "note": "Trey Murphy III dün gece rakip cepheye ateş püskürtür gibiydi; ama yıldızlar da bir gece yorulabilir.",
+  "say": "Trey Murphy üçlüklerle ortalığı yaktı. Biz de kolay pes etmeyiz!"
  },
  "roster": [
   {
@@ -401,70 +401,91 @@
    ]
   },
   {
-   "name": "Tari Eason",
-   "nba": "HOU",
-   "pos": "SG,SF,PF",
-   "num": "17",
+   "name": "Zaccharie Risacher",
+   "nba": "DAL",
+   "pos": "SF,PF",
+   "num": "10",
    "slot": "SF",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-23",
-     "g": "A",
-     "pts": 12,
-     "reb": 7,
+     "d": "2026-12-26",
+     "g": "D",
+     "pts": 3,
+     "reb": 2,
      "ast": 1
     },
     {
-     "d": "2026-12-20",
-     "g": "B",
-     "pts": 13,
-     "reb": 3,
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 14,
+     "reb": 7,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-22",
+     "g": "A",
+     "pts": 20,
+     "reb": 2,
      "ast": 2
     },
     {
-     "d": "2026-12-18",
-     "g": "A+",
+     "d": "2026-12-19",
+     "g": "B",
      "pts": 15,
-     "reb": 7,
+     "reb": 5,
      "ast": 2
+    },
+    {
+     "d": "2026-12-17",
+     "g": "B",
+     "pts": 12,
+     "reb": 3,
+     "ast": 1
     }
    ]
   },
   {
-   "name": "Trey Lyles",
-   "nba": "MIN",
-   "pos": "PF",
-   "num": "41",
+   "name": "Bam Adebayo",
+   "nba": "MIA",
+   "pos": "PF,C",
+   "num": "13",
    "slot": "PF",
    "status": "",
    "hist": [
     {
      "d": "2026-12-25",
-     "g": "C",
-     "pts": 9,
-     "reb": 6,
-     "ast": 3
+     "g": "D",
+     "pts": 10,
+     "reb": 7,
+     "ast": 2
     },
     {
      "d": "2026-12-23",
      "g": "C",
-     "pts": 8,
-     "reb": 3,
-     "ast": 0
+     "pts": 4,
+     "reb": 6,
+     "ast": 7
     },
     {
      "d": "2026-12-21",
-     "g": "C",
-     "pts": 7,
-     "reb": 5,
-     "ast": 1
+     "g": "B",
+     "pts": 24,
+     "reb": 8,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-20",
+     "g": "A",
+     "pts": 30,
+     "reb": 15,
+     "ast": 2
     },
     {
      "d": "2026-12-18",
-     "g": "D",
-     "pts": 2,
-     "reb": 4,
+     "g": "B",
+     "pts": 18,
+     "reb": 10,
      "ast": 4
     }
    ]
@@ -508,47 +529,47 @@
    ]
   },
   {
-   "name": "Bam Adebayo",
-   "nba": "MIA",
-   "pos": "PF,C",
-   "num": "13",
+   "name": "Khaman Maluach",
+   "nba": "PHX",
+   "pos": "C",
+   "num": "15",
    "slot": "C",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-25",
-     "g": "D",
+     "d": "2026-12-26",
+     "g": "C",
      "pts": 10,
-     "reb": 7,
-     "ast": 2
+     "reb": 6,
+     "ast": 0
     },
     {
      "d": "2026-12-23",
-     "g": "C",
+     "g": "B",
      "pts": 4,
-     "reb": 6,
-     "ast": 7
+     "reb": 4,
+     "ast": 0
     },
     {
      "d": "2026-12-21",
      "g": "B",
-     "pts": 24,
-     "reb": 8,
-     "ast": 0
+     "pts": 2,
+     "reb": 7,
+     "ast": 1
     },
     {
      "d": "2026-12-20",
-     "g": "A",
-     "pts": 30,
-     "reb": 15,
-     "ast": 2
+     "g": "D",
+     "pts": 4,
+     "reb": 6,
+     "ast": 1
     },
     {
      "d": "2026-12-18",
      "g": "B",
-     "pts": 18,
-     "reb": 10,
-     "ast": 4
+     "pts": 14,
+     "reb": 12,
+     "ast": 1
     }
    ]
   },
@@ -660,102 +681,43 @@
    ]
   },
   {
-   "name": "Zaccharie Risacher",
-   "nba": "DAL",
-   "pos": "SF,PF",
-   "num": "10",
+   "name": "Tari Eason",
+   "nba": "HOU",
+   "pos": "SG,SF,PF",
+   "num": "17",
    "slot": "BN",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-26",
-     "g": "D",
-     "pts": 3,
-     "reb": 2,
-     "ast": 1
-    },
-    {
      "d": "2026-12-23",
-     "g": "C",
-     "pts": 14,
-     "reb": 7,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-22",
      "g": "A",
-     "pts": 20,
-     "reb": 2,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-19",
-     "g": "B",
-     "pts": 15,
-     "reb": 5,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-17",
-     "g": "B",
      "pts": 12,
-     "reb": 3,
-     "ast": 1
-    }
-   ]
-  },
-  {
-   "name": "Khaman Maluach",
-   "nba": "PHX",
-   "pos": "C",
-   "num": "15",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-26",
-     "g": "C",
-     "pts": 10,
-     "reb": 6,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-23",
-     "g": "B",
-     "pts": 4,
-     "reb": 4,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-21",
-     "g": "B",
-     "pts": 2,
      "reb": 7,
      "ast": 1
     },
     {
      "d": "2026-12-20",
-     "g": "D",
-     "pts": 4,
-     "reb": 6,
-     "ast": 1
+     "g": "B",
+     "pts": 13,
+     "reb": 3,
+     "ast": 2
     },
     {
      "d": "2026-12-18",
-     "g": "B",
-     "pts": 14,
-     "reb": 12,
-     "ast": 1
+     "g": "A+",
+     "pts": 15,
+     "reb": 7,
+     "ast": 2
     }
    ]
   },
   {
    "name": "Amen Thompson",
-   "nba": "ORL",
+   "nba": "HOU",
    "pos": "PG,SG,SF",
    "num": "1",
    "slot": "BN",
-   "status": "NA",
+   "status": "",
    "hist": [
     {
      "d": "2026-12-23",
@@ -779,6 +741,15 @@
      "ast": 4
     }
    ]
+  },
+  {
+   "name": "Derrick Jones Jr.",
+   "nba": "DEN",
+   "pos": "SF,PF",
+   "num": "55",
+   "slot": "BN",
+   "status": "",
+   "hist": []
   },
   {
    "name": "CJ McCollum",
@@ -1435,6 +1406,13 @@
     "time": "23:30"
    },
    {
+    "name": "Amen Thompson",
+    "nba": "HOU",
+    "num": "1",
+    "vs": "vs OKC",
+    "time": "23:30"
+   },
+   {
     "name": "Trae Young",
     "nba": "WAS",
     "num": "11",
@@ -1463,13 +1441,6 @@
     "time": "02:00"
    },
    {
-    "name": "Amen Thompson",
-    "nba": "ORL",
-    "num": "1",
-    "vs": "vs MIL",
-    "time": "02:00"
-   },
-   {
     "name": "Ivica Zubac",
     "nba": "IND",
     "num": "40",
@@ -1477,11 +1448,11 @@
     "time": "04:00"
    },
    {
-    "name": "Trey Lyles",
-    "nba": "MIN",
-    "num": "41",
-    "vs": "@GSW",
-    "time": "04:30"
+    "name": "Derrick Jones Jr.",
+    "nba": "DEN",
+    "num": "55",
+    "vs": "vs IND",
+    "time": "04:00"
    },
    {
     "name": "Jaden McDaniels",
@@ -1502,20 +1473,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece on bir oyuncumuzun maçı var, yalnızca bir kişi yedekte kalacak, dizilişe iyi bak."
+  "say": "Bu gece Trae Young, Nikola Vučević, Ivica Zubac ve Cam Spencer sahada; dizilişi dikkatle kur."
  },
  "weekly": null,
  "looks": {},
- "sig": "bf1fef5212903682fbca43b3dcf84650fe52b9b1",
- "headline": "Tabela Ters Döndü",
- "intro": "Günaydın sahip! Dün gece tabela bir anda ters döndü ve şimdi biraz geride görünüyoruz. Ama tribünde hâlâ umut var, hafta daha bitmedi.",
- "catsSay": "Ribaund, asist, top çalma ve blokta önde gidiyoruz, ama şut yüzdelerinde, üçlüklerde, sayıda ve top kaybında geride kaldık.",
- "outro": "Kahveni al, bu gece ekran başında olacağız; sürprizlere hazır ol.",
+ "sig": "a8e730e6e1511ba8af166bb75b5fa4072fad10c6",
+ "headline": "Cam Spencer Şov Yaptı",
+ "intro": "Günaydın Mamak Destroyers sahibi, dün gece Cam Spencer sahneyi çaldı! Rakip Toprakofis Yaylakspor ile skor şu an 4-5, ama hafta daha yeni ısınıyor.",
+ "catsSay": "Hafta devam ediyor; 4 kategoride öndeyiz, 5 kategoride gerideyiz ve skor 4-5.",
+ "outro": "Hafta bitmedi, kapı açık; kahveni al, stratejini gözden geçir ve sahaya öfkeyle değil gülümseyerek gir.",
  "push": {
-  "title": "Mamak Destroyers 4-5 Yaylakspor 🏀",
-  "body": "Cam Spencer sahneyi yönetti ama tabela 4-5 diyor; bu gece rövanş zamanı, kolları sıvayın."
+  "title": "Mamak Destroyers 4-5 Toprakofis 🏀",
+  "body": "Cam Spencer dün gece kağıt üstünde takımı sırtladı, Toprakofis'in de sabrını iyice sınadı!"
  },
- "freeSay": "Sen bu gece Will Riley'ye dikkat et; 24 sayı ve 9 ribaundla ortalığı karıştırdı. Ronald Holland II de 16 sayıyla sürpriz yaptı. Ama unutma, bunlar tek gecelik patlama da olabilir.",
- "injSay": "CJ McCollum revirde dinleniyor; ona şimdiden geçmiş olsun diyelim, parkeye dönüşü için alkışlar hazır.",
+ "freeSay": "Will Riley dün gece 24 sayıyla ortalığı yıktı, sen bunu fark ettin mi? Ronald Holland II ve Sion James da boşta parlayanlar arasında; ama unutma, tek gecelik patlamalar bazen sadece bir sürpriz olur.",
+ "injSay": "CJ McCollum revirde dinleniyor, ona şifalı dileklerimizi iletelim ve sabırla beklemeye devam edelim.",
  "yorumKaynak": "claude"
 }
