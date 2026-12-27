@@ -41,8 +41,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Zion dün gece sanki kendi arenasındaymış gibi oynadı. Rakip savunma ona yetişmekte zorlandı.",
-   "say": "Zion Williamson resmen sahanın hakimi oldu."
+   "note": "Bu adam sahaya tatile gelmiş gibi çıkıyor ama rahat durmayı hiç bilmiyor.",
+   "say": "Zion Williamson sahanın gösterisini yaptı, herkes yerinden kalkıp alkışlasın!"
   },
   {
    "name": "Miles Bridges",
@@ -67,8 +67,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Miles asist yapmakla yetinmedi, üçlükle de maça renk kattı. Gerçek bir pas makinesi gibiydi.",
-   "say": "Miles Bridges asistle ve üçlükle sahneye çıktı, güzel bir gece geçirdi."
+   "note": "Miles bu gece sanki kendi maçını maç sanmış gibi koştu, saçları bile heyecanlandı.",
+   "say": "Miles Bridges sahada hiç durmadan koştu. Taktiği de tam yerine oturdu."
   },
   {
    "name": "Jerami Grant",
@@ -93,8 +93,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Jerami bloklarla rakibe trafik açtı, yerinden kıpırdamadan koca bir duvar gibiydi.",
-   "say": "Jerami Grant bloklarla rakibin yolunu kesti, sağlam bir performans."
+   "note": "Grant kısa ama öz oynadı, ceketini bile çıkarmadan işini bitirdi gibi.",
+   "say": "Jerami Grant az dakikayla çok iş yaptı. Rotasyonun sigortası gibi."
   },
   {
    "name": "Matas Buzelis",
@@ -121,8 +121,8 @@
     "🗑️ 5 top kaybı"
    ],
    "streaks": [],
-   "note": "Matas oyunu kurmakta usta, ama top kaybı listesinde biraz fazla yer kaplamış. Yakında daha temiz oynayacağına eminim.",
-   "say": "Matas Buzelis oyunu güzel kurdu, top kayıplarına biraz dikkat etmeli."
+   "note": "Buzelis bu gece pas tarafını seçmiş, top kayıplarıyla da bize biraz kalp krizi geçirtti.",
+   "say": "Matas Buzelis asistlerle oyun kurdu. Beş top kaybı canımızı sıktı ama aferin yine de!"
   },
   {
    "name": "Ace Bailey",
@@ -147,8 +147,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Ace tahtada kendini gösterdi ama şutları bu gece sanki tatile çıkmıştı. Ufak bir moladan sonra geri döner.",
-   "say": "Ace Bailey şutlarda zorlandı ama tahtada çalışmasını sürdürdü."
+   "note": "Bailey'nin atış tahtası bu gece soğuktu ama ribaund toplamakta hâlâ ustaydı.",
+   "say": "Ace Bailey bu gece ribaundda iyiydi. Atışlar yarın kendini toparlar."
   }
  ],
  "idle": [
@@ -178,8 +178,8 @@
    "fta": 7,
    "min": 39
   },
-  "note": "Zion sahaya çıktığında rakip savunma şemsiye aramaya başladı. Bu adam dün gece basketbolu yeniden icat etti.",
-  "say": "Zion Williamson dün gece gecenin yıldızı oldu. Harika bir performans, tam bir şov!"
+  "note": "Zion bu gece sahaya kral gibi çıktı, rakip savunması onun önünde resmen dağıldı.",
+  "say": "Zion Williamson gecenin yıldızı oldu, maymunlarımızın tacı yine başında!"
  },
  "flop": {
   "name": "Ace Bailey",
@@ -198,8 +198,8 @@
    "fta": 0,
    "min": 33
   },
-  "note": "Ace tahtada ter döktü ama şutlar bu gece uzaktan selam vermeye devam etti. Bir sonraki maçta bu şutlar da kendine gelir.",
-  "say": "Ace Bailey tahtada çalıştı ama şutlarda biraz üşendi. Gelecek gece daha iyisini bekliyoruz."
+  "note": "Ace bu gece atışlarla biraz kavga etti ama yenilmedi, yarın revanşını alır.",
+  "say": "Ace Bailey atışlarla biraz boğuştu. Ona kızmıyoruz, yarın yine ortamın hâkimi olur."
  },
  "bench": null,
  "rival": {
@@ -224,8 +224,8 @@
    "fta": 3,
    "min": 32
   },
-  "note": "Alex Sarr, Batı Can't'in gözbebeği olduğunu gösterdi. Çift-çiftini yapıp bize kollarını sıvadı, ama biz de pes etmeyiz.",
-  "say": "Alex Sarr rakip kampın yıldızı. Ona biraz yakından bakmakta fayda var."
+  "note": "Alex Sarr bu gece rakibin dev pivotu gibiydi, bloklarıyla boyayı kapattı.",
+  "say": "Batı Can't'in Alex Sarr'ı çift dubl yaparak bizi epey terletti. Ama maç bizim için hâlâ sürüyor."
  },
  "roster": [
   {
@@ -303,15 +303,6 @@
      "ast": 1
     }
    ]
-  },
-  {
-   "name": "S. Gilgeous-Alexander",
-   "nba": "OKC",
-   "pos": "PG",
-   "num": null,
-   "slot": "G",
-   "status": "O",
-   "hist": []
   },
   {
    "name": "Quentin Grimes",
@@ -741,6 +732,15 @@
      "ast": 3
     }
    ]
+  },
+  {
+   "name": "S. Gilgeous-Alexander",
+   "nba": "OKC",
+   "pos": "PG",
+   "num": null,
+   "slot": "IL",
+   "status": "O",
+   "hist": []
   }
  ],
  "league": [
@@ -1491,20 +1491,20 @@
    }
   ],
   "empty": 1,
-  "say": "Bu gece Klay Thompson, Ace Bailey ve Austin Reaves sahaya çıkıyor, Garland için de koltuk sıcak tutuluyor."
+  "say": "Bu gece dokuz oyuncumuz sahaya çıkıyor, bir yer de boş kalıyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "2daba61aff8ac7581332f213ea3e28b2a49a575f",
- "headline": "Zion Şov Yaptı, 7-2",
- "intro": "Günaydın Hattusha patronu! Dün gece Zion Williamson sahneyi tamamen kendine aldı. Kategorilerde de keyfimiz yerinde.",
- "catsSay": "Haftalık eşleşmede 9 kategoriden 7'sinde öndeyiz, ama hafta daha bitmedi, dikkat etmekte fayda var.",
- "outro": "Kahvenizi alın, bu gece de tribünlerdeki yerinizi kapmayı unutmayın.",
+ "sig": "ea25ef7faebf4d57658bc153865566c2b6854048",
+ "headline": "Maymunlar Havalandı",
+ "intro": "Günaydın patron! Dün gece Zion Williamson sahneye çıktı ve haftalık skorda yedi ikiyle önde gidiyoruz.",
+ "catsSay": "Hafta hâlâ devam ediyor, yedi ikiyle önde gidiyoruz ama asist ve üçlükte biraz geride kaldık.",
+ "outro": "Kafalar dik, maymunlar sahada, hafta bitmedi ve gerisi hâlâ bizim elimizde!",
  "push": {
-  "title": "Hattusha Monkeys 7-2 Batı Can't 🏀",
-  "body": "Zion 29 sayıyla sahneyi çaldı, kategorilerde 7-2 önde gidiyoruz. Batı Can't bu akşam biraz dikkat etsin!"
+  "title": "Hattusha Monkeys 7-2 Batı Can't 🐒",
+  "body": "Zion gecenin yıldızı oldu, haftalık skorda yedi ikiyle öndeyiz, rakip Batı Can't'e de terletme vakti!"
  },
- "freeSay": "Will Riley 24 sayı ve 9 ribaundla dün gece dikkat çekti, sen de ona bir göz atabilirsin. Ama tek bir geceye bakıp heyecana kapılma, bu bir patlama da olabilir.",
- "injSay": "Revir biraz kalabalık ama ekibin şifacıları işbaşında, sabırla bekleyelim.",
+ "freeSay": "Will Riley 24 sayı, 9 ribaund ve 4 üçlükle dikkat çekti, Ronald Holland II de 16 sayı ve 8 ribaundla sana ipucu verdi. Ama bunlar tek gecelik patlama olabilir, acele edip kadroya almadan önce bir daha düşün.",
+ "injSay": "Revirde iki arkadaşımız var, onlara sabır, bol dinlenme ve şifa diliyoruz.",
  "yorumKaynak": "claude"
 }

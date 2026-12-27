@@ -46,8 +46,8 @@
      "kind": "cold"
     }
    ],
-   "note": "Şutlar kapıdan dönmüş ama sanki başka bir sınıfta oynuyordu. Gecenin kahramanı olarak mantığı yerine oturttu.",
-   "say": "Michael Porter Jr. dün gece takımın koltuğunu sırtladı. Şutlar biraz zorlansa da sonunda hakkını aldı."
+   "note": "Şut seçiminde biraz kapris yaptı ama tahtada cesur davrandı. Dün gecenin en sıcak adamı olarak tribünde hayran toplamıştır.",
+   "say": "Michael Porter Jr. tahtada da, çizgide de cesurdu. Gecenin en sıcak ismi olarak kendini gösterdi."
   },
   {
    "name": "Brandon Miller",
@@ -72,8 +72,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Pas trafiğini yöneten bir şef gibi sahayı ayarladı. Sayılar da geldi, ev sahibi gibi kendini rahat hissetti.",
-   "say": "Brandon Miller dün gece pas dünyasında bir sanatçı gibiydi. Takım arkadaşlarını parlattı."
+   "note": "Oyun kurucu gibi davrandı, pasları görünce insan kahve molası vermek istemiyor. Takım arkadaşlarını mutlu eden bir DJ gibiydi.",
+   "say": "Brandon Miller dün gece oyun kurucu gibi davrandı. Pasları görünce insan koltuğundan kalkmak istemiyor."
   },
   {
    "name": "Zach Edey",
@@ -100,8 +100,8 @@
     "🚫 3 blok"
    ],
    "streaks": [],
-   "note": "Boyada nöbet tutan bir bekçi gibi davrandı, rakibin şutlarına uzun kollarıyla set çekti. Hücumda biraz mütevazı kaldı ama defansta ustaydı.",
-   "say": "Zach Edey dün gece boyada kapıyı tuttu. Rakibe geçit vermemek için çok çalıştı."
+   "note": "Boyayı kapatan bir kapı bekçisi gibiydi. Rakip hücumcular ona yaklaşırken bir an durup düşünmek zorunda kaldı.",
+   "say": "Zach Edey boyayı kapattı. Rakip saldıranlar onu görünce bir yudum su içip adım atmayı düşündü."
   },
   {
    "name": "Brice Sensabaugh",
@@ -126,8 +126,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sessiz sedasız işini yapan bir sabah kahvesi gibi, sakin ama işe yarar. Kimse fark etmese de maça katkısı yerinde.",
-   "say": "Brice Sensabaugh dün gece sessiz bir çalışma yaptı. Pasıyla ve savunmasıyla takıma can verdi."
+   "note": "Sessiz ama işe yarar bir gece geçirdi. Ekibin tamamlayıcı parçası gibi görünüyordu, tuzu bu gece biraz tuzluydu.",
+   "say": "Brice Sensabaugh sessiz ama faydalı bir gece geçirdi. Takımın tuzu bu gece yerindeydi."
   },
   {
    "name": "Aaron Gordon",
@@ -152,8 +152,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sayı kuyusu biraz susuzdu ama kenar çizgisinde hep ayaktaydı. Tahtadan topladığı toplarla kendi enerjisini gösterdi.",
-   "say": "Aaron Gordon dün gece tahtadan topları toplamakta usta bir isimdi. Şutlarda biraz zorlanmış ama emeği boşa gitmedi."
+   "note": "Tahtada adeta bir hamal gibi çalıştı, topların peşinden koşmaktan yorulmadı. Boyada da yer açmasını bildi.",
+   "say": "Aaron Gordon tahtada ter döktü. Bu çalışkan adamın takımına hakkı olduğunu herkes görüyor."
   },
   {
    "name": "Egor Dëmin",
@@ -178,8 +178,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Serbest atış çizgisinde şov yaptı, sahada ise biraz kapı aradı. Çizgiden gelen puanlarla kendine güvenini topladı.",
-   "say": "Egor Dëmin dün gece serbest atışta kusursuzdu. Sahada ise biraz daha sabırlı olması gerekiyor."
+   "note": "Serbest atış çizgisinde kusursuzdu, sanki zaman kazanmış gibiydi. Sahadan gelen atışlarda ise biraz pusulasını kaybetti.",
+   "say": "Egor Dëmin serbest atış çizgisinde kusursuzdu. Sahadan atışlarda biraz daha sabır lazım."
   },
   {
    "name": "Bilal Coulibaly",
@@ -204,8 +204,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sayıya bir türlü ulaşamadı ama pasın dili gayet konuşkanmış, dinleyen herkes hak verdi. Bu gece biraz daha sayıyla konuşsun, biz de dinleriz.",
-   "say": "Bilal Coulibaly dün gece sayılarda sessiz kaldı. Pas yapmakta ise ustalığını gösterdi."
+   "note": "Savunmada bir blok ve bir top çalma ile kapıyı tamamen kapatmasa da pencereden göz kulak oldu. Kapı kapanmadı ama açık bırakmadı.",
+   "say": "Bilal Coulibaly savunmada iyi iş çıkardı. Kapıyı tamamen kapatmasa da pencereden göz kulak oldu."
   }
  ],
  "idle": [
@@ -236,8 +236,8 @@
    "fta": 8,
    "min": 32
   },
-  "note": "Atış yüzdesi biraz tökezledi ama serbest atış çizgisinde buz gibi bir soğukkanlılık vardı. Gecenin tartışmasız yıldızı bu adamdı.",
-  "say": "Michael Porter Jr. dün gecenin yıldızıydı. Şutlar biraz dağınık geçse de serbest atışta kusursuz bir gece geçirdi."
+  "note": "Porter dün gece takımın kurtarıcısıydı. Serbest atışta tam bir makine gibi davrandı, şut seçiminde biraz heyecanlanmış olsa da sonuçta skoru o taşıdı.",
+  "say": "Michael Porter Jr. bu gece takımın kurtarıcısıydı. Serbest atışta makine gibiydi, alkışı sonuna kadar hak etti."
  },
  "flop": {
   "name": "Bilal Coulibaly",
@@ -256,8 +256,8 @@
    "fta": 0,
    "min": 19
   },
-  "note": "Sayı tahtasında kendini bulamadı ama pas konusunda konuşkanmış, dili çok iyi işliyordu. Bir sonraki sefere kaldığı yerden devam etmesi yeter.",
-  "say": "Bilal Coulibaly dün gece sayı tahtasında biraz gölgede kaldı. Pas tarafında ise kendini hatırlatmayı başardı."
+  "note": "Bilal pas trafiğinde usta bir şef gibiydi ama potaya gelince mutfağı bir türlü ateşe veremedi. Yeteneği yerinde, sadece bir sonraki maçta biraz daha ısınması lazım.",
+  "say": "Bilal Coulibaly pas dağıtmakta harikaydı. Ama potaya gelince sanki bir türlü ısınamadı, bir sonraki maçta kapı açılır."
  },
  "bench": null,
  "rival": {
@@ -282,8 +282,8 @@
    "fta": 8,
    "min": 38
   },
-  "note": "Rakip tarafın yıldızı sahneyi tamamen kendine çevirmiş, alkışı hak etti. Biz de onun parlayan gecesine kendi intikamımızı rakamlarda arayalım.",
-  "say": "Devin Booker dün gece rakibin en parlak ismiydi. Üç sayılık atışlarla tribünleri ateşledi."
+  "note": "Devin Booker dün gece rakibin şampiyon ağabeyiydi. Her top elinden çıkarken tribünde bir süper kahraman filmi izlenir gibiydi.",
+  "say": "Devin Booker dün gece rakibin süper kahramanıydı. Bir sonraki maçta ona biraz daha dikkat etmemiz gerekecek."
  },
  "roster": [
   {
@@ -584,80 +584,13 @@
    ]
   },
   {
-   "name": "Brice Sensabaugh",
-   "nba": "UTA",
-   "pos": "SG,SF,PF",
-   "num": "28",
+   "name": "Jock Landale",
+   "nba": "ATL",
+   "pos": "C",
+   "num": "31",
    "slot": "Util",
    "status": "",
-   "hist": [
-    {
-     "d": "2026-12-26",
-     "g": "C",
-     "pts": 7,
-     "reb": 1,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-23",
-     "g": "B",
-     "pts": 8,
-     "reb": 2,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-20",
-     "g": "C",
-     "pts": 9,
-     "reb": 2,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-18",
-     "g": "B",
-     "pts": 20,
-     "reb": 1,
-     "ast": 3
-    }
-   ]
-  },
-  {
-   "name": "Egor Dëmin",
-   "nba": "BKN",
-   "pos": "PG,SG",
-   "num": "8",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-26",
-     "g": "D",
-     "pts": 9,
-     "reb": 0,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-23",
-     "g": "C",
-     "pts": 11,
-     "reb": 2,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-21",
-     "g": "B",
-     "pts": 19,
-     "reb": 2,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-20",
-     "g": "A",
-     "pts": 17,
-     "reb": 6,
-     "ast": 4
-    }
-   ]
+   "hist": []
   },
   {
    "name": "Brandon Miller",
@@ -793,6 +726,15 @@
      "ast": 3
     }
    ]
+  },
+  {
+   "name": "Grayson Allen",
+   "nba": "CHA",
+   "pos": "SG,SF",
+   "num": "8",
+   "slot": "BN",
+   "status": "Q",
+   "hist": []
   },
   {
    "name": "De'Aaron Fox",
@@ -1470,6 +1412,13 @@
    "num": "5",
    "kind": "O",
    "status": "O"
+  },
+  {
+   "name": "Grayson Allen",
+   "nba": "CHA",
+   "num": "8",
+   "kind": "Q",
+   "status": "Q"
   }
  ],
  "tonight": {
@@ -1496,25 +1445,25 @@
     "time": "02:00"
    },
    {
-    "name": "Brice Sensabaugh",
-    "nba": "UTA",
-    "num": "28",
-    "vs": "@SAC",
-    "time": "02:00"
-   },
-   {
-    "name": "Egor Dëmin",
-    "nba": "BKN",
-    "num": "8",
-    "vs": "@NYK",
-    "time": "02:00"
-   },
-   {
     "name": "Brandon Miller",
     "nba": "CHA",
     "num": "24",
     "vs": "@MIA",
     "time": "02:00"
+   },
+   {
+    "name": "Grayson Allen",
+    "nba": "CHA",
+    "num": "8",
+    "vs": "@MIA",
+    "time": "02:00"
+   },
+   {
+    "name": "Jock Landale",
+    "nba": "ATL",
+    "num": "31",
+    "vs": "@SAS",
+    "time": "03:00"
    },
    {
     "name": "Ayo Dosunmu",
@@ -1556,20 +1505,20 @@
   "pick": null,
   "stream": [],
   "empty": 0,
-  "say": "Bu gece on bir oyuncu sahaya çıkıyor, bir kişi yedekte kalacak, o yüzden dizilişi iyi düşün."
+  "say": "Bu gece 11 oyuncu sahada, 1 kişi yedekte kalacak; dizilişi dikkatle seç."
  },
  "weekly": null,
  "looks": {},
- "sig": "536f006c72e42a45856abba99b0b51e7cd3b3343",
- "headline": "Porter Ateşli, Skor Dar",
- "intro": "Günaydın Adana Heat sahibi! Dün gece ateş vardı ama skor 3-6 ve ALABAMA SWINGERS önde.",
- "catsSay": "Haftalık eşleşme hâlâ devam ediyor ve REB, BLK, TO kategorilerinde öndeyiz, geri kalanlarda biraz kıpırdanma gerekiyor.",
- "outro": "Sabır, biraz strateji ve bolca cesaret; hafta hâlâ senin. Koltuğa geçmeden dizilişi bir kontrol et.",
+ "sig": "10d27b4949f7c7b190e1b95c39d0c32fda874d65",
+ "headline": "Porter Parladı, Skor Geride",
+ "intro": "Günaydın Adana Heat sahibi! Dün gece ALABAMA SWINGERS karşısında 3-6 geride kaldık, ama Michael Porter Jr. sahneyi tamamen çaldı. Hafta henüz bitmedi, kıvılcım yeterli.",
+ "catsSay": "Kategorilerde 3-6 geridesin, ama tahta, blok ve top kaybında önde olman umut vadediyor.",
+ "outro": "Kadroyu iyi kur, kalan günlerde ters köşe yapmak sana yakışır.",
  "push": {
-  "title": "Adana Heat 3-6 ALABAMA SWINGERS 🏀",
-  "body": "Porter çizgiden sakin vurdu ama skor 3-6, kategoriler hâlâ açık. Toparlanma vakti!"
+  "title": "Adana Heat 3-6 ALABAMA SWINGERS 🔥",
+  "body": "Porter yıldız gibi parladı ama Coulibaly'nin sayı hanesi boş kaldı. Skor 3-6, hafta hâlâ açık!"
  },
- "freeSay": "Boşta bekleyen Will Riley dün gece yirmi dört sayıyla göz kırptı, sen de bu fırsata bakabilirsin. Tek gecelik bir patlama da olabilir, o yüzden acele etme.",
- "injSay": "Revirde dört dostumuz dinleniyor, favori Anthony Edwards da dahil; iyileşince hepsi yeniden sahaya dönecek.",
+ "freeSay": "Will Riley'e bir göz at, dün gece 24 sayı ve 9 ribaund topladı. Ama bu tek bir gecelik patlama olabilir, kendine çok güvenmeden izle.",
+ "injSay": "Revirdeki arkadaşlarımız en kısa sürede kendilerini toparlasın, kadro hastanede ama moral koridorda ve Anthony Edwards'ın dönüşünü sabırsızlıkla bekliyoruz.",
  "yorumKaynak": "claude"
 }
