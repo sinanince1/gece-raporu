@@ -45,9 +45,7 @@
      "text": "🔥 5 maçtır 10+ ribaund",
      "kind": "hot"
     }
-   ],
-   "note": "Gobert bu gece kapıcı gibi çalıştı, pota altını kendi mahallesi sanıyor. Kiralık bir kale gibi savundu.",
-   "say": "Rudy Gobert harika bir gece geçirdi! Tahtayı resmen mahkum etti."
+   ]
   },
   {
    "name": "Peyton Watson",
@@ -72,8 +70,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Watson ateşli bir şut makinesi gibi davrandı, sahayı baştan sona ısıttı. Üçlük çizgisi onun için bir oyun alanı.",
-   "say": "Peyton Watson bu gece ateş gibiydi! Potaya gözü kapalı atıyor sanki."
+   "note": "Watson sahada ince bir ayarla dolaştı, üçlükler de ona şıkça gülümsedi.",
+   "say": "Peyton Watson dün gece hafif ve sakin bir performans sergiledi. Üçlük çizgisinde rahat nefes aldı."
   },
   {
    "name": "Ryan Dunn",
@@ -98,8 +96,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Dunn bu gece çok yönlü bir şov yaptı, pota altı ile kenar arasında gidip geldi. Bir de asist dağıtıp hocayı gülümsetti.",
-   "say": "Ryan Dunn çok yönlü oynadı, takıma hem tahtada hem pasta yardım etti. Bravo!"
+   "note": "Dunn sahada koşan bir kasırga gibiydi, rakip savunmanın ruhunu bir ara sarstı.",
+   "say": "Ryan Dunn dün gece çok enerjikti. Sahada her topa ulaşmaya çalıştı, bu da takıma güzel bir ruh kattı."
   },
   {
    "name": "Kris Dunn",
@@ -126,8 +124,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Kris Dunn savunmada çalmaktan rakiplerin topunu kaybettirdi. Rakibin pasları ona gelince sanki oyun bozuluyor.",
-   "say": "Kris Dunn savunmada rakiplere göz açtırmadı! Top çalmada ustalığını gösterdi."
+   "note": "Kris Dunn çalmada ustalaştı, sanki rakibin topu ona borçluymuş gibi davrandı.",
+   "say": "Kris Dunn dün gece top çalmada çok iyiydi. Rakip oyuncular onun elinden topu almakta zorlandı."
   },
   {
    "name": "Mitchell Robinson",
@@ -152,8 +150,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Robinson bu gece serbest atış çizgisinde biraz kayboldu. Yine de tahtada yapıştı, bu huyu hiç bırakmasın.",
-   "say": "Mitchell Robinson bu gece serbest atışlarda zorlandı. Ama tahtadaki çalışması takdire değer!"
+   "note": "Robinson bu gece şanssız bir serbest atış koridorunda kaldı, ama bu onun kalbine dokunmadı.",
+   "say": "Mitchell Robinson dün gece serbest atışta zorlandı. Yine de savunmada sağlam durdu, bu da umut verici."
   }
  ],
  "idle": [
@@ -185,8 +183,8 @@
    "fta": 11,
    "min": 36
   },
-  "note": "Tahta bu adamın evi gibi, rakipler oraya giderken adres sormak zorunda kalıyor. Gobert dün gece tam bir duvar gibiydi.",
-  "say": "Rudy Gobert dün gecenin tartışmasız yıldızı! Tahta onun evi resmen, rakipler oraya adım atmaya bile korkuyor."
+  "note": "Gobert sahada bir dev gibi dolaştı, potanın altında kendine özel bir apartman kurdu. Rakip ona bakıp hangi kapıdan geçeceğini şaşırdı.",
+  "say": "Rudy Gobert dün gece takımımızın bekçisi ve kral gibiydi. Sahadaki her topu sanki evinin tahtasını topluyormuş gibi kaptı."
  },
  "flop": {
   "name": "Mitchell Robinson",
@@ -205,8 +203,8 @@
    "fta": 12,
    "min": 20
   },
-  "note": "Serbest atış çizgisi bu gece Mitchell'a biraz uzak bir ada gibi göründü. Yine de tahtadaki emeği için kendisini tebrik etmek lazım.",
-  "say": "Mitchell Robinson bu gece biraz hayal kırıklığı yaşattı. Serbest atış çizgisi ona uzak göründü, ama sonraki maçta o da toparlar."
+  "note": "Robinson serbest atış çizgisinde biraz fazla cesur davrandı, top ona yabancı bir misafir gibi geldi.",
+  "say": "Mitchell Robinson dün gece serbest atışta biraz şans aradı ama şans bu sefer onu aramadı. Yine de potanın dibinde iyi iş çıkardı, sevgili Mitchell."
  },
  "bench": null,
  "rival": {
@@ -231,8 +229,8 @@
    "fta": 1,
    "min": 34
   },
-  "note": "Rakibin silahşoru tam formunda, sanki her top kendi potasına düşmek için sıraya girmiş. Bu adama bir de sakin olmayı öğretmek lazım.",
-  "say": "Payton Pritchard'ın üçlükleri bu gece yağmur gibi yağdı. Rakip tarafın gülen yüzü ondan geliyor, dikkat edin!"
+  "note": "Pritchard bu gece üçlük makinesi gibiydi, her atışta sanki bir hediye paketi açıyordu.",
+  "say": "Rakibin yıldızı Payton Pritchard dün gece bizi fena terletti. Bu kadar sıcak elle bir kenara geçmek çok zordu, tebrikler rakip kaptan."
  },
  "roster": [
   {
@@ -590,7 +588,7 @@
    "pos": "C",
    "num": "9",
    "slot": "Util",
-   "status": "Q",
+   "status": "P",
    "hist": [
     {
      "d": "2026-12-26",
@@ -879,13 +877,6 @@
    "num": "23",
    "kind": "Q",
    "status": "Q"
-  },
-  {
-   "name": "Nic Claxton",
-   "nba": "CHI",
-   "num": "9",
-   "kind": "Q",
-   "status": "Q"
   }
  ],
  "tonight": {
@@ -930,19 +921,19 @@
   "pick": null,
   "stream": [],
   "empty": 5,
-  "say": "Bu gece beş oyuncumuz sahada, beş yer ise boş kalıyor; boş koltuklara bakıp üzülmeyin, yenilerini bulmanın tam zamanı."
+  "say": "Bu gece beş oyuncu sahada, beş yer ise koltukta boş bekliyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "5da22417b69491dccd5a5b0e787453b5239c5c12",
- "headline": "Brickers Tahtada Kral",
- "intro": "Günaydın ev sahibi! Dün gece tahta bizim, skor da 4-5 olarak Ankara Brickers'ın lehine dönmeye başladı. Hafta devam ediyor, kolları sıvamanın tam zamanı.",
- "catsSay": "Dört kategoride öndeyiz, beş kategoride ise geride kalıyoruz; hafta devam ediyor ve her şut hâlâ hesabı değiştirebilir.",
- "outro": "Kalan maçlarda kafanızı toplayın, bu takım şakayla değil iş çıkarır. Yarın sabah yine buradayız!",
+ "sig": "b46c3c9337e373f1d24420c20906d4ae65a6dd2f",
+ "headline": "Gobert'in Dev Gecesi",
+ "intro": "Günaydın Brickers sahibi! Dün gece Gobert sahneyi dağıttı, ama hafta hâlâ açık ve maç bizim için kıyasıya sürüyor.",
+ "catsSay": "Dört kategoride önde, beş kategoride geride gidiyoruz; hafta devam ediyor.",
+ "outro": "Hafta henüz bitmedi, takım ruhu ve biraz şans bizden yana. İyi sabahlar!",
  "push": {
   "title": "Brickers 4-5 Batı Can't 🏀",
-  "body": "Gobert tahtayı evi sanmış, rakip hücum hattı kapıdan dönüyor. Ama Pritchard'a dikkat, o da durmuyor!"
+  "body": "Gobert potanın altında kral gibi dolaştı, ama Batı Can't üçlüklerle bizi biraz terletti. Hafta henüz bitmedi!"
  },
- "injSay": "Revir biraz kalabalık ama Kawhi ile Duren dinlensin, Clingan ve Claxton de koltukta sabırla bekliyor; hepsine sağlık diliyoruz.",
+ "injSay": "Revir biraz kalabalık ama Kawhi, Duren ve Clingan'a sıcak dualarımız var; Clingan koltukta sabırla bekliyor, diğerleri de hazır olsun.",
  "yorumKaynak": "claude"
 }
