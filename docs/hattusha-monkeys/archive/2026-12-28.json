@@ -39,8 +39,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Her hücumda ortaya çıkan bir ustaydı, sahada hep işinin başındaydı.",
-   "say": "Miles Bridges bu gece tam bir şovmendi, tebrikler."
+   "note": "Bu adam dün geceyi kendi evi gibi kullandı, potanın etrafında resmen mahalle bekçisi gibiydi.",
+   "say": "Miles Bridges bugün herkesin ağzında. Yıldız sensin Miles!"
   },
   {
    "name": "Zion Williamson",
@@ -65,8 +65,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sahada bir tren gibi geçti, ama bazı paslar durakta kalmış gibiydi.",
-   "say": "Zion Williamson güçlü geçti, pasları biraz daha ritimli olursa daha da parlayacak."
+   "note": "Zion fena değildi ama top kaybı listesinde de adını yazdırdı, bir sonraki maçta daha sıkı tutulmalı.",
+   "say": "Zion Williamson fena oynamadı ama top kaybı biraz fazla kaçtı. Bir sonraki maçta daha dikkatli olalım."
   },
   {
    "name": "Cameron Johnson",
@@ -91,8 +91,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sahada gölgesini bile bulamadık, belki bir sonraki maçta görünür olur.",
-   "say": "Cameron Johnson bu gece sessiz kaldı, yarın kendini bulsun."
+   "note": "Cameron bu gece sahadan çok kaçmak istedi gibi, sanki potayla arası hiç iyi değildi.",
+   "say": "Cameron Johnson bu gece potaya hiç uğramadı. Kafanı dik tut, bir sonraki gecede intikamını alırsın."
   }
  ],
  "idle": [
@@ -125,8 +125,8 @@
    "fta": 9,
    "min": 35
   },
-  "note": "Miles Bridges sahaya süper kahraman gibi girdi, rakip savunması onun önünde kağıttan kaleydi.",
-  "say": "Miles Bridges gecenin yıldızıydı, alkışları sonuna kadar hak etti."
+  "note": "Maçın sahibi tam anlamıyla bu adamdı, rakip savunması onun karşısında bir kapı gibi kaldı.",
+  "say": "Miles Bridges yirmi bir sayı ve sekiz ribaundla gecenin yıldızı oldu. Bu adamı kutlamadan geçemeyiz!"
  },
  "flop": {
   "name": "Cameron Johnson",
@@ -145,8 +145,8 @@
    "fta": 0,
    "min": 25
   },
-  "note": "Cameron Johnson sahada biraz kayıp bir turist gibiydi, top bile onu aramaya başladı.",
-  "say": "Cameron Johnson bu gece sahada yolunu kaybetti, yarın pusulasını yanına alsın."
+  "note": "Cameron bu gece potaya küs gibiydi, sanki basketbol topu ona kötü bir haber vermişti.",
+  "say": "Cameron Johnson maçın hayal kırıklığı oldu. Bir sonraki gecede kendini affettireceğine eminim."
  },
  "bench": null,
  "rival": {
@@ -171,8 +171,8 @@
    "fta": 4,
    "min": 39
   },
-  "note": "Devin Booker sahada ateş topu gibiydi, savunmacılar ona bakarken gözlerini kısıyordu.",
-  "say": "Devin Booker rakibin ateşli adamıydı, belki de bir imza bile istemeliyiz."
+  "note": "Devin Booker sahneye çıkınca rakibin üçlükleri gökyüzü gibi açıldı, bu adamın hızı bizi gerçekten zorladı.",
+  "say": "Devin Booker gecenin rakip yıldızıydı. Otuz iki sayıyla bize kocaman bir ders verdi."
  },
  "roster": [
   {
@@ -696,7 +696,7 @@
    "pos": "PF,C",
    "num": "20",
    "slot": "IL",
-   "status": "O",
+   "status": "P",
    "hist": [
     {
      "d": "2026-12-27",
@@ -888,7 +888,7 @@
    "nba": "GSW",
    "num": "20",
    "kind": "O",
-   "status": "O"
+   "status": "P"
   },
   {
    "name": "Darius Garland",
@@ -954,19 +954,19 @@
   "pick": null,
   "stream": [],
   "empty": 3,
-  "say": "Bu gece 7 oyuncumuz sahada, 3 yer boş; boş koltuklara bir de umut ekleyelim."
+  "say": "Bu gece Jerami Grant ve Klay Thompson sahada, Darius Garland için ise bir soru işareti var ve koltukta sabırla bekliyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "a6a6e398f594e8345240c7434085b89468375d68",
- "headline": "Maymunlar Sahada Ter Döktü",
- "intro": "Günaydın patron, dün gece sahada hem heyecan hem de biraz hüzün vardı. Hattusha Monkeys, ALABAMA SWINGERS karşısında 2-6 geride kaldı ama hafta daha yeni başladı.",
- "catsSay": "Ribaundda ve top kaybında önde gidiyoruz, ama sayı, üçlük ve asistte rakip epey açtı.",
- "outro": "Kaybettiğimiz yerleri geri almak için hâlâ zaman var, maymunlar pes etmez.",
+ "sig": "7681662af45b7825b171c8df705b8ddd60a42ce7",
+ "headline": "Ters Köşe Lazım",
+ "intro": "Günaydın patron! Hattusha Monkeys dün geceyi 2-6 kapattı, yani ALABAMA SWINGERS bu sabah keyifle kahvesini yudumluyor.",
+ "catsSay": "Ribaundda ve top kaybında önde gidiyoruz ama şut yüzdelerinde ve asistlerde rakip bizi epey terletti.",
+ "outro": "Hafta daha bitmedi, Monkeys'in kuyruğu hâlâ ayakta, gaz verelim!",
  "push": {
-  "title": "Hattusha 2-6 ALABAMA SWINGERS 🐒",
-  "body": "Miles Bridges 21 sayıyla maçı ayakta izledi, gerisi biraz kaçtı. Yarın maymunlar yine tırmanır!"
+  "title": "Hattusha Monkeys 2-6 🐒",
+  "body": "Bridges maçın yıldızıydı ama rakibin üçlükleri kapımızı çaldı, bu hafta ters köşe hâlâ mümkün!"
  },
- "injSay": "Revirdeki arkadaşlarımıza geçmiş olsun, kendilerine iyi bakmaları yeterli, koltuk onları bekliyor.",
+ "injSay": "Revirdeki arkadaşlarımıza geçmiş olsun, sağlıklı dönsünler; koltukta bekleyen Darius için de dualarımız bizimle.",
  "yorumKaynak": "claude"
 }
