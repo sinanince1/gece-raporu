@@ -35,7 +35,7 @@
     "fga": 8,
     "ftm": 0,
     "fta": 0,
-    "min": 29
+    "min": 30
    },
    "badges": [
     "🔥 7 üçlük"
@@ -46,8 +46,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Üçlük makinesi bu gece hız kesmedi, sanki yağmur gibi yağdı.",
-   "say": "Quentin Grimes üçlüklerle sahayı ateşe verdi."
+   "note": "Üçlük yağmuru yağdı, sen şemsiyeni bu sefer rakibe bırakma.",
+   "say": "Quentin Grimes dün gece ateş gibiydi ve seri de devam ediyor."
   },
   {
    "name": "Walker Kessler",
@@ -80,8 +80,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Tahtada dev gibiydi, rakip çember altında onu aşamadı ve bloklarda nöbetçi gibi durdu.",
-   "say": "Walker Kessler tahtanın kralı gibiydi, rakip onu aşamadı."
+   "note": "Tahta bu gece onun evi gibiydi, rakip pota altına girmek için bilet almalıymış.",
+   "say": "Walker Kessler tahtadan hiç inmedi, üç maçtır da böyle."
   },
   {
    "name": "Klay Thompson",
@@ -109,8 +109,8 @@
     "🚫 3 blok"
    ],
    "streaks": [],
-   "note": "Eski günlerinden bir kare gibi sahada dolaştı, ama isabet biraz cimri davrandı.",
-   "say": "Klay Thompson üçlüklerle eski günlerine döndü ama isabet biraz cimri davrandı."
+   "note": "Dün gece ateş alamadı, ama bu tür soğuk geceler bile bir sabah patlamanın habercisi olabilir.",
+   "say": "Klay Thompson'ın dün gecesi biraz soğuk geçti, ama bu adam bir sabah ısınır."
   },
   {
    "name": "Austin Reaves",
@@ -135,8 +135,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Pasörlükte vizyon sahibi, şut seçiminde ise biraz romantik kalmış.",
-   "say": "Austin Reaves pasörlükte şahane, şut seçiminde biraz romantik."
+   "note": "Pasör kafası çalıştı, sahayı bir lokanta gibi dağıttı.",
+   "say": "Austin Reaves dün gece oyun kurucu gibi davrandı, takım arkadaşları teşekkür etsin."
   },
   {
    "name": "Matas Buzelis",
@@ -157,12 +157,12 @@
     "fga": 17,
     "ftm": 0,
     "fta": 1,
-    "min": 31
+    "min": 32
    },
    "badges": [],
    "streaks": [],
-   "note": "Tahtada ve sayıda dengeli bir gece geçirdi, sessiz ama etkili bir kahraman oldu.",
-   "say": "Matas Buzelis tahtada ve sayıda çift hanede dolaştı, sessiz bir kahraman."
+   "note": "Tahtada ve sahada ter döktü, yorgunluk bile bu adamı durdurmadı.",
+   "say": "Matas Buzelis dün gece çift haneli bir dublaj yaptı, güzel iş."
   },
   {
    "name": "Jerami Grant",
@@ -187,8 +187,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Atış saatinde biraz şaşkın göründü, ama bu gece kendine dönmeyi bilebilir.",
-   "say": "Jerami Grant bu gece atışlarda biraz kayboldu, yine de umut var."
+   "note": "Hayal kırıklığı oldu ama Grant'in ekranda kendine yer açması an meselesi.",
+   "say": "Jerami Grant dün gece istediği gibi olmadı, ama bir sonraki maçta sürpriz yapabilir."
   }
  ],
  "idle": [
@@ -216,10 +216,10 @@
    "fga": 8,
    "ftm": 0,
    "fta": 0,
-   "min": 29
+   "min": 30
   },
-  "note": "Bu gecenin ateşi tamamen onun elindeydi, rakip sahaya girdiğinde bile sıcaklığı hissetti.",
-  "say": "Quentin Grimes bu gece ateş topu gibiydi, rakip bile şapka çıkardı."
+  "note": "Üçlük yağmuru yağdı, sen şemsiyeni bu sefer rakibe bırakma.",
+  "say": "Quentin Grimes dün gece ateş gibiydi ve seri de devam ediyor."
  },
  "flop": {
   "name": "Jerami Grant",
@@ -238,8 +238,8 @@
    "fta": 2,
    "min": 21
   },
-  "note": "Atış saatinde bir ara yön duygusunu kaybetmiş gibiydi, ama serbest atışlarda kendine geldi.",
-  "say": "Jerami Grant bu gece atışlarda biraz kayboldu, serbest atışlarda ise kendine geldi."
+  "note": "Dün gece formu sahadan bir yere gitmiş gibiydi, ama sabah maçında kendini bulacağına eminiz.",
+  "say": "Jerami Grant dün gece istediği gibi olmadı, ama bir sonraki maçta sürpriz yapabilir."
  },
  "bench": null,
  "rival": {
@@ -264,31 +264,45 @@
    "fta": 5,
    "min": 23
   },
-  "note": "Kral bu gece her yerdeydi, sanki sahada tek başına bir takım kurmuş gibiydi.",
-  "say": "LeBron James bu gece üçlü dabl yaptı, kral yine kral."
+  "note": "Bu adam sayı, ribaund ve asisti aynı anda toplayınca rakibe bile ayrı bir koltuk lazım.",
+  "say": "Rakip cephede LeBron James ortalıkta dolaşıyor, dikkatli olun."
  },
  "roster": [
   {
-   "name": "Darius Garland",
-   "nba": "LAC",
+   "name": "Shai Gilgeous-Alexander",
+   "nba": "OKC",
    "pos": "PG",
-   "num": "10",
+   "num": "2",
    "slot": "PG",
-   "status": "O",
+   "status": "",
    "hist": [
     {
+     "d": "2026-12-25",
+     "g": "A+",
+     "pts": 38,
+     "reb": 4,
+     "ast": 7
+    },
+    {
      "d": "2026-12-23",
-     "g": "C",
-     "pts": 2,
-     "reb": 0,
-     "ast": 2
+     "g": "B",
+     "pts": 20,
+     "reb": 4,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-22",
+     "g": "A",
+     "pts": 31,
+     "reb": 2,
+     "ast": 4
     },
     {
      "d": "2026-12-20",
-     "g": "C",
-     "pts": 18,
-     "reb": 3,
-     "ast": 13
+     "g": "A",
+     "pts": 34,
+     "reb": 6,
+     "ast": 6
     }
    ]
   },
@@ -663,51 +677,6 @@
    ]
   },
   {
-   "name": "Walker Kessler",
-   "nba": "LAL",
-   "pos": "C",
-   "num": null,
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-29",
-     "g": "B",
-     "pts": 13,
-     "reb": 14,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-27",
-     "g": "B",
-     "pts": 5,
-     "reb": 11,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-25",
-     "g": "B",
-     "pts": 7,
-     "reb": 15,
-     "ast": 1
-    },
-    {
-     "d": "2026-12-23",
-     "g": "C",
-     "pts": 5,
-     "reb": 4,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-21",
-     "g": "A",
-     "pts": 17,
-     "reb": 20,
-     "ast": 3
-    }
-   ]
-  },
-  {
    "name": "Cameron Johnson",
    "nba": "DEN",
    "pos": "SF,PF",
@@ -753,40 +722,44 @@
    ]
   },
   {
-   "name": "Shai Gilgeous-Alexander",
-   "nba": "OKC",
-   "pos": "PG",
-   "num": "2",
-   "slot": "IL",
+   "name": "Wendell Carter Jr.",
+   "nba": "ORL",
+   "pos": "C",
+   "num": "34",
+   "slot": "BN",
    "status": "",
+   "hist": []
+  },
+  {
+   "name": "Rudy Gobert",
+   "nba": "MIN",
+   "pos": "C",
+   "num": "27",
+   "slot": "BN",
+   "status": "",
+   "hist": []
+  },
+  {
+   "name": "Darius Garland",
+   "nba": "LAC",
+   "pos": "PG",
+   "num": "10",
+   "slot": "IL",
+   "status": "O",
    "hist": [
     {
-     "d": "2026-12-25",
-     "g": "A+",
-     "pts": 38,
-     "reb": 4,
-     "ast": 7
-    },
-    {
      "d": "2026-12-23",
-     "g": "B",
-     "pts": 20,
-     "reb": 4,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-22",
-     "g": "A",
-     "pts": 31,
-     "reb": 2,
-     "ast": 4
+     "g": "C",
+     "pts": 2,
+     "reb": 0,
+     "ast": 2
     },
     {
      "d": "2026-12-20",
-     "g": "A",
-     "pts": 34,
-     "reb": 6,
-     "ast": 6
+     "g": "C",
+     "pts": 18,
+     "reb": 3,
+     "ast": 13
     }
    ]
   },
@@ -1458,13 +1431,6 @@
    "status": "O"
   },
   {
-   "name": "Shai Gilgeous-Alexander",
-   "nba": "OKC",
-   "num": "2",
-   "kind": "O",
-   "status": "IL"
-  },
-  {
    "name": "Al Horford",
    "nba": "GSW",
    "num": "20",
@@ -1528,20 +1494,20 @@
    }
   ],
   "empty": 5,
-  "say": "Bu gece Matas Buzelis BOS karşısında sahaya çıkıyor, takımın en çok izlenecek ismi o olacak."
+  "say": "Bu gece beş oyuncumuzun maçı var, beş yer de kadroda boş kalıyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "09ef96670a7bc6f76cd142299ac31cf3db0c811e",
- "headline": "Ateş Var, Tahta Var",
- "intro": "Günaydın patron, dün gece Hattusha Monkeys, ALABAMA SWINGERS karşısında zorlu bir gece geçirdi. Hafta henüz bitmedi, toparlanmak için vaktimiz var.",
- "catsSay": "Kategorilerin çoğunda geride görünüyoruz, sadece bloklarda önde gidiyoruz.",
- "outro": "Gözünü dört aç patron, hafta daha bitmedi, bu takım yeniden doğrulabilir!",
+ "sig": "0971c68c096c468df3d63013b5755c557477e727",
+ "headline": "Ağır Ama Umut Var",
+ "intro": "Günaydın Monkeys sahibi! Dün gece tahta bizimkilerin, ama skor tabelası rakibin lehine dönmüş durumda.",
+ "catsSay": "Kategorilerin çoğunda geride gidiyoruz, sadece blokta önde olduğumuz için hafif gülümsüyoruz.",
+ "outro": "Hafta daha bitmedi, kulüp kapısını açık tutalım ve bir sonraki gece için dişlerimizi sıkalım.",
  "push": {
-  "title": "Monkeys 1-8 ALABAMA SWINGERS 🏀",
-  "body": "Grimes ateş püskürttü, Kessler tahtayı fethetti; rakip ise fırtına gibi esti."
+  "title": "Monkeys 1-8 Swingers 🏀",
+  "body": "Grimes ateş gibiydi, LeBron ortalığı kasıp kavurdu. Gerisini sabah kahvesiyle konuşalım."
  },
- "freeSay": "Boşta gözüm Myron Gardner ve Obi Toppin'e takıldı; sen 17 sayılı Gardner'ı ve 18 sayılı Toppin'i bir kenara not al. Ama unutma, bunlar tek gecelik patlama da olabilir.",
- "injSay": "Revirdeki üç dostumuz dinlensin, iyileşince yeniden sahaya dönecekler.",
+ "freeSay": "Obi Toppin 18 sayıyla gözleri üzerine çekti, Myron Gardner 17 sayı ve 5 üçlükle sahneye çıktı. Sen bunların tek geceyle kalmadığını ama bir gecelik patlama da olabileceğini aklında tut.",
+ "injSay": "Darius Garland ve Al Horford revirde kafa dinliyor, biraz sabır ve bolca şefkat yeter.",
  "yorumKaynak": "claude"
 }

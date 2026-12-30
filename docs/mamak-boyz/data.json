@@ -35,14 +35,14 @@
     "fga": 18,
     "ftm": 5,
     "fta": 6,
-    "min": 35
+    "min": 36
    },
    "badges": [
     "🎯 %72 FG"
    ],
    "streaks": [],
-   "note": "Oyun kurma ve pota altı enerjisi tam bir senfoni gibiydi, hakemler bile ritme kapılmış olabilir.",
-   "say": "Deni Avdija dün gece kusursuzdu, saha onun oldu!"
+   "note": "Avdija bu gece sahada bir sanat eseri yarattı, izleyenler alkışlamaktan yoruldu.",
+   "say": "Deni Avdija dün gece gerçekten parladı. Gecenin en konuşulan ismi olmayı hak etti."
   },
   {
    "name": "Kingston Flemings",
@@ -69,8 +69,8 @@
     "🧤 4 top çalma"
    ],
    "streaks": [],
-   "note": "Çalmalarla rakibin topunu adeta cebine koydu, savunma ustası olduğunu bir kez daha kanıtladı.",
-   "say": "Kingston Flemings top çalmada ustalık gösterdi, rakip ona bakıp hayran kaldı."
+   "note": "Flemings sahada hız treni gibiydi, savunmada da elleri çok konuştu.",
+   "say": "Kingston Flemings on altı sayıyla hız treni gibiydi. Savunmada da top çalarak ekibe ciddi katkı verdi."
   },
   {
    "name": "Josh Giddey",
@@ -98,8 +98,8 @@
     "🗑️ 8 top kaybı"
    ],
    "streaks": [],
-   "note": "Hem pasıyla hem topu kapan elleriyle gecenin kahramanıydı, ama top kayıpları listesi biraz kabarık.",
-   "say": "Josh Giddey üçlü dublaj yaptı, ama top kayıplarına bir bak, yoksa bu adamı kıskanacak çok kişi var!"
+   "note": "Giddey bu gece pasörlükte sihirbaz gibiydi, ama top kayıpları biraz fazla kaçamak oynadı.",
+   "say": "Josh Giddey üçlü-çift dubl yaptı, harika bir gece. Sekiz top kaybı ise ona hafif bir kulak çekmeyi hak ediyor."
   },
   {
    "name": "Tobias Harris",
@@ -124,8 +124,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Sessiz sedasız işini yaptı, sahada sakin bir usta gibiydi.",
-   "say": "Tobias Harris sessiz ama etkiliydi, tıpkı sabah kahvesi gibi, sıcacık."
+   "note": "Harris tahtalarda kendini evinde hissetti, şutlarında ise biraz kararsızlık vardı.",
+   "say": "Tobias Harris tahtalarda iyi iş çıkardı. Şutlarında biraz hırçınlık olsa da ekibe katkısı yerindeydi."
   },
   {
    "name": "Ja Morant",
@@ -150,8 +150,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Pas kısmında kendini gösterdi ama topları biraz fazla gezdi, sanki pası hızlı yapıp topu cebinde unutuyor.",
-   "say": "Ja Morant pas atmakta usta ama toplarını biraz daha dikkatli tutması lazım, yoksa rakip paslaşmayı kapar!"
+   "note": "Morant pasörlükte cömertti, top kaybında ise biraz kendini zorladı.",
+   "say": "Ja Morant asist konusunda gayet cömert davrandı. Üç top kaybı var, kendine hafif bir uyarı verelim."
   },
   {
    "name": "Fred VanVleet",
@@ -172,12 +172,12 @@
     "fga": 8,
     "ftm": 0,
     "fta": 0,
-    "min": 29
+    "min": 30
    },
    "badges": [],
    "streaks": [],
-   "note": "Atışlar dün gece gözüne girmedi, VanVleet için biraz sabır gerekiyor ama bu gece telafi zamanı.",
-   "say": "Fred VanVleet dün gece atışlarda biraz şaşırdı, bu gece telafi zamanı, ustalığını göster!"
+   "note": "VanVleet bu gece şutlarında biraz tereddütlü bir kedi gibiydi, ama Golden State ateşini yakabilir.",
+   "say": "Fred VanVleet dün gece şutlarını biraz kıskanmış gibiydi. Bu gece Golden State karşısında kendini bulabilir."
   },
   {
    "name": "De'Andre Hunter",
@@ -202,8 +202,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Dün gece hayalet gibi dolaştı, bu sabah yorumu olarak yeterince konuştuk sanırım.",
-   "say": "De'Andre Hunter dün gece hayalet gibiydi, bu gece onu sahada görmek istiyoruz!"
+   "note": "Hunter'ın şutları bu gece kapalı kapıya çarpmış gibiydi, ama hikaye burada bitmez.",
+   "say": "De'Andre Hunter bu gece şutlarla boğuşmak zorunda kaldı. Ama bu tür geceler herkese olur, moral bozmasın."
   }
  ],
  "idle": [
@@ -232,10 +232,10 @@
    "fga": 18,
    "ftm": 5,
    "fta": 6,
-   "min": 35
+   "min": 36
   },
-  "note": "Avdija dün gece sahada adeta bir orkestra şefi gibiydi, rakip savunma ritmini bozmaya bile fırsat bulamadı.",
-  "say": "Deni Avdija dün gece gerçek bir yıldız gibi parladı, Mamak Boyz'un gururu oldu! Bravo sana Deni!"
+  "note": "Avdija dün gece sahada kendi filmini çekti, rakipler sadece izleyici kaldı.",
+  "say": "Deni Avdija dün gece resmen şov yaptı. Otuz dört sayıyla gecenin yıldızı oldu, tebrikler sana!"
  },
  "flop": {
   "name": "De'Andre Hunter",
@@ -254,8 +254,8 @@
    "fta": 1,
    "min": 30
   },
-  "note": "Hunter dün gece sahada biraz kayıp gibiydi, sanki pota da onu tanımıyordu.",
-  "say": "De'Andre Hunter dün gece biraz kayıptı, kafanı kaldır, bir sonraki gece senin gecen olabilir."
+  "note": "Bu gece şutlar Hunter'a küsmüş gibiydi, file bile ona bakmadı.",
+  "say": "De'Andre Hunter şutlarla biraz kavga etti. Bir dahaki maçta barışacağına eminim."
  },
  "bench": null,
  "rival": {
@@ -278,10 +278,10 @@
    "fga": 9,
    "ftm": 0,
    "fta": 0,
-   "min": 36
+   "min": 37
   },
-  "note": "Toumani Camara rakibin en çok süre alan oyuncusuydu ama atışları pek cömert değildi.",
-  "say": "Toumani Camara sahada uzun süre kaldı ama atışlarında biraz cimri davrandı, rakibe moral olsun diye alkış!"
+  "note": "Camara sahada uzun uzun koşmuş ama şutlar ona pek uğramamış.",
+  "say": "Toumani Camara otuz yedi dakika oynadı ama top file ile pek selam vermedi. Rakibin yıldızı bu gece biraz yorgun bir film gibiydi."
  },
  "roster": [
   {
@@ -1562,20 +1562,20 @@
    }
   ],
   "empty": 2,
-  "say": "Bu gece sekiz oyuncumuzun maçı var, Giddey saat dörtte BOS karşısına çıkıyor, Fred VanVleet de altıda GSW'ye karşı sahneye çıkacak."
+  "say": "Bu gece Giddey ve VanVleet sahada, Saddiq Bey ise şüpheli koltukta bekliyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "74649c1e491be2648a194b3a44aef63785f883f6",
- "headline": "Mamak Boyz Gaza Geldi",
- "intro": "Günaydın patron, dün gece Mamak Boyz sahada evinde gibiydi. Giddey üçlü dublajıyla herkesin gözünü aldı, rakip Toprakofis Yaylakspor ise nefes almakta zorlandı.",
- "catsSay": "Haftalık eşleşmede beş kategoride önde gidiyoruz, dört kategoride ise rakibin peşindeyiz; hafta henüz devam ediyor.",
- "outro": "Bu gece sahaya çıkan çocuklarımız için parmaklar çapraz olsun, gerisini maçlar konuşsun.",
+ "sig": "6f344c08aa7731eac746b1c2ad5787e95335005e",
+ "headline": "Mamak Boyz Öne Geçti",
+ "intro": "Sabah kahveni bu skorla iç, Mamak Boyz 5-4 önde ve ortalık ısındı. Dün gece Deni Avdija sahneyi aldı, Josh Giddey ise üçlü-çift dublla masaya oturdu.",
+ "catsSay": "Hafta devam ediyor ve kategori skorumuz 5-4 bizim lehimize.",
+ "outro": "Önde olmak güzel ama hafta daha bitmedi, koltuğu bırakma. Kolay gelsin!",
  "push": {
   "title": "Mamak Boyz 5-4 önde! 🏀",
-  "body": "Giddey üçlü dublajla gecenin yıldızıydı, Hunter ise sahada kayboldu; rakibi 5-4 önde karşılıyoruz!"
+  "body": "Giddey üçlü-çift dubl yaptı, Avdija şov attı; Hunter şutlarla biraz kavga etti. Sen keyfine bak!"
  },
- "freeSay": "Sen boşta Myron Gardner'ı izle, 17 sayı ve 5 üçlükle dikkat çekti. Obi Toppin de 18 sayıyla patladı ama bunun tek gecelik bir patlama olabileceğini unutma.",
- "injSay": "Revirdeki arkadaşlarımız iyileşmek için mola veriyor, geçmiş olsun dostlar, sizi sahada bekliyoruz.",
+ "freeSay": "Myron Gardner 17 sayı ve 5 üçlükle boşta göz kamaştırdı, sen de ona bir göz at. Yine de bu tek gecelik bir patlama olabilir, acele etme.",
+ "injSay": "Revir biraz kalabalık, sanki iyileşme kampı açmışsın; sağlığa öncelik verelim.",
  "yorumKaynak": "claude"
 }

@@ -35,15 +35,15 @@
     "fga": 14,
     "ftm": 0,
     "fta": 0,
-    "min": 35
+    "min": 36
    },
    "badges": [
     "🧱 15 ribaund",
     "🧤 5 top çalma"
    ],
    "streaks": [],
-   "note": "Bu performansla kendini vitrine koydu, ekrandaki kutular bile heyecandan titriyor.",
-   "say": "Dyson Daniels dün gece kendi sahasında oynar gibiydi. Bravo, şampiyon ruhu!"
+   "note": "Tahtada kendi evindeymiş gibi koşturdu, rakip potada top görmeye bile korktu.",
+   "say": "Dyson Daniels bu gece her alanda parladı. Tam bir bütün paket, takımın gururu!"
   },
   {
    "name": "Donovan Clingan",
@@ -64,7 +64,7 @@
     "fga": 6,
     "ftm": 3,
     "fta": 4,
-    "min": 28
+    "min": 29
    },
    "badges": [
     "🧱 16 ribaund"
@@ -75,8 +75,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Potanın altında bir duvar gibiydi, rakip ona bakıp yolunu değiştirdi.",
-   "say": "Donovan Clingan boyayı kendine ev yaptı. Üç maçtır süren seri de ayrı bir gurur!"
+   "note": "Tahtanın tek hakimi o, rakip pota altında ona yol bulamadı.",
+   "say": "Donovan Clingan tahtayı resmen bir kaleye çevirdi. Bu adam bir kayalık gibi, serisi de bozulmasın!"
   },
   {
    "name": "Nic Claxton",
@@ -97,12 +97,12 @@
     "fga": 6,
     "ftm": 6,
     "fta": 6,
-    "min": 26
+    "min": 27
    },
    "badges": [],
    "streaks": [],
-   "note": "Serbest atışta kusursuz, sakin ve dengeli bir gece geçirdi, tam bir metronom gibi.",
-   "say": "Nic Claxton dün gece dengeyi kurdu. Serbest atışlarda da tam not aldı, tebrikler!"
+   "note": "Hem hesap yaptı hem de pota altında kendini evinde hissetti, muhasebeci gibi düzenli.",
+   "say": "Nic Claxton bu gece çok dengeliydi. Serbest atışlarda da pırıl pırıldı, sana alkış!"
   },
   {
    "name": "Matisse Thybulle",
@@ -129,8 +129,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Sayı yoktu ama elleri çalmakta ustalaştı, rakip topu bulamadan dönüp durdu.",
-   "say": "Matisse Thybulle sayı kaydetmedi ama top çalmakta ustalığını gösterdi. Bu kadar rahat bir hırsız görmek keyifli!"
+   "note": "Sahada hayalet gibi dolaştı, ama top çalmada bir ninja kadar hızlıydı.",
+   "say": "Matisse Thybulle hücumda sessizdi ama savunmada zıpkın gibiydi. Sayılar yetmedi ama çalmalar konuştu!"
   },
   {
    "name": "Wendell Carter Jr.",
@@ -155,8 +155,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Formunu arayan bir gece geçirdi; kendini bulmak için hâlâ haritaya bakıyor gibiydi.",
-   "say": "Wendell Carter Junior dün gece formunu arayarak geçirdi. Bu gece biraz daha iyi bir uyku yeter!"
+   "note": "Pota altında biraz sessiz kaldı, sanki sahaya gelmiş ama aklı başka yerde kalmış.",
+   "say": "Wendell Carter Jr. bu gece sahada ama sanki uykudaydı. Bir dahaki sefere biraz daha uyanık gel, Wendell!"
   }
  ],
  "idle": [
@@ -187,10 +187,10 @@
    "fga": 14,
    "ftm": 0,
    "fta": 0,
-   "min": 35
+   "min": 36
   },
-  "note": "Bu adam sahada hem top kapıyor hem orkestra şefi gibi ritmi yönetiyor, rakip tribünü bile alkışa doymadı.",
-  "say": "Dyson Daniels dün gecenin tartışmasız yıldızı! Sahada resmen hava attı, kulüp bu adamı çerçeveletmeli."
+  "note": "Tahtada kendi evindeymiş gibi koşturdu, rakip potada top görmeye bile korktu.",
+  "say": "Dyson Daniels bu gece dört bir yanı süpürdü. Tam bir bütün paket, takımın gururu!"
  },
  "flop": {
   "name": "Wendell Carter Jr.",
@@ -209,8 +209,8 @@
    "fta": 4,
    "min": 28
   },
-  "note": "Carter Jr. sahaya çıktı, ama potaya bakınca sanki ayakları bir türlü yerden kalkmadı.",
-  "say": "Wendell Carter Junior dün gece formunu aramakla geçirdi. Bu gece kahvaltısını güçlü yapsın, yeter!"
+  "note": "Bu gece pota altında biraz sessiz kaldı, sanki kahve molası vermiş gibi.",
+  "say": "Wendell Carter Jr. bu gece sahada ama sanki gözleri yarı kapalıydı. Bir dahaki sefere biraz daha enerjik oyna, Wendell!"
  },
  "bench": null,
  "rival": {
@@ -235,8 +235,8 @@
    "fta": 8,
    "min": 37
   },
-  "note": "Cooper Flagg bizim sahada tek başına bir tatil beldesi gibi hepimizi dağıttı.",
-  "say": "Rakibin yıldızı Cooper Flagg tam bir gece şöleni yaptı. Ama bizimkiler bir dahaki sefere ona kahve ısmarlasın!"
+  "note": "Sahada tek başına bir orkestra şefi gibiydi, hepimizin kulağını çaldı.",
+  "say": "Cooper Flagg bu gece üçlü-çifte yaptı ve bizi biraz terletti. Yine de sen moralini bozma, savaş daha bitmedi."
  },
  "roster": [
   {
@@ -432,57 +432,21 @@
    ]
   },
   {
-   "name": "Wendell Carter Jr.",
-   "nba": "ORL",
-   "pos": "C",
-   "num": "34",
-   "slot": "C",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-29",
-     "g": "D",
-     "pts": 6,
-     "reb": 6,
-     "ast": 1
-    },
-    {
-     "d": "2026-12-27",
-     "g": "A",
-     "pts": 13,
-     "reb": 8,
-     "ast": 6
-    },
-    {
-     "d": "2026-12-26",
-     "g": "B",
-     "pts": 7,
-     "reb": 12,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-23",
-     "g": "D",
-     "pts": 10,
-     "reb": 3,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-21",
-     "g": "B",
-     "pts": 15,
-     "reb": 7,
-     "ast": 2
-    }
-   ]
-  },
-  {
    "name": "Deandre Ayton",
    "nba": "WAS",
    "pos": "C",
    "num": "2",
    "slot": "C",
    "status": "",
+   "hist": []
+  },
+  {
+   "name": "Jalen Duren",
+   "nba": "DET",
+   "pos": "C",
+   "num": "0",
+   "slot": "C",
+   "status": "O",
    "hist": []
   },
   {
@@ -548,51 +512,6 @@
    ]
   },
   {
-   "name": "Dyson Daniels",
-   "nba": "ATL",
-   "pos": "SG,SF",
-   "num": "5",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-29",
-     "g": "A+",
-     "pts": 18,
-     "reb": 15,
-     "ast": 7
-    },
-    {
-     "d": "2026-12-27",
-     "g": "B",
-     "pts": 13,
-     "reb": 8,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-26",
-     "g": "A+",
-     "pts": 22,
-     "reb": 14,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-23",
-     "g": "B",
-     "pts": 2,
-     "reb": 6,
-     "ast": 6
-    },
-    {
-     "d": "2026-12-20",
-     "g": "B",
-     "pts": 6,
-     "reb": 6,
-     "ast": 7
-    }
-   ]
-  },
-  {
    "name": "Donovan Clingan",
    "nba": "POR",
    "pos": "C",
@@ -638,49 +557,58 @@
    ]
   },
   {
-   "name": "Rudy Gobert",
-   "nba": "MIN",
-   "pos": "C",
-   "num": "27",
+   "name": "Dyson Daniels",
+   "nba": "ATL",
+   "pos": "SG,SF",
+   "num": "5",
    "slot": "BN",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-28",
-     "g": "B",
-     "pts": 17,
-     "reb": 20,
-     "ast": 6
+     "d": "2026-12-29",
+     "g": "A+",
+     "pts": 18,
+     "reb": 15,
+     "ast": 7
     },
     {
      "d": "2026-12-27",
      "g": "B",
-     "pts": 17,
-     "reb": 14,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-25",
-     "g": "D",
-     "pts": 10,
-     "reb": 13,
-     "ast": 5
-    },
-    {
-     "d": "2026-12-23",
-     "g": "A",
-     "pts": 23,
-     "reb": 18,
+     "pts": 13,
+     "reb": 8,
      "ast": 3
     },
     {
-     "d": "2026-12-21",
-     "g": "B",
-     "pts": 13,
+     "d": "2026-12-26",
+     "g": "A+",
+     "pts": 22,
      "reb": 14,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-23",
+     "g": "B",
+     "pts": 2,
+     "reb": 6,
      "ast": 6
+    },
+    {
+     "d": "2026-12-20",
+     "g": "B",
+     "pts": 6,
+     "reb": 6,
+     "ast": 7
     }
    ]
+  },
+  {
+   "name": "Walker Kessler",
+   "nba": "LAL",
+   "pos": "C",
+   "num": null,
+   "slot": "BN",
+   "status": "",
+   "hist": []
   },
   {
    "name": "Anthony Davis",
@@ -718,15 +646,6 @@
    "nba": "TOR",
    "pos": "SG,SF,PF",
    "num": "2",
-   "slot": "IL",
-   "status": "O",
-   "hist": []
-  },
-  {
-   "name": "Jalen Duren",
-   "nba": "DET",
-   "pos": "C",
-   "num": "0",
    "slot": "IL",
    "status": "O",
    "hist": []
@@ -1351,6 +1270,13 @@
  ],
  "injured": [
   {
+   "name": "Jalen Duren",
+   "nba": "DET",
+   "num": "0",
+   "kind": "O",
+   "status": "O"
+  },
+  {
    "name": "Anthony Davis",
    "nba": "GSW",
    "num": "3",
@@ -1361,13 +1287,6 @@
    "name": "Kawhi Leonard",
    "nba": "TOR",
    "num": "2",
-   "kind": "O",
-   "status": "O"
-  },
-  {
-   "name": "Jalen Duren",
-   "nba": "DET",
-   "num": "0",
    "kind": "O",
    "status": "O"
   }
@@ -1435,20 +1354,20 @@
    }
   ],
   "empty": 4,
-  "say": "Bu gece altı oyuncunun maçı var, dört yer boş kalıyor; boş yerleri akıllıca doldurun."
+  "say": "Bu gece altı oyuncunun maçı var, Nic Claxton da potada. Dört yer boş, sen kadroyu biraz düzenlemeyi düşün."
  },
  "weekly": null,
  "looks": {},
- "sig": "9334986bf4fd454d693909ec009e8e781376e9f8",
- "headline": "Daniels Parladı, Brickers Öne",
- "intro": "Günaydın Brickers ailesi! Dün gece sahada hava kararırken bizim çocuklar dokuz kategoriden dördünde öne geçti.",
- "catsSay": "Dokuz kategoriden dördünde önde olsak da skor 4-5, hafta hâlâ devam ediyor.",
- "outro": "Haydi bakalım, hafta daha bitmedi; kahvenizi alın, gözünüz sahada olsun!",
+ "sig": "ee14e9055ac81f6e267e7ef4c7f1ce302d993481",
+ "headline": "Daniels Parladı, Maç Sürüyor",
+ "intro": "Dün gece Dyson Daniels sahneyi çaldı, tahtada resmen kral gibiydi. Ama Batı Can't'in Cooper Flagg'i bizi biraz terletti, skor şu an 4-5 ve hafta daha bitmedi.",
+ "catsSay": "Dokuz kategoriden dördünde öndeyiz, beşinde geride olduğumuz için skor 4-5 ve savaş açık.",
+ "outro": "Hafta daha bitmedi, kahveni al ve sabırla izle. Bir sonraki maçta kazanmak için sahne senin!",
  "push": {
-  "title": "Ankara Brickers 4-5 Batı Can't 🏀",
-  "body": "Daniels sahayı salladı, Carter Jr. ısınamadı; ama dört kategoride önde gidiyoruz, keyfimize bakın!"
+  "title": "Brickers 4-5 Batı Can't 🏀",
+  "body": "Daniels tahtayı resmen ele geçirdi ama Flagg'in üçlü-çifte şovu rakibi öne attı, savaş sürüyor!"
  },
- "freeSay": "Sen bakmak istersen Obi Toppin dün gece 18 sayı ve 4 üçlükle dikkat çekti, Myron Gardner de 17 sayıyla ortalığı salladı. Ama bunlar tek gecelik patlama olabilir, acele etmeden izle.",
- "injSay": "Revirdeki Anthony Davis, Kawhi Leonard ve Jalen Duren'e geçmiş olsun; şimdilik sabırla bekleyelim, sonra sahaya ateş gibi dönsünler.",
+ "freeSay": "Boşta parlayanlar listesine bak, Myron Gardner 17 sayı ve 5 üçlükle masayı devirdi, Obi Toppin 18 sayı attı. Ama bunlar tek gecelik patlama olabilir, sen ihtiyatlı ol.",
+ "injSay": "Revirdeki dostlarımız Jalen Duren, Anthony Davis ve Kawhi Leonard çaylarını içip iyileşmeyi bekliyor, geçmiş olsun ekibimiz!",
  "yorumKaynak": "claude"
 }

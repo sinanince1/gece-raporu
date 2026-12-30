@@ -39,8 +39,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Tahtanın sahibi gibi davrandı, rakip pota altında sadece selam verip geçti.",
-   "say": "Nikola Vučević kusursuz bir gece geçirdi."
+   "note": "Sessiz sedasız çalışan bir saat kulesi gibiydi, herkes saate bakınca onu fark etti.",
+   "say": "Nikola Vučević bu gece takımın sigortası gibi çalıştı, sen de bu adamı sevmeye devam et."
   },
   {
    "name": "Amen Thompson",
@@ -61,12 +61,12 @@
     "fga": 13,
     "ftm": 1,
     "fta": 2,
-    "min": 36
+    "min": 37
    },
    "badges": [],
    "streaks": [],
-   "note": "Sahada bir lokomotif gibiydi, rakip savunma raylarından çıkıp kenara kaçtı.",
-   "say": "Amen Thompson sahada tam gaz çalıştı."
+   "note": "Pota altında ve pasörde koşturdu, sanki sahada tek başına bir ulaşım şirketiydi.",
+   "say": "Amen Thompson sahada koşuşturdu, top elinden düşmek bilmedi."
   },
   {
    "name": "Zaccharie Risacher",
@@ -93,8 +93,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Serbest atış çizgisinde gözleri kapalıymış gibi sakin kaldı, tribünler bile rahatladı.",
-   "say": "Zaccharie Risacher sakin ve etkili bir gece geçirdi."
+   "note": "Serbest atışlarda sanki nişancı kurşun sıkmadan önce gözlük takmış gibiydi.",
+   "say": "Zaccharie Risacher serbest atışlarda soğukkanlı davrandı, sanki nişancılık kursu bitirmiş gibi."
   },
   {
    "name": "Cam Spencer",
@@ -121,8 +121,8 @@
     "🥶 3/10 FG"
    ],
    "streaks": [],
-   "note": "Pası o kadar tatlıydı ki arkadaşları topu bekleyerek şekerleme yedi.",
-   "say": "Cam Spencer asist dağıtımında harika bir iş çıkardı."
+   "note": "Pasörlüğüyle takımı yaşatan bir şef gibiydi, mutfağı da ateşte tuttu.",
+   "say": "Cam Spencer asistleriyle takımı yaşattı, mutfağın şefi bu gece kendisiydi."
   },
   {
    "name": "Bam Adebayo",
@@ -143,12 +143,12 @@
     "fga": 12,
     "ftm": 4,
     "fta": 6,
-    "min": 35
+    "min": 36
    },
    "badges": [],
    "streaks": [],
-   "note": "Top kaybını koleksiyon yapmış gibi biriktirdi, rakipler topu ona hediye etmiş olabilir.",
-   "say": "Bam Adebayo bu gece top kayıplarında biraz fazla cömert davrandı."
+   "note": "Potada koca bir kapı gibi durdu, rakibe geçit vermedi.",
+   "say": "Bam Adebayo bu gece potanın kapıcısıydı, ona bir teşekkür etsin."
   },
   {
    "name": "Jared McCain",
@@ -169,7 +169,7 @@
     "fga": 13,
     "ftm": 3,
     "fta": 3,
-    "min": 31
+    "min": 32
    },
    "badges": [],
    "streaks": [
@@ -178,8 +178,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Üçlük hattında ateş açtı, savunma ona bir şemsiye bile yetiştiremedi.",
-   "say": "Jared McCain üçlük hattında ateş gibiydi."
+   "note": "Üçlük yağmuru yağdırdı, serin bir yaz akşamı gibi ferahlatıcıydı.",
+   "say": "Jared McCain üçlükte ateş saçtı, ilerleyen seride onu soğutmayalım."
   },
   {
    "name": "Kevin Porter Jr.",
@@ -200,12 +200,12 @@
     "fga": 13,
     "ftm": 5,
     "fta": 8,
-    "min": 23
+    "min": 24
    },
    "badges": [],
    "streaks": [],
-   "note": "Sahayı bir fincan kahve gibi ısıttı, rakip savunma sabaha kadar uyanamadı.",
-   "say": "Kevin Porter Jr. sahayı ısıtan isimlerden biriydi."
+   "note": "Sayı tarafında ortalıkta kendini gösterdi, sanki düğünde halayı başlatan adam gibi.",
+   "say": "Kevin Porter Jr. skoru yakaladı, serbest atışlarda da kaymak gibi davrandı."
   },
   {
    "name": "Ivica Zubac",
@@ -235,8 +235,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Tahtada iş bitirdi ama sayı tarafında sanki hesabı yanlış yaptı, cebinde bozuk para kaldı.",
-   "say": "Ivica Zubac tahtada çift haneli iş yaptı ama hayal kırıklığı oldu."
+   "note": "Pota altında dev gibiydi, sayıda ise biraz kenarda kaldın Zubac.",
+   "say": "Ivica Zubac potada dev gibiydi, sen de biraz daha puan toplasan keyfimiz yerine gelirdi."
   }
  ],
  "idle": [
@@ -264,8 +264,8 @@
    "fta": 2,
    "min": 25
   },
-  "note": "Vučević bu gece sahanın kralı gibiydi, rakipler ona sadece izleyici kalmak istedi.",
-  "say": "Nikola Vučević bu gece sahanın kralıydı, Mamak tarafı bayram etsin."
+  "note": "Sessiz sedasız çalıştı, sanki saat kulesi gibi herkes ona bakınca takımın zamanını hatırladı.",
+  "say": "Nikola Vučević bu gece takımın sigortası gibi çalıştı, sen de bu adamı sevmeye devam et."
  },
  "flop": {
   "name": "Ivica Zubac",
@@ -284,8 +284,8 @@
    "fta": 5,
    "min": 25
   },
-  "note": "Zubac tahtada cüzdanını doldurdu ama sayı tarafında cebinde bozuk para kaldı.",
-  "say": "Ivica Zubac hayal kırıklığı oldu ama tahtada çift haneli iş yaptı."
+  "note": "Tabloya bakınca biraz asık bir yüz gibi kaldı, ama pota altı göstergeleri bize güç verdi.",
+  "say": "Ivica Zubac hayal kırıklığı olabilir ama sen ona bir sonraki gecede sürpriz yaptır."
  },
  "bench": null,
  "rival": {
@@ -308,10 +308,10 @@
    "fga": 15,
    "ftm": 0,
    "fta": 0,
-   "min": 34
+   "min": 35
   },
-  "note": "Kirkers'ın parlak lambası Aaron Nesmith yanmak için çabaladı ama lambası biraz titrekti.",
-  "say": "Aaron Nesmith rakibin en parlak ismiydi ama bu gece ışığı tam yanmadı."
+  "note": "Rakibin yıldızı sahneye çıkıp ortalığı biraz karıştırdı, sanki kalabalık düğüne geç kalan damat gibi.",
+  "say": "Aaron Nesmith rakibinizin en parlak ismiydi, yine de takımınız dengede kaldı."
  },
  "roster": [
   {
@@ -531,7 +531,7 @@
    "pos": "SG,SF,PF",
    "num": "17",
    "slot": "F",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-27",
@@ -1487,18 +1487,18 @@
  ],
  "injured": [
   {
-   "name": "Tari Eason",
-   "nba": "HOU",
-   "num": "17",
-   "kind": "O",
-   "status": "O"
-  },
-  {
    "name": "CJ McCollum",
    "nba": "ATL",
    "num": "3",
    "kind": "O",
    "status": "IL"
+  },
+  {
+   "name": "Tari Eason",
+   "nba": "HOU",
+   "num": "17",
+   "kind": "Q",
+   "status": "Q"
   }
  ],
  "tonight": {
@@ -1530,9 +1530,16 @@
     "num": "1",
     "vs": "@GSW",
     "time": "06:00"
+   },
+   {
+    "name": "Tari Eason",
+    "nba": "HOU",
+    "num": "17",
+    "vs": "@GSW",
+    "time": "06:00"
    }
   ],
-  "tip": "Bu gece 4 oyuncunun maçı var, 6 yer boş kalıyor.",
+  "tip": "Bu gece 5 oyuncunun maçı var, 5 yer boş kalıyor.",
   "pick": null,
   "stream": [
    {
@@ -1549,21 +1556,21 @@
     "ast": 2
    }
   ],
-  "empty": 6,
-  "say": "Bu gece sahada yalnızca Amen Thompson var, altı yer boş kalıyor."
+  "empty": 5,
+  "say": "Bu gece beş oyuncumuzun maçı var ve beş yer boş kalıyor, boş yerlere akıllıca bakmak lazım."
  },
  "weekly": null,
  "looks": {},
- "sig": "36f082d6740863581988f0957e6936ef415d9cbd",
- "headline": "Mamak Dengede Kaldı",
- "intro": "Günaydın Mamak sahibi! Dün gece skor 4-4 kaldı, ama sahada heyecan eksik olmadı.",
- "catsSay": "Dört kategoride önde, dört kategoride geride ve puanlarda eşitiz, hafta hâlâ açık.",
- "outro": "Hafta devam ediyor, kazananı bir sonraki gecelerde belirleyeceğiz; kahveni al, rakibe moral verme.",
+ "sig": "2c66affb99b0184e6146487341ed07d8d3fd814b",
+ "headline": "Dengeli Bir Gece",
+ "intro": "Günaydın Mamak Destroyers sahibi, dün gece Kirkers ile 4-4 berabere kaldık. Hafta devam ediyor, kafa dağıtmadan sahaya bakalım.",
+ "catsSay": "Haftalık eşleşme 4-4 berabere; FG%, FT%, ribaund ve top kaybında öndeyiz, üçlük, asist, top çalma ve blokta ise geridekiyiz.",
+ "outro": "Kolları sıvayın, hafta bitmedi ve her kategori bir sonraki gecede yeniden hesap verecek.",
  "push": {
-  "title": "Mamak Destroyers 4-4 Kirkers 🏀",
-  "body": "Vučević sahnenin kralıydı, Kirkers'ı dengede tutan biz olduk. Tahtada hâlâ iş var, hafta bitmedi!"
+  "title": "Mamak Destroyers 4-4 Kirkers ⚖️",
+  "body": "Gece dengede bitti, Vučević sigorta gibiydi ve hafta henüz bitmedi, ortalık hâlâ kızışır."
  },
- "freeSay": "Sen Myron Gardner'a bir bak, dün gece 5 üçlük attı ve serbest oyuncular arasında gözünü açtı. Obi Toppin de 4 üçlükle parlamıştı, ama bu tek gecelik patlama olabilir, sakın kendini kaptırma.",
- "injSay": "Revirde Tari Eason ve CJ McCollum dinleniyor, bu iki dostumuza şimdiden geçmiş olsun diyelim.",
+ "freeSay": "Sen Myron Gardner'a bir göz at, 17 sayı ve 5 üçlükle bakkalı bile dükkan sahibi yapacak kadar formda. Obi Toppin de 18 sayı ve 4 asistle parlıyor, ama unutma bunlar tek gecelik patlama da olabilir.",
+ "injSay": "Revir biraz kalabalık, Tari Eason koltukta sabırla bekliyor, McCollum de kendine iyi bakıyor.",
  "yorumKaynak": "claude"
 }
