@@ -1,0 +1,1437 @@
+{
+ "sample": false,
+ "nightDate": "2026-12-30",
+ "reportDate": "2026-12-31",
+ "team": "Mamak Destroyers",
+ "week": 10,
+ "opponent": "Kirkers",
+ "score": {
+  "before": [
+   4,
+   4
+  ],
+  "after": [
+   5,
+   2
+  ]
+ },
+ "players": [
+  {
+   "name": "Karl-Anthony Towns",
+   "nba": "NYK",
+   "vs": "@UTA",
+   "num": "32",
+   "pos": "PF,C",
+   "grade": "A",
+   "line": {
+    "pts": 20,
+    "reb": 13,
+    "ast": 8,
+    "st": 1,
+    "blk": 1,
+    "tpm": 1,
+    "to": 2,
+    "fgm": 6,
+    "fga": 8,
+    "ftm": 7,
+    "fta": 7,
+    "min": 36
+   },
+   "badges": [
+    "🧱 13 ribaund"
+   ],
+   "streaks": [
+    {
+     "text": "🔥 5 maçtır 10+ ribaund",
+     "kind": "hot"
+    }
+   ],
+   "note": "Towns bu gece adeta bir sahne ustası gibiydi, alkışlar ona yetmedi.",
+   "say": "Karl-Anthony Towns bu gece tam bir yıldız gibi parladı. Alkışlar ona yakışıyor!"
+  },
+  {
+   "name": "Amen Thompson",
+   "nba": "HOU",
+   "vs": "@GSW",
+   "num": "1",
+   "pos": "PG,SG,SF",
+   "grade": "B",
+   "line": {
+    "pts": 15,
+    "reb": 7,
+    "ast": 5,
+    "st": 1,
+    "blk": 0,
+    "tpm": 0,
+    "to": 0,
+    "fgm": 5,
+    "fga": 9,
+    "ftm": 5,
+    "fta": 8,
+    "min": 37
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Amen Thompson sessiz bir usta gibi oynadı, sanki her pası önceden planlamış gibiydi.",
+   "say": "Amen Thompson sessiz ama etkili bir gece geçirdi. Sessizlik altınsa o bu gece altın madenindeydi."
+  },
+  {
+   "name": "Trae Young",
+   "nba": "WAS",
+   "vs": "@TOR",
+   "num": "11",
+   "pos": "PG",
+   "grade": "B",
+   "line": {
+    "pts": 17,
+    "reb": 1,
+    "ast": 9,
+    "st": 1,
+    "blk": 0,
+    "tpm": 2,
+    "to": 3,
+    "fgm": 4,
+    "fga": 11,
+    "ftm": 7,
+    "fta": 8,
+    "min": 32
+   },
+   "badges": [
+    "🧠 9 asist"
+   ],
+   "streaks": [
+    {
+     "text": "🔥 3 maçtır 8+ asist",
+     "kind": "hot"
+    }
+   ],
+   "note": "Trae Young bu gece pas makinesi gibiydi, arkadaşları ona teşekkür kartı hazırlamalı. Top kaybı biraz fazlaydı ama pas aşkı affettirir.",
+   "say": "Trae Young pasla ortalığı süpürdü. Arkadaşları bu gece ona çiçek göndermeli!"
+  },
+  {
+   "name": "Khaman Maluach",
+   "nba": "PHX",
+   "vs": "vs PHI",
+   "num": "15",
+   "pos": "C",
+   "grade": "C",
+   "line": {
+    "pts": 2,
+    "reb": 8,
+    "ast": 0,
+    "st": 0,
+    "blk": 1,
+    "tpm": 0,
+    "to": 1,
+    "fgm": 1,
+    "fga": 2,
+    "ftm": 0,
+    "fta": 0,
+    "min": 19
+   },
+   "badges": [],
+   "streaks": [],
+   "note": "Maluach için bu gece ribaund bir savunma kalkanıydı, pota altında ona kimse yaklaşamadı.",
+   "say": "Khaman Maluach pota altında kalkan gibiydi ama sayılar onu bu gece misafir gibi karşıladı. Gelecek sefere ev sahibi olsun!"
+  }
+ ],
+ "idle": [
+  "Jared McCain (maçı yoktu)",
+  "Zaccharie Risacher (maçı yoktu)",
+  "Tari Eason (oynamadı)",
+  "Ivica Zubac (maçı yoktu)",
+  "Nikola Vučević (maçı yoktu)",
+  "Kevin Porter Jr. (maçı yoktu)",
+  "Cam Spencer (maçı yoktu)",
+  "Bam Adebayo (maçı yoktu)",
+  "Jaden McDaniels (maçı yoktu)",
+  "CJ McCollum (IL)"
+ ],
+ "mvp": {
+  "name": "Karl-Anthony Towns",
+  "nba": "NYK",
+  "line": {
+   "pts": 20,
+   "reb": 13,
+   "ast": 8,
+   "st": 1,
+   "blk": 1,
+   "tpm": 1,
+   "to": 2,
+   "fgm": 6,
+   "fga": 8,
+   "ftm": 7,
+   "fta": 7,
+   "min": 36
+  },
+  "note": "Towns bu gece sanki tüm sahayı kendi evi gibi kullandı, rakipler misafir gibi etrafa bakındı.",
+  "say": "Karl-Anthony Towns resmen şov yaptı! Bu gece sahanın patronu o, çift dublajla takımı sırtında taşıdı."
+ },
+ "flop": {
+  "name": "Khaman Maluach",
+  "nba": "PHX",
+  "line": {
+   "pts": 2,
+   "reb": 8,
+   "ast": 0,
+   "st": 0,
+   "blk": 1,
+   "tpm": 0,
+   "to": 1,
+   "fgm": 1,
+   "fga": 2,
+   "ftm": 0,
+   "fta": 0,
+   "min": 19
+  },
+  "note": "Maluach'ın pota altındaki enerjisi tamam ama sayılar sanki başka bir maça gitmiş.",
+  "say": "Khaman Maluach bu gece biraz hayal kırıklığıydı, ama ribaund toplamada ciddiydi. Bir sonraki maçta sayılara da biraz selam versin!"
+ },
+ "bench": null,
+ "rival": null,
+ "roster": [
+  {
+   "name": "Amen Thompson",
+   "nba": "HOU",
+   "pos": "PG,SG,SF",
+   "num": "1",
+   "slot": "PG",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-30",
+     "g": "B",
+     "pts": 15,
+     "reb": 7,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-29",
+     "g": "B",
+     "pts": 15,
+     "reb": 8,
+     "ast": 8
+    },
+    {
+     "d": "2026-12-27",
+     "g": "B",
+     "pts": 11,
+     "reb": 10,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-23",
+     "g": "B",
+     "pts": 20,
+     "reb": 4,
+     "ast": 3
+    }
+   ]
+  },
+  {
+   "name": "Jared McCain",
+   "nba": "OKC",
+   "pos": "PG,SG",
+   "num": null,
+   "slot": "SG",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-29",
+     "g": "C",
+     "pts": 16,
+     "reb": 1,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-27",
+     "g": "A",
+     "pts": 29,
+     "reb": 5,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-25",
+     "g": "A",
+     "pts": 31,
+     "reb": 5,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-23",
+     "g": "A",
+     "pts": 22,
+     "reb": 5,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-22",
+     "g": "C",
+     "pts": 15,
+     "reb": 4,
+     "ast": 2
+    }
+   ]
+  },
+  {
+   "name": "Trae Young",
+   "nba": "WAS",
+   "pos": "PG",
+   "num": "11",
+   "slot": "G",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-30",
+     "g": "B",
+     "pts": 17,
+     "reb": 1,
+     "ast": 9
+    },
+    {
+     "d": "2026-12-27",
+     "g": "A",
+     "pts": 24,
+     "reb": 5,
+     "ast": 13
+    },
+    {
+     "d": "2026-12-26",
+     "g": "A",
+     "pts": 13,
+     "reb": 5,
+     "ast": 10
+    },
+    {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 19,
+     "reb": 3,
+     "ast": 6
+    },
+    {
+     "d": "2026-12-22",
+     "g": "C",
+     "pts": 12,
+     "reb": 4,
+     "ast": 11
+    }
+   ]
+  },
+  {
+   "name": "Jaden McDaniels",
+   "nba": "MIN",
+   "pos": "SF",
+   "num": "3",
+   "slot": "SF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "g": "B",
+     "pts": 25,
+     "reb": 4,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-27",
+     "g": "B",
+     "pts": 22,
+     "reb": 5,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-25",
+     "g": "B",
+     "pts": 22,
+     "reb": 5,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-23",
+     "g": "D",
+     "pts": 9,
+     "reb": 6,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-21",
+     "g": "B",
+     "pts": 13,
+     "reb": 4,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Karl-Anthony Towns",
+   "nba": "NYK",
+   "pos": "PF,C",
+   "num": "32",
+   "slot": "PF",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-30",
+     "g": "A",
+     "pts": 20,
+     "reb": 13,
+     "ast": 8
+    },
+    {
+     "d": "2026-12-27",
+     "g": "B",
+     "pts": 24,
+     "reb": 13,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-25",
+     "g": "B",
+     "pts": 15,
+     "reb": 11,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-23",
+     "g": "A+",
+     "pts": 22,
+     "reb": 15,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-21",
+     "g": "A",
+     "pts": 22,
+     "reb": 19,
+     "ast": 6
+    }
+   ]
+  },
+  {
+   "name": "Bam Adebayo",
+   "nba": "MIA",
+   "pos": "PF,C",
+   "num": "13",
+   "slot": "F",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-29",
+     "g": "C",
+     "pts": 17,
+     "reb": 6,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-27",
+     "g": "A",
+     "pts": 26,
+     "reb": 10,
+     "ast": 6
+    },
+    {
+     "d": "2026-12-25",
+     "g": "D",
+     "pts": 10,
+     "reb": 7,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 4,
+     "reb": 6,
+     "ast": 7
+    },
+    {
+     "d": "2026-12-21",
+     "g": "B",
+     "pts": 24,
+     "reb": 8,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Khaman Maluach",
+   "nba": "PHX",
+   "pos": "C",
+   "num": "15",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-30",
+     "g": "C",
+     "pts": 2,
+     "reb": 8,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-28",
+     "g": "C",
+     "pts": 2,
+     "reb": 9,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-26",
+     "g": "C",
+     "pts": 10,
+     "reb": 6,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-23",
+     "g": "B",
+     "pts": 4,
+     "reb": 4,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-21",
+     "g": "B",
+     "pts": 2,
+     "reb": 7,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Ivica Zubac",
+   "nba": "IND",
+   "pos": "C",
+   "num": "40",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-29",
+     "g": "C",
+     "pts": 11,
+     "reb": 11,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-27",
+     "g": "C",
+     "pts": 13,
+     "reb": 11,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-26",
+     "g": "B",
+     "pts": 14,
+     "reb": 14,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-23",
+     "g": "B",
+     "pts": 13,
+     "reb": 8,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-21",
+     "g": "C",
+     "pts": 8,
+     "reb": 9,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Nikola Vučević",
+   "nba": "ORL",
+   "pos": "C",
+   "num": null,
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-29",
+     "g": "B",
+     "pts": 11,
+     "reb": 7,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-27",
+     "g": "C",
+     "pts": 2,
+     "reb": 7,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-26",
+     "g": "B",
+     "pts": 7,
+     "reb": 12,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-23",
+     "g": "A",
+     "pts": 16,
+     "reb": 8,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Kevin Porter Jr.",
+   "nba": "ORL",
+   "pos": "PG,SG",
+   "num": "77",
+   "slot": "Util",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-29",
+     "g": "C",
+     "pts": 19,
+     "reb": 3,
+     "ast": 4
+    }
+   ]
+  },
+  {
+   "name": "Zaccharie Risacher",
+   "nba": "DAL",
+   "pos": "SF,PF",
+   "num": "10",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-29",
+     "g": "B",
+     "pts": 13,
+     "reb": 4,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-26",
+     "g": "D",
+     "pts": 3,
+     "reb": 2,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 14,
+     "reb": 7,
+     "ast": 0
+    },
+    {
+     "d": "2026-12-22",
+     "g": "A",
+     "pts": 20,
+     "reb": 2,
+     "ast": 2
+    }
+   ]
+  },
+  {
+   "name": "Tari Eason",
+   "nba": "HOU",
+   "pos": "SG,SF,PF",
+   "num": "17",
+   "slot": "BN",
+   "status": "O",
+   "hist": [
+    {
+     "d": "2026-12-27",
+     "g": "B",
+     "pts": 11,
+     "reb": 7,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-23",
+     "g": "A",
+     "pts": 12,
+     "reb": 7,
+     "ast": 1
+    }
+   ]
+  },
+  {
+   "name": "Cam Spencer",
+   "nba": "MEM",
+   "pos": "PG,SG",
+   "num": "24",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-29",
+     "g": "B",
+     "pts": 12,
+     "reb": 5,
+     "ast": 8
+    },
+    {
+     "d": "2026-12-27",
+     "g": "C",
+     "pts": 15,
+     "reb": 3,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-26",
+     "g": "A+",
+     "pts": 20,
+     "reb": 4,
+     "ast": 11
+    },
+    {
+     "d": "2026-12-23",
+     "g": "A+",
+     "pts": 21,
+     "reb": 2,
+     "ast": 11
+    },
+    {
+     "d": "2026-12-21",
+     "g": "B",
+     "pts": 14,
+     "reb": 3,
+     "ast": 7
+    }
+   ]
+  },
+  {
+   "name": "CJ McCollum",
+   "nba": "ATL",
+   "pos": "PG,SG",
+   "num": "3",
+   "slot": "IL",
+   "status": "",
+   "hist": []
+  }
+ ],
+ "league": [
+  {
+   "no": 8,
+   "name": "Mamak Destroyers",
+   "record": "50-31-0",
+   "rank": 1,
+   "me": true
+  },
+  {
+   "no": 3,
+   "name": "Hattusha Monkeys",
+   "record": "46-35-0",
+   "rank": 2
+  },
+  {
+   "no": 5,
+   "name": "ZONGUL DUCKS",
+   "record": "44-36-1",
+   "rank": 3
+  },
+  {
+   "no": 14,
+   "name": "Bosphorus Balls",
+   "record": "44-36-1",
+   "rank": 4
+  },
+  {
+   "no": 11,
+   "name": "Badankadong",
+   "record": "43-36-2",
+   "rank": 5
+  },
+  {
+   "no": 7,
+   "name": "ALABAMA SWINGERS",
+   "record": "42-38-1",
+   "rank": 6
+  },
+  {
+   "no": 4,
+   "name": "Adana Heat",
+   "record": "41-39-1",
+   "rank": 7
+  },
+  {
+   "no": 1,
+   "name": "Mamak Boyz",
+   "record": "41-40-0",
+   "rank": 8
+  },
+  {
+   "no": 2,
+   "name": "Ankara Brickers",
+   "record": "39-42-0",
+   "rank": 9
+  },
+  {
+   "no": 10,
+   "name": "Toprakofis Yaylakspor",
+   "record": "36-44-1",
+   "rank": 10
+  },
+  {
+   "no": 13,
+   "name": "Kirkers",
+   "record": "36-45-0",
+   "rank": 11
+  },
+  {
+   "no": 12,
+   "name": "Besiktas Fire",
+   "record": "33-45-3",
+   "rank": 12
+  },
+  {
+   "no": 6,
+   "name": "BURSA Gorillas",
+   "record": "34-47-0",
+   "rank": 13
+  },
+  {
+   "no": 9,
+   "name": "Batı Can't",
+   "record": "33-48-0",
+   "rank": 14
+  }
+ ],
+ "cats": [
+  {
+   "k": "FG%",
+   "me": 0.5,
+   "opp": 0.471,
+   "lead": "me"
+  },
+  {
+   "k": "FT%",
+   "me": 0.738,
+   "opp": 0.621,
+   "lead": "me"
+  },
+  {
+   "k": "3PTM",
+   "me": 13,
+   "opp": 14,
+   "lead": "opp"
+  },
+  {
+   "k": "PTS",
+   "me": 198,
+   "opp": 144,
+   "lead": "me",
+   "flipped": true
+  },
+  {
+   "k": "REB",
+   "me": 90,
+   "opp": 45,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 55,
+   "opp": 39,
+   "lead": "me",
+   "flipped": true
+  },
+  {
+   "k": "ST",
+   "me": 12,
+   "opp": 12,
+   "lead": "tie"
+  },
+  {
+   "k": "BLK",
+   "me": 4,
+   "opp": 4,
+   "lead": "tie"
+  },
+  {
+   "k": "TO",
+   "me": 23,
+   "opp": 18,
+   "lead": "opp"
+  }
+ ],
+ "prevCats": [
+  {
+   "k": "FG%",
+   "me": 0.491,
+   "opp": 0.471,
+   "lead": "me"
+  },
+  {
+   "k": "FT%",
+   "me": 0.684,
+   "opp": 0.621,
+   "lead": "me",
+   "flipped": true
+  },
+  {
+   "k": "3PTM",
+   "me": 10,
+   "opp": 14,
+   "lead": "opp"
+  },
+  {
+   "k": "PTS",
+   "me": 144,
+   "opp": 144,
+   "lead": "tie"
+  },
+  {
+   "k": "REB",
+   "me": 61,
+   "opp": 45,
+   "lead": "me"
+  },
+  {
+   "k": "AST",
+   "me": 33,
+   "opp": 39,
+   "lead": "opp"
+  },
+  {
+   "k": "ST",
+   "me": 9,
+   "opp": 12,
+   "lead": "opp"
+  },
+  {
+   "k": "BLK",
+   "me": 2,
+   "opp": 4,
+   "lead": "opp"
+  },
+  {
+   "k": "TO",
+   "me": 17,
+   "opp": 18,
+   "lead": "me"
+  }
+ ],
+ "free": [
+  {
+   "name": "Svi Mykhailiuk",
+   "nba": "UTA",
+   "pos": "SG,SF",
+   "own": "FA",
+   "grade": "A+",
+   "num": null,
+   "tonight": null,
+   "line": {
+    "fgm": 7,
+    "fga": 10,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 7,
+    "pts": 23,
+    "reb": 6,
+    "ast": 3,
+    "st": 1,
+    "blk": 0,
+    "to": 1,
+    "min": 26
+   }
+  },
+  {
+   "name": "Marcus Smart",
+   "nba": "HOU",
+   "pos": "PG,SG",
+   "own": "FA",
+   "grade": "B",
+   "num": "36",
+   "tonight": null,
+   "line": {
+    "fgm": 3,
+    "fga": 12,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 2,
+    "pts": 10,
+    "reb": 3,
+    "ast": 2,
+    "st": 3,
+    "blk": 1,
+    "to": 1,
+    "min": 32
+   }
+  }
+ ],
+ "freePool": [
+  {
+   "name": "Svi Mykhailiuk",
+   "nba": "UTA",
+   "pos": "SG,SF",
+   "own": "FA",
+   "num": null,
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 7,
+    "fga": 10,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 7,
+    "pts": 23,
+    "reb": 6,
+    "ast": 3,
+    "st": 1,
+    "blk": 0,
+    "to": 1,
+    "min": 26
+   }
+  },
+  {
+   "name": "Marcus Smart",
+   "nba": "HOU",
+   "pos": "PG,SG",
+   "own": "FA",
+   "num": "36",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 3,
+    "fga": 12,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 2,
+    "pts": 10,
+    "reb": 3,
+    "ast": 2,
+    "st": 3,
+    "blk": 1,
+    "to": 1,
+    "min": 32
+   }
+  },
+  {
+   "name": "Bennedict Mathurin",
+   "nba": "NOP",
+   "pos": "SG,SF",
+   "own": "FA",
+   "num": null,
+   "tonight": "vs LAL",
+   "time": "04:00",
+   "line": {
+    "fgm": 4,
+    "fga": 9,
+    "ftm": 10,
+    "fta": 13,
+    "tpm": 2,
+    "pts": 20,
+    "reb": 3,
+    "ast": 1,
+    "st": 1,
+    "blk": 0,
+    "to": 0,
+    "min": 24
+   }
+  },
+  {
+   "name": "Mo Bamba",
+   "nba": "UTA",
+   "pos": "C",
+   "own": "FA",
+   "num": "4",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 3,
+    "fga": 5,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 0,
+    "pts": 6,
+    "reb": 12,
+    "ast": 1,
+    "st": 0,
+    "blk": 2,
+    "to": 1,
+    "min": 27
+   }
+  },
+  {
+   "name": "Anfernee Simons",
+   "nba": "PHI",
+   "pos": "PG,SG",
+   "own": "FA",
+   "num": "1",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 6,
+    "fga": 11,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 3,
+    "pts": 15,
+    "reb": 3,
+    "ast": 0,
+    "st": 1,
+    "blk": 0,
+    "to": 1,
+    "min": 23
+   }
+  },
+  {
+   "name": "Buddy Hield",
+   "nba": "CHI",
+   "pos": "SG,SF",
+   "own": "FA",
+   "num": "7",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 3,
+    "fga": 11,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 2,
+    "pts": 10,
+    "reb": 6,
+    "ast": 0,
+    "st": 2,
+    "blk": 0,
+    "to": 0,
+    "min": 21
+   }
+  },
+  {
+   "name": "Jamison Battle",
+   "nba": "TOR",
+   "pos": "SF,PF",
+   "own": "FA",
+   "num": null,
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 3,
+    "fga": 6,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 2,
+    "pts": 8,
+    "reb": 5,
+    "ast": 1,
+    "st": 1,
+    "blk": 0,
+    "to": 0,
+    "min": 14
+   }
+  },
+  {
+   "name": "Tre Johnson",
+   "nba": "WAS",
+   "pos": "PG,SG,SF",
+   "own": "FA",
+   "num": "12",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 4,
+    "fga": 12,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 2,
+    "pts": 12,
+    "reb": 3,
+    "ast": 5,
+    "st": 2,
+    "blk": 0,
+    "to": 2,
+    "min": 28
+   }
+  },
+  {
+   "name": "K. Caldwell-Pope",
+   "nba": "PHI",
+   "pos": "SG,SF",
+   "own": "FA",
+   "num": null,
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 4,
+    "fga": 9,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 3,
+    "pts": 11,
+    "reb": 1,
+    "ast": 1,
+    "st": 1,
+    "blk": 0,
+    "to": 0,
+    "min": 24
+   }
+  },
+  {
+   "name": "John Ukomadu",
+   "nba": "WAS",
+   "pos": "SF",
+   "own": "FA",
+   "num": null,
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 2,
+    "fga": 7,
+    "ftm": 1,
+    "fta": 2,
+    "tpm": 1,
+    "pts": 6,
+    "reb": 2,
+    "ast": 2,
+    "st": 2,
+    "blk": 1,
+    "to": 0,
+    "min": 26
+   }
+  },
+  {
+   "name": "Noa Essengue",
+   "nba": "CHI",
+   "pos": "PF",
+   "own": "FA",
+   "num": "2",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 4,
+    "fga": 8,
+    "ftm": 1,
+    "fta": 2,
+    "tpm": 2,
+    "pts": 11,
+    "reb": 1,
+    "ast": 0,
+    "st": 1,
+    "blk": 1,
+    "to": 1,
+    "min": 18
+   }
+  },
+  {
+   "name": "Dean Wade",
+   "nba": "PHI",
+   "pos": "SF,PF",
+   "own": "FA",
+   "num": null,
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 1,
+    "fga": 2,
+    "ftm": 0,
+    "fta": 0,
+    "tpm": 1,
+    "pts": 3,
+    "reb": 6,
+    "ast": 2,
+    "st": 1,
+    "blk": 0,
+    "to": 0,
+    "min": 26
+   }
+  },
+  {
+   "name": "Ebuka Okorie",
+   "nba": "DET",
+   "pos": "PG",
+   "own": "FA",
+   "num": "23",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 4,
+    "fga": 7,
+    "ftm": 2,
+    "fta": 2,
+    "tpm": 2,
+    "pts": 12,
+    "reb": 0,
+    "ast": 5,
+    "st": 0,
+    "blk": 0,
+    "to": 1,
+    "min": 17
+   }
+  },
+  {
+   "name": "Bilal Coulibaly",
+   "nba": "WAS",
+   "pos": "SG,SF",
+   "own": "Waiver · Jan 1",
+   "num": "0",
+   "tonight": null,
+   "time": null,
+   "line": {
+    "fgm": 4,
+    "fga": 6,
+    "ftm": 0,
+    "fta": 1,
+    "tpm": 1,
+    "pts": 9,
+    "reb": 2,
+    "ast": 1,
+    "st": 0,
+    "blk": 1,
+    "to": 0,
+    "min": 29
+   }
+  },
+  {
+   "name": "DeAndre Jordan",
+   "nba": "NOP",
+   "pos": "C",
+   "own": "FA",
+   "num": null,
+   "tonight": "vs LAL",
+   "time": "04:00",
+   "line": {
+    "fgm": 3,
+    "fga": 3,
+    "ftm": 1,
+    "fta": 2,
+    "tpm": 0,
+    "pts": 7,
+    "reb": 5,
+    "ast": 3,
+    "st": 0,
+    "blk": 1,
+    "to": 1,
+    "min": 19
+   }
+  }
+ ],
+ "injured": [
+  {
+   "name": "Tari Eason",
+   "nba": "HOU",
+   "num": "17",
+   "kind": "O",
+   "status": "O"
+  },
+  {
+   "name": "CJ McCollum",
+   "nba": "ATL",
+   "num": "3",
+   "kind": "O",
+   "status": "IL"
+  }
+ ],
+ "tonight": {
+  "games": [
+   {
+    "name": "Ivica Zubac",
+    "nba": "IND",
+    "num": "40",
+    "vs": "vs ORL",
+    "time": "23:00"
+   },
+   {
+    "name": "Nikola Vučević",
+    "nba": "ORL",
+    "num": null,
+    "vs": "@IND",
+    "time": "23:00"
+   },
+   {
+    "name": "Kevin Porter Jr.",
+    "nba": "ORL",
+    "num": "77",
+    "vs": "@IND",
+    "time": "23:00"
+   },
+   {
+    "name": "Jaden McDaniels",
+    "nba": "MIN",
+    "num": "3",
+    "vs": "vs DEN",
+    "time": "00:00"
+   },
+   {
+    "name": "Jared McCain",
+    "nba": "OKC",
+    "num": null,
+    "vs": "vs MIA",
+    "time": "04:00"
+   },
+   {
+    "name": "Bam Adebayo",
+    "nba": "MIA",
+    "num": "13",
+    "vs": "@OKC",
+    "time": "04:00"
+   },
+   {
+    "name": "Karl-Anthony Towns",
+    "nba": "NYK",
+    "num": "32",
+    "vs": "@PHX",
+    "time": "05:00"
+   },
+   {
+    "name": "Khaman Maluach",
+    "nba": "PHX",
+    "num": "15",
+    "vs": "vs NYK",
+    "time": "05:00"
+   }
+  ],
+  "tip": "Bu gece 8 oyuncunun maçı var, 2 yer boş kalıyor.",
+  "pick": null,
+  "stream": [
+   {
+    "name": "Bennedict Mathurin",
+    "nba": "NOP",
+    "pos": "SG,SF",
+    "num": null,
+    "own": "FA",
+    "grade": "B",
+    "vs": "vs LAL",
+    "time": "04:00",
+    "pts": 20,
+    "reb": 3,
+    "ast": 1
+   },
+   {
+    "name": "DeAndre Jordan",
+    "nba": "NOP",
+    "pos": "C",
+    "num": null,
+    "own": "FA",
+    "grade": "C",
+    "vs": "vs LAL",
+    "time": "04:00",
+    "pts": 7,
+    "reb": 5,
+    "ast": 3
+   }
+  ],
+  "empty": 2,
+  "say": "Bu gece sekiz oyuncumuz sahada, iki yer boşta duruyor, belki o boş yerlere yeni yıldızlar oturur."
+ },
+ "weekly": null,
+ "looks": {},
+ "sig": "2a23f9a8ae1c74172ce7c3d880da477fbfb08e10",
+ "headline": "Beşe İki Önde Gidiyoruz",
+ "intro": "Günaydın Mamak Destroyers ailesi, kahvenizi alın çünkü dün gece güzel bir gündü. Towns sahneyi alırken takım beşe iki önde kaldı.",
+ "catsSay": "Yüzde isabette, serbest atışta, ribaundda ve sayıda öndeyiz; üçlükte ve top kaybında geridayız, puan ve asistte ise dün gece Towns ve Trae işi bize döndürdü.",
+ "outro": "Hafta sürüyor, koltuktan kalkmayın ve bol şans!",
+ "push": {
+  "title": "Mamak Destroyers 5-2 Kirkers 🏀",
+  "body": "Towns ortalığı süpürdü, Maluach ise dünyayı biraz geç anladı. Hafta sürüyor ama keyif bizde!"
+ },
+ "freeSay": "Sen Svi Mykhailiuk'a mutlaka göz kulak ol; 23 sayı ve 7 üçlükle masaya resmen oturdu. Ama unutma, bu tek gecelik bir patlama da olabilir, koltuğunu hemen ayağa kaldırma!",
+ "injSay": "Revirde iki dostumuz var, Tari Eason ve CJ McCollum. Onlara geçmiş olsun, kendilerini iyi sarsınlar.",
+ "yorumKaynak": "claude"
+}
