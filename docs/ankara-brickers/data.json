@@ -41,8 +41,8 @@
     "🚫 3 blok"
    ],
    "streaks": [],
-   "note": "Ausar Thompson bu gece kendi kendine bir alkış hak etti, sahada ne istediyse yaptı.",
-   "say": "Ausar Thompson bu gece sahanın ustası oldu. Kendi koltuğunu kendi çekti."
+   "note": "Savunmada duvar örmüş, pasla da oyunu kurmuş; tuğla ustası gibi çalıştı.",
+   "say": "Ausar Thompson her alanda ustalık gösterdi, bravo sana!"
   },
   {
    "name": "Kevin Huerter",
@@ -67,8 +67,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Kevin Huerter üçlükle gelip sahayı ısıttı, arkadaşlarını da yanına çekti.",
-   "say": "Kevin Huerter bu gece tam bir hız treni gibiydi. Tren hiç durmadı."
+   "note": "Üçlük ateşiyle skor tablosunu ısıttı, fırın gibi çalıştı.",
+   "say": "Kevin Huerter sahayı kızartan bir fırın gibiydi, ateşi hiç düşmedi."
   },
   {
    "name": "Nic Claxton",
@@ -100,8 +100,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Nic Claxton tahtada dev gibi, kimse onun yanına yaklaşamadı.",
-   "say": "Nic Claxton bu gece tahtanın kralıydı. Üç maçtır süren seri de devam ediyor."
+   "note": "Tahtada kapıcı gibi bekledi, ribaundlar kapısından girip çıktı.",
+   "say": "Nic Claxton tahtanın kapıcısı gibi, seriyi de sürdürüyor."
   },
   {
    "name": "Mitchell Robinson",
@@ -128,8 +128,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Mitchell Robinson top çalmada gizli bir ninja gibi çalıştı.",
-   "say": "Mitchell Robinson bu gece sessiz ama etkiliydi. Rakip farkında bile olmadı."
+   "note": "Sessiz bir ninja gibi çalıştı, top çalmaları ise sesini yükseltti.",
+   "say": "Mitchell Robinson sessiz bir ninja gibi çalıştı, top çalmalar konuştu."
   },
   {
    "name": "Jalen Duren",
@@ -154,8 +154,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Jalen Duren tahtayla dost oldu, serbest atışta biraz tökezledi ama bu ciddi bir sorun değil.",
-   "say": "Jalen Duren bu gece tahtayla iyi anlaştı. Serbest atışta biraz nefes almak gerekiyor."
+   "note": "Çift-çifte yaparak tahtayı kendi evi gibi sahiplendi, ribaund dağı devrildi.",
+   "say": "Jalen Duren çift-çifte yaptı, tahtada koca bir dağ gibi durdu."
   },
   {
    "name": "Ryan Dunn",
@@ -180,8 +180,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Ryan Dunn küçük ama çevik, sahaya kıvılcım gibi girdi.",
-   "say": "Ryan Dunn bu gece kısa ama etkiliydi. Yine bu gece maçı var, gözünüz onda olsun."
+   "note": "Kısa ama etkili bir oyun çıkardı, kamp ateşi gibi ısıttı ortamı.",
+   "say": "Ryan Dunn kısa ama tatlı bir oyun çıkardı, ortamı ısıttı."
   },
   {
    "name": "Deandre Ayton",
@@ -206,8 +206,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Deandre Ayton bu gece sahada hayalet gibiydi, top bile onu fark etmedi.",
-   "say": "Deandre Ayton bu gece sahada hayalet gibiydi. Ama hayaletler de bir gün geri döner."
+   "note": "Dün gece bahçede gezdi, sahaya girmeyi unutmuş gibiydi.",
+   "say": "Deandre Ayton'un bu gece sahası bahçeydi, bir dahaki sefere topu da getir."
   }
  ],
  "idle": [
@@ -237,8 +237,8 @@
    "fta": 2,
    "min": 23
   },
-  "note": "Ausar Thompson bu gece sahanın dört bir yanında bir kedi gibi dolaştı, her köşeye kendi izini bıraktı.",
-  "say": "Ausar Thompson bu gece sahanın ustası oldu. Kendi koltuğunu kendi çekti."
+  "note": "Brickers'ın tuğlaları bu gece sağlam örüldü, Ausar tam bir kerpiç ustası gibiydi.",
+  "say": "Ausar Thompson bu gece gerçek bir şov yaptı, takımın gözbebeği oldu!"
  },
  "flop": {
   "name": "Deandre Ayton",
@@ -257,8 +257,8 @@
    "fta": 0,
    "min": 12
   },
-  "note": "Deandre Ayton bu gece sahada hayalet gibiydi, top bile onu fark etmedi. Biraz daha ısınması lazım.",
-  "say": "Deandre Ayton bu gece sahada hayalet gibiydi. Ama hayaletler de bir gün geri döner."
+  "note": "Ayton bu gece sahayı bahçe sanmış gibiydi, sayı fişeği hiç yanmadı.",
+  "say": "Deandre Ayton bu gece sahada turist gibi gezdi, ona biraz motivasyon ver."
  },
  "bench": null,
  "rival": {
@@ -283,8 +283,8 @@
    "fta": 2,
    "min": 32
   },
-  "note": "Alex Sarr rakip tarafın gözdesi oldu, sahayı tiyatro sahnesi gibi kullandı. Alkışı ona bıraktık.",
-  "say": "Alex Sarr bu gece Batı Can't için sigorta oldu. Bizim için ise sadece bir perde arası."
+  "note": "Sarr, Batı Can't'in kasasını taşıyan kişiydi, kasa dolu kapandı.",
+  "say": "Alex Sarr bu gece Batı Can't'in silahı oldu, bizim savunmayı tek başına yordu."
  },
  "roster": [
   {
@@ -371,19 +371,47 @@
    ]
   },
   {
-   "name": "Kevin Huerter",
+   "name": "Ausar Thompson",
    "nba": "DET",
-   "pos": "SG,SF",
-   "num": "27",
+   "pos": "SG,SF,PF",
+   "num": "9",
    "slot": "G",
    "status": "",
    "hist": [
     {
      "d": "2026-12-30",
      "g": "B",
+     "pts": 10,
+     "reb": 6,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-27",
+     "g": "B",
+     "pts": 10,
+     "reb": 15,
+     "ast": 9
+    },
+    {
+     "d": "2026-12-26",
+     "g": "B",
      "pts": 12,
-     "reb": 0,
+     "reb": 3,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-23",
+     "g": "B",
+     "pts": 7,
+     "reb": 8,
      "ast": 2
+    },
+    {
+     "d": "2026-12-22",
+     "g": "A",
+     "pts": 12,
+     "reb": 5,
+     "ast": 13
     }
    ]
   },
@@ -611,51 +639,6 @@
    ]
   },
   {
-   "name": "Ausar Thompson",
-   "nba": "DET",
-   "pos": "SG,SF,PF",
-   "num": "9",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-30",
-     "g": "B",
-     "pts": 10,
-     "reb": 6,
-     "ast": 5
-    },
-    {
-     "d": "2026-12-27",
-     "g": "B",
-     "pts": 10,
-     "reb": 15,
-     "ast": 9
-    },
-    {
-     "d": "2026-12-26",
-     "g": "B",
-     "pts": 12,
-     "reb": 3,
-     "ast": 5
-    },
-    {
-     "d": "2026-12-23",
-     "g": "B",
-     "pts": 7,
-     "reb": 8,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-22",
-     "g": "A",
-     "pts": 12,
-     "reb": 5,
-     "ast": 13
-    }
-   ]
-  },
-  {
    "name": "Deandre Ayton",
    "nba": "WAS",
    "pos": "C",
@@ -694,7 +677,7 @@
    "nba": "GSW",
    "pos": "PF,C",
    "num": "3",
-   "slot": "IL",
+   "slot": "BN",
    "status": "Q",
    "hist": [
     {
@@ -1319,18 +1302,18 @@
  ],
  "injured": [
   {
-   "name": "Anthony Davis",
-   "nba": "GSW",
-   "num": "3",
-   "kind": "O",
-   "status": "Q"
-  },
-  {
    "name": "Kawhi Leonard",
    "nba": "TOR",
    "num": "2",
    "kind": "O",
    "status": "O"
+  },
+  {
+   "name": "Anthony Davis",
+   "nba": "GSW",
+   "num": "3",
+   "kind": "Q",
+   "status": "Q"
   }
  ],
  "tonight": {
@@ -1409,20 +1392,20 @@
    }
   ],
   "empty": 4,
-  "say": "Bu gece altı oyuncunun maçı var, dört boş yerimiz de fırsat bekliyor."
+  "say": "Bu gece altı oyuncunun maçı var, dört yer boş kalıyor, boşlukları iyi değerlendir."
  },
  "weekly": null,
  "looks": {},
- "sig": "324b3ad6d061ea3b3eeddb78fcb003fa1f372571",
- "headline": "Dört Kategoride Önde Gidiyoruz",
- "intro": "Günaydın sahibimiz, Ankara Brickers bu hafta Batı Can't karşısında 4-5 dengesini koruyor. Dün gece sahaya çıkanlar biraz karışık bir tablo çizdi ama gözler hâlâ bizde.",
- "catsSay": "Dört kategoride öndeyiz, beş kategoride geride kalıyoruz ve hafta henüz bitmedi.",
- "outro": "Kulüp kulüp, dizilim yerine yerleşince fark da kapanır. Günaydın ve iyi maçlar!",
+ "sig": "7c81eb4af8e4b07300b74eaba052d6fe862d82bc",
+ "headline": "Kategoriler Kızışıyor",
+ "intro": "Günaydın Ankara Brickers sahibi! Dün gece takımın Batı Can't'e karşı skoru 4-5 yaptı ve hafta hâlâ canlı.",
+ "catsSay": "Dört kategoride öndeyiz, beş kategoride ise Batı Can't bizi geride tutuyor.",
+ "outro": "Kadroya bir göz at, boşlukları doldur ve rakibe gözdağı ver!",
  "push": {
-  "title": "Brickers 4-5 Batı Can't 🏀",
-  "body": "Ausar Thompson sahneyi çaldı, Deandre Ayton ise hâlâ ısınma turunda. Kulüp kulüp bu skor tatlı bir gerilim yaratıyor."
+  "title": "Ankara Brickers 4-5 Batı Can't 🏀",
+  "body": "Ausar Thompson gecenin yıldızı, Duren çift-çifte yaptı; Batı Can't'e karşı hafta henüz bitmedi!"
  },
- "freeSay": "Svi Mykhailiuk bu gece 23 sayı ve 7 üçlükle parladı, sen de onu boşta bulabilirsin. Ama bunun tek gecelik bir patlama olabileceğini de aklında tut.",
- "injSay": "Revirde Anthony Davis ve Kawhi Leonard dinleniyor, kulübeden onlara moral verelim.",
+ "freeSay": "Sen Svi Mykhailiuk'a bir göz at: 23 sayı ve 7 üçlükle parladı, ama maçı bu gece yok. Tek gecelik patlama olabileceğini de aklında tut.",
+ "injSay": "Kawhi dinleniyor, Anthony koltukta hazır bekliyor; ikisine de şifalar, acele etmeyin!",
  "yorumKaynak": "claude"
 }
