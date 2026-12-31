@@ -35,15 +35,15 @@
     "fga": 14,
     "ftm": 5,
     "fta": 6,
-    "min": 39
+    "min": 40
    },
    "badges": [
     "🔥 6 üçlük",
     "🎯 %79 FG"
    ],
    "streaks": [],
-   "note": "Gecenin yıldızı zaten belli, ama bir de sahneyi nasıl çaldığını izlemek ayrı keyifti.",
-   "say": "Miles Bridges sahada bir film çekti ve başrolü kendine verdi. Herkes de sonunda ayağa kalkıp alkışladı."
+   "note": "Bu gece parkede top onun için yandı, ateş topu gibi ortalığı kasıp kavurdu.",
+   "say": "Miles Bridges bu gece tam bir ateş topu oldu. Gecenin yıldızı o."
   },
   {
    "name": "Matas Buzelis",
@@ -68,8 +68,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Tahtalara yapışan bir kuş gibiydi, ribaund dağında sabahlamış.",
-   "say": "Matas Buzelis tahtalardan hiç ayrılmadı. Yedi ribaundla gelecek haftalara umut dolu bir başlangıç yaptı."
+   "note": "Sessiz bir kahraman gibiydi, tahtada yaptığı işler dikkatimizi çekti.",
+   "say": "Matas Buzelis sessiz ama işini yaptı. Tahtada çok emek verdi."
   },
   {
    "name": "Ace Bailey",
@@ -90,12 +90,12 @@
     "fga": 10,
     "ftm": 2,
     "fta": 2,
-    "min": 31
+    "min": 32
    },
    "badges": [],
    "streaks": [],
-   "note": "Pasörlüğü trafik polisi gibi yaptı, herkesi doğru yere yolladı.",
-   "say": "Ace Bailey asistle sahayı düzenledi. Sahadaki herkesi doğru yere yönlendirdi, düzen tam ona göre."
+   "note": "Asist dağıtırken oyun kurucu tavrı takındı, sanki ekibin yol haritasını çizmişti.",
+   "say": "Ace Bailey bu gece pas makinesi gibiydi. Yönetici kafası var."
   },
   {
    "name": "Cam Thomas",
@@ -116,12 +116,12 @@
     "fga": 5,
     "ftm": 1,
     "fta": 2,
-    "min": 11
+    "min": 12
    },
    "badges": [],
    "streaks": [],
-   "note": "Dakikası az, sesi çok; sahada sessiz bir gölge gibi dolaştı.",
-   "say": "Cam Thomas kısa bir süre sahadaydı. Az oynadı ama sahneye çıkmaya hazır olduğunu gösterdi."
+   "note": "Sayılar pek gelmedi, belki de kendini ısıtıyordu, sabırlı olmak lazım.",
+   "say": "Cam Thomas bu gece biraz soğuk kaldı. Yakında ısınır diye umut ediyoruz."
   },
   {
    "name": "Zion Williamson",
@@ -149,8 +149,8 @@
     "🗑️ 5 top kaybı"
    ],
    "streaks": [],
-   "note": "Potansiyeli ortada, bu gece ise sabır testi gibi bir geceydi.",
-   "say": "Zion Williamson bu gece kendini tutamadı. Yine de bu yeteneğin sabahı kurtaracağına eminiz."
+   "note": "Biraz kazık attı ama o kadar tatlı bir fırtınaydı ki kızmak zor.",
+   "say": "Zion Williamson bu gece kazığı yedi. Ama ona kızmak zor, çok sevimli kaza yapıyor."
   }
  ],
  "idle": [
@@ -180,10 +180,10 @@
    "fga": 14,
    "ftm": 5,
    "fta": 6,
-   "min": 39
+   "min": 40
   },
-  "note": "Bu adam sahaya çıkmış, kendine ait bir film çekmiş gibi oynadı. Rakip savunma kapıyı bulamadı.",
-  "say": "Miles Bridges bu gece sahanın gerçek sahibiydi. Altı üçlükle rakip savunmayı küçük bir dans pistine çevirdi."
+  "note": "Bu adam bugün sahneye çıkıp kuş gibi uçtu, ekrandaki kutucuklar bile yetişemedi.",
+  "say": "Miles Bridges otuz üç sayıyla gecenin yıldızı oldu. Ekipte ateşi yakan oydu."
  },
  "flop": {
   "name": "Zion Williamson",
@@ -202,8 +202,8 @@
    "fta": 13,
    "min": 32
   },
-  "note": "Zion bu gece basketbolla ayrı telden çaldı, top da sanki ondan kaçıp durdu.",
-  "say": "Zion Williamson bu gece biraz fazla heyecanlıydı. Topu elinde ateş gibi taşıdı, ama moral bozmasın, sabah her şey yeniden başlar."
+  "note": "Zion topu rakibe sanki kiralamış gibi dağıttı; bu cömertlik maça pek fayda etmedi.",
+  "say": "Zion Williamson bu gece kazığı yedi. Ama ona kızmak zor, çok sevimli kaza yapıyor."
  },
  "bench": null,
  "rival": {
@@ -226,10 +226,10 @@
    "fga": 20,
    "ftm": 9,
    "fta": 11,
-   "min": 37
+   "min": 38
   },
-  "note": "Booker skor tablosunda ortalığı süsledi, ama top kayıplarında da bir hayli turladı.",
-  "say": "Devin Booker otuz altı sayıyla geceyi süsledi. Ama topu da fazlasıyla kaybetti, Alabama bu gece ona biraz teşekkür etmeli."
+  "note": "Booker sahada ateş püskürttü ama topu o kadar cömertçe kaybetti ki kendi ekibi bile şaşırdı.",
+  "say": "Devin Booker rakibin lokomotifiydi. Ama defterinde biraz hırpalanmış bir yıldız gibi görünüyordu."
  },
  "roster": [
   {
@@ -1457,20 +1457,20 @@
    }
   ],
   "empty": 1,
-  "say": "Bu gece dokuz oyuncunuz sahada; Miles Bridges New York'a karşı, Zion Williamson Lakers'a karşı oynayacak."
+  "say": "Bu gece dokuz oyuncumuz sahaya çıkıyor, Miles Bridges'in NYK karşısındaki maçına özellikle göz kulak olun."
  },
  "weekly": null,
  "looks": {},
- "sig": "e32e2c23ebedb36307ba485883a84e5f440df5b8",
- "headline": "Maymunlar Gecesi Böyle Geçti",
- "intro": "Günaydın Hattusha Monkeys sahibi! Dün gece sahada hem gülmek hem de biraz kafa yormak vardı.",
- "catsSay": "FG% ve top kayıplarında önde, FT%, üçlük, sayı, ribaund, asist ve top çalmada gerideyiz, blokta da berabereyiz.",
- "outro": "Kahveni al, maymunlar hâlâ ağaçta, hafta henüz bitmedi!",
+ "sig": "f5f218d597f7822785e3b4147a9383b40239de0f",
+ "headline": "Bridges Sahneyi Yaktı",
+ "intro": "Günaydın Monkeys sahibi! Dün gece biraz çalkantılı bir maç oldu, ama ekip hâlâ ayakta.",
+ "catsSay": "Dokuz kategoriden ikisini aldık, altısını kaybettik, biri de berabere kaldı; hafta henüz bitmedi.",
+ "outro": "Monkeys'in kaplanı henüz uyanmadı, kolay pes etmeyiz.",
  "push": {
   "title": "Hattusha Monkeys 2-6 ALABAMA SWINGERS 🏀",
-  "body": "Miles Bridges ortalığı yaktı ama skor tabelası Swingers'tan yana, hafta henüz bitmedi!"
+  "body": "Bridges 33 sayıyla sahneyi aldı, Zion ise topu rakibe hediye etmekte üzerine yoktu. Hâlâ hafta var!"
  },
- "freeSay": "Svi Mykhailiuk 23 sayı ve 7 üçlükle serbest piyasada gözleri üstüne çekti. Marcus Smart de 3 top çalmasıyla dikkat çekti, ama bunlar tek gecelik patlama olabilir, sen bunu aklında tut.",
- "injSay": "Darius Garland ve Al Horford revirde biraz dinleniyor, sabırla bekleyin, çabuk toparlanın dostlarım.",
+ "freeSay": "Sen Svi Mykhailiuk'a bak: 23 sayı ve 7 üçlükle boşta bile parladı. Marcus Smart de 3 top çalmasıyla dikkat çekti, ama bunlar tek gecelik patlama olabilir, acele etme.",
+ "injSay": "Garland ve Horford revirde dinleniyor gibi; onlara şifalar ve biraz sabır diliyoruz.",
  "yorumKaynak": "claude"
 }

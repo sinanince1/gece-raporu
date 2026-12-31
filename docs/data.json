@@ -39,8 +39,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Kıdemli bir kaptan gibi davrandı, çizgi üstü bile soğukkanlılığını korudu.",
-   "say": "VJ Edgecombe maçın sakin kalbiydi, hatasız bir gece geçirdi."
+   "note": "Sessiz kalmadı, sahada çalışkan ve azimli bir ruh gösterdi.",
+   "say": "VJ Edgecombe sahada bildiğimiz gibi azimliydi."
   },
   {
    "name": "Baylor Scheierman",
@@ -65,8 +65,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Tahtadan düşmedi, sanki rakibin ribaundunu da kendi sepetine taşıdı.",
-   "say": "Baylor Scheierman tahtada cesur durdu, kazanılan toplar ona yakıştı."
+   "note": "Ribaund tarafında kapıyı kapattı, pota altı onun evi gibiydi.",
+   "say": "Baylor Scheierman tahtada ev sahibi gibiydi."
   },
   {
    "name": "Dominick Barlow",
@@ -87,12 +87,12 @@
     "fga": 4,
     "ftm": 1,
     "fta": 1,
-    "min": 28
+    "min": 29
    },
    "badges": [],
    "streaks": [],
-   "note": "Pas yeteneği parladı ama top kaybı biraz gölge düşürdü, sahneye yakışmadı.",
-   "say": "Dominick Barlow pasla kendini gösterdi, ama topu sakince tutması gerekiyor."
+   "note": "Pas sanatını gösterdi ama top kaybında biraz dağıldı.",
+   "say": "Dominick Barlow asistte sanatçı, toplarda biraz amatör kaldı."
   }
  ],
  "idle": [
@@ -127,8 +127,8 @@
    "fta": 4,
    "min": 28
   },
-  "note": "Edgecombe bu gece sahanın sahibiydi, rakip savunması bile ona yol açtı.",
-  "say": "VJ Edgecombe gecenin yıldızı oldu, alkışları sonuna kadar hak etti."
+  "note": "Sahada ateşli bir ruh vardı, Edgecombe gecenin en sıcak anlarını taşıdı.",
+  "say": "VJ Edgecombe gecenin yıldızı; sahada gerçekten Heat gibi yandı."
  },
  "flop": {
   "name": "Dominick Barlow",
@@ -145,10 +145,10 @@
    "fga": 4,
    "ftm": 1,
    "fta": 1,
-   "min": 28
+   "min": 29
   },
-  "note": "Barlow bu gece pasları dağıttı ama topu kendi ellerine de çok kaptırdı, sanki top ona yaramazlık yaptı.",
-  "say": "Dominick Barlow bu gece biraz tökezledi, ama pas yeteneği hâlâ masada duruyor."
+  "note": "Dominick Barlow pas trafiği kurdu, ama toplarını rakibe fazla hediye etti.",
+  "say": "Barlow'a ayıp etmeyelim, ama bu gece toplar rakibe hediye gibi gitti."
  },
  "bench": null,
  "rival": {
@@ -171,61 +171,40 @@
    "fga": 12,
    "ftm": 2,
    "fta": 2,
-   "min": 32
+   "min": 33
   },
-  "note": "Jenkins bu gece rakibin oyun kurucusu gibi davrandı, sahayı tek başına yönetti.",
-  "say": "Daniss Jenkins rakibin beynini oynadı, pasları ve sayıları cebine koydu."
+  "note": "Daniss Jenkins rakip tarafta orkestra şefi gibiydi, pası ve üçlüğüyle sahneyi yönetti.",
+  "say": "Jenkins'e alkış, ama bu kez alkış Badankadong'a gitti."
  },
  "roster": [
   {
-   "name": "VJ Edgecombe",
-   "nba": "PHI",
+   "name": "Ryan Rollins",
+   "nba": "MIL",
    "pos": "PG,SG",
-   "num": "77",
+   "num": "13",
    "slot": "PG",
-   "status": "Q",
+   "status": "O",
    "hist": [
     {
-     "d": "2026-12-30",
-     "g": "C",
-     "pts": 8,
-     "reb": 4,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-29",
-     "g": "A+",
-     "pts": 16,
-     "reb": 4,
-     "ast": 4
-    },
-    {
      "d": "2026-12-27",
+     "g": "D",
+     "pts": 6,
+     "reb": 3,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-23",
      "g": "B",
-     "pts": 16,
+     "pts": 21,
      "reb": 5,
      "ast": 4
     },
     {
-     "d": "2026-12-25",
-     "g": "A",
-     "pts": 21,
-     "reb": 6,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-23",
-     "g": "F",
-     "pts": 7,
-     "reb": 1,
-     "ast": 3
-    },
-    {
      "d": "2026-12-21",
-     "g": "C",
-     "pts": 9,
-     "reb": 7,
-     "ast": 5
+     "g": "B",
+     "pts": 20,
+     "reb": 3,
+     "ast": 6
     }
    ]
   },
@@ -275,35 +254,13 @@
    ]
   },
   {
-   "name": "Ryan Rollins",
-   "nba": "MIL",
-   "pos": "PG,SG",
-   "num": "13",
+   "name": "Alex Caruso",
+   "nba": "OKC",
+   "pos": "SG,SF",
+   "num": "9",
    "slot": "G",
-   "status": "O",
-   "hist": [
-    {
-     "d": "2026-12-27",
-     "g": "D",
-     "pts": 6,
-     "reb": 3,
-     "ast": 5
-    },
-    {
-     "d": "2026-12-23",
-     "g": "B",
-     "pts": 21,
-     "reb": 5,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-21",
-     "g": "B",
-     "pts": 20,
-     "reb": 3,
-     "ast": 6
-    }
-   ]
+   "status": "",
+   "hist": []
   },
   {
    "name": "Sam Merrill",
@@ -344,11 +301,49 @@
    ]
   },
   {
+   "name": "Michael Porter Jr.",
+   "nba": "NOP",
+   "pos": "SG,SF,PF",
+   "num": null,
+   "slot": "PF",
+   "status": "Q",
+   "hist": [
+    {
+     "d": "2026-12-28",
+     "g": "C",
+     "pts": 10,
+     "reb": 0,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-26",
+     "g": "B",
+     "pts": 19,
+     "reb": 9,
+     "ast": 3
+    },
+    {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 11,
+     "reb": 9,
+     "ast": 1
+    },
+    {
+     "d": "2026-12-21",
+     "g": "D",
+     "pts": 11,
+     "reb": 10,
+     "ast": 4
+    }
+   ]
+  },
+  {
    "name": "Brandon Miller",
    "nba": "CHA",
    "pos": "SF,PF",
    "num": "24",
-   "slot": "PF",
+   "slot": "F",
    "status": "",
    "hist": [
     {
@@ -389,11 +384,66 @@
    ]
   },
   {
+   "name": "Precious Achiuwa",
+   "nba": "SAC",
+   "pos": "PF,C",
+   "num": "5",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-29",
+     "g": "C",
+     "pts": 5,
+     "reb": 5,
+     "ast": 0
+    }
+   ]
+  },
+  {
+   "name": "Isaiah Hartenstein",
+   "nba": "OKC",
+   "pos": "PF,C",
+   "num": "55",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-29",
+     "g": "A",
+     "pts": 16,
+     "reb": 8,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-25",
+     "g": "A",
+     "pts": 8,
+     "reb": 9,
+     "ast": 2
+    },
+    {
+     "d": "2026-12-23",
+     "g": "A",
+     "pts": 13,
+     "reb": 11,
+     "ast": 6
+    },
+    {
+     "d": "2026-12-22",
+     "g": "B",
+     "pts": 19,
+     "reb": 12,
+     "ast": 2
+    }
+   ]
+  },
+  {
    "name": "Grayson Allen",
    "nba": "CHA",
    "pos": "SG,SF",
    "num": "8",
-   "slot": "F",
+   "slot": "Util",
    "status": "",
    "hist": [
     {
@@ -417,7 +467,7 @@
    "nba": "LAC",
    "pos": "PF,C",
    "num": null,
-   "slot": "C",
+   "slot": "Util",
    "status": "",
    "hist": [
     {
@@ -458,95 +508,54 @@
    ]
   },
   {
-   "name": "Precious Achiuwa",
-   "nba": "SAC",
-   "pos": "PF,C",
-   "num": "5",
-   "slot": "C",
-   "status": "",
+   "name": "VJ Edgecombe",
+   "nba": "PHI",
+   "pos": "PG,SG",
+   "num": "77",
+   "slot": "BN",
+   "status": "Q",
    "hist": [
     {
-     "d": "2026-12-29",
+     "d": "2026-12-30",
      "g": "C",
-     "pts": 5,
-     "reb": 5,
-     "ast": 0
-    }
-   ]
-  },
-  {
-   "name": "Michael Porter Jr.",
-   "nba": "NOP",
-   "pos": "SG,SF,PF",
-   "num": 17,
-   "slot": "Util",
-   "status": "O",
-   "hist": [
-    {
-     "d": "2026-12-28",
-     "g": "C",
-     "pts": 10,
-     "reb": 0,
+     "pts": 8,
+     "reb": 4,
      "ast": 2
     },
     {
-     "d": "2026-12-26",
-     "g": "B",
-     "pts": 19,
-     "reb": 9,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-23",
-     "g": "C",
-     "pts": 11,
-     "reb": 9,
-     "ast": 1
-    },
-    {
-     "d": "2026-12-21",
-     "g": "D",
-     "pts": 11,
-     "reb": 10,
-     "ast": 4
-    }
-   ]
-  },
-  {
-   "name": "Isaiah Hartenstein",
-   "nba": "OKC",
-   "pos": "PF,C",
-   "num": "55",
-   "slot": "Util",
-   "status": "",
-   "hist": [
-    {
      "d": "2026-12-29",
-     "g": "A",
+     "g": "A+",
      "pts": 16,
-     "reb": 8,
+     "reb": 4,
+     "ast": 4
+    },
+    {
+     "d": "2026-12-27",
+     "g": "B",
+     "pts": 16,
+     "reb": 5,
      "ast": 4
     },
     {
      "d": "2026-12-25",
      "g": "A",
-     "pts": 8,
-     "reb": 9,
-     "ast": 2
+     "pts": 21,
+     "reb": 6,
+     "ast": 4
     },
     {
      "d": "2026-12-23",
-     "g": "A",
-     "pts": 13,
-     "reb": 11,
-     "ast": 6
+     "g": "F",
+     "pts": 7,
+     "reb": 1,
+     "ast": 3
     },
     {
-     "d": "2026-12-22",
-     "g": "B",
-     "pts": 19,
-     "reb": 12,
-     "ast": 2
+     "d": "2026-12-21",
+     "g": "C",
+     "pts": 9,
+     "reb": 7,
+     "ast": 5
     }
    ]
   },
@@ -575,62 +584,10 @@
    ]
   },
   {
-   "name": "Dominick Barlow",
-   "nba": "PHI",
-   "pos": "PF,C",
-   "num": null,
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-30",
-     "g": "D",
-     "pts": 5,
-     "reb": 3,
-     "ast": 4
-    },
-    {
-     "d": "2026-12-29",
-     "g": "A",
-     "pts": 22,
-     "reb": 3,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-27",
-     "g": "C",
-     "pts": 6,
-     "reb": 4,
-     "ast": 1
-    },
-    {
-     "d": "2026-12-25",
-     "g": "C",
-     "pts": 10,
-     "reb": 4,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-23",
-     "g": "C",
-     "pts": 4,
-     "reb": 1,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-21",
-     "g": "D",
-     "pts": 4,
-     "reb": 2,
-     "ast": 0
-    }
-   ]
-  },
-  {
    "name": "Zach Edey",
    "nba": "MEM",
    "pos": "C",
-   "num": 14,
+   "num": "14",
    "slot": "BN",
    "status": "",
    "hist": [
@@ -1304,13 +1261,6 @@
    "status": "O"
   },
   {
-   "name": "Michael Porter Jr.",
-   "nba": "NOP",
-   "num": 17,
-   "kind": "O",
-   "status": "O"
-  },
-  {
    "name": "De'Aaron Fox",
    "nba": "SAS",
    "num": "4",
@@ -1330,6 +1280,13 @@
    "num": "5",
    "kind": "O",
    "status": "O"
+  },
+  {
+   "name": "Michael Porter Jr.",
+   "nba": "NOP",
+   "num": null,
+   "kind": "Q",
+   "status": "Q"
   },
   {
    "name": "VJ Edgecombe",
@@ -1384,6 +1341,20 @@
     "time": "02:00"
    },
    {
+    "name": "Alex Caruso",
+    "nba": "OKC",
+    "num": "9",
+    "vs": "vs MIA",
+    "time": "04:00"
+   },
+   {
+    "name": "Michael Porter Jr.",
+    "nba": "NOP",
+    "num": null,
+    "vs": "vs LAL",
+    "time": "04:00"
+   },
+   {
     "name": "Isaiah Hartenstein",
     "nba": "OKC",
     "num": "55",
@@ -1391,7 +1362,7 @@
     "time": "04:00"
    }
   ],
-  "tip": "Bu gece 7 oyuncunun maçı var, 3 yer boş kalıyor.",
+  "tip": "Bu gece 9 oyuncunun maçı var, 1 yer boş kalıyor.",
   "pick": null,
   "stream": [
    {
@@ -1421,21 +1392,21 @@
     "ast": 3
    }
   ],
-  "empty": 3,
-  "say": "Bu gece yedi maç var, üç yer boş kalıyor, kadroyu sen de bir daha gözden geçir."
+  "empty": 1,
+  "say": "Bu gece dokuz oyuncunun maçı var, bir koltuk boş kalıyor; gözler o boş koltukta olsun."
  },
  "weekly": null,
  "looks": {},
- "sig": "c0ab7d1c9652086dfa6b7fb6cef59b6c5973fadb",
- "headline": "Heat Soğukta Kaldı",
- "intro": "Günaydın Heat sahibi, sıcaklık bu sabah biraz düşük. Badankadong karşısında haftalık skor 3-5 ve hafta hâlâ devam ediyor.",
- "catsSay": "Dokuz kategoriden üçünde öndeyiz, beşinde geride kaldık, biri de eşit.",
- "outro": "Hafta henüz bitmedi, kulağını açık tut, içindeki ateş sönmedi.",
+ "sig": "463e057791e22a2f25dc23b5e0d51496a7f336a1",
+ "headline": "Heat Zorda, Umut Sürüyor",
+ "intro": "Günaydın Adana Heat sahibi! Dün gece takım biraz yoruldu, ama maç bitmedi ve hafta hâlâ elimizde.",
+ "catsSay": "Yüzde atışta, serbest atışta ve top kaybında önde gidiyoruz, ama sayıda, ribaundda, asistte ve blokta gerideyiz.",
+ "outro": "Kahveni al, sıcağı içine çek; Heat'in ateşi sönmedi, büyük sürprizler hâlâ gelebilir.",
  "push": {
-  "title": "Heat 3-5 geride ⚡",
-  "body": "Edgecombe gecenin adamıydı, ama asist ve sayı tablosunda biraz nefes kaldı; tatlı bir rövanş kokusu var sen de hazır ol."
+  "title": "Heat 3-5 Badankadong 🔥",
+  "body": "Edgecombe sahneyi çaldı, Barlow asistte parladı ama kazmalı geçti. Hafta bitmedi, rövanş hâlâ bizde!"
  },
- "freeSay": "Sen boşta bakmayı unutma, Svi Mykhailiuk 23 sayı ve 7 üçlükle kapıyı çaldı. Yine de bu tek gecelik bir patlama olabilir, aceleyle kadro değiştirme.",
- "injSay": "Revirde kalabalık bir aile var, yatanlar biraz dinlensin, sabır en iyi ilaç olsun.",
+ "freeSay": "Sen dikkat etmeliydin: Svi Mykhailiuk 23 sayı ve 7 üçlükle kendini gösterdi. Tek gecelik patlama olabilir, yine de 7 üçlük görmezden gelinmez.",
+ "injSay": "Revirdeki arkadaşlarımız kendine iyi baksın, koltukta bekleyenler de sabırla bizi beklesin.",
  "yorumKaynak": "claude"
 }

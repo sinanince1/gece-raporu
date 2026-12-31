@@ -35,14 +35,14 @@
     "fga": 11,
     "ftm": 9,
     "fta": 9,
-    "min": 30
+    "min": 31
    },
    "badges": [
     "🧤 4 top çalma"
    ],
    "streaks": [],
-   "note": "Mamak'ın maestrosu, sahaya çıkınca herkes onun ritmine uydu. Her hareketi bir dans gibiydi.",
-   "say": "Isaiah Joe, sen tam bir gece yıldızısın. Serbest atışta bile ürkmedin."
+   "note": "Isaiah Joe dün gece sahayı kendi salonu gibi kullandı, çalımları da tam yerindeydi.",
+   "say": "Isaiah Joe dün gece ortalığı kasıp kavurdu, serbest atışları da tek tek temizledi."
   },
   {
    "name": "Derik Queen",
@@ -69,8 +69,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Tahtalardan bir türlü ayrılmadı, sanki sahanın sahibi o. Çift dublün de sayılır, bu adam enerji fabrikası gibi.",
-   "say": "Derik Queen çift dubl yaptı ve tahtalardan ayrılmadı. Sabaha karşı LAL karşısında yine sahne onun."
+   "note": "Derik Queen dün gece pota altında abi gibi davrandı, tahta onun mahallesi gibiydi.",
+   "say": "Derik Queen dün gece çift dublaj yaptı. Sayıda ve ribaundda çift haneyi geçti."
   },
   {
    "name": "Neemias Queta",
@@ -91,12 +91,12 @@
     "fga": 9,
     "ftm": 4,
     "fta": 4,
-    "min": 19
+    "min": 20
    },
    "badges": [],
    "streaks": [],
-   "note": "Bloklarıyla sanki kapıya nöbetçi dikilmiş gibiydi. Rakip kapıya yaklaşmaya bile cesaret edemedi.",
-   "say": "Neemias Queta sahada bir nöbetçi gibiydi. Rakibe kapıyı sıkı sıkı kapattı."
+   "note": "Neemias Queta dün gece potanın önünde duvar gibiydi, savunmada da işini bildi.",
+   "say": "Neemias Queta dün gece potanın önünde güzel iş çıkardı. Serbest atışlarda da tertemizdi."
   },
   {
    "name": "Paul Reed",
@@ -123,8 +123,8 @@
     "🚫 3 blok"
    ],
    "streaks": [],
-   "note": "Savunmada koruma kalkanı gibiydi ama hücumda biraz uykuya dalmış gibiydi. Yine de bekçilik işini hakkıyla yaptı.",
-   "say": "Paul Reed savunmada bekçi, hücumda biraz tembel bir kedi gibiydi. Bir dahaki sefere ağzını açtırırız."
+   "note": "Paul Reed dün gece koca bir kalkan gibiydi, şutta biraz çekingen kalsa da savunmada gözleri parladı.",
+   "say": "Paul Reed dün gece savunmada hayli iş çıkardı. Blokta da kendini gösterdi."
   },
   {
    "name": "Josh Giddey",
@@ -151,8 +151,8 @@
     "🥶 2/10 FG"
    ],
    "streaks": [],
-   "note": "Pas trafiğinin efendisi ama şut tarafında pusulası kaybolmuş gibiydi. Asistlerdeki akıl oyunları çok keyifliydi.",
-   "say": "Josh Giddey pas trafiğinin efendisiydi. Şut tarafında ise pusulası biraz şaşmış gibiydi."
+   "note": "Josh Giddey dün gece pas oyununda usta bir şef gibiydi, şutlar ise biraz soğuk kaldı.",
+   "say": "Josh Giddey dün gece pas oyununda ustalık gösterdi. Şutlar biraz soğuk geçti."
   },
   {
    "name": "Jalen Brunson",
@@ -173,14 +173,14 @@
     "fga": 24,
     "ftm": 6,
     "fta": 10,
-    "min": 38
+    "min": 39
    },
    "badges": [
     "🥶 8/24 FG"
    ],
    "streaks": [],
-   "note": "Şut defterine bu gece fazla sayfa kirletmiş gibi görünüyor. Ama pas oyununda ustalık gösterdi, bu da bir teselli.",
-   "say": "Jalen Brunson şutlarında yolunu şaşırdı ama pas oyununda ustalık gösterdi. Yakında yine parlayacak."
+   "note": "Jalen Brunson dün gece sahnede çok konuştu ama skor tablosu biraz sessiz kaldı.",
+   "say": "Jalen Brunson dün gece çok şut denedi ama isabet istediğimiz seviyede değildi."
   }
  ],
  "idle": [
@@ -210,10 +210,10 @@
    "fga": 11,
    "ftm": 9,
    "fta": 9,
-   "min": 30
+   "min": 31
   },
-  "note": "Isaiah Joe dün gece sahada bir reklam panosu gibiydi, herkes onun parlamasına hayran kaldı. Bu tarz geceler insanın kalbini ısıtır ve gözlerini ayırmasına izin vermez.",
-  "say": "Isaiah Joe dün gece sahneyi tamamen kapattı. Kanka sen tam bir süperstarsın!"
+  "note": "Isaiah Joe dün gece parkeyi evinin salonu gibi gezdi, serbest atışta bile yüzünde keyif vardı.",
+  "say": "Isaiah Joe dün gece ortalığı kasıp kavurdu. Takımın yıldızı bu gece o oldu."
  },
  "flop": {
   "name": "Jalen Brunson",
@@ -230,10 +230,10 @@
    "fga": 24,
    "ftm": 6,
    "fta": 10,
-   "min": 38
+   "min": 39
   },
-  "note": "Jalen Brunson dün gece ateşini bir türlü yakamadı, sanki şutlar ıslak kibrit gibi tutuştu. Yine de yakışıklılığından ödün vermedi.",
-  "say": "Jalen Brunson dün gece ateşini tutturamadı. Bir sonraki maçta yakalarız, dert etme."
+  "note": "Jalen Brunson dün gece sahaya bolca şut gönderdi ama potanın kapısını az çaldı. Asistlerle takımı yine de sırtladı.",
+  "say": "Jalen Brunson yirmi üç sayıyla idare etti. Verimlilik ise bu gece kaçak yolcu gibiydi."
  },
  "bench": null,
  "rival": {
@@ -258,8 +258,8 @@
    "fta": 2,
    "min": 38
   },
-  "note": "Jabari Smith Jr. rakip tarafta sahayı tek başına kiralamış gibiydi. Yine de bizim savunma kendi bölgesini bırakmadı.",
-  "say": "Rakip tarafta Jabari Smith Jr. gözleri kamaştıran bir performans sergiledi. Yine de Toprakofis bu gece bizi geçemedi."
+  "note": "Rakip tarafın yıldızı Jabari Smith Jr. dün gece mağazadan çıkmış gibi şut attı, savunma için ciddi bir uyarıydı.",
+  "say": "Toprakofis Yaylakspor tarafında Jabari Smith Jr. yirmi sekiz sayıyla parladı. Rakibin en büyük kozu odur."
  },
  "roster": [
   {
@@ -396,7 +396,7 @@
    "pos": "SF,PF",
    "num": null,
    "slot": "SF",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-28",
@@ -787,7 +787,7 @@
    "pos": "PG",
    "num": "5",
    "slot": "IL",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-29",
@@ -1414,13 +1414,6 @@
  ],
  "injured": [
   {
-   "name": "Saddiq Bey",
-   "nba": "NOP",
-   "num": null,
-   "kind": "O",
-   "status": "O"
-  },
-  {
    "name": "Jalen Johnson",
    "nba": "ATL",
    "num": "1",
@@ -1439,7 +1432,14 @@
    "nba": "HOU",
    "num": "5",
    "kind": "O",
-   "status": "O"
+   "status": "Q"
+  },
+  {
+   "name": "Saddiq Bey",
+   "nba": "NOP",
+   "num": null,
+   "kind": "Q",
+   "status": "Q"
   },
   {
    "name": "De'Andre Hunter",
@@ -1473,6 +1473,13 @@
     "time": "02:00"
    },
    {
+    "name": "Saddiq Bey",
+    "nba": "NOP",
+    "num": null,
+    "vs": "vs LAL",
+    "time": "04:00"
+   },
+   {
     "name": "Derik Queen",
     "nba": "NOP",
     "num": "22",
@@ -1487,7 +1494,7 @@
     "time": "05:00"
    }
   ],
-  "tip": "Bu gece 5 oyuncunun maçı var, 5 yer boş kalıyor.",
+  "tip": "Bu gece 6 oyuncunun maçı var, 4 yer boş kalıyor.",
   "pick": null,
   "stream": [
    {
@@ -1517,21 +1524,21 @@
     "ast": 3
    }
   ],
-  "empty": 5,
-  "say": "Bu gece beş oyuncumuz sahaya çıkıyor, beş koltuk boş kalıyor ve Derik Queen sabaha karşı LAL karşısında yine sahnede olacak."
+  "empty": 4,
+  "say": "Bu gece altı oyuncumuz sahaya çıkıyor, dört koltuk boş kalacak, bakalım kim boşluğu dolduracak."
  },
  "weekly": null,
  "looks": {},
- "sig": "1b7abe0907f3705be81736ea764da78dbe3ff3ee",
- "headline": "Beşe Üç, Mamak Önde",
- "intro": "Günaydın Mamak Boyz ekibi, sabah kahveni al ve keyfini çıkar. Dün gece Isaiah Joe sahneyi kapattı, rakipte Jabari Smith Jr. ise tek başına ateş püskürttü.",
- "catsSay": "Dokuz kategoriden beşinde öndeyiz, üçünde gerideyiz, bir kategori eşitlikte ve hafta hâlâ devam ediyor.",
- "outro": "Kolları sıvayın, bu hafta hâlâ bizim, dikkat dağıtmayın!",
+ "sig": "4678b1b6be646305d756d3f9e983618e64d6cec3",
+ "headline": "Mamak Boyz önde, ateş var",
+ "intro": "Günaydın Mamak Boyz ekibi! Hafta 10'da Toprakofis Yaylakspor karşısında skor 5-3, yani hâlâ önde gidiyoruz.",
+ "catsSay": "Beş kategoride öndeyiz, üçünde geride kalıyoruz ve blokta eşitlik var.",
+ "outro": "Hafta henüz bitmedi, kahveni al ve takibe devam et, sürpriz her an gelebilir.",
  "push": {
-  "title": "Mamak Boyz 5-3 önde! 🏀",
-  "body": "Isaiah Joe gecenin yıldızı, Brunson'a biraz daha sabır, rakibe de bu sabah küçük bir tat bıraktık!"
+  "title": "Mamak Boyz 5-3 önde 🏀",
+  "body": "Isaiah Joe ateş püskürttü, Brunson ise potayla biraz küs kaldı. Yine de genel tablo bizden yana! 😄"
  },
- "freeSay": "Svi Mykhailiuk 23 sayı ve 7 üçlükle sen de gözüne girdi, Marcus Smart de 3 top çalmasıyla dikkat çekti. Ama bu tek gecelik bir patlama olabilir, o yüzden sen de heyecanına biraz fren yap.",
- "injSay": "Revirdeki dostlarımız biraz dinlenme moduna geçmiş, geçmiş olsun, sizi bekliyoruz. De'Andre sen de koltukta sabırla bekle, hazır olunca sahaya dön.",
+ "freeSay": "Svi Mykhailiuk 23 sayı ve 7 üçlükle boşta bile sen kapmak isteyeceğin bir isim oldu. Tek gecelik patlama olabilir, yine de ona bir bak.",
+ "injSay": "Revirdeki arkadaşlarımıza geçmiş olsun, onlar dönene kadar sen en büyük taraftarları ol.",
  "yorumKaynak": "claude"
 }

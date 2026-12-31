@@ -35,7 +35,7 @@
     "fga": 8,
     "ftm": 7,
     "fta": 7,
-    "min": 36
+    "min": 37
    },
    "badges": [
     "🧱 13 ribaund"
@@ -46,8 +46,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Towns bu gece adeta bir sahne ustası gibiydi, alkışlar ona yetmedi.",
-   "say": "Karl-Anthony Towns bu gece tam bir yıldız gibi parladı. Alkışlar ona yakışıyor!"
+   "note": "Towns sahada mahallenin ağabeyi gibiydi, tahta onun evi.",
+   "say": "Karl-Anthony Towns tahtanın kralıydı. Yirmi sayı, on üç ribaund ve double-double ile gecenin ışığını üstüne çekti."
   },
   {
    "name": "Amen Thompson",
@@ -68,12 +68,12 @@
     "fga": 9,
     "ftm": 5,
     "fta": 8,
-    "min": 37
+    "min": 38
    },
    "badges": [],
    "streaks": [],
-   "note": "Amen Thompson sessiz bir usta gibi oynadı, sanki her pası önceden planlamış gibiydi.",
-   "say": "Amen Thompson sessiz ama etkili bir gece geçirdi. Sessizlik altınsa o bu gece altın madenindeydi."
+   "note": "Amen Thompson koşarak sahayı arşınladı, dinlenmeyi bilmeyen bir adam gibiydi.",
+   "say": "Amen Thompson takıma sağlam bir katkı verdi. Sayı, ribaund ve asistle sessiz ama etkili bir gece geçirdi."
   },
   {
    "name": "Trae Young",
@@ -105,8 +105,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Trae Young bu gece pas makinesi gibiydi, arkadaşları ona teşekkür kartı hazırlamalı. Top kaybı biraz fazlaydı ama pas aşkı affettirir.",
-   "say": "Trae Young pasla ortalığı süpürdü. Arkadaşları bu gece ona çiçek göndermeli!"
+   "note": "Trae Young oyun kurmada parladı ama toplarını bazen fazla hızlı kaptırdı.",
+   "say": "Trae Young dokuz asistle oyunun zekâsı oldu. Ama toplarını bazen fazla cömertçe dağıttı, biraz dikkat etmeli."
   },
   {
    "name": "Khaman Maluach",
@@ -131,8 +131,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Maluach için bu gece ribaund bir savunma kalkanıydı, pota altında ona kimse yaklaşamadı.",
-   "say": "Khaman Maluach pota altında kalkan gibiydi ama sayılar onu bu gece misafir gibi karşıladı. Gelecek sefere ev sahibi olsun!"
+   "note": "Khaman Maluach tahtada hayatta kaldı, hücumda ise biraz kaybolmuş gibiydi.",
+   "say": "Khaman Maluach ribaund avında başarılıydı. Hücumda ise bu gece sessiz kaldı, yine de tahtadaki emeği takdire değer."
   }
  ],
  "idle": [
@@ -162,10 +162,10 @@
    "fga": 8,
    "ftm": 7,
    "fta": 7,
-   "min": 36
+   "min": 37
   },
-  "note": "Towns bu gece sanki tüm sahayı kendi evi gibi kullandı, rakipler misafir gibi etrafa bakındı.",
-  "say": "Karl-Anthony Towns resmen şov yaptı! Bu gece sahanın patronu o, çift dublajla takımı sırtında taşıdı."
+  "note": "Towns bugün sahada ev sahibi gibi davrandı, tahta onun mahallesiydi.",
+  "say": "Karl-Anthony Towns gecenin yıldızıydı. Yirmi sayı, on üç ribaund ve double-double ile sahayı kendi evi gibi kullandı."
  },
  "flop": {
   "name": "Khaman Maluach",
@@ -184,8 +184,8 @@
    "fta": 0,
    "min": 19
   },
-  "note": "Maluach'ın pota altındaki enerjisi tamam ama sayılar sanki başka bir maça gitmiş.",
-  "say": "Khaman Maluach bu gece biraz hayal kırıklığıydı, ama ribaund toplamada ciddiydi. Bir sonraki maçta sayılara da biraz selam versin!"
+  "note": "Maluach tahtada kendini kanıtladı ama hücumda biraz kaybolmuş gibiydi.",
+  "say": "Khaman Maluach ribaund konusunda işini yaptı. Hücumda ise bu gece biraz sessiz kaldı, ama bu geceyi unutturur."
  },
  "bench": null,
  "rival": null,
@@ -599,50 +599,12 @@
    ]
   },
   {
-   "name": "Zaccharie Risacher",
-   "nba": "DAL",
-   "pos": "SF,PF",
-   "num": "10",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-29",
-     "g": "B",
-     "pts": 13,
-     "reb": 4,
-     "ast": 1
-    },
-    {
-     "d": "2026-12-26",
-     "g": "D",
-     "pts": 3,
-     "reb": 2,
-     "ast": 1
-    },
-    {
-     "d": "2026-12-23",
-     "g": "C",
-     "pts": 14,
-     "reb": 7,
-     "ast": 0
-    },
-    {
-     "d": "2026-12-22",
-     "g": "A",
-     "pts": 20,
-     "reb": 2,
-     "ast": 2
-    }
-   ]
-  },
-  {
    "name": "Tari Eason",
    "nba": "HOU",
    "pos": "SG,SF,PF",
    "num": "17",
    "slot": "BN",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-27",
@@ -710,7 +672,7 @@
    "nba": "ATL",
    "pos": "PG,SG",
    "num": "3",
-   "slot": "IL",
+   "slot": "BN",
    "status": "",
    "hist": []
   }
@@ -1317,15 +1279,8 @@
    "name": "Tari Eason",
    "nba": "HOU",
    "num": "17",
-   "kind": "O",
-   "status": "O"
-  },
-  {
-   "name": "CJ McCollum",
-   "nba": "ATL",
-   "num": "3",
-   "kind": "O",
-   "status": "IL"
+   "kind": "Q",
+   "status": "Q"
   }
  ],
  "tonight": {
@@ -1349,6 +1304,13 @@
     "nba": "ORL",
     "num": "77",
     "vs": "@IND",
+    "time": "23:00"
+   },
+   {
+    "name": "CJ McCollum",
+    "nba": "ATL",
+    "num": "3",
+    "vs": "vs MIL",
     "time": "23:00"
    },
    {
@@ -1387,7 +1349,7 @@
     "time": "05:00"
    }
   ],
-  "tip": "Bu gece 8 oyuncunun maçı var, 2 yer boş kalıyor.",
+  "tip": "Bu gece 9 oyuncunun maçı var, 1 yer boş kalıyor.",
   "pick": null,
   "stream": [
    {
@@ -1417,21 +1379,21 @@
     "ast": 3
    }
   ],
-  "empty": 2,
-  "say": "Bu gece sekiz oyuncumuz sahada, iki yer boşta duruyor, belki o boş yerlere yeni yıldızlar oturur."
+  "empty": 1,
+  "say": "Bu gece dokuz oyuncunun maçı var, bir yer boş kalıyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "2a23f9a8ae1c74172ce7c3d880da477fbfb08e10",
- "headline": "Beşe İki Önde Gidiyoruz",
- "intro": "Günaydın Mamak Destroyers ailesi, kahvenizi alın çünkü dün gece güzel bir gündü. Towns sahneyi alırken takım beşe iki önde kaldı.",
- "catsSay": "Yüzde isabette, serbest atışta, ribaundda ve sayıda öndeyiz; üçlükte ve top kaybında geridayız, puan ve asistte ise dün gece Towns ve Trae işi bize döndürdü.",
- "outro": "Hafta sürüyor, koltuktan kalkmayın ve bol şans!",
+ "sig": "5c040e4733a4ccc7f1e4577ec9b20b1aa3ada637",
+ "headline": "Towns Gecenin Yıldızı",
+ "intro": "Günaydın patron, Mamak Destroyers dün gece skor tablosunda 4-4'ten 5-2 öne geçti. Kirkers'a karşı hem hücumda hem tahtada iyi bir gece geçirdik.",
+ "catsSay": "Dokuz kategoriden beşinde öndeyiz, ikisinde gerideyiz ve iki kategori eşit.",
+ "outro": "Hafta daha bitmedi, sen gözünü dört aç ve kadroyu sıkı tut.",
  "push": {
   "title": "Mamak Destroyers 5-2 Kirkers 🏀",
-  "body": "Towns ortalığı süpürdü, Maluach ise dünyayı biraz geç anladı. Hafta sürüyor ama keyif bizde!"
+  "body": "Towns double-double yaptı, Maluach tahtada kaldı; biz öndeyiz, rakibi uyandırmayalım!"
  },
- "freeSay": "Sen Svi Mykhailiuk'a mutlaka göz kulak ol; 23 sayı ve 7 üçlükle masaya resmen oturdu. Ama unutma, bu tek gecelik bir patlama da olabilir, koltuğunu hemen ayağa kaldırma!",
- "injSay": "Revirde iki dostumuz var, Tari Eason ve CJ McCollum. Onlara geçmiş olsun, kendilerini iyi sarsınlar.",
+ "freeSay": "Svi Mykhailiuk dün gece 23 sayı ve 7 üçlükle bomba gibi patladı, sen de onun peşine düşmek isteyebilirsin. Ama unutma, bu tek gecelik bir patlama olabilir, gözünü kapatma.",
+ "injSay": "Tari Eason koltukta sabırla bekliyor, umarım yakında sahaya döner.",
  "yorumKaynak": "claude"
 }
