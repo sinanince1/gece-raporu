@@ -41,8 +41,8 @@
     "🧤 7 top çalma"
    ],
    "streaks": [],
-   "note": "Tahtadaki kaçamak hiçbir şeyi kaçırmadı, rakip pota altına kendi ayağıyla çarpmış gibiydi.",
-   "say": "Dyson Daniels dün gece tahtayı hem sahiplendi hem de oyunu kurdu. Kendisine büyük bir alkış!"
+   "note": "Sahada bir fırtına gibi dolaşmış, ribaundu da topu da kendine yakın tutmuş.",
+   "say": "Dyson Daniels bu gece sahanın en güçlü adamıydı, çift-çift yaparak herkesi şaşırttı."
   },
   {
    "name": "Kris Dunn",
@@ -69,8 +69,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Pasları öyle güzel dizdi ki arkadaşları sanki bedava yemek sırasına girmiş gibi sevindi.",
-   "say": "Kris Dunn dün gece pasları sıraya dizdi. Arkadaşları onun sayesinde daha çok gülümsedi."
+   "note": "Asist dağıtmış, sanki pasör değil sahanın trafik polisiymiş.",
+   "say": "Kris Dunn bu gece pas trafiğini düzenledi, sahadaki düzen onunla geldi."
   },
   {
    "name": "Matisse Thybulle",
@@ -97,8 +97,8 @@
     "🧤 5 top çalma"
    ],
    "streaks": [],
-   "note": "Top çalmaya hiç utangaç değildi, rakipler elindeki topa bakarken artık gözlerini kısıyor.",
-   "say": "Matisse Thybulle dün gece top çalmaya doymadı. Rakipler artık onun yanında temkinli davranıyor."
+   "note": "Top çalmakta usta ama sayı kısmında frene basmış gibi. Sanki top peşinde gidiyor ve skor tabelasını unutuyor.",
+   "say": "Matisse Thybulle çalmakta hiç yavaşlamadı, ama pota önünde biraz daha cesur olmalı."
   },
   {
    "name": "Peyton Watson",
@@ -123,8 +123,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Pota altında kapıcılık yaptı, rakip hayalleri kapının önünde bekleyip geri dönmek zorunda kaldı.",
-   "say": "Peyton Watson dün gece pota altında kapıcılık yaptı. Rakip hayaller bu gece kapıdan dönüp gitti."
+   "note": "Bloklarla kapıyı kapatmış ama hücumda kilidi biraz kaybetmiş. Enerjisi var, anahtarı bulsun yeter.",
+   "say": "Peyton Watson savunmada duvar gibiydi, hücumda da biraz daha yüksek sesle konuşsun."
   },
   {
    "name": "Ryan Dunn",
@@ -149,8 +149,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Dakikaları biraz kısa kaldı, sanki koltukta kahvesi soğumuş bir tribün oyuncusu gibiydi.",
-   "say": "Ryan Dunn dün gece kısa bir turnede kaldı. Bir dahaki sefere daha çok dakika istediği belli."
+   "note": "Fişek gibi başlamış ama sonra sessizliğe gömülmüş. Sanki sahaya gelirken mola vermiş.",
+   "say": "Ryan Dunn bu gece biraz fazla sessiz kaldı. Sen onu tekrar uyandırmak için bir sonraki maça bak."
   }
  ],
  "idle": [
@@ -181,8 +181,8 @@
    "fta": 0,
    "min": 36
   },
-  "note": "Ankara tahtasının tapusu bu gece resmen onun üzerine geçti, rakipler de sadece izleyebildi.",
-  "say": "Dyson Daniels dün gece çift çifte yaptı. Tahtanın tapusu resmen onda!"
+  "note": "Dyson Daniels sahaya çıkmış, sanki komşunun basketbolunu da üstlenmiş gibi oynamış. Bu adamın çantası ribaund torbasıymış.",
+  "say": "Dyson Daniels bu gece çift-çift yaptı ve sahada adeta ev sahibiydi. Sen de onu kadronda tutmaya devam et, kaçırma!"
  },
  "flop": {
   "name": "Ryan Dunn",
@@ -201,8 +201,8 @@
    "fta": 1,
    "min": 17
   },
-  "note": "Ryan Dunn dün gece sahne ışığını biraz fazla bekledi, kalanı bir sonraki perdeye kaldı.",
-  "say": "Ryan Dunn dün gece biraz çekingen kalmıştı. Bir sonraki maçta sahne ona ait, sabırla!"
+  "note": "Ryan Dunn fişek gibi başlamış ama sonra sessizlik moduna geçmiş. Biraz daha uzasaydı sahada çay servisi yapacaktı.",
+  "say": "Ryan Dunn bu gece biraz fazla sessiz kaldı. Yine de o kendini toparlar, sen sabretmeye devam et."
  },
  "bench": null,
  "rival": {
@@ -227,8 +227,8 @@
    "fta": 4,
    "min": 36
   },
-  "note": "Zach LaVine dün gece sahneyi tamamen aldı, sanki bilet parasını tek başına toplamış.",
-  "say": "Zach LaVine dün gece sahneyi tamamen aldı. Biz de bir sonraki perdede rövanşa hazırlanıyoruz."
+  "note": "Zach LaVine bu gece kapıyı açan değil, kapıyı kıran biriydi. Sanki kafasında güneşlik takılıymış gibi parladı.",
+  "say": "Zach LaVine rakibin en parlak yıldızı oldu ve biraz da gaz verdi. Sen yine de kendi kadronun gücüne güven."
  },
  "roster": [
   {
@@ -636,7 +636,7 @@
    "pos": "PF,C",
    "num": "3",
    "slot": "BN",
-   "status": "Q",
+   "status": "",
    "hist": [
     {
      "d": "2026-12-27",
@@ -1303,13 +1303,6 @@
    "num": "4",
    "kind": "Q",
    "status": "Q"
-  },
-  {
-   "name": "Anthony Davis",
-   "nba": "GSW",
-   "num": "3",
-   "kind": "Q",
-   "status": "Q"
   }
  ],
  "tonight": {
@@ -1387,20 +1380,20 @@
    }
   ],
   "empty": 6,
-  "say": "Bu gece dört oyuncumuz sahada, altı yer de koltukta boş bekliyor."
+  "say": "Bu gece dört oyuncunun maçı var ve altı yer boş kalıyor; boş yerlere iyi bir isim koymak için fırsatın var."
  },
  "weekly": null,
  "looks": {},
- "sig": "069e864a1af7f1a149d7459ebcc11d5e28b237ed",
- "headline": "Tahtalar Bizde, Skor Berabere",
- "intro": "Günaydın patron! Dün gece tahtalar bizimleydi, skor ise dört dört berabere kaldı.",
- "catsSay": "Dört kategoride önde, dört kategoride geride ve bir kategoride eşitiz; hafta hâlâ devam ediyor, acele etmeyelim.",
- "outro": "Kahveni iç, koltuğunu sağlam tut, akşam yine sahaya iniyoruz.",
+ "sig": "c510db81527537ff17d33aed2cf12bd2123799a3",
+ "headline": "Dengeler Çok Sıkı",
+ "intro": "Günaydın Brickers sahibi! Dün gece Dyson Daniels sahada ev sahibi gibi davrandı ve hafta 10'da skor şu an 4-4, hafta ise devam ediyor.",
+ "catsSay": "Dört kategoride önde, dört kategoride geride ve bir kategoride berabere gidiyoruz; üçlük ve sayı tarafında biraz nefes almamız gerek.",
+ "outro": "Kadrona bir göz at, gerisini maç sonunda konuşuruz. İyi sabahlar ve bol ribaund!",
  "push": {
   "title": "Brickers 4-4 Batı Can't 🏀",
-  "body": "Daniels tahtada dev adam gibiydi, çift-çifte yaptı! LaVine'e rağmen bu gece gülen taraf biziz, sen de gül."
+  "body": "Daniels çift-çift yaptı, Ryan Dunn ise sessiz kaldı. Maç bitmedi, hava hâlâ bizde!"
  },
- "freeSay": "Boşta Mathurin 20 sayıyla, Niederhäuser 21 sayı ve 9 ribaundla gözünü diktirdi, sen de bu parlayanlara bir göz at. Unutma, bunlar tek gecelik patlama olabilir, kadroya karar vermeden bir kez daha bak.",
- "injSay": "Revirdeki arkadaşlarımız koltuklarında sabırla bekliyor, geçmiş olsun, sağlıkla dönsünler.",
+ "freeSay": "Boşta parlayanlarda sen Y. Konan Niederhäuser'e bakmalısın: 21 sayı ve 9 ribaund, Bennedict Mathurin de 20 sayıyla ortalığı karıştırdı. Ama bunlar dünkü tek gecelik patlamalar, kararını tek maça bakarak verme.",
+ "injSay": "Revirdeki arkadaşlarımız biraz dinlensin, sahaya dönecekleri günü sabırla bekleyelim.",
  "yorumKaynak": "claude"
 }
