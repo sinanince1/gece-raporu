@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-31",
+  "headline": "Sıcak Gece, Açık Hafta",
+  "score": [
+   4,
+   5
+  ],
+  "opponent": "Badankadong",
+  "weekly": false
+ },
+ {
   "date": "2026-12-30",
   "headline": "Heat Zorda, Umut Sürüyor",
   "score": [
