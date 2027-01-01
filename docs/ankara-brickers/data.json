@@ -41,8 +41,8 @@
     "🧤 7 top çalma"
    ],
    "streaks": [],
-   "note": "Dyson sahanın her köşesinde kendini göstermiş, sanki ofis koltuğunu da o kapmış gibi.",
-   "say": "Dyson Daniels sahada her yere yetişti. Kimse onu yavaşlatamadı."
+   "note": "Tahtadaki kaçamak hiçbir şeyi kaçırmadı, rakip pota altına kendi ayağıyla çarpmış gibiydi.",
+   "say": "Dyson Daniels dün gece tahtayı hem sahiplendi hem de oyunu kurdu. Kendisine büyük bir alkış!"
   },
   {
    "name": "Kris Dunn",
@@ -69,8 +69,8 @@
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Kris Dunn sahada bir dirigent gibi ritim tutmuş, arkadaşlarını doğru yerlere yerleştirmiş.",
-   "say": "Kris Dunn sahada dirigent gibiydi. Arkadaşlarını doğru yerlere yerleştirdi."
+   "note": "Pasları öyle güzel dizdi ki arkadaşları sanki bedava yemek sırasına girmiş gibi sevindi.",
+   "say": "Kris Dunn dün gece pasları sıraya dizdi. Arkadaşları onun sayesinde daha çok gülümsedi."
   },
   {
    "name": "Matisse Thybulle",
@@ -91,14 +91,14 @@
     "fga": 4,
     "ftm": 0,
     "fta": 0,
-    "min": 21
+    "min": 22
    },
    "badges": [
     "🧤 5 top çalma"
    ],
    "streaks": [],
-   "note": "Thybulle defansta bir kedi gibi sinsiydi, rakibin topunu kapmak için hep pusuda bekledi.",
-   "say": "Matisse Thybulle defansta kedi gibi sinsiydi. Rakiplerin hayallerini bölmeyi iyi becerdi."
+   "note": "Top çalmaya hiç utangaç değildi, rakipler elindeki topa bakarken artık gözlerini kısıyor.",
+   "say": "Matisse Thybulle dün gece top çalmaya doymadı. Rakipler artık onun yanında temkinli davranıyor."
   },
   {
    "name": "Peyton Watson",
@@ -123,8 +123,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Peyton Watson bu gece dengeli bir oyun çıkarmış, küçük ama önemli işlerle takıma destek olmuş.",
-   "say": "Peyton Watson sahada dengeli bir gece geçirdi. Küçük ama önemli katkılarıyla takıma destek oldu."
+   "note": "Pota altında kapıcılık yaptı, rakip hayalleri kapının önünde bekleyip geri dönmek zorunda kaldı.",
+   "say": "Peyton Watson dün gece pota altında kapıcılık yaptı. Rakip hayaller bu gece kapıdan dönüp gitti."
   },
   {
    "name": "Ryan Dunn",
@@ -149,8 +149,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Ryan Dunn için bu gece sanki motoru soğuk çalışan bir araba gibiydi; bir sonrakinde daha çok ısınsın.",
-   "say": "Ryan Dunn bu gece istediği gibi olmadı. Bir sonraki maçta motorunu biraz daha ısıtsın."
+   "note": "Dakikaları biraz kısa kaldı, sanki koltukta kahvesi soğumuş bir tribün oyuncusu gibiydi.",
+   "say": "Ryan Dunn dün gece kısa bir turnede kaldı. Bir dahaki sefere daha çok dakika istediği belli."
   }
  ],
  "idle": [
@@ -181,8 +181,8 @@
    "fta": 0,
    "min": 36
   },
-  "note": "Dyson sahada bir fırtına gibi esti, rakipler onu görünce ağır ağır nefes almaya başladı.",
-  "say": "Dyson Daniels dün gecenin yıldızı. Çift-double yapmayı bildi ve rakibe nefes aldırmadı."
+  "note": "Ankara tahtasının tapusu bu gece resmen onun üzerine geçti, rakipler de sadece izleyebildi.",
+  "say": "Dyson Daniels dün gece çift çifte yaptı. Tahtanın tapusu resmen onda!"
  },
  "flop": {
   "name": "Ryan Dunn",
@@ -201,8 +201,8 @@
    "fta": 1,
    "min": 17
   },
-  "note": "Ryan Dunn bu gece sanki gaz pedalı yerine fren kullanmış gibiydi; bir sonraki maçta biraz yakıt koysun.",
-  "say": "Ryan Dunn bu gece beklenen patlamayı yapamadı. Umarım bir sonraki maçta kendini ekrana daha çok bıraksın."
+  "note": "Ryan Dunn dün gece sahne ışığını biraz fazla bekledi, kalanı bir sonraki perdeye kaldı.",
+  "say": "Ryan Dunn dün gece biraz çekingen kalmıştı. Bir sonraki maçta sahne ona ait, sabırla!"
  },
  "bench": null,
  "rival": {
@@ -227,8 +227,8 @@
    "fta": 4,
    "min": 36
   },
-  "note": "Zach LaVine bugün gerçek bir gösteri yaptı, rakip tribüne bilet satabilir. Ama bizim defans bu hafta kapıyı tamamen kapatmadı.",
-  "say": "Zach LaVine dün gece Batı Can't'in gösteri yıldızıydı. Sahada her topa el attı gibi oynadı, biz de keyifle izledik."
+  "note": "Zach LaVine dün gece sahneyi tamamen aldı, sanki bilet parasını tek başına toplamış.",
+  "say": "Zach LaVine dün gece sahneyi tamamen aldı. Biz de bir sonraki perdede rövanşa hazırlanıyoruz."
  },
  "roster": [
   {
@@ -1387,20 +1387,20 @@
    }
   ],
   "empty": 6,
-  "say": "Bu gece dört oyuncunun maçı var, altı yer boş kalıyor, boş yerlere iyi bakalım."
+  "say": "Bu gece dört oyuncumuz sahada, altı yer de koltukta boş bekliyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "bed1db21145da6ba0a58b3448818cceac7f2d1cf",
- "headline": "Dengeli Bir Gece",
- "intro": "Günaydın patron! Brickers dün gece dengeli bir mücadele verdi ve hafta dört dört berabere.",
- "catsSay": "Ribaund ve top çalmada fırtına estiriyoruz, ama üçlükte ve sayıda rakip bizi epey geride bıraktı.",
- "outro": "Hadi bakalım patron, bu gece yeni isimler sahaya çıkıyor, gözümüz ekranda kalsın!",
+ "sig": "069e864a1af7f1a149d7459ebcc11d5e28b237ed",
+ "headline": "Tahtalar Bizde, Skor Berabere",
+ "intro": "Günaydın patron! Dün gece tahtalar bizimleydi, skor ise dört dört berabere kaldı.",
+ "catsSay": "Dört kategoride önde, dört kategoride geride ve bir kategoride eşitiz; hafta hâlâ devam ediyor, acele etmeyelim.",
+ "outro": "Kahveni iç, koltuğunu sağlam tut, akşam yine sahaya iniyoruz.",
  "push": {
-  "title": "Ankara Brickers 4-4 Batı Can't 🏀",
-  "body": "Dyson Daniels çift-double yaptı, Brickers dengede! Batı Can't'e ters köşe hazırlanma zamanı geldi."
+  "title": "Brickers 4-4 Batı Can't 🏀",
+  "body": "Daniels tahtada dev adam gibiydi, çift-çifte yaptı! LaVine'e rağmen bu gece gülen taraf biziz, sen de gül."
  },
- "freeSay": "Boşta üç parlayan var: Jamaree Bouyea 16 sayı ve 4 üçlükle göz kamaştırdı, Bennedict Mathurin 20 sayıyla damga vurdu, Y. Konan Niederhäuser 21 sayı ve 9 ribaundla ortalığı kasıp kavurdu. Bunlar tek gecelik patlama olabilir, sen de acele etme.",
- "injSay": "Revirdekilere geçmiş olsun, Kessler ve Leonard dinlensin, Robinson ile Davis da koltukta sabırla bekliyor; sağlık her şeyden önce gelsin.",
+ "freeSay": "Boşta Mathurin 20 sayıyla, Niederhäuser 21 sayı ve 9 ribaundla gözünü diktirdi, sen de bu parlayanlara bir göz at. Unutma, bunlar tek gecelik patlama olabilir, kadroya karar vermeden bir kez daha bak.",
+ "injSay": "Revirdeki arkadaşlarımız koltuklarında sabırla bekliyor, geçmiş olsun, sağlıkla dönsünler.",
  "yorumKaynak": "claude"
 }

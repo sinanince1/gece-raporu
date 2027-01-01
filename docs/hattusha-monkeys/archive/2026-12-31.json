@@ -36,15 +36,15 @@
     "fga": 13,
     "ftm": 7,
     "fta": 8,
-    "min": 34
+    "min": 35
    },
    "badges": [
     "🪑 yedekteydi",
     "🔥 4 üçlük"
    ],
    "streaks": [],
-   "note": "Yedekte oturup da sahneye çıkınca kulübü uyandırdı, bu adam kulübede kalmayı sevmiyor.",
-   "say": "Cameron dün gece yedekten çıkıp herkesi şaşırttı. Koç bu sefer ilk beşe bir bak."
+   "note": "Yedekte beklerken bile sahaya çıkıp herkesi şaşırttı. Kadroda olsa daha da eğlenceli olurdu.",
+   "say": "Cameron Johnson yedekte olmasına rağmen kendini gösterdi. Bu gece onu yedekte bırakmak biraz ayıp kaçtı."
   },
   {
    "name": "Rudy Gobert",
@@ -73,8 +73,8 @@
     "🧱 16 ribaund"
    ],
    "streaks": [],
-   "note": "Boyayı kendi evi gibi sahiplendi, çift doubleyle tahtanın kralı olduğunu ilan etti.",
-   "say": "Rudy Gobert yedekten girip boyayı zapt etti. Kimse bu adamı küçümsemesin, tahtanın patronu o."
+   "note": "Boyada adeta bir duvar gibiydi, rakipler ona çarpıp geri döndü. Dün gece çift dönüm yapan tek adam olarak onu tebrik etmek gerek.",
+   "say": "Rudy Gobert boyada tam bir duvar gibiydi. Yedekte olması ise kadro için küçük bir ayıp."
   },
   {
    "name": "Austin Reaves",
@@ -95,15 +95,15 @@
     "fga": 15,
     "ftm": 13,
     "fta": 13,
-    "min": 36
+    "min": 37
    },
    "badges": [
     "🔥 4 üçlük",
     "🗑️ 5 top kaybı"
    ],
    "streaks": [],
-   "note": "Sahada sanki tüm maç onun kişisel sahnesiymiş gibi hareket etti, rakip de izlemekten yoruldu.",
-   "say": "Austin Reaves dün gece kendi şovunu yaptı. Bu tempoyu korursa kulüpte heykeli dikilir."
+   "note": "Sahada tam bir orkestra şefi gibiydi, herkesi uyumlu çalıştırdı. Bu gece konser onundu.",
+   "say": "Austin Reaves gecenin yıldızıydı. Hem sayılar hem paslarla sahaya damga vurdu, tebrikler!"
   },
   {
    "name": "Shai Gilgeous-Alexander",
@@ -128,8 +128,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Şut dehası mı, kaos mı bilemedik; sahada bir ayağı havada, bir ayağı tartışmadaydı.",
-   "say": "Shai dün gece ateşli şutlarla maçı çalkaladı. Verim biraz dalgalı ama ortaya çıkan manzara tam bir şov."
+   "note": "Sahada bir fırtına gibi esti, ama şutlarında biraz sinirli bir gece geçirdi. Yine de sahanın en büyük ismiydi.",
+   "say": "Shai Gilgeous-Alexander bu gece fırtına gibi esti. Şutlarda biraz zorlandı ama sahanın en etkili ismiydi."
   },
   {
    "name": "Wendell Carter Jr.",
@@ -151,14 +151,14 @@
     "fga": 6,
     "ftm": 3,
     "fta": 4,
-    "min": 24
+    "min": 25
    },
    "badges": [
     "🪑 yedekteydi"
    ],
    "streaks": [],
-   "note": "Sessiz bir usta gibi işini yapıp kimseyi rahatsız etmedi, ev sahibi gibi sakin bir performans.",
-   "say": "Wendell dün gece sessizce işini bitirdi. Bu gece Detroit'te ikinci perde başlıyor."
+   "note": "Sessiz bir gece geçirmedi, üçlüklerle sahaya sakin ama etkili bir şekilde girdi. Bu gece tekrar sahaya çıkacak.",
+   "say": "Wendell Carter Jr. sessiz ama etkili bir gece geçirdi. Bu gece tekrar sahada olacak."
   },
   {
    "name": "Miles Bridges",
@@ -185,8 +185,8 @@
     "🥶 4/15 FG"
    ],
    "streaks": [],
-   "note": "Şutlarında biraz soğuk davrandı ama pasları cömertti, sahada kimseyi yalnız bırakmayan bir kamyonet gibiydi.",
-   "say": "Miles dün gece pas dağıttı, şut tarafı biraz üşüdü. Yine de sahada kendini bırakmayan bir adam."
+   "note": "Sahada kıvılcım saçtı, ama şutlarda biraz soğuk bir gece yaşadı. Pasları ve top çalmalarıyla yine de katkı verdi.",
+   "say": "Miles Bridges şutlarda biraz zorlandı ama paslarıyla katkı verdi. Moralini bozmasın, sıradaki maçta parlar."
   },
   {
    "name": "Quentin Grimes",
@@ -214,8 +214,8 @@
     "🪑 yedekteydi"
    ],
    "streaks": [],
-   "note": "Yedekten sessiz ama değerli bir destek verdi, tahtadan uzak durup yine de göz doldurdu.",
-   "say": "Quentin dün gece yedekten önemli bir katkı yaptı. Ribaund tarafı tatile çıkmış ama sahada yine de fark yarattı."
+   "note": "Yedekte beklerken bile sahaya gelip ortalığa renk kattı. Kadroya biraz daha şans verilmesi iyi olabilir.",
+   "say": "Quentin Grimes yedekte olmasına rağmen sahaya gelip etkili bir gece geçirdi. Sıradaki maçta ona biraz daha şans ver."
   },
   {
    "name": "Klay Thompson",
@@ -244,7 +244,9 @@
      "text": "🔥 3 maçtır 3+ üçlük",
      "kind": "hot"
     }
-   ]
+   ],
+   "note": "Üçlük serisi hâlâ sürüyor ama bu gece sihri biraz kaçmış. Seriyi bozmamak için sabırla bekleyelim.",
+   "say": "Klay Thompson bu gece üçlüklerinde biraz soğuktu. Ama serisi sürüyor, sabırla bekleyelim."
   }
  ],
  "idle": [
@@ -271,10 +273,10 @@
    "fga": 15,
    "ftm": 13,
    "fta": 13,
-   "min": 36
+   "min": 37
   },
-  "note": "Sahaya çıkıp kendi reklam filmini çekmiş gibiydi, kamera arkasında bile kendi adını fısıldıyordu.",
-  "say": "Austin Reaves dün gece sahneyi tamamen ele geçirdi. Kimse kıskanmasın, bu adam bu gecenin gerçek patronuydu."
+  "note": "Reaves sahada adeta bir kumandan gibiydi, arkadaşlarına pası dağıtırken rakipleri de şaşkına çevirdi.",
+  "say": "Austin Reaves bu gece sahanın patronuydu. Pasları ve sayılarıyla rakiplerin uykusunu kaçırdı, tebrikler!"
  },
  "flop": {
   "name": "Klay Thompson",
@@ -293,8 +295,8 @@
    "fta": 1,
    "min": 26
   },
-  "note": "Ateşini kibritle yakmaya çalıştı ama fitil ıslaktı; üçlük serisi hâlâ canlı, belki yarın tutuşur.",
-  "say": "Klay Thompson dün gece ateşini bulamadı. Ama üçlük serisi hâlâ hayatta, yani kapı açık."
+  "note": "Klay bu gece üçlük makinesinden çok, yavaşlamış bir saat gibiydi. Serisi hâlâ sürüyor ama sihir biraz kaçmış.",
+  "say": "Klay Thompson bu gece şutlarında biraz mahçup kaldı. Ama üçlük serisi hâlâ dururken ona kolay kolay kızamayız."
  },
  "bench": {
   "name": "Cameron Johnson",
@@ -311,10 +313,10 @@
    "fga": 13,
    "ftm": 7,
    "fta": 8,
-   "min": 34
+   "min": 35
   },
-  "note": "Kulübeden kalkıp başlangıca kendini davet etti, koçun kulağı hâlâ çınlıyordur.",
-  "say": "Cameron Johnson yedekten çıkıp gösteriyi çaldı. Koç bu gece kulağını biraz açsın."
+  "note": "Cameron Johnson yedekte beklerken sahaya çıkmak için bilet almış gibiydi. Bu performansı görünce kadro kararlarında biraz düşünmek gerek.",
+  "say": "Cameron Johnson yedekte kaldı ama sahaya çıkınca ortalığı yaktı. Kadro kararında kendine bir soru sorman iyi olabilir."
  },
  "rival": {
   "name": "Jeremiah Fears",
@@ -336,10 +338,10 @@
    "fga": 22,
    "ftm": 3,
    "fta": 5,
-   "min": 38
+   "min": 39
   },
-  "note": "Fears ALABAMA SWINGERS tarafında ateş püskürttü, ama bizim kendi ışığımız da yeterince parladı.",
-  "say": "Jeremiah Fears rakip tarafta iyi bir gece geçirdi. Biz kendi hikâyemizi yazmaya devam ediyoruz, rakip biraz kıskansın."
+  "note": "Jeremiah Fears bu gece rakibin en parlak yıldızıydı, defans da yapıp hücum da yapınca adeta bir hat gibi çalıştı.",
+  "say": "Jeremiah Fears bu gece Alabama Swingers'ın en parlak oyuncusuydu. Onu durdurmak için biraz daha planlı olmamız gerekiyor."
  },
  "roster": [
   {
@@ -576,7 +578,7 @@
    "pos": "PF,C",
    "num": "1",
    "slot": "C",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-30",
@@ -598,6 +600,23 @@
      "pts": 29,
      "reb": 4,
      "ast": 4
+    }
+   ]
+  },
+  {
+   "name": "Wendell Carter Jr.",
+   "nba": "ORL",
+   "pos": "C",
+   "num": "34",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "g": "B",
+     "pts": 16,
+     "reb": 5,
+     "ast": 2
     }
    ]
   },
@@ -771,23 +790,6 @@
      "pts": 11,
      "reb": 5,
      "ast": 4
-    }
-   ]
-  },
-  {
-   "name": "Wendell Carter Jr.",
-   "nba": "ORL",
-   "pos": "C",
-   "num": "34",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-31",
-     "g": "B",
-     "pts": 16,
-     "reb": 5,
-     "ast": 2
     }
    ]
   },
@@ -1485,13 +1487,6 @@
    "status": "O"
   },
   {
-   "name": "Zion Williamson",
-   "nba": "NOP",
-   "num": "1",
-   "kind": "O",
-   "status": "O"
-  },
-  {
    "name": "Darius Garland",
    "nba": "LAC",
    "num": "10",
@@ -1504,6 +1499,13 @@
    "num": "20",
    "kind": "O",
    "status": "IL"
+  },
+  {
+   "name": "Zion Williamson",
+   "nba": "NOP",
+   "num": "1",
+   "kind": "Q",
+   "status": "Q"
   }
  ],
  "tonight": {
@@ -1567,20 +1569,20 @@
    }
   ],
   "empty": 8,
-  "say": "Bu gece Wendell Carter Detroit'te, Cam Thomas Boston'a karşı sahada; sekiz yer de boş, ihtiyaç olursa kulübe hazır."
+  "say": "Bu gece Wendell Carter Jr. ve Cam Thomas sahaya çıkıyor, ama sekiz yer boş kaldığı için kadroya biraz can katmanın tam zamanı."
  },
  "weekly": null,
  "looks": {},
- "sig": "afbdcc68cf351b56814abdacc476c1885de60c58",
- "headline": "Reaves Sahneyi Yaktı",
- "intro": "Günaydın patron! Dün gece Reaves sahneyi fena yaktı, ama kategorilerde ALABAMA SWINGERS hâlâ bizi terletiyor.",
- "catsSay": "FG yüzdesinde ve top kaybında önde gidiyoruz, üçlük, sayı, ribaund, asist ve top çalmada geride kaldık, blokta ise eşitiz.",
- "outro": "Hafta devam ediyor, kolları sıvayın, Monkeys'in kuyruğu henüz kopmadı!",
+ "sig": "88bb6102d9fdcd101bd5b9ecdd3835317bf8c114",
+ "headline": "Reaves Gecenin Kralı",
+ "intro": "Günaydın Hattusha Monkeys sahibi! Dün gece Austin Reaves sahanın patronuydu, Klay Thompson ise şut çemberini biraz küstürdü.",
+ "catsSay": "Hafta devam ediyor; FG% ve TO'da öndeyiz, ama 3PTM, sayı, ribaund, asist ve top çalmada gerideyiz, blokta ise eşitiz.",
+ "outro": "Bu hafta sahada daha çok kıvılcım bekliyoruz, kahve hazır olsun!",
  "push": {
-  "title": "Hattusha Monkeys 2-6 ALABAMA SWINGERS 🐒",
-  "body": "Reaves gecenin yıldızıydı, Klay ise ateşi bulamadı. Kategoriler hâlâ kapışıyor, hafta bitmedi!"
+  "title": "Hattusha 2-6 Alabama Swingers 🏀",
+  "body": "Reaves gecenin kralıydı, Klay'ın şutları ise galiba tatile çıkmış. Bu gece kadro biraz canlansın!"
  },
- "freeSay": "Boşta kalanlara bir bak, Jamaree Bouyea 16 sayıyla, Bennedict Mathurin 20 sayıyla, Y. Konan Niederhäuser 21 sayıyla dikkat çekti. Bu tek gecelik patlama olabilir, sen de kararını tek maça bakarak verme.",
- "injSay": "Revirdeki dört isim iyileşme tatilinde, hepsine geçmiş olsun; kadroda boşluk var ama sabırla geri döneceklerdir.",
+ "freeSay": "Sen bu sabah Jamaree Bouyea'ya, Bennedict Mathurin'e ve Y. Konan Niederhäuser'e bir bak; Niederhäuser 21 sayı ve 9 ribaundla kendini gösterdi. Yine de tek gecelik patlamalar bazen sönebilir, acele etme.",
+ "injSay": "Revirdeki arkadaşlarımıza geçmiş olsun diyoruz, sabırla iyileşmelerini bekliyoruz.",
  "yorumKaynak": "claude"
 }

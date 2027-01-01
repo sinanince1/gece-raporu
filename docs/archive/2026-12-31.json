@@ -35,14 +35,14 @@
     "fga": 17,
     "ftm": 0,
     "fta": 2,
-    "min": 30
+    "min": 31
    },
    "badges": [
     "🧤 3 top çalma"
    ],
    "streaks": [],
-   "note": "Dosunmu bu gece kahve gibi demlendi, sahanın en sıcak adamı oydu.",
-   "say": "Dosunmu dün gece gerçekten parladı, aferin ona!"
+   "note": "Gecenin yıldızı olarak takımı sırtında taşıdı, omuzları bu gece bir hayli geniş görünüyordu.",
+   "say": "Ayo Dosunmu bu gece takımın en parlak ismiydi, bravo kardeşim!"
   },
   {
    "name": "Grayson Allen",
@@ -63,7 +63,7 @@
     "fga": 14,
     "ftm": 1,
     "fta": 1,
-    "min": 28
+    "min": 29
    },
    "badges": [],
    "streaks": [
@@ -72,8 +72,8 @@
      "kind": "hot"
     }
    ],
-   "note": "Allen'ın üçlük serisi artık lig sohbetlerinin konusu. Top çembere değil, sanki ona doğru gidiyor.",
-   "say": "Grayson Allen üçlük serisiyle herkesi şaşırtıyor. Devam et Grayson!"
+   "note": "Üçlükleriyle sahada fişek gibi patlıyor, bir sonraki atışı kim kesebilir ki.",
+   "say": "Grayson Allen üçlük serisiyle seyircileri ayağa kaldırdı, ne güzel bir seri!"
   },
   {
    "name": "Sam Merrill",
@@ -94,12 +94,12 @@
     "fga": 9,
     "ftm": 0,
     "fta": 0,
-    "min": 30
+    "min": 31
    },
    "badges": [],
    "streaks": [],
-   "note": "Merrill bu gece tribündeki sakin bir amca gibiydi. Sessizce işini yaptı ama sayılar pek konuşmadı.",
-   "say": "Sam Merrill bu gece sessiz kaldı. Yarın biraz daha sesini çıkar Sam!"
+   "note": "Sessiz ama etkili bir gece geçirdi, sanki sahada çay içiyormuş gibi sakindi.",
+   "say": "Sam Merrill bu gece sessiz ama işini bilen bir oyun çıkardı, takdir ediyoruz."
   },
   {
    "name": "Alex Caruso",
@@ -124,8 +124,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Caruso sahaya sinsi bir kedi gibi girdi, nereden çıktığı belli olmadı.",
-   "say": "Alex Caruso sinsi bir kedi gibi sahada dolaştı. Gözüm üzerinde Alex!"
+   "note": "Üçlükler onun için bu gece bal gibiydi, şutlarda ise biraz kıvılcım arıyor.",
+   "say": "Alex Caruso bu gece üçlükle sahanın tatlı tarafını gösterdi, ama şutlarda biraz kıvılcım arıyor."
   },
   {
    "name": "Isaiah Hartenstein",
@@ -146,12 +146,12 @@
     "fga": 2,
     "ftm": 0,
     "fta": 0,
-    "min": 25
+    "min": 26
    },
    "badges": [],
    "streaks": [],
-   "note": "Hartenstein asist tarafında usta bir şef gibi çalıştı, yemeği başkalarına servis etti.",
-   "say": "Isaiah Hartenstein asistlerle mutfağı yönetti. Şef ruhu tam yerinde!"
+   "note": "Pas atmayı çok sevdi, skor tabelası bile onu kıskanmış olabilir.",
+   "say": "Isaiah Hartenstein bu gece pası ustalıkla dağıttı, sayı hanesi biraz sessiz kaldı."
   },
   {
    "name": "Aaron Gordon",
@@ -172,12 +172,12 @@
     "fga": 7,
     "ftm": 2,
     "fta": 2,
-    "min": 20
+    "min": 21
    },
    "badges": [],
    "streaks": [],
-   "note": "Gordon bu gece sessiz bir sinema salonu gibiydi, perdeye pek ses çıkmadı.",
-   "say": "Aaron Gordon bu gece sessiz kaldı. Bu gece yeniden ısınır umarım Aaron!"
+   "note": "Sert görünüşünün altında yumuşak bir kalp var, bu gece tahtayı sahiplendi.",
+   "say": "Aaron Gordon bu gece tahtada kapıyı kapattı, şutlarda ise biraz daha sabır lazım."
   },
   {
    "name": "Brandon Miller",
@@ -198,14 +198,14 @@
     "fga": 15,
     "ftm": 5,
     "fta": 5,
-    "min": 36
+    "min": 37
    },
    "badges": [
     "🥶 4/15 FG"
    ],
    "streaks": [],
-   "note": "Miller serbest atışta tertemiz bir saat gibi işledi, kaosun ortasında sakin kaldı.",
-   "say": "Brandon Miller serbest atışta pırıl pırıldı. Tam bir saat gibi işledi!"
+   "note": "Serbest atışta sakin bir kaplan gibiydi, şut seçiminde ise biraz daha düşünmeli.",
+   "say": "Brandon Miller serbest atışlarda tertemiz bir gece geçirdi, ama şut seçiminde biraz daha sabır lazım."
   },
   {
    "name": "Precious Achiuwa",
@@ -226,12 +226,12 @@
     "fga": 6,
     "ftm": 0,
     "fta": 0,
-    "min": 20
+    "min": 21
    },
    "badges": [],
    "streaks": [],
-   "note": "Achiuwa bu gece yarım kalmış bir espresso gibiydi. Yarın taze bir fincan ile geri dönmesini bekliyoruz.",
-   "say": "Precious Achiuwa'nın bu gece şansı yaver gitmedi. Yarın taze bir başlangıç yapsın!"
+   "note": "Bu gece şutlar onu kaçırdı, ama tahtadaki emeği takdir edilmeli.",
+   "say": "Precious Achiuwa için bu gece şutlar uğramadı, ama tahtada emek verdiğini herkes gördü."
   }
  ],
  "idle": [
@@ -259,10 +259,10 @@
    "fga": 17,
    "ftm": 0,
    "fta": 2,
-   "min": 30
+   "min": 31
   },
-  "note": "Dosunmu bu gece kahve gibi demlendi, sahanın en sıcak adamı oydu.",
-  "say": "Ayo Dosunmu dün gece sahada yıldız gibi parladı. Gecenin kahramanı o, alkışlar ona!"
+  "note": "Dosunmu bu gece sahne ışıklarını bile kendine çekti, ışıkçılar bile yorgun düştü.",
+  "say": "Ayo Dosunmu bu gece takımın en parlak ismiydi, bravo kardeşim!"
  },
  "flop": {
   "name": "Precious Achiuwa",
@@ -279,10 +279,10 @@
    "fga": 6,
    "ftm": 0,
    "fta": 0,
-   "min": 20
+   "min": 21
   },
-  "note": "Achiuwa bu gece sahada arayıp da bulamadığı anahtar gibiydi. Ribaundu ihmal etmemesi ise tek teselli.",
-  "say": "Precious Achiuwa dün gece biraz kayboldu. Toparlanıp yarın daha iyi bir gece geçireceğine eminiz Precious!"
+  "note": "Achiuwa şutunu bu gece tatile göndermişti, ama tahtada çalışmayı unutmadı.",
+  "say": "Precious Achiuwa için bu gece şutlar pek uğramadı, ama tahtada çalışmaya devam etti."
  },
  "bench": null,
  "rival": {
@@ -307,8 +307,8 @@
    "fta": 12,
    "min": 34
   },
-  "note": "Castle bu gece bir pasör gibi sahayı okudu ve Badankadong'un gözdesi oldu. Bizim adamlar da gözünü kırpmadı.",
-  "say": "Stephon Castle rakibin baş belası oldu. Pas tarafında on dört asistle sahayı tamamen yönetti."
+  "note": "Castle bu gece faturayı bize kesti, sanki top ipi sahibi gibi davrandı.",
+  "say": "Stephon Castle bu gece rakibin koltuğunda kral gibi oturdu, ama sen yine de moralini bozma, hafta uzun."
  },
  "roster": [
   {
@@ -462,7 +462,7 @@
    "pos": "SG,SF,PF",
    "num": null,
    "slot": "PF",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-28",
@@ -586,7 +586,7 @@
    "pos": "PG,SG",
    "num": "13",
    "slot": "Util",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-27",
@@ -1411,20 +1411,6 @@
  ],
  "injured": [
   {
-   "name": "Michael Porter Jr.",
-   "nba": "NOP",
-   "num": null,
-   "kind": "O",
-   "status": "O"
-  },
-  {
-   "name": "Ryan Rollins",
-   "nba": "MIL",
-   "num": "13",
-   "kind": "O",
-   "status": "O"
-  },
-  {
    "name": "De'Aaron Fox",
    "nba": "SAS",
    "num": "4",
@@ -1446,6 +1432,20 @@
    "status": "O"
   },
   {
+   "name": "Michael Porter Jr.",
+   "nba": "NOP",
+   "num": null,
+   "kind": "Q",
+   "status": "Q"
+  },
+  {
+   "name": "Ryan Rollins",
+   "nba": "MIL",
+   "num": "13",
+   "kind": "Q",
+   "status": "Q"
+  },
+  {
    "name": "VJ Edgecombe",
    "nba": "PHI",
    "num": "77",
@@ -1463,6 +1463,13 @@
     "time": "03:30"
    },
    {
+    "name": "Ryan Rollins",
+    "nba": "MIL",
+    "num": "13",
+    "vs": "vs PHI",
+    "time": "04:00"
+   },
+   {
     "name": "VJ Edgecombe",
     "nba": "PHI",
     "num": "77",
@@ -1477,7 +1484,7 @@
     "time": "05:30"
    }
   ],
-  "tip": "Bu gece 3 oyuncunun maçı var, 7 yer boş kalıyor.",
+  "tip": "Bu gece 4 oyuncunun maçı var, 6 yer boş kalıyor.",
   "pick": null,
   "stream": [
    {
@@ -1520,21 +1527,21 @@
     "ast": 1
    }
   ],
-  "empty": 7,
-  "say": "Bu gece üç oyuncumuz sahaya çıkıyor, yedi yer ise boş kalıyor."
+  "empty": 6,
+  "say": "Bu gece Aaron Gordon, Ryan Rollins, VJ Edgecombe ve Baylor Scheierman sahaya çıkıyor, altı yer ise boşta bekliyor."
  },
  "weekly": null,
  "looks": {},
- "sig": "463c26bd515047a2b18f258b430678d1104d4a02",
- "headline": "Sıcak Gece, Açık Hafta",
- "intro": "Günaydın patron! Hafta 10'da Badankadong karşısında skor 3-5'ten 4-5'e döndü, yani maç hâlâ çok canlı. Dün gece takımın ayakları yere basmıyordu ama kalpler yerinde.",
- "catsSay": "Dokuz kategoriden dördünde önde gidiyoruz, ama puan ve asistte rakip epey ilerde.",
- "outro": "Hafta devam ediyor patron, kulaklarını açık tut. Heat'in kalbi henüz susmadı.",
+ "sig": "1489c06b72571ec0248947de25aa5ae56aefe069",
+ "headline": "Dosunmu Işıldadı, Heat Uyanmalı",
+ "intro": "Günaydın Heat sahibi, dün gece tabloda skor dört-beş görünüyor. Hafta devam ediyor, kaleler hâlâ açık!",
+ "catsSay": "Dokuz kategorinin dördünde önde, beşinde geride, yani savaş daha bitmedi.",
+ "outro": "Kahveni al, Heat sahada. Bu hafta sürprizler çok, iyi haftalar!",
  "push": {
-  "title": "Adana Heat 4-5 Badankadong ⚡",
-  "body": "Dosunmu sahayı yaktı, Castle'ın asist şöleni bizi ürküttü. Hafta bitmedi, Heat hâlâ sahada!"
+  "title": "Heat 4-5 Badankadong 🔥",
+  "body": "Dosunmu parladı, Castle fatura kesti ama hafta bitmedi, Heat'in toparlanma vakti geldi!"
  },
- "freeSay": "Sen boşta parlayanlara bir göz at: Y. Konan Niederhäuser 21 sayı ve 9 ribaundla, Bennedict Mathurin ise 20 sayıyla ortalığı kasıp kavurdu. Ama unutma, bu tek gecelik patlamalar bir sonraki gece aynı parlaklıkta olmayabilir.",
- "injSay": "Revirdeki kadro kalabalık ama Anthony Edwards için sabırla geçmiş olsun, VJ Edgecombe de koltukta hazır bekliyor.",
+ "freeSay": "Sen Jamaree Bouyea'yı, Bennedict Mathurin'i ve Y. Konan Niederhäuser'i mutlaka takip et, Niederhäuser 21 sayıyla gözleri kendine çekti. Bu tek gecelik bir patlama da olabilir, o yüzden hemen kesin hüküm verme.",
+ "injSay": "Revir biraz kalabalık, Anthony Edwards da yatakta dinlenip sonra sahaya coşkuyla dönsün.",
  "yorumKaynak": "claude"
 }

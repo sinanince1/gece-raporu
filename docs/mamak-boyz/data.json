@@ -35,14 +35,14 @@
     "fga": 14,
     "ftm": 2,
     "fta": 4,
-    "min": 33
+    "min": 34
    },
    "badges": [
     "🎯 %64 FG"
    ],
    "streaks": [],
-   "note": "Queen bu gece potanın altında bir kaya gibiydi, rakip pivotlar ondan yer almak için kuyruğa girdi.",
-   "say": "Derik Queen bu gece tam bir kuleydi. Sahada her şeyi yönetti ve takımına güven verdi."
+   "note": "Çift dublü görünce tahtanın bile kendine gelmesi gerekti, bu gece sahanın patronu sensin.",
+   "say": "Derik Queen bu gece sahanın patronuydu, çift dublüyle takımın en büyük kahramanı oldu! Tebrikler."
   },
   {
    "name": "Kingston Flemings",
@@ -63,12 +63,12 @@
     "fga": 12,
     "ftm": 1,
     "fta": 1,
-    "min": 30
+    "min": 31
    },
    "badges": [],
    "streaks": [],
-   "note": "Flemings bu gece pas atmaya odaklanmış, sahada bir asist fabrikası gibi çalışmış.",
-   "say": "Kingston Flemings bu gece asist makinesi gibiydi. Yedi pasla takım arkadaşlarını mutlu etti."
+   "note": "Pas atarken sanki herkesin ayağına top götürmek istemiş, ama şutlarda biraz daha hesap yapması gerekiyor.",
+   "say": "Kingston Flemings oyun kurdu, pasörlük yaptı, sahanın ayarı sendeydi. Şutlarda biraz cesaret iyi olurdu!"
   },
   {
    "name": "Tobias Harris",
@@ -93,8 +93,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Harris bu gece şutlarında hiç titremedi, sahada sakin bir usta gibi dolaştı.",
-   "say": "Tobias Harris şutlarında hiç titremedi. Sahada sakin ve kararlı bir usta gibi oynadı."
+   "note": "Sahada ne yaptıysa kusursuzdu, sanki her şutu önceden bilmiş gibiydi.",
+   "say": "Tobias Harris verimli bir geceydi, sahada dokunduğu her şey altın oldu. Böyle devam edersen sahanın göz bebeği olursun!"
   },
   {
    "name": "Jalen Brunson",
@@ -115,14 +115,14 @@
     "fga": 23,
     "ftm": 7,
     "fta": 9,
-    "min": 36
+    "min": 37
    },
    "badges": [
     "🥶 8/23 FG"
    ],
    "streaks": [],
-   "note": "Brunson bu gece sahaya adeta cephane taşıdı, namlu sıcak kalsa da cephanesi hiç bitmedi.",
-   "say": "Jalen Brunson bu gece hem gol hem çalışkanlık peşindeydi. Yirmi dört sayı ile takımına nefes aldırdı."
+   "note": "Skor tablosunu tek başına doldurmak istemiş gibi, sayılar uçuştu ama şut seçimlerinde biraz sabır lazım.",
+   "say": "Jalen Brunson sahaya yılmadan girdi, skor tablosunu o doldurdu. Şutlarda biraz sabır eklenirse daha da parlar!"
   },
   {
    "name": "Pelle Larsson",
@@ -147,8 +147,8 @@
    },
    "badges": [],
    "streaks": [],
-   "note": "Larsson bu gece sanki ekrana bakıp kendi kendine bugün de ben diye fısıldamıştı, ama sahada sesi çıkmadı.",
-   "say": "Pelle Larsson bu gece biraz sessiz kaldı. Yarın sahaya bir daha çıkınca ekranı ısıtacağına eminim."
+   "note": "Sahada biraz gaza gelmiş, frene basmayı unutmuş gibi görünüyordu, ama iz bırakmaya çalıştığı belliydi.",
+   "say": "Pelle Larsson dün gece biraz üzdü ama onun sağlam bir oyuncu olduğunu biliyorsun. Bir dahaki gece bu sözü tutar!"
   }
  ],
  "idle": [
@@ -179,10 +179,10 @@
    "fga": 14,
    "ftm": 2,
    "fta": 4,
-   "min": 33
+   "min": 34
   },
-  "note": "Queen bu gece sahanın ortasında tam bir kuleydi, potaya yakın her topu kendine çekti.",
-  "say": "Derik Queen bu gece sahanın kralıydı. Yirmi sayı ve on ribaundla takımını sırtında taşıdı."
+  "note": "Çift dublüyle sahayı ev gibi kullandı, takımın kalbi resmen kendisi.",
+  "say": "Derik Queen bu gece sahanın en parlak ismiydi! Tebrikler, bu çift dublü kolay unutulmaz."
  },
  "flop": {
   "name": "Pelle Larsson",
@@ -201,8 +201,8 @@
    "fta": 4,
    "min": 26
   },
-  "note": "Larsson bu gece sahaya adım attı ama ayakları biraz yavaş kaldı, belki de yatağından kalkmakta zorlandı.",
-  "say": "Pelle Larsson bu gece biraz sessiz kaldı. Yarın sahaya bir daha çıkınca ekranı ısıtacağına eminim."
+  "note": "Sanki kendi oyununu kendi kendine izliyor gibiydi, sahada iz bırakmaya çalıştı ama hedef biraz sapmış.",
+  "say": "Pelle Larsson dün gece biraz üzdü ama sen onun sağlam bir oyuncu olduğunu biliyorsun. Bir dahaki gecede bu sözü tutar!"
  },
  "bench": null,
  "rival": {
@@ -225,54 +225,40 @@
    "fga": 13,
    "ftm": 1,
    "fta": 3,
-   "min": 31
+   "min": 32
   },
-  "note": "Mobley bu gece Toprakofis'in sigortası gibiydi, boyayı kendi evi gibi savundu.",
-  "say": "Evan Mobley rakip tarafta kocaman bir duvar gibiydi. Boyacılarımız ondan yılmadan çalışmalı."
+  "note": "Evan Mobley sahada ayrı bir kulvardaydı, rakibin en büyük silahı olmuş.",
+  "say": "Evan Mobley rakibin en büyük kozuydu, sahada dev adımlar attı. Ama sen onu kapatmanın yolunu bulursun!"
  },
  "roster": [
   {
-   "name": "Kingston Flemings",
-   "nba": "ATL",
+   "name": "Fred VanVleet",
+   "nba": "HOU",
    "pos": "PG",
-   "num": "4",
+   "num": "5",
    "slot": "PG",
    "status": "",
    "hist": [
     {
-     "d": "2026-12-31",
-     "g": "B",
-     "pts": 12,
-     "reb": 5,
-     "ast": 7
-    },
-    {
      "d": "2026-12-29",
-     "g": "A",
-     "pts": 16,
-     "reb": 3,
-     "ast": 5
+     "g": "D",
+     "pts": 8,
+     "reb": 2,
+     "ast": 3
     },
     {
      "d": "2026-12-27",
-     "g": "B",
-     "pts": 13,
-     "reb": 1,
+     "g": "C",
+     "pts": 8,
+     "reb": 0,
      "ast": 5
-    },
-    {
-     "d": "2026-12-26",
-     "g": "B",
-     "pts": 12,
-     "reb": 1,
-     "ast": 8
     },
     {
      "d": "2026-12-23",
-     "g": "C",
-     "pts": 11,
-     "reb": 2,
-     "ast": 5
+     "g": "D",
+     "pts": 2,
+     "reb": 3,
+     "ast": 2
     }
    ]
   },
@@ -460,51 +446,6 @@
    ]
   },
   {
-   "name": "Derik Queen",
-   "nba": "NOP",
-   "pos": "PF,C",
-   "num": "22",
-   "slot": "C",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-31",
-     "g": "B",
-     "pts": 20,
-     "reb": 10,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-30",
-     "g": "B",
-     "pts": 15,
-     "reb": 10,
-     "ast": 6
-    },
-    {
-     "d": "2026-12-28",
-     "g": "D",
-     "pts": 6,
-     "reb": 9,
-     "ast": 5
-    },
-    {
-     "d": "2026-12-26",
-     "g": "D",
-     "pts": 8,
-     "reb": 5,
-     "ast": 2
-    },
-    {
-     "d": "2026-12-23",
-     "g": "A",
-     "pts": 7,
-     "reb": 6,
-     "ast": 3
-    }
-   ]
-  },
-  {
    "name": "Neemias Queta",
    "nba": "BOS",
    "pos": "C",
@@ -538,6 +479,23 @@
      "g": "B",
      "pts": 17,
      "reb": 16,
+     "ast": 2
+    }
+   ]
+  },
+  {
+   "name": "Paul Reed",
+   "nba": "DET",
+   "pos": "PF,C",
+   "num": "7",
+   "slot": "C",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-30",
+     "g": "B",
+     "pts": 2,
+     "reb": 5,
      "ast": 2
     }
    ]
@@ -619,19 +577,92 @@
    ]
   },
   {
-   "name": "Paul Reed",
-   "nba": "DET",
-   "pos": "PF,C",
-   "num": "7",
+   "name": "Kingston Flemings",
+   "nba": "ATL",
+   "pos": "PG",
+   "num": "4",
    "slot": "BN",
    "status": "",
    "hist": [
     {
+     "d": "2026-12-31",
+     "g": "B",
+     "pts": 12,
+     "reb": 5,
+     "ast": 7
+    },
+    {
+     "d": "2026-12-29",
+     "g": "A",
+     "pts": 16,
+     "reb": 3,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-27",
+     "g": "B",
+     "pts": 13,
+     "reb": 1,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-26",
+     "g": "B",
+     "pts": 12,
+     "reb": 1,
+     "ast": 8
+    },
+    {
+     "d": "2026-12-23",
+     "g": "C",
+     "pts": 11,
+     "reb": 2,
+     "ast": 5
+    }
+   ]
+  },
+  {
+   "name": "Derik Queen",
+   "nba": "NOP",
+   "pos": "PF,C",
+   "num": "22",
+   "slot": "BN",
+   "status": "",
+   "hist": [
+    {
+     "d": "2026-12-31",
+     "g": "B",
+     "pts": 20,
+     "reb": 10,
+     "ast": 2
+    },
+    {
      "d": "2026-12-30",
      "g": "B",
-     "pts": 2,
+     "pts": 15,
+     "reb": 10,
+     "ast": 6
+    },
+    {
+     "d": "2026-12-28",
+     "g": "D",
+     "pts": 6,
+     "reb": 9,
+     "ast": 5
+    },
+    {
+     "d": "2026-12-26",
+     "g": "D",
+     "pts": 8,
      "reb": 5,
      "ast": 2
+    },
+    {
+     "d": "2026-12-23",
+     "g": "A",
+     "pts": 7,
+     "reb": 6,
+     "ast": 3
     }
    ]
   },
@@ -660,43 +691,12 @@
    ]
   },
   {
-   "name": "Fred VanVleet",
-   "nba": "HOU",
-   "pos": "PG",
-   "num": "5",
-   "slot": "BN",
-   "status": "",
-   "hist": [
-    {
-     "d": "2026-12-29",
-     "g": "D",
-     "pts": 8,
-     "reb": 2,
-     "ast": 3
-    },
-    {
-     "d": "2026-12-27",
-     "g": "C",
-     "pts": 8,
-     "reb": 0,
-     "ast": 5
-    },
-    {
-     "d": "2026-12-23",
-     "g": "D",
-     "pts": 2,
-     "reb": 3,
-     "ast": 2
-    }
-   ]
-  },
-  {
    "name": "De'Andre Hunter",
    "nba": "SAC",
    "pos": "SF,PF",
    "num": null,
    "slot": "IL",
-   "status": "O",
+   "status": "Q",
    "hist": [
     {
      "d": "2026-12-29",
@@ -1365,7 +1365,7 @@
    "nba": "SAC",
    "num": null,
    "kind": "O",
-   "status": "O"
+   "status": "Q"
   },
   {
    "name": "Jalen Johnson",
@@ -1464,20 +1464,20 @@
    }
   ],
   "empty": 5,
-  "say": "Bu gece beş oyuncun sahaya çıkıyor, beş yer ise boş kalıyor, boşlukları akıllıca doldur."
+  "say": "Bu gece beş oyuncunun maçı var, beş boş yere de bir göz atmayı unutma."
  },
  "weekly": null,
  "looks": {},
- "sig": "c28b16eaef35715ebed0d426311b6caec2ee9b1a",
- "headline": "Dengeler Kıl Payı Değişiyor",
- "intro": "Günaydın patron, hafta devam ediyor ve skor 4-4 yani tam bir berabere. Dün gece sahada bol heyecan vardı, ekranda ise rakam savaşı sürüyor.",
- "catsSay": "Dört kategoride önde gidiyoruz, dört kategoride geride kalıyoruz ve sadece sahalar eşit bitti.",
- "outro": "Hafta daha bitmedi, boş koltuklara sahip çıkmayı unutma. Sahaya çıkacak her oyuncunun arkasında sen varsın, iyi şanslar!",
+ "sig": "da459ce603bfdf95b3dcc409a015923aa2e086ab",
+ "headline": "Queen Gecesi Geldi",
+ "intro": "Günaydın Mamak Boyz sahibi! Dün gece sahada harika bir şeyler oldu, skor tabelası da bunu yansıtıyor.",
+ "catsSay": "Dört kategoride öndeyiz, dördünde gerideyiz ve sayı tutan bir stat da eşitlikte; hafta devam ediyor.",
+ "outro": "Bu hafta daha bitmedi, kemerleri bağla ve sahaya hazır ol!",
  "push": {
-  "title": "Mamak Boyz 4-4 Toprakofis 🏀",
-  "body": "Queen kuleye dönmüş, rakibin boyası yetmedi! Larsson'a gelince sanki ısınma turu atmıştı, yarın daha iyisini bekliyoruz."
+  "title": "Mamak Boyz 4-4 Toprakofis Yaylakspor 🏀",
+  "body": "Derik Queen dün gece bambaşka bir basketboldu, 4-4 eşitlik az kaldı ama sen pes etme, hafta daha bitmedi!"
  },
- "freeSay": "Bouyea 16 sayı, Mathurin 20 sayı, Niederhäuser 21 sayı ve 9 ribaundla sana göz kırptı. Bu tek gecelik patlama da olabilir, ama sen yine de kulak ver.",
- "injSay": "Revirdeki üç dostumuz için geçmiş olsun, sabır sende olsun, sahaya yeniden dönecekler.",
+ "freeSay": "Jamaree Bouyea 16 sayı ve 4 üçlükle kendini gösterdi, Bennedict Mathurin 20 sayı atıp 4 asist dağıttı, Y. Konan Niederhäuser ise 21 sayı ve 9 ribaund ile ortalığı kasıp kavurdu. Sen bu parlamaların tek gecelik patlama olabileceğini de aklında tut.",
+ "injSay": "Revirdeki arkadaşlar dinlensin, sabırlı olmak biraz zor ama sahaya en kısa sürede dönmelerini iple çekiyoruz.",
  "yorumKaynak": "claude"
 }
